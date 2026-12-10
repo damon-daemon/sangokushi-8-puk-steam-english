@@ -1,0 +1,156 @@
+# Image lettering (tools/s8gfx.py): KEY.row<TAB>English. KEY = NAME.entry of G_NAME.S8 (or NAME.0 of a BMP
+# screen NAME.S8), row = item of the entry top to bottom (see s8gfx.py). English: '|' = line break;
+# '@VA' = the tl/exestr.txt English of that EXE string; '-' = keep the row; '_' = erase only.
+# G_STRCMD 0-20: main-screen command groups (3 sets of 外交 進行 軍事 人事 方針 諜報 計謀)
+STRCMD.0.0	@6db538
+STRCMD.1.0	Proceed
+STRCMD.2.0	Military
+STRCMD.3.0	Personnel
+STRCMD.4.0	@6d9f08
+STRCMD.5.0	@6d23dc
+STRCMD.6.0	Plots
+STRCMD.7.0	@6db538
+STRCMD.8.0	Proceed
+STRCMD.9.0	Military
+STRCMD.10.0	Personnel
+STRCMD.11.0	@6d9f08
+STRCMD.12.0	@6d23dc
+STRCMD.13.0	Plots
+STRCMD.14.0	@6db538
+STRCMD.15.0	Proceed
+STRCMD.16.0	Military
+STRCMD.17.0	Personnel
+STRCMD.18.0	@6d9f08
+STRCMD.19.0	@6d23dc
+STRCMD.20.0	Plots
+# G_STRCMD 28-62: command buttons
+STRCMD.28.0	@6d2464
+STRCMD.29.0	@6d2494
+STRCMD.30.0	@6d246c
+STRCMD.31.0	@6d245c
+STRCMD.32.0	@6d2414
+STRCMD.33.0	@6d23fc
+STRCMD.34.0	Disband
+STRCMD.35.0	@6d2434
+STRCMD.36.0	@6d241c
+STRCMD.37.0	@6d242c
+STRCMD.38.0	Organize
+STRCMD.39.0	@6d1c9c
+STRCMD.40.0	@6d24ac
+STRCMD.41.0	@6d249c
+STRCMD.42.0	Dismiss
+STRCMD.43.0	@6da32c
+STRCMD.44.0	@6d23e4
+STRCMD.45.0	@6d23ec
+STRCMD.46.0	@6d248c
+STRCMD.47.0	@6fde30
+STRCMD.48.0	@6d23f4
+STRCMD.49.0	@6e7af8
+STRCMD.50.0	@6d2424
+STRCMD.51.0	@6d2474
+STRCMD.52.0	@6d247c
+STRCMD.53.0	@6d244c
+STRCMD.54.0	@6d22ec
+STRCMD.55.0	@6d240c
+STRCMD.56.0	@6d2404
+STRCMD.57.0	@6d22f4
+STRCMD.58.0	@6d24a4
+STRCMD.59.0	@6d23dc
+STRCMD.60.0	@6d243c
+STRCMD.61.0	@6d2454
+STRCMD.62.0	@6d2444
+# G_MAIN: list window titles (2 states)
+MAIN.7.0	Officers
+MAIN.8.0	Choose Officer
+MAIN.18.0	Cities
+MAIN.19.0	Choose City
+MAIN.20.0	Forces
+MAIN.21.0	Choose Force
+MAIN.22.0	Corps
+MAIN.23.0	Choose Corps
+MAIN.24.0	Items
+MAIN.25.0	Choose Item
+MAIN.26.0	Court Ranks
+MAIN.27.0	Unit Types
+MAIN.28.0	Choose Type
+MAIN.29.0	Siege Weapons
+MAIN.30.0	Choose Weapon
+MAIN.31.0	Units
+MAIN.32.0	Choose Unit
+MAIN.33.0	Stratagems
+MAIN.34.0	Wanderers
+MAIN.35.0	Choose Wanderers
+MAIN.36.0	Load
+MAIN.37.0	Save
+MAIN.38.0	Reinforcements
+MAIN.39.0	Choose Province
+MAIN.40.0	Tactics
+# G_MAIN: list buttons, main-screen buttons, round seals
+MAIN.5.0	Clear All
+MAIN.6.0	Select All
+MAIN.331.0	Edit Officer
+MAIN.332.0	Chronology
+MAIN.333.0	Edit City
+MAIN.334.0	Edit
+MAIN.335.0	Menu
+MAIN.336.0	Info
+MAIN.337.0	Map
+MAIN.338.0	Help
+MAIN.339.0	Force
+MAIN.340.0	Corps
+MAIN.341.0	City
+MAIN.342.0	Officer
+MAIN.344.0	All Officers
+MAIN.345.0	Wanderers
+MAIN.346.0	All Corps
+MAIN.347.0	How to Play
+MAIN.348.0	Glossary
+MAIN.349.0	Troubleshooting
+MAIN.350.0	Settings
+MAIN.351.0	Court Ranks
+MAIN.352.0	Load
+MAIN.353.0	Save
+MAIN.354.0	Restart
+MAIN.355.0	All Forces
+MAIN.356.0	Quit
+MAIN.357.0	All Cities
+MAIN.358.0	Version Info
+MAIN.359.0	Units
+MAIN.360.0	Map
+MAIN.361.0	Stratagems
+# G_MAIN 321: status panel (rows = labels in reading order)
+MAIN.321.0	Force
+MAIN.321.1	Dev.
+MAIN.321.2	Tech
+MAIN.321.3	Order
+MAIN.321.4	Corps
+MAIN.321.5	Trade
+MAIN.321.6	Def.
+MAIN.321.7	Bandits
+MAIN.321.8	City
+MAIN.321.9	Troops
+MAIN.321.10	Gold
+MAIN.321.11	Officers
+MAIN.321.12	Gov.
+MAIN.321.13	Pop.
+MAIN.321.14	Food
+MAIN.321.15	Free
+MAIN.321.16	Wan.
+# G_MAIN 363-379: vertical date tiles 〇一二三四五六七八九十 月 年 春夏秋冬 (十 -> 1: months 11/12; month 10 open)
+MAIN.363.0	0
+MAIN.364.0	1
+MAIN.365.0	2
+MAIN.366.0	3
+MAIN.367.0	4
+MAIN.368.0	5
+MAIN.369.0	6
+MAIN.370.0	7
+MAIN.371.0	8
+MAIN.372.0	9
+MAIN.373.0	1
+MAIN.374.0	/
+MAIN.375.0	/
+MAIN.376.0	Spr
+MAIN.377.0	Sum
+MAIN.378.0	Aut
+MAIN.379.0	Win

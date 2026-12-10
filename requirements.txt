@@ -6,3 +6,4 @@ cryptography>=41
 capstone>=5
 python-xlib>=0.33
 pypinyin>=0.50
+unicorn>=2
