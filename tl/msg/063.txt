@@ -71,7 +71,7 @@ Now, decide who you will be! Who will it be? A skilled hero is fine, but struggl
 　　　　　　　◆Finding an officer to play{R}　　　　　　　◆Unselecting an officer{R}　　　　　　　◆Multiplayer{R}　　　　　　　◆Founding a new force{R}　　　　　　　◆Placing new officers
 
 @63.24.0
-ａ◆Finding an officer to play{R}　At first so many people are shown that choosing is hard.{R}　Then click "Name" or "Status" in the list to sort it.{R}{R}{R}　Or click the "Force" button above: the list shows only the officers of the force you pick on the map.{R}{R}　To play ｃnew officers you created, click "All Registered"ｄ.{R}{R}　Click a name to see that officer's details.
+ａ◆Finding an officer to play{R}　At first so many people are shown that choosing is hard.{R}　Then click "Name" or "Status" in the list to sort it.{R}{R}{R}　Or click the "Force" button above: the list shows only the officers of the force you pick on the map.{R}{R}　To play ｃnew officers you created, click "Registered"ｄ.{R}{R}　Click a name to see that officer's details.
 
 @63.25.0
 ａ◆Unselecting an officer{R}　Once chosen from the list, the officer's face appears below.{R}　To undo the choice, click the list once more.{R}{R}ａ◆Multiplayer{R}　Up to 8 people can play together.{R}　The player changes every turn and whenever a yes/no question comes up, so please take turns.

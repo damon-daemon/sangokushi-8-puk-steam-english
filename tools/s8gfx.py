@@ -110,7 +110,7 @@ def load(key, files=None):
     files = files if files is not None else {}
     name, entry = key.split('.')
     entry = int(entry)
-    if not os.path.exists(paths.orig('G_%s.S8' % name)):       # standalone BMP screen
+    if not name.startswith('G_') and not os.path.exists(os.path.join(paths.ORIG, 'G_%s.S8' % name)):   # BMP screen
         fname = name + '.S8'
         if fname not in files:
             files[fname] = bytearray(open(paths.orig(fname), 'rb').read())
@@ -629,7 +629,7 @@ def rowfill(cv, box, rect, mask=(), seed=0, clean=False):
 def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, cap=None, capr=0.62, family='serif',
            under='shadow', sdx=1, sdy=1, colour=None, rim=None, wrap=None, min_px=8, center='glyph',
            erase='rows', pad=(4, 2), area='glyph', text_shrink=None, rowclean=False, tbox=None, glow=None,
-           tile=None, rotate=False, bg=None):
+           tile=None, rotate=False, bg=None, rimw=2, grect=None):
     """One button in its states (boxes = the same lettering area in each state image): erase the old
     lettering and draw text in each state's own colours. The erase rectangle = the union of the
     glyph boxes found in all states (+pad), so a state where the detection misses strokes is still
@@ -688,9 +688,12 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
     smask = None
     for box, f, tbox in zip(boxes, found, tboxes):
         x0, y0, x1, y1 = box
+        gx2 = 2 * x0 + u[0] + u[2] + 1          # old glyph's centre x (doubled)
         rect = (x0 + u[0] - pad[0], y0 + u[1] - pad[1], x0 + u[2] + pad[0], y0 + u[3] + pad[1])
         if area == 'box':           # erase the whole box (lettering + ornaments in it)
             rect = box
+        if grect:                   # fixed erase rect, relative to the box (detection unreliable)
+            rect = (x0 + grect[0], y0 + grect[1], x0 + grect[2], y0 + grect[3])
         if erase == 'rows':         # full box height: strokes the detection missed are cleared too
             rowfill(cv, box, (rect[0], y0, rect[2], y1), f[1] if f else (), clean=rowclean)
         elif erase == 'clear':      # lettering on transparency: clear the box
@@ -721,6 +724,24 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
             for y in range(y0, y1 + 1):
                 for x in range(x0, x1 + 1):
                     cv.put(x, y, cv.idx(tile[0] + (x - x0) % tw, y))
+        elif erase == 'mirror':     # textured plates: the glyph columns = the plate beside them, mirrored
+            r0, r1 = max(x0, rect[0]), min(x1, rect[2])  # (left half from the left, right half from the right)
+            mid_ = (r0 + r1) / 2
+            ry0, ry1 = max(y0, rect[1]), min(y1, rect[3])
+            plate = [cv.get(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)
+                     if cv.get(x, y)[3] and not (r0 <= x <= r1 and ry0 <= y <= ry1)]
+            medc = [sorted(c[k] for c in plate)[len(plate) // 2] for k in range(3)]
+            dist = lambda c: sum((c[k] - medc[k]) ** 2 for k in range(3)) ** 0.5
+            dth = sorted(dist(c) for c in plate)[len(plate) * 4 // 5]
+            W = r1 - r0 + 1
+            for y in range(ry0, ry1 + 1):    # sources off the plate (rim, frame) are skipped
+                for x in range(r0, r1 + 1):
+                    a, b = r0 - 1 - (x - r0), r1 + 1 + (r1 - x)
+                    cand = ([a, b] if x <= mid_ else [b, a]) + [x - W, x + W, (a + r0) // 2, (b + r1) // 2]
+                    for sx in cand:
+                        if 0 <= sx < cv.w and not r0 <= sx <= r1 and cv.get(sx, y)[3] and dist(cv.get(sx, y)) <= dth:
+                            cv.put(x, y, cv.idx(sx, y))
+                            break
         elif erase == 'common':     # the box filled with its most frequent colour (flat marker tiles)
             c = collections.Counter(cv.idx(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)).most_common(1)[0][0]
             for y in range(y0, y1 + 1):
@@ -745,16 +766,20 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
         fill, rimc = (f[2], f[3]) if f else (ok[0][2], ok[0][3])
         fill, rimc = colour or fill, rim or rimc
         cx2, cy2 = x0 + x1 + 1, y0 + y1 + 1
+        if center == 'old':         # on the old glyph's centre (then kept inside tbox below)
+            cx2 = gx2
         if center == 'glyph' and f:
             cx2 += max(-2, min(2, f[0][0] + f[0][2] - mid[0]))
             cy2 += max(-2, min(2, f[0][1] + f[0][3] - mid[1]))
+        if center == 'left':        # ink starts at the text box's left edge
+            cx2 = 2 * (x0 - bb[0]) + im.width
         left = (cx2 - im.width) // 2 + bb[0]
         if left < x0:
             cx2 += 2 * (x0 - left)
         elif left + bb[2] - bb[0] - 1 + sw > x1:
             cx2 -= 2 * (left + bb[2] - bb[0] - 1 + sw - x1)
         if under == 'logo':
-            logo(cv, box, im, ibox, cx2, cy2, fill, rimc, glow or 0)
+            logo(cv, box, im, ibox, cx2, cy2, fill, rimc, glow or 0, rimw)
             continue
         stamp(cv, box, im, ibox, cx2, cy2, fill, shadow=rimc if under == 'shadow' else None, sdx=sdx, sdy=sdy,
               ring=rimc if under == 'ring' else None, glow=(rimc, glow) if glow and rimc else None)
@@ -810,6 +835,11 @@ _DH = {363: 24, 364: 16, 365: 21, 366: 24, 367: 20, 368: 24, 369: 24, 370: 25, 3
        374: 31, 375: 30, 376: 29, 377: 30, 378: 28, 379: 29}
 ITEMS.update({'MAIN.%d' % i: [[dict(_DATEG, box=(0, 0, 31, h - 1), tbox=(1, 1, 30, h - 2),
                                      cap=min(13, h - 5) if i < 374 else 9 if i > 375 else 14)]] for i, h in _DH.items()})
+# G_MAIN 66: map legend 道路種類 / 通常 河川 山岳 (white pixel font with a black outline on a dark box)
+_LEG = dict(mode='light', cap=7, min_px=5, center='box', wrap=False, family='sans', under='ring', erase='flat',
+            area='box', colour=(248, 248, 248), rim=(0, 0, 0))
+ITEMS['MAIN.66'] = [[dict(_LEG, box=(34, 2, 92, 16))], [dict(_LEG, box=(63, 19, 92, 31))],
+                    [dict(_LEG, box=(63, 32, 92, 43))], [dict(_LEG, box=(63, 44, 92, 57))]]
 # G_MAIN 321: status panel labels (white lettering left of the fields)
 _STAT = dict(mode='light', cap=9, min_px=6, center='box', wrap=False, family='sans', rowclean=True, pad=(2, 1),
              under='ring')
@@ -821,6 +851,311 @@ ITEMS['MAIN.321'] = [[dict(_STAT, box=b)] for b in _STAT_BOX]
 _LABEL = dict(center='box', mode='light', wrap=False, min_px=7, area='glyph', widen=(2, 2), minw=160, pad=(4, 2), cap=10,
               vpad=(5, 6), glow=0.6, rowclean=True)
 
+# G_MAINDY 1848-1863 / 1864-1879: province names on the map (vertical glyph pairs with a soft brown
+# shadow on transparency, 2 sets): cleared, the English written turned 90 degrees (reads top to
+# bottom) in the old glyph colour with a dark rim and halo
+_PROV_SIZE = [(96, 148), (84, 124), (76, 96), (64, 96), (56, 108), (52, 100), (80, 112), (68, 108), (64, 112),
+              (72, 156), (84, 136), (96, 148), (60, 112), (104, 148), (72, 140), (76, 164)]
+for _k, (_w, _h) in enumerate(_PROV_SIZE):
+    for _base in (1848, 1864):
+        ITEMS['MAINDY.%d' % (_base + _k)] = [[dict(box=(0, 0, _w - 1, _h - 1), tbox=(4, 4, _w - 5, _h - 5),
+                                                  mode='light', erase='clear', rotate=True, under='logo', glow=0.7, rimw=1,
+                                                  rim=(48, 32, 24), family='serif', cap=min(20, round(_w * 0.4)), wrap=False,
+                                                  center='box', min_px=8, sens=40)]]
+
+
+# G_MAINDY 2140-2179: info / edit windows (panel with the title dim in its top band + a 40 px banner
+# strip with the title bright): labels = light grey lettering inside the frame; the title lies between
+# the two red jewels of the top band (x = their inner edges -/+ 20) -> the last row of the panel,
+# row 0 of the banner.
+_WIN_JEWELS = {2140: (190, 319), 2142: (66, 195), 2144: (35, 179), 2146: (99, 243), 2148: (90, 219),
+               2150: (270, 399), 2152: (98, 227), 2154: (202, 331), 2156: (214, 343), 2164: (88, 181),
+               2166: (258, 387), 2168: (240, 369), 2170: (106, 235), 2172: (264, 393), 2175: (95, 188),
+               2176: (329, 424), 2178: (140, 273)}
+_WIN_PAIR = {2140: 2141, 2142: 2143, 2144: 2145, 2146: 2147, 2148: 2149, 2150: 2151, 2152: 2153, 2154: 2155,
+             2156: 2157, 2164: 2165, 2166: 2167, 2168: 2169, 2170: 2171, 2172: 2173, 2175: 2174, 2176: 2177,
+             2178: 2179}
+_WTITLE = dict(mode='light', cap=11, min_px=8, center='box', wrap=False, family='serif', rowclean=True, pad=(3, 2),
+               sens=16)
+
+
+def _wgrey(r, g, b):
+    return min(r, g, b) >= 176 and max(r, g, b) - min(r, g, b) < 40
+
+
+for _p, _b in _WIN_PAIR.items():
+    _j = _WIN_JEWELS[_p]
+    _t = dict(_WTITLE, box=(_j[0] + 18, 6, _j[1] - 18, 35))
+    LABELS['MAINDY.%d' % _p] = dict(region=(12, 42, -14, -30), lit=_wgrey, minw=0, widen=(40, 120), asym=True, cap=9, family='sans',
+                                       fields=True, center='old',
+                                       colour=(232, 232, 224),
+                                       extra=[_t])
+    ITEMS['MAINDY.%d' % _b] = [[_t]]
+LABEL_ROW[('MAINDY.2172', 16)] = dict(box=(423, 206, 474, 226))
+# 2158 2160-2163: one-label strips laid over a window row (官爵 特權 階級 親密 官爵)
+LABELS.update({'MAINDY.%d' % i: dict(lit=_wgrey, minw=0, widen=(4, 40), asym=True, cap=9, family='sans', fields=True,
+                                     center='old', colour=(232, 232, 224)) for i in (2158, 2160, 2161, 2162, 2163)})
+# G_STRCMD 467-481: oval buttons, 4 states [normal | pressed | (empty) | dim] of 64 px (481: 72 px)
+COLS.update({'STRCMD.%d' % i: 4 for i in range(467, 482)})
+INSET.update({'STRCMD.%d' % i: (9, 6, 9, 6) for i in range(467, 482)})
+OPTS.update({'STRCMD.%d' % i: dict(mode='light', cap=9, min_px=6, center='glyph', family='sans', rowclean=True,
+                                    wrap=False, under='ring', pad=(3, 2)) for i in range(467, 482)})
+# G_STRCMD 234-367: tab / label buttons, 4 states [normal | pressed | (empty) | dim]; 256-261 with a
+# check box at the left; 360-367 only 2 states. 374-419: skill / tactic tiles, 2 states [lit | dim].
+_TAB = dict(mode='light', cap=8, min_px=6, center='glyph', family='sans', wrap=False, pad=(2, 1), area='box',
+            erase='flat')
+for _i in range(234, 368):
+    COLS['STRCMD.%d' % _i] = 4
+    INSET['STRCMD.%d' % _i] = (16, 3, 0, 3) if 256 <= _i <= 261 else \
+        (3, 3, 0, 3) if _i in (248, 249, 250, 254) else (3, 3, 1, 3)
+    OPTS['STRCMD.%d' % _i] = _TAB
+for _i in range(374, 420):
+    COLS['STRCMD.%d' % _i] = 2
+    INSET['STRCMD.%d' % _i] = (3, 3, 0, 3) if _i < 400 else (3, 3, 1, 3)
+    OPTS['STRCMD.%d' % _i] = dict(_TAB, cap=7)
+# 420-426: battle side banners (攻擊方/防守方 正規軍 支援軍 增援軍, 聯合作戰), one cell
+for _i in range(420, 427):
+    ITEMS['STRCMD.%d' % _i] = [[dict(_TAB, cap=8,
+                                     box=(3, 1, 59, 18) if _i == 426 else (3, 1, 148, 18))]]
+# 192-228: command dialog title strips (title on the dark band between two flower ornaments)
+_CBAND = {200: (98, 164), 201: (98, 164), 202: (327, 432), 203: (228, 333), 212: (186, 253), 213: (186, 253),
+          214: (59, 164), 215: (59, 164), 216: (59, 164), 220: (98, 164), 222: (166, 274), 223: (59, 164),
+          224: (98, 164), 226: (59, 164), 227: (86, 152)}
+for _i in range(192, 229):
+    _b = _CBAND.get(_i, (78, 145))
+    ITEMS['STRCMD.%d' % _i] = [[dict(mode='light', cap=11 if _i != 202 else 8, min_px=7, center='box', wrap=False,
+                                     family='serif', rowclean=True, pad=(3, 2), box=(_b[0], 5, _b[1], 34))]]
+# 149-191: command dialog panels (dark green, light labels); the title on the top band = the matching
+# strip's band (_CPAIR panel -> strip), redrawn in the panel's own (dim) colours as the last row
+_CPAIR = {**{a: a + 42 for a in range(150, 158)}, 159: 200, 160: 201, 161: 202, 162: 203,
+          **{a: a + 41 for a in range(163, 183)}, 185: 224, 186: 225, 187: 226, 188: 227, 189: 228, 191: 228}
+for _i in range(149, 192):
+    _o = dict(lit=_wgrey, minw=0, widen=(40, 120), asym=True, cap=9, family='sans', fields=True, center='old')
+    if _i in _CPAIR:
+        _b = _CBAND.get(_CPAIR[_i], (78, 145))
+        _o['extra'] = [dict(mode='light', cap=11 if _i != 161 else 8, min_px=7, center='box', wrap=False,
+                            family='serif', rowclean=True, pad=(3, 2), sens=12, box=(_b[0], 5, _b[1], 34))]
+    LABELS['STRCMD.%d' % _i] = _o
+SPLIT.update({('STRCMD.158', 3): 4, ('STRCMD.158', 4): 2, ('STRCMD.181', 1): 4, ('STRCMD.181', 7): 5,
+              ('STRCMD.181', 8): 3, ('STRCMD.182', 5): 2, ('STRCMD.183', 1): 2, ('STRCMD.183', 6): 3,
+              ('STRCMD.184', 1): 2, ('STRCMD.184', 7): 2})
+for _i in range(396, 400):      # hidden skills: the dim state reads ?? (kept)
+    ITEMS['STRCMD.%d' % _i] = [[dict(_TAB, cap=7, box=(3, 3, 39, 20))]]
+# G_PSCMD 576/577: map window (same style), 452-470: its toggle buttons (4 states of 72; 462-470 an icon
+# at the left)
+_t = dict(_WTITLE, box=(259 + 18, 6, 354 - 18, 35))
+LABELS['PSCMD.576'] = dict(LABELS['MAINDY.2156'], extra=[_t])
+ITEMS['PSCMD.577'] = [[_t]]
+for _i in range(452, 471):
+    COLS['PSCMD.%d' % _i] = 4
+    INSET['PSCMD.%d' % _i] = (24, 3, 1, 3) if _i >= 462 else (3, 3, 1, 3)
+    OPTS['PSCMD.%d' % _i] = _TAB
+SPLIT.update({('MAINDY.2156', 12): 2, ('MAINDY.2156', 32): 4, ('MAINDY.2154', 22): 4})
+
+# G_MAIN 50 / 51: message box 否 / 可 ovals, 4 slots of 120 (2 used: normal, pressed)
+_OVAL = dict(mode='light', cap=12, min_px=7, center='glyph', family='serif', rowclean=True, wrap=False,
+             under='ring', pad=(3, 2))
+for _i in (50, 51):
+    COLS['MAIN.%d' % _i] = 4
+    INSET['MAIN.%d' % _i] = (28, 8, 28, 8)
+    OPTS['MAIN.%d' % _i] = dict(_OVAL, erase='mirror', grect=(12, 1, 52, 36), center='box', cap=16,
+                                colour=(244, 244, 236), rim=(20, 20, 16))
+# G_MAIN 65: corps colour legend 第1軍團 .. 第8軍團 (2 columns of 4, white pixel font on dark)
+ITEMS['MAIN.65'] = [[dict(_LEG, box=(x0, y0, x1, y1))] for x0, x1 in ((20, 66), (81, 126))
+                    for y0, y1 in ((1, 13), (14, 28), (28, 42), (42, 54))]
+# G_MAINDY 1716-1719: 中止 / 決定 ovals (setup screens), 4 slots of 64 [normal | pressed | - | dim]
+for _i in range(1716, 1720):
+    COLS['MAINDY.%d' % _i] = 4
+    INSET['MAINDY.%d' % _i] = (9, 6, 9, 6) if _i < 1718 else (9, 5, 9, 5)
+    OPTS['MAINDY.%d' % _i] = dict(_OVAL, cap=9, min_px=6, family='sans')
+# 1700 / 1701: grey ovals (? 決定 中止 / 中止) baked on a background crop
+_GOV = dict(_OVAL, cap=10, min_px=6, family='sans', center='box')
+ITEMS['MAINDY.1700'] = [[dict(_GOV, box=(57, 9, 108, 26))], [dict(_GOV, box=(129, 9, 179, 26))]]
+ITEMS['MAINDY.1701'] = [[dict(_GOV, box=(56, 9, 107, 26))]]
+# ENVBACKB / ENVBACKS: game settings screen (BMP): labels (light grey serif on the dark panel, left
+# aligned), the title (gold, top tab) and the baked dim buttons (76 x 26, the game draws the lit
+# states from G_MAINDY over them)
+_ENVL = dict(mode='light', cap=11, min_px=7, center='left', family='serif', wrap=False, rowclean=True, pad=(3, 2))
+_ENVB = dict(_TAB, cap=9)
+
+
+def _env(dx, dy, odx, ody):
+    """rows of the settings screen; panel moved by (dx, dy), the ovals at the bottom by (odx, ody)
+    (ENVBACKS = the same panel at another spot)"""
+    m = lambda b, ox=dx, oy=dy: (b[0] + ox, b[1] + oy, b[2] + ox, b[3] + oy)
+    rows = [[dict(_ENVL, box=m((b[0] - 3, b[1] - 3, b[2] + 6, b[3] + 3)), tbox=m((b[0], b[1] - 2, b[0] + w, b[3] + 2)))]
+            for b, w in _ENV_LAB]
+    rows.append([dict(_ENVL, cap=14, center='box', box=m((205, 44, 425, 68)), tbox=m((210, 46, 420, 66)))])
+    rows += [[dict(_ENVB, box=m((x + 4, y + 4, x + 71, y + 21)))] for x, y in _ENV_BTN]
+    rows += [[dict(_GOV, box=m(b, odx, ody))] for b in ((770, 609, 820, 631), (842, 609, 893, 631))]
+    return rows
+
+
+_ENV_LAB = [((212, 92, 281, 108), 300), ((545, 92, 645, 108), 280), ((213, 159, 245, 175), 160),
+            ((548, 160, 578, 173), 160), ((212, 224, 244, 240), 160), ((546, 225, 579, 240), 160),
+            ((212, 291, 245, 307), 160), ((547, 318, 613, 335), 86)]
+_ENV_BTN = [(214, 117), (308, 117), (402, 117), (546, 117), (640, 117), (734, 117),
+            (214, 183), (402, 183), (546, 183), (734, 183),
+            (214, 250), (402, 250), (546, 250), (734, 250),
+            (214, 316), (402, 316), (640, 316)]
+ITEMS['ENVBACKB.0'] = _env(0, 0, 0, 0)
+ITEMS['ENVBACKS.0'] = _env(-111, -38, -112, -48)
+ITEMS['PKENVB.0'], ITEMS['PKENVS.0'] = ITEMS['ENVBACKB.0'], ITEMS['ENVBACKS.0']   # same pictures (PK build uses these)
+
+# 1721-1726 (68 px), 1740-1778 (76 px): setup / editor buttons, 4 slots [normal | lit | - | dim]
+for _i in list(range(1721, 1727)) + list(range(1740, 1752)) + list(range(1762, 1770)) + list(range(1772, 1779)):
+    COLS['MAINDY.%d' % _i] = 4
+    INSET['MAINDY.%d' % _i] = (3, 3, 3, 3)
+    OPTS['MAINDY.%d' % _i] = dict(_TAB, cap=9)
+# 1779-1799: new officer traits (44 px)
+for _i in range(1779, 1800):
+    COLS['MAINDY.%d' % _i] = 4
+    INSET['MAINDY.%d' % _i] = (3, 3, 2, 3)
+    OPTS['MAINDY.%d' % _i] = dict(_TAB, cap=8)
+# 1727-1738: PK battle scenario plaques (140 px, 2 used), 1752-1759: scenario era plaques (96 px, 2 lines)
+_PLQ = dict(mode='light', min_px=7, center='glyph', family='serif', rowclean=True, pad=(3, 2))
+for _i in range(1727, 1739):
+    ITEMS['MAINDY.%d' % _i] = [strip(4, 140, 2, 138, 0, 67, (10, 10, 10, 10), cap=13, **_PLQ)]
+for _i in range(1752, 1760):
+    ITEMS['MAINDY.%d' % _i] = [strip(4, 96, 2, 96, 0, 58, (7, 7, 7, 7), cap=10, wrap=True, **_PLQ)]
+
+
+# G_MAINDY 2283-2289, 2337: editor / settings buttons (4 slots), 2292-2336: tactic / skill tiles
+# (4 slots, 2 used [lit | dim]), 2281/2282: era plaques like 1752
+for _i in list(range(2283, 2290)) + [2337]:
+    COLS['MAINDY.%d' % _i] = 4
+    INSET['MAINDY.%d' % _i] = (3, 3, 3, 3)
+    OPTS['MAINDY.%d' % _i] = dict(_TAB, cap=9)
+for _i in range(2292, 2337):
+    COLS['MAINDY.%d' % _i] = 4
+    INSET['MAINDY.%d' % _i] = (3, 3, 1, 3)
+    OPTS['MAINDY.%d' % _i] = dict(_TAB, cap=7)
+for _i in (2281, 2282):
+    ITEMS['MAINDY.%d' % _i] = [strip(4, 96, 2, 96, 0, 58, (7, 7, 7, 7), cap=10, wrap=True, **_PLQ)]
+# 2119-2121: battle result banners (big pink / blue lettering on transparency): cleared, redrawn
+for _i in (2119, 2120, 2121):
+    ITEMS['MAINDY.%d' % _i] = [[dict(box=(0, 0, 231, 47), tbox=(2, 3, 229, 44), mode='light', erase='clear',
+                                     under='logo', glow=0.6, rimw=2, family='serif', cap=24, wrap=False,
+                                     center='box', min_px=10, sens=40)]]
+# 2118: battle plaque "<name>軍 對 <name>軍" (names drawn in the two dark boxes): 軍 erased, 對 -> vs
+_PLA = dict(mode='light', cap=11, min_px=7, center='box', family='serif', wrap=False, erase='rect', pad=(1, 1), sens=16)
+ITEMS['MAINDY.2118'] = [[dict(_PLA, box=(100, 6, 121, 32))], [dict(_PLA, box=(122, 6, 148, 32))],
+                        [dict(_PLA, box=(234, 6, 255, 32))]]
+# 2181 / 2182: version window (title between the jewels)
+ITEMS['MAINDY.2181'] = ITEMS['MAINDY.2182'] = [[dict(_WTITLE, box=(136, 6, 198, 35))]]
+
+
+# BMP setup / editor screens (*BACKB/S, PKED*, PKTCT; G_MAINDY 1692-1709 = copies of 8 of them): the
+# baked button tiles are pasted from the English tiles (tl/gfx_paste.tsv, paste()); titles, headings
+# and labels are retexted from specs in 1024-screen coordinates (glyph boxes as dump/bmpfind.py finds
+# them). Kinds: 'T' title in the top tab (gold, centred), 'L' label (left aligned, text width w), 'C'
+# label centred on the glyphs (text width w), 'B' button face rect. The 800 screens: the same panel
+# moved by an offset per screen (dump/bmpoff.py).
+SOV = {}           # screen key -> first row of its retexted OK / Cancel ovals
+SAME = {}          # screen key -> key whose tl rows it uses (800 screens, G_MAINDY copies)
+_SL = dict(mode='light', cap=11, min_px=7, center='left', family='serif', wrap=False, rowclean=True, pad=(3, 2))
+
+
+def _scr(spec, d=(0, 0)):
+    dx, dy = d
+    m = lambda b: (b[0] + dx, b[1] + dy, b[2] + dx, b[3] + dy)
+    rows = []
+    for it in spec:
+        kind, g = it[0], it[1]
+        w = it[2] if len(it) > 2 and not isinstance(it[2], dict) else None
+        o = it[-1] if isinstance(it[-1], dict) else {}
+        x0, y0, x1, y1 = g
+        if kind == 'T':
+            e = w if w is not None else 8
+            r = dict(_SL, cap=14, center='box', box=(x0 - 4, y0 - 2, x1 + 4, y1 + 3), tbox=(x0 - e, y0 - 1, x1 + e, y1 + 1))
+        elif kind == 'L':
+            r = dict(_SL, box=(x0 - 3, y0 - 3, x1 + 4, y1 + 3), tbox=(x0, y0 - 2, x0 + (w or 3 * (x1 - x0)), y1 + 2))
+        elif kind == 'C':
+            c, h = (x0 + x1) // 2, (w or 2 * (x1 - x0)) // 2
+            r = dict(_SL, center='box', box=(x0 - 3, y0 - 3, x1 + 3, y1 + 3), tbox=(c - h, y0 - 2, c + h, y1 + 2))
+        elif kind == 'B':
+            r = dict(_ENVB, box=g)
+        r.update(o)
+        r['box'] = m(r['box'])
+        if 'tbox' in r:
+            r['tbox'] = m(r['tbox'])
+        rows.append([r])
+    return rows
+
+
+_SOV = [[dict(_GOV, box=(658 + x, 561, 708 + x, 583))] for x in (0, 72)]
+
+
+def _screens(name, spec, ds, copy=None, sov=False):
+    """ITEMS for NAMEB / NAMES (+ the G_MAINDY copies at +4, 0); sov: the 800 screen's OK / Cancel
+    ovals are baked with lettering (not the tile: retexted)"""
+    ITEMS[name + 'B.0'] = _scr(spec)
+    ITEMS[name + 'S.0'] = _scr(spec, ds)
+    SAME[name + 'S.0'] = name + 'B.0'
+    if copy:
+        ITEMS['MAINDY.%d' % copy] = _scr(spec, (4, 0))
+        ITEMS['MAINDY.%d' % (copy + 10)] = _scr(spec, (ds[0] + 4, ds[1]))
+        SAME['MAINDY.%d' % copy] = SAME['MAINDY.%d' % (copy + 10)] = name + 'B.0'
+    if sov:
+        for k, dx in [(name + 'S.0', 0)] + ([('MAINDY.%d' % (copy + 10), 4)] if copy else []):
+            SOV[k] = len(ITEMS[k])
+            ITEMS[k] = ITEMS[k] + [[dict(r[0], box=(r[0]['box'][0] + dx, r[0]['box'][1], r[0]['box'][2] + dx, r[0]['box'][3]))]
+                                   for r in _SOV]
+        SAME['MAINDY.%d' % copy] = SAME['MAINDY.%d' % (copy + 10)] = name + 'B.0'
+
+
+_screens('YEABACK', [('T', (148, 43, 266, 61)), ('C', (562, 68, 596, 84), 90), ('C', (748, 68, 783, 84), 120)], (-112, -34))
+_screens('PERBACK', [('T', (155, 42, 320, 61)), ('C', (774, 49, 807, 63), 34), ('C', (835, 48, 854, 64), 20),
+                     ('C', (875, 48, 889, 64), 16), ('L', (132, 439, 203, 457), 76, dict(wrap=True, tbox=(130, 437, 208, 482)))],
+         (-111, -34), copy=1699, sov=True)
+
+_screens('SCEBACK', [('T', (175, 54, 364, 72))] +
+         [it for k in range(5) for it in (('L', (648, 99 + 95 * k, 679, 113 + 95 * k), 38),
+                                          ('L', (648, 126 + 95 * k, 679, 142 + 95 * k), 38),
+                                          ('L', (649, 154 + 95 * k, 680, 170 + 95 * k), 38),
+                                          ('L', (771, 98 + 95 * k, 801, 114 + 95 * k), 36),
+                                          ('L', (770, 126 + 95 * k, 803, 142 + 95 * k), 36))], (-113, -45))
+_screens('TYPBACK', [('T', (163, 51, 277, 69))], (-111, -42))
+_screens('SELBACK', [('T', (228, 65, 369, 84)), ('L', (243, 522, 311, 540), 74)], (-111, -57), copy=1696, sov=True)
+_screens('FACBACK', [('T', (176, 48, 393, 66))], (-113, -39), copy=1693, sov=True)
+_screens('FCEBACK', [('T', (216, 56, 353, 75)), ('L', (205, 100, 257, 117), 90), ('L', (408, 101, 442, 116), 80),
+                     ('L', (585, 101, 621, 117), 90), ('L', (408, 259, 443, 276), 80)], (-110, -48), copy=1698)
+_screens('LOCBACK', [('T', (162, 74, 427, 92), 14)], (-112, -65), copy=1697, sov=True)
+_screens('LODBACK', [('T', (231, 60, 371, 78), 14)], (-112, -44))
+_screens('RELBACK', [('T', (157, 54, 324, 73)), ('L', (136, 81, 208, 97), 100), ('L', (470, 81, 526, 97), 100),
+                     ('C', (651, 81, 885, 97), 0, dict(tbox=(618, 79, 886, 99), cap=10))], (-112, -46), copy=1692, sov=True)
+_screens('PKEDFAC', [('T', (175, 48, 367, 66))], (-113, -39), copy=1694)
+_screens('PKEDLST', [('T', (242, 65, 359, 84))], (-111, -57))
+_screens('PKTCT', [('T', (198, 46, 358, 65)), ('L', (140, 79, 210, 97), 90),
+                   ('C', (364, 102, 432, 119), 72, dict(tbox=(362, 100, 436, 121))), ('L', (460, 79, 530, 97), 90),
+                   ('L', (139, 340, 208, 357), 130)], (-111, -38))
+# new officer / officer editor: name row, stats, growth, skills / tactics headings
+_NAME = [('L', (142, 90, 174, 105), 40), ('C', (198, 90, 216, 104), 0, dict(tbox=(184, 88, 217, 106), cap=8, family='sans')),
+         ('C', (263, 89, 277, 105), 0, dict(tbox=(258, 87, 282, 107), cap=8, family='sans', min_px=7)),
+         ('C', (328, 89, 343, 106), 0, dict(tbox=(324, 87, 345, 107), cap=8, family='sans', min_px=7)),
+         ('L', (200, 117, 358, 132), 200, dict(cap=9, family='sans'))]
+_GROW = [('L', (588, 90, 654, 106), 110), ('L', (630, 119, 661, 134), 44), ('L', (629, 194, 664, 210), 44),
+         ('L', (588, 264, 623, 281), 44), ('L', (580, 389, 623, 408), 52)]
+_STATS = [('L', (368, 150, 444, 165), 120)] + [('L', (366, y, 401, y + 17), 46, dict(cap=9, family='sans')) for y in
+                                               (176, 208, 239, 272, 304, 336, 370, 400, 433, 465, 496)]
+_ERA = lambda x, ys: [('L', (x, y, x + 122, y + 18), 128, dict(cap=10)) for y in ys]
+_AGE = lambda x, ys: [('L', (x, y, x + 20, y + 18), 22, dict(cap=9, family='sans', tbox=(x + 3, y - 2, x + 25, y + 20))) for y in ys]
+_TACT = [('B', (x + 2, y + 2, x + 44, y + 20)) for x in (641, 720, 799) for y in range(383, 484, 25)]
+_screens('NEWBACK', [('T', (158, 54, 299, 73))] + _NAME +
+         [('L', (134, 152, 177, 167), 80), ('L', (364, 152, 418, 168), 100), ('L', (134, 255, 265, 273), 150)] +
+         _ERA(375, (211, 239, 268, 296, 324)) + _AGE(542, (211, 239, 268, 296, 324)) +
+         [('L', (141, 360, 176, 374), 100), ('L', (146, 388, 179, 404), 37, dict(cap=10)),
+          ('L', (144, 444, 179, 461), 39, dict(cap=10)), ('L', (144, 500, 179, 518), 39, dict(cap=10)), ('L', (588, 89, 620, 105), 60),
+          ('C', (615, 125, 652, 160), 0, dict(tbox=(600, 123, 667, 162), wrap=True, cap=10))] +
+         [('L', (687, y, 720, y + 17), 40) for y in (104, 137, 168, 200)] +
+         [('L', (588, 253, 623, 270), 60), ('L', (580, 381, 623, 397), 60)] + _TACT, (-111, -46), copy=1695)
+_screens('PKEDHST', [('T', (172, 54, 289, 73))] + _NAME + [('L', (134, 150, 177, 165), 80)] + _STATS + _GROW,
+         (-111, -46))
+_screens('PKEDNEW', [('T', (172, 54, 289, 73))] + _NAME + [('L', (134, 150, 177, 165), 80)] + _STATS + _GROW +
+         [('L', (140, 270, 195, 285), 100)] + _ERA(153, (329, 358, 386, 414, 442)) +
+         _AGE(320, (329, 358, 386, 414, 442)) + [('L', (141, 477, 175, 493), 100), ('B', (213, 496, 275, 511))],
+         (-111, -46))
+
 
 def _white(r, g, b):
     return min(r, g, b) >= 190 and r + g + b >= 645 and max(r, g, b) - min(r, g, b) < 40
@@ -829,9 +1164,14 @@ def _white(r, g, b):
 def labels(key, tex):
     pal = tex.pal
     lit = LABELS[key].get('lit', _white)
+    rx0, ry0, rx1, ry1 = LABELS[key].get('region', (0, 0, tex.w - 1, tex.h - 1))
+    if rx1 < 0:
+        rx1 += tex.w
+    if ry1 < 0:
+        ry1 += tex.h
     pts = set()
-    for y in range(tex.h):
-        for x in range(tex.w):
+    for y in range(ry0, ry1 + 1):
+        for x in range(rx0, rx1 + 1):
             r, g, b, a = pal[tex.pix[y * tex.w + x]]
             if a and lit(r, g, b):
                 pts.add((x, y))
@@ -890,13 +1230,40 @@ def labels(key, tex):
             last = x
         return last
 
+    def fieldreach(b, step, start, limit):
+        """last column from start outward (at most limit) still on the plate: stops 3 px before a
+        field (3 columns in a row whose 80th percentile luma over the label's rows is <= 24), 3 px
+        before a frame line (column median <= 20 or >= 70, or half of it brighter than 80) and 4 px
+        before other lettering"""
+        last, dark = start - step, 0
+        for x in range(start, start + step * limit, step):
+            if not 0 <= x < tex.w:
+                break
+            col = sorted(lum(x, y) for y in range(b[1], b[3] + 1))
+            if any((x, y) in pts for y in range(b[1] - 2, b[3] + 3)):
+                return x - step * 4
+            if sum(1 for v in col if v > 80) * 2 >= len(col) or not 20 < col[len(col) // 2] < 70:
+                return x - step * 3     # frame / bevel line (one dark or light column)
+            dark = dark + 1 if col[len(col) * 4 // 5] <= 24 else 0
+            if dark == 3:
+                return x - step * 5
+            last = x
+        return last
+
     rows = []
     for k, b in enumerate(found):
         o = {**_LABEL, **LABELS[key], **LABEL_ROW.get((key, k), {})}
-        o.pop('lit', None)
+        if o.pop('fields', False) and 'box' not in o:     # text box = the plate between fields / frames
+            wl, wr = o['widen']
+            x0 = min(b[0] - 2, fieldreach(b, -1, b[0] - 4, wl))      # (the old shadow: 3 px)
+            x1 = max(b[2] + 2, fieldreach(b, 1, b[2] + 4, wr))
+            o['box'] = (max(0, x0), max(0, b[1] - 2), min(tex.w - 1, x1), min(tex.h - 1, b[3] + 3))
+        for k_ in ('lit', 'region', 'extra'):
+            o.pop(k_, None)
         wl, wr = o.pop('widen')
         minw = o.pop('minw')
         free = o.pop('free', False)
+        asym = o.pop('asym', False)
         vt, vb = o.pop('vpad')
         # text box: centred on the glyph, minw wide (at least glyph + widen), cut where the plate ends
         c = (b[0] + b[2]) // 2
@@ -905,7 +1272,7 @@ def labels(key, tex):
         if not free:
             x0 = max(x0, reach(b, -1, b[0] - 1, b[0] - x0) + 1)
             x1 = min(x1, reach(b, 1, b[2] + 1, x1 - b[2]) - 1)
-        if not free:                    # symmetric about the glyph
+        if not free and not asym:       # symmetric about the glyph
             h = max(min(c - x0, x1 - c), (b[2] - b[0]) // 2)
             x0, x1 = max(x0, c - h), min(x1, c + h)
         x0, x1 = min(x0, b[0] - wl), max(x1, b[2] + wr)
@@ -914,7 +1281,7 @@ def labels(key, tex):
         y0, y1 = max(0, b[1] - vt), min(tex.h - 1, b[3] + vb)    # the old lettering's blurred shadow
         # erase box: the glyph + up to 10 px of plate (rowfill takes the plate pixels around the glyph)
         rows.append([dict(o, box=(max(0, min(b[0] - 6, el)), y0, min(tex.w - 1, max(b[2] + 5, er)), y1), tbox=tbox)])
-    return rows
+    return rows + [[dict(e)] for e in LABELS[key].get('extra', [])]
 
 
 def cells(key, rows, tex):
@@ -955,9 +1322,72 @@ def load_tl():
         elif en == '-':
             en = ''
         out[key][int(row)] = en
+    for k, src in SAME.items():
+        if src in out and k not in out:
+            out[k] = dict(out[src])
+    for k, n in SOV.items():
+        out[k].update({n: 'OK', n + 1: 'Cancel'})
     return out
 
 
+
+
+PASTE_TL = os.path.join(paths.TL, 'gfx_paste.tsv')
+_paste = None
+_tiles = {}
+
+
+def pastes():
+    """tl/gfx_paste.tsv -> {screen key: [(x, y, tile key, slot)]}"""
+    global _paste
+    if _paste is None:
+        _paste = collections.defaultdict(list)
+        for line in open(PASTE_TL, encoding='utf-8'):
+            if line.startswith('#') or not line.strip():
+                continue
+            k, x, y, src, slot = line.split()
+            _paste[k].append((int(x), int(y), src, int(slot)))
+    return _paste
+
+
+def english_tile(src):
+    """-> (English Tex, original Tex) of a tile image (memo)"""
+    if src not in _tiles:
+        a, b, _ = redraw(src, load_tl().get(src, {}))
+        _tiles[src] = (a, b)
+    return _tiles[src]
+
+
+def paste(cv, key):
+    """baked copies of button tiles in a screen: the English tile's changed pixels pasted over"""
+    lum = lambda c: (c[0] + c[1] + c[2]) / 3
+    for x, y, src, slot in pastes().get(key, ()):
+        eng, org = english_tile(src)
+        cw = eng.w // COLS.get(src, 1)
+        cells = [(xx, yy, yy * eng.w + slot * cw + xx) for yy in range(eng.h) for xx in range(cw)]
+        cells = [c for c in cells if org.pix[c[2]] and x + c[0] < cv.t.w and y + c[1] < cv.t.h]
+        # the baked copy may be a grey (dim) rendering of a coloured tile: then each channel is
+        # fitted as a + b * (tile luminance) over the opaque pixels and the English mapped through it
+        pairs = [(org.pal[org.pix[i]], cv.get(x + xx, y + yy)) for xx, yy, i in cells]
+        err = sum(sum((a - b) ** 2 for a, b in zip(p[:3], q[:3])) for p, q in pairs) / (3 * len(pairs))
+        fit = None
+        if err > 20 ** 2:
+            ls = [lum(p) for p, _ in pairs]
+            ml = sum(ls) / len(ls)
+            var = sum((v - ml) ** 2 for v in ls) or 1
+            fit = []
+            for ch in range(3):
+                qs = [q[ch] for _, q in pairs]
+                mq = sum(qs) / len(qs)
+                b = sum((v - ml) * (q - mq) for v, q in zip(ls, qs)) / var
+                fit.append((mq - b * ml, b))
+        for xx, yy, i in cells:
+            if eng.pix[i] != org.pix[i] and eng.pix[i]:
+                c = eng.pal[eng.pix[i]]
+                if fit:
+                    L = lum(c)
+                    c = tuple(max(0, min(255, a + b * L)) for a, b in fit)
+                cv.t.put(x + xx, y + yy, cv.index(c))
 
 
 def redraw(key, spots, files=None):
@@ -965,6 +1395,9 @@ def redraw(key, spots, files=None):
     tex, store = load(key, files)
     clean = tex.copy()
     cv = Canvas(tex)
+    paste(cv, key)
+    if not spots:
+        return tex, clean, store
     rows = ITEMS.get(key) or (labels(key, tex) if key in LABELS else cells(key, max(spots) + 1, tex))
     for row, text in sorted(spots.items()):
         if not text:                # '-' : keep this row
@@ -1002,8 +1435,9 @@ def redraw(key, spots, files=None):
 def apply_all():
     """-> {file name: bytes}"""
     files = {}
-    for key, spots in sorted(load_tl().items()):
-        tex, _, store = redraw(key, spots, files)
+    tl = load_tl()
+    for key in sorted(set(tl) | set(pastes())):
+        tex, _, store = redraw(key, tl.get(key, {}), files)
         store(tex, files)
     return {k: out_bytes(v) for k, v in files.items()}
 
@@ -1015,7 +1449,8 @@ def _keyorder(kv):
 
 def preview(out, prefixes=None, scale=2):
     cells_ = []
-    for key, spots in sorted(load_tl().items(), key=_keyorder):
+    tl = load_tl()
+    for key, spots in sorted(((k, tl.get(k, {})) for k in set(tl) | set(pastes())), key=_keyorder):
         if prefixes and not any(key == p or key.startswith(p + '.') for p in prefixes):
             continue
         try:

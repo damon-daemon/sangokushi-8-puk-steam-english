@@ -166,6 +166,10 @@ def pick_palette(pix, w, h):
     return int(np.argmin(cost / (rnd + 1)))
 
 
+# run-time palettes the smoothness pick gets wrong (banner strips: the palette of their window)
+PAL_FIX = {('G_PSCMD.S8', 577): 347, ('G_PSCMD.S8', 581): 333, **{('G_PSCMD.S8', i): 292 for i in range(452, 471)}}
+
+
 def info(name, n):
     """-> (w, h, palette index, palette from the EXE?) of local image n."""
     name = name.upper()
@@ -175,7 +179,7 @@ def info(name, n):
         w = guess_width(b); h = len(b) // w
     exact = pal is not None
     if pal is None:
-        pal = pick_palette(b, w, h)
+        pal = PAL_FIX.get((name, n)) or pick_palette(b, w, h)
     return w, h, pal, exact
 
 
