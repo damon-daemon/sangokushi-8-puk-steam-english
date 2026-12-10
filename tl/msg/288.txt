@@ -1,0 +1,327 @@
+@288.0.0
+{00d0:"N"}, the child of {00ce:"N"}, would soon turn ten.
+
+@288.0.1
+One day...
+
+@288.0.2
+{00d0:"N"} is almost ten? I long to see the child come of age.
+
+@288.0.3
+{00d0:"N"} is almost ten? How fast children grow.
+
+@288.0.4
+So {00d0:"N"} is ten already. How fast children grow.
+
+@288.0.5
+Yes, and looking more like you with every year, I think.
+
+@288.0.6
+The child seems to love sword practice.
+
+@288.0.7
+But with so much energy, the child is truly hard to manage.
+
+@288.0.8
+The child seems to love reading.
+
+@288.0.9
+And has grown so quick of tongue that I am often left without an answer.
+
+@288.0.12
+The child seems to have made many friends.
+
+@288.0.13
+If only the child would behave a little better, I could rest easier.
+
+@288.0.14
+The child seems to look more like you with every year.
+
+@288.0.15
+And seems especially fond of the sword and the bow.
+
+@288.0.16
+Never still for a moment, and truly hard to manage.
+
+@288.0.17
+The child seems to like reading.
+
+@288.0.21
+The child has made many friends and is always out playing.
+
+@288.0.22
+A little better behaved, and I could rest easier.
+
+@288.0.23
+Is that so? Ten is just the age when they will not listen.
+
+@288.0.24
+Come to think of it...
+
+@288.0.25
+It is ten years since that child was born. To see such healthy growth puts my mind at ease at last.
+
+@288.0.26
+Yes! Ten is just the age when the character takes shape.
+
+@288.0.28
+To have come this far safe and sound puts my mind at ease at last.
+
+@288.0.29
+Ah, yes! Ten already. Just the age when the character takes shape.
+
+@288.0.31
+I bore this child ten years ago. Safe and sound all the way to today... I am so glad.
+
+@288.0.32
+Oh, speak of the child, and here is {00d0:"N"}.
+
+@288.0.34
+Oh, how you have grown.
+
+@288.0.35
+Ah, {00cf:"N"}.
+
+@288.0.40
+My, my, how you have grown.
+
+@288.0.42
+How nice, {00d0:"N"}. Ask your father to play with you today.
+
+@288.0.43
+How nice, {00d0:"N"}, ask your mother to play with you today.
+
+@288.0.44
+Father, Mother, please do not treat me as a child.
+
+@288.0.45
+I, {00d0:"N"}, am ten already. I can stand on my own now!
+
+@288.0.46
+Father and Mother, please do not treat me as a child.
+
+@288.0.48
+Ha ha... Stand on your own, you say.
+
+@288.0.49
+{00d0:"N"} has great ambitions.
+
+@288.0.50
+What path in life do you mean to take, {00d0:"N"}?
+
+@288.0.51
+Ha... If you can stand on your own, as you say...
+
+@288.0.52
+Then you should have great ambitions.
+
+@288.0.53
+What kind of person do you want to become, {00d0:"N"}?
+
+@288.0.54
+Yes!
+
+@288.0.55
+Hm, let me think.
+
+@288.0.56
+I, {00d0:"N"}, will make my way through these troubled times by my own strength.
+
+@288.0.57
+I will surely become a fine officer who surpasses Father.
+
+@288.0.58
+I will surely become a fine officer who surpasses Mother.
+
+@288.0.59
+I will surely become a fine officer known throughout the land.
+
+@288.0.60
+I, {00d0:"N"}, am reading the books of the Hundred Schools to grow in wisdom. I am sure of it...
+
+@288.0.61
+I will become a great ruler who surpasses Father.
+
+@288.0.62
+I will become a great tactician who surpasses Father.
+
+@288.0.63
+I will become a great person who surpasses Father.
+
+@288.0.64
+I will become a great ruler who surpasses Mother.
+
+@288.0.65
+I will become a great tactician who surpasses Mother.
+
+@288.0.66
+I will become a great person who surpasses Mother.
+
+@288.0.67
+I will become a wise ruler whose name goes down in history.
+
+@288.0.68
+I will become a great tactician whose name goes down in history.
+
+@288.0.69
+I will become a great person whose name goes down in history.
+
+@288.0.70
+I, {00d0:"N"}, want to master the art of governing.
+
+@288.0.71
+I will surely become a great person who saves the people from misery, like Father.
+
+@288.0.72
+I will surely become a great person who saves the people from misery, like Mother.
+
+@288.0.73
+I will surely become a great person who saves the people from misery.
+
+@288.0.74
+I, {00ce:"N"}, want to make the ties between people my rule for living in these troubled times.
+
+@288.0.75
+However great a person may be, no one can survive alone.
+
+@288.0.76
+It is because these are troubled times that I want to value the ties between people.
+
+@288.0.77
+I want to bring order by force of arms! I am good at the martial arts...
+
+@288.0.78
+So I want to become a mighty officer like Father.
+
+@288.0.79
+So I want to become a mighty officer like Mother.
+
+@288.0.80
+So I want to become a mighty officer.
+
+@288.0.81
+I, {00d0:"N"}, love reading. I want to study the art of war.
+
+@288.0.82
+I want to become a resourceful tactician like Father.
+
+@288.0.83
+I want to become a resourceful tactician like Mother.
+
+@288.0.84
+I want to become a resourceful tactician.
+
+@288.0.85
+I, {00d0:"N"}, love it most when people look up to me.
+
+@288.0.86
+So I want to succeed Father and become a wise ruler.
+
+@288.0.87
+So I want to succeed Mother and become a wise ruler.
+
+@288.0.88
+So I want to do something for the people.
+
+@288.0.89
+I, {00d0:"N"}, love playing with my friends most of all.
+
+@288.0.90
+I want to become a great person whom everyone loves, like Father.
+
+@288.0.91
+I want to become a great person whom everyone loves, like Mother.
+
+@288.0.92
+When I grow up, I want to become a great person whom everyone loves.
+
+@288.0.93
+Oh, well said!
+
+@288.0.94
+Well said!
+
+@288.0.95
+In a troubled age like this, it is only natural to make one's name by arms.
+
+@288.0.96
+As my child, you must of course become a warrior worthy of your birth.
+
+@288.0.97
+Yes, that is the spirit. In times like these, strength is everything.
+
+@288.0.98
+As my child, you must of course be a warrior worthy of your birth.
+
+@288.0.99
+In a troubled age like this, it is only natural to make one's way by arms.
+
+@288.0.100
+As my child, you must of course become an officer worthy of your birth.
+
+@288.0.101
+Strength alone will not carry you through this cruel age of war.
+
+@288.0.102
+Pursue learning, gain all kinds of knowledge, and become known to all as a master of stratagems.
+
+@288.0.103
+Yes, in times like these one cannot survive by the martial arts alone.
+
+@288.0.104
+You must pursue learning and gain knowledge.
+
+@288.0.105
+Bright as you are, you will surely become a famous sage.
+
+@288.0.107
+Study hard, gain all kinds of knowledge, and become known to all as a master of stratagems.
+
+@288.0.108
+In an age of war like this, what matters is learning how to save the people.
+
+@288.0.109
+Become one who can bring the people a happy life.
+
+@288.0.110
+Oh... So you are interested in the art of governing, {00d0:"N"}?
+
+@288.0.111
+Hm, a worthy aim. To care for the people's happiness is the true art of politics.
+
+@288.0.112
+Become one the people look up to.
+
+@288.0.113
+In a time of war like this, what matters is learning how to save the people.
+
+@288.0.115
+Building good ties with people has become important.
+
+@288.0.116
+If you better yourself and gain a measure of virtue, you will naturally become one whom others follow.
+
+@288.0.117
+Ha ha ha, you like making friends, you say?
+
+@288.0.118
+Yes, yes, very good. The ties between people matter a great deal.
+
+@288.0.119
+It is important to better yourself and earn the respect of others.
+
+@288.0.120
+For whatever path in life you take, building good ties with people is important.
+
+@288.0.121
+If you better yourself and gain a measure of virtue, you will naturally become one whom others look up to.
+
+@288.0.122
+Yes, Father, Mother.
+
+@288.0.123
+I, {00d0:"N"}, will surely become someone great and astonish you both.
+
+@288.0.124
+Yes, I look forward to that day.
+

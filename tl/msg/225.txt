@@ -1,0 +1,135 @@
+@225.0.0
+Officer {00ce:"N"}, afterwards
+
+@225.0.1
+There is no war now, yet you still train so hard!
+
+@225.0.2
+You are a model for all who follow the way of arms. I am glad to have a retainer like you, {055b}!
+
+@225.0.3
+I am deeply honored by your praise.
+
+@225.0.4
+To honor your deeds and your tireless spirit, {055b}, I will grant you whatever you wish.
+
+@225.0.5
+I dare not claim the credit for our victories. They were won by the whole army working as one.
+
+@225.0.6
+I cannot accept a reward for myself alone.
+
+@225.0.7
+You are even more stubborn than they say!
+
+@225.0.8
+Then I grant you the title "Ever-Victorious General".
+
+@225.0.9
+I think no title suits you better.
+
+@225.0.10
+What... Ever-Victorious General? I am not worthy of it!
+
+@225.0.11
+Do you mean to refuse? But no one is more fit for it than you.
+
+@225.0.12
+Then what is it that you want?
+
+@225.0.13
+I wish to reach the summit of the martial arts.
+
+@225.0.14
+So I want to go on a journey of training, seek out the strong and temper myself.
+
+@225.0.15
+What, you mean to resign?!
+
+@225.0.16
+Our state cannot do without you...
+
+@225.0.17
+I beg you to grant this unreasonable request.
+
+@225.0.18
+Please forgive my willfulness.
+
+@225.0.19
+...Very well.
+
+@225.0.20
+You have served the state with merit; I should grant your request.
+
+@225.0.21
+I cannot thank you enough.
+
+@225.0.22
+Should the state be in danger, I will ride back at full speed, even from the ends of the earth.
+
+@225.0.23
+I look forward to the day your fame reaches us here.
+
+@225.0.24
+To master the highest arts of war,
+
+@225.0.25
+I am leaving on a journey of training. Looking back, I never did anything for you.
+
+@225.0.26
+Here is a little money. I hope it will be of some help in your life from now on.
+
+@225.0.27
+Do not worry about me. Forgive me. I am sorry.
+
+@225.0.28
+I learned a great deal from you, {00ce:"N"}.
+
+@225.0.29
+Today that is my greatest treasure.
+
+@225.0.30
+I have been a great trouble to you. This is farewell.
+
+@225.0.31
+One day, when I have reached my goal, I may come back.
+
+@225.0.32
+Please take good care of yourself.
+
+@225.0.33
+You take care too, {00ce:"N"}...
+
+@225.0.34
+{00ce:"N"}... I have heard the rumors.
+
+@225.0.35
+A warrior without peer, they say, who has beaten the strong of every land...
+
+@225.0.36
+But as far as I know, no one can beat this mightiest of warriors.
+
+@225.0.37
+Hm, I never thought such a master lay hidden in this place...
+
+@225.0.38
+It was worth crossing the seas to search so eagerly.
+
+@225.0.39
+But against me, ten bouts will be more than enough!
+
+@225.0.40
+Bold words! You will come to regret them!
+
+@225.0.41
+Both of you, begin!
+
+@225.0.42
+Come!
+
+@225.0.43
+{00ce:"N"}, a warrior without peer, traveled through every land and was never beaten.
+
+@225.0.44
+That skill was told of for generations, and in the end {00ce:"N"} was revered as a god of war...
+

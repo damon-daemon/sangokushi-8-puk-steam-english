@@ -1,0 +1,51 @@
+@164.0.0
+{00ce:"N"}, an envoy from the land of Yamatai beyond the Eastern Sea asks for an audience.
+
+@164.0.1
+Beyond the Eastern Sea... Could that be the fabled land of Penglai?
+
+@164.0.2
+I will see him at once. Bring him in!
+
+@164.0.3
+{00ce:"N"}, I am grateful beyond words to be granted this audience with Your Excellency.
+
+@164.0.4
+Hm. You have come a long way. Well done.
+
+@164.0.5
+The people of Wa have visited since Emperor Guangwu of the Eastern Han, but I have never heard of Yamatai.
+
+@164.0.6
+Your ruler: what is the name?
+
+@164.0.7
+Our ruler is a queen. Her name is Himiko.
+
+@164.0.8
+Wa is divided into several small states, and Yamatai is chief among them.
+
+@164.0.9
+Oh, is that so? You have done well to bring tribute!
+
+@164.0.10
+I grant Queen Himiko the title "Ruler of Wa, Friend of {01d7:01000000}" and a golden royal seal.
+
+@164.0.11
+Yes, we are most grateful!
+
+@164.0.12
+Yamatai, too, has brought a gift. Please accept it.
+
+@164.0.13
+Himiko's gift was an elixir of long life that she had made herself.
+
+@164.0.14
+{00ce:"N"}'s Lifespan grew longer!
+
+@164.0.15
+Himiko's gift was a secret scroll recording her witchcraft.
+
+@164.0.16
+{00ce:"N"} learned the Tactic "Witchcraft".
+

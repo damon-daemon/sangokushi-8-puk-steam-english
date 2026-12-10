@@ -1,0 +1,36 @@
+@165.0.0
+{055b}, I have come today with a proposal.
+
+@165.0.1
+Oh? Let me hear it!
+
+@165.0.2
+I have long lived in Moling. It lies at the mouth of the Yangtze,
+
+@165.0.3
+a crossroads of traffic. For great deeds in Yangzhou, it is a heartland of the utmost importance.
+
+@165.0.4
+Enlarge the city and promote its development, and it will surely become the greatest city in Yangzhou.
+
+@165.0.5
+So please entrust the task of developing it to me!
+
+@165.0.6
+Hm, I understand. I leave the development of Moling to you, {055b}!
+
+@165.0.7
+As you command. I will begin at once.
+
+@165.0.8
+Yes, I will see to it now.
+
+@165.0.9
+With {00cf:"N"}'s development, the Population of Moling grew.
+
+@165.0.10
+And Moling was renamed "Jianye".
+
+@165.0.12
+{00cf:"N"}'s Fame and Deeds rose by 1000.
+

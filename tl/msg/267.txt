@@ -1,0 +1,126 @@
+@267.0.0
+Raises the WAR cap.
+
+@267.1.0
+Raises the INT cap.
+
+@267.2.0
+Raises the POL cap.
+
+@267.3.0
+Raises the CHA cap.
+
+@267.4.0
+Can use the "Shout" plot. Immune to Surround.
+
+@267.5.0
+Raises the effect of Cultivate.
+
+@267.6.0
+Raises the effect of Commerce.
+
+@267.7.0
+Raises the effect of Fortify.
+
+@267.8.0
+Raises the effect of Safety.
+
+@267.9.0
+Raises the effect of Tech.
+
+@267.10.0
+An edge in negotiations.
+
+@267.11.0
+Counters the enemy with certain plots.
+
+@267.12.0
+Can use the "Provoke" plot. Can select "Stir Up".
+
+@267.13.0
+Can use the "Confusion" plot.
+
+@267.14.0
+Can use the "Rumor" plot.
+
+@267.15.0
+An edge with infantry.
+
+@267.16.0
+An edge with cavalry.
+
+@267.17.0
+An edge with crossbows.
+
+@267.18.0
+An edge in battle on water.
+
+@267.19.0
+An edge with the "Spy" plot.
+
+@267.20.0
+Can select the "Weather" and "Wind" plots.
+
+@267.21.0
+Can use the "Heal" plot. Restores Health.
+
+@267.22.0
+All ability caps become 100.
+
+@267.23.0
+All cities count as spied on.
+
+@267.24.0
+Includes Astronomy. Can select the "Lightning" plot.
+
+@267.25.0
+Can select the "Illusion" plot.
+
+@267.26.0
+??
+
+@267.27.0
+Infantry/cavalry Tactic. Strong attack.
+
+@267.28.0
+Infantry/cavalry Tactic. Attacks several times.
+
+@267.29.0
+Infantry/cavalry Tactic. Attack that confuses.
+
+@267.30.0
+Infantry/cavalry Tactic. Attack that panics.
+
+@267.31.0
+Best infantry Tactic. Attack that panics.
+
+@267.32.0
+Best cavalry Tactic. Attack that panics.
+
+@267.33.0
+Crossbow Tactic. Attack that sets fire.
+
+@267.34.0
+Crossbow Tactic. Strong attack.
+
+@267.35.0
+Crossbow Tactic. Attacks several times.
+
+@267.36.0
+Best crossbow Tactic. Attack that confuses.
+
+@267.37.0
+Navy Tactic. Attack that confuses.
+
+@267.38.0
+Plot Tactic for plain, forest, hill. Attack that sets fire.
+
+@267.39.0
+Plot Tactic for hills. Attack that confuses.
+
+@267.40.0
+Best plot Tactic. Attack that confuses.
+
+@267.41.0
+Tactic against gates. Stronger attack on gates.
+

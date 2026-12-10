@@ -1,0 +1,54 @@
+@141.0.0
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned to the palace by Emperor Ling.
+
+@141.0.1
+Your subject {00ce:"N"}, {01d7:01000000}, greets Your Majesty.
+
+@141.0.2
+Mm, well come. Thanks to you, the fires of war have been put out in half the land.
+
+@141.0.3
+To honor these great deeds, I grant you the rank of {01d7:02000000}. Now give thanks!
+
+@141.0.4
+Yes. I thank Your Majesty.
+
+@141.0.5
+Mm. From now on, I hope you will serve well.
+
+@141.0.6
+Your subject obeys. I will strive to be worthy of the name of {01d7:02000000}.
+
+@141.0.7
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned to the palace by Emperor Shao.
+
+@141.0.9
+You have come at a good time. Thanks to you, the fires of war have been put out in half the land.
+
+@141.0.10
+To honor your great deeds, His Majesty will name you {01d7:02000000}.
+
+@141.0.11
+I thank Your Majesty deeply.
+
+@141.0.12
+{00ce:"N"}, we hope you will serve well from now on.
+
+@141.0.14
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned to the palace by Emperor Xian.
+
+@141.0.16
+Mm, you have come at a good time. Thanks to you, the fires of war have been put out in half the land.
+
+@141.0.17
+I wish to name you {01d7:02000000} in honor of your great deeds. What do you say?
+
+@141.0.19
+Good. From now on, I hope you will serve well!
+
+@141.0.21
+{00ce:"N"} was named {01d7:02000000}.
+
+@141.0.22
+{00ce:"N"}'s Fame rose by 1000.
+

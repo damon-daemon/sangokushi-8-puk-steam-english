@@ -1,0 +1,111 @@
+@153.0.0
+Some months after the death of Cao Cao, King of Wei, his successor Cao Pi held power far beyond that of Emperor Xian.
+
+@153.0.1
+Among his retainers the call to make Cao Pi emperor grew louder by the day, and no one around Emperor Xian could silence it.
+
+@153.0.2
+So in Month {01dd} of {01dc}, Cao Pi sent Hua Xin and Wang Lang to the palace as his envoys to Emperor Xian.
+
+@153.0.3
+You say you have a matter of importance. What is it?
+
+@153.0.4
+Your Majesty, it is plain to everyone now that the fate of the Han has run out.
+
+@153.0.5
+For the sake of all the people, please yield the throne to the King of Wei!
+
+@153.0.6
+What? You would have me abdicate?
+
+@153.0.7
+That can never be! The Han has lasted four hundred years since Emperor Gaozu. How could it end in my reign!
+
+@153.0.8
+Your Majesty, look at the times. The Han now exists in name only, and merely adds to the unrest.
+
+@153.0.9
+What the people long for is a man of ability and strong leadership, who alone can govern the state and bring peace.
+
+@153.0.10
+Since the Yellow Turban Rebellion the land has known nothing but war, and the Han has been helpless.
+
+@153.0.11
+Has Your Majesty not heard the people everywhere crying out against the Han?
+
+@153.0.12
+Scoundrels! I may lack talent and learning, but I have never wronged the realm.
+
+@153.0.13
+The people's cries are not against me, but against the rule of Wei, are they not?
+
+@153.0.14
+Your Majesty goes too far. It has come to this: please abdicate before disaster falls!
+
+@153.0.15
+...Can this truly be the will of Heaven? So be it. I will yield the throne to the King of Wei.
+
+@153.0.16
+But once I have yielded it, will my life be spared?
+
+@153.0.17
+The King of Wei does not seek Your Majesty's life.
+
+@153.0.18
+Since Your Majesty consents, please issue the edict at once and calm the people's hearts!
+
+@153.0.19
+...I understand. I will draft the edict at once.
+
+@153.0.20
+Hua Xin, Wang Lang, you are back at last. How did it go?
+
+@153.0.21
+All went well. We have brought the edict of abdication.
+
+@153.0.22
+Oh? Excellent! So I accept the throne only because Emperor Xian begged me to.
+
+@153.0.23
+All of you, from today I am Emperor, the rightful ruler of this realm.
+
+@153.0.24
+I therefore change the name of the state to "Wei" and the era name to Huangchu.
+
+@153.0.25
+I hope that you, my ministers and generals, will serve the state all the more.
+
+@153.0.26
+Let us swiftly quell the fires of war and found an age of great peace.
+
+@153.0.27
+Yes. We will serve with still greater loyalty.
+
+@153.0.28
+Your Majesty, the land cannot have two masters. Once the new lord stands, the old must be set aside. That is the way of the world.
+
+@153.0.29
+The former Emperor Liu Xie ought to be sent away from the capital.
+
+@153.0.30
+Mm. Liu Xie is named Duke of Shanyang and shall leave the capital at once.
+
+@153.0.32
+So the "Han", which had lasted 400 years, perished. Emperor Xian was named Duke of Shanyang and went into distant exile with a few old retainers.
+
+@153.0.33
+Cao Pi received the abdication of Emperor Xian and took the throne as the new Emperor.
+
+@153.0.34
+Cao Pi changed the name of the state to "Wei".
+
+@153.0.35
+In Month {01dd} of {01dc}, Emperor Xian, pressed by Cao Pi, King of Wei, to abdicate, had no choice but to yield him the throne.
+
+@153.0.36
+On taking the throne, Cao Pi changed the name of the state to "Wei" and the era name to Huangchu.
+
+@153.0.37
+Thus the "Han", which had lasted four hundred years, perished. Emperor Xian was named Duke of Shanyang and went into distant exile with a few old retainers.
+

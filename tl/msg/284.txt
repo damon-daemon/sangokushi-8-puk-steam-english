@@ -1,0 +1,342 @@
+@284.0.0
+The Coalition against Dong Zhuo, led by Yuan Shao, fought a fierce battle with Dong Zhuo's army at Sishui Pass.
+
+@284.0.1
+Dong Zhuo's fierce general Hua Xiong scattered the coalition army. But Guan Yu, a man of Liu Bei's, cut him down, and the tide turned at once.
+
+@284.0.2
+At the news of Hua Xiong's death, the alarmed Dong Zhuo sent Li Jue and Guo Si to Sishui Pass, and shut himself in Hulao Pass with Lu Bu.
+
+@284.0.3
+At Sishui Pass, the battle turned our way only because a man named Guan Yu slew Hua Xiong.
+
+@284.0.4
+But Hulao Pass is held by a fierce general named Lu Bu. He is no ordinary man.
+
+@284.0.5
+Yet Guan Yu will fight in this battle too, as reinforcements.
+
+@284.0.6
+Cao Cao will come with his brave officers as well.
+
+@284.0.7
+And besides, has our army not its own fierce generals, summoned in haste for this battle?
+
+@284.0.8
+Indeed. I called Yan Liang and Wen Chou here just for this battle.
+
+@284.0.9
+They say Lu Bu is a hero without equal, but he may be no match for the two of you.
+
+@284.0.10
+Work together with Cao Cao and the others and crush the enemy. Understood?
+
+@284.0.11
+Yes, my lord! We will defeat Lu Bu before your eyes!
+
+@284.0.13
+Special defeat condition for this stage{R}- The player's officer is captured or retreats
+
+@284.1.0
+I am Guan Yu, the one who slew Hua Xiong! Lu Bu, let us settle this fair and square!
+
+@284.2.0
+A nameless nobody with a big mouth. Do not stand in my way. Move aside!!
+
+@284.3.0
+Astonishing. To think such a hero has gone unnoticed by the world...
+
+@284.4.0
+He is a warrior famed across the realm... Is my strength still not enough to beat him?
+
+@284.5.0
+The Morale of Guan Yu's unit rose by 5.
+
+@284.6.0
+I am Yan Liang. I have come for your head!
+
+@284.7.0
+Another braggart. Fine, come at me, and be quick!
+
+@284.8.0
+Ha. Far better than those other weaklings.
+
+@284.8.1
+That is enough for today.
+
+@284.9.0
+Truly "among men, Lu Bu". But I must not lose to him.
+
+@284.10.0
+The Morale of Yan Liang's unit rose by 5.
+
+@284.11.0
+I am Wen Chou, the fiercest general of Yuan Shao's army. Let me test your skill, Lu Bu!!
+
+@284.12.0
+You boast too much. See that you do not regret it!
+
+@284.13.0
+More than just talk, it seems... But that is not enough to beat me.
+
+@284.13.1
+Farewell! Perhaps we shall meet again.
+
+@284.14.0
+Damn! Unless we beat Lu Bu, we cannot win! Officers, have no fear!
+
+@284.15.0
+The Morale of Wen Chou's unit rose by 5.
+
+@284.16.0
+The Coalition against Dong Zhuo, led by Yuan Shao, defeated Dong Zhuo's army.
+
+@284.16.1
+Beaten and fearing the coalition, Dong Zhuo abandoned Luoyang and moved the capital to Chang'an. He burned Luoyang to ruins.
+
+@284.16.2
+The coalition army entered Luoyang, but soon fell out and broke up.
+
+@284.16.3
+Meanwhile Dong Zhuo, who had fled to Chang'an, fell to the Chain plot and was killed by his adopted son Lu Bu. The realm was in chaos.
+
+@284.17.0
+The lords' coalition stood united, yet could not beat Dong Zhuo's army, which held the Emperor and had the peerless hero Lu Bu.
+
+@284.17.1
+Yuan Shao and the others could only rebuild their forces and hope to rise again...
+
+@284.18.0
+The allies who fought side by side at Hulao Pass are now enemies...
+
+@284.18.1
+Yuan Shao, grown mighty after destroying Gongsun Zan, and Cao Cao, who beat Lu Bu and Yuan Shu:
+
+@284.18.2
+the two warlords were about to fight a bitter battle at Guandu for mastery of the Central Plains.
+
+@284.18.3
+As expected of the champion of the north. Yuan Shao's army is strong indeed.
+
+@284.18.4
+But I will not be beaten easily...
+
+@284.18.5
+Please send an envoy to Xuchang and call Guan Yu here as reinforcements.
+
+@284.18.6
+We treated Guan Yu well and gave him shelter in our army so that he would lend his strength at just such a time.
+
+@284.18.7
+But if I let him win merit now, he may think his debt repaid and leave me.
+
+@284.18.8
+Do not worry. Show him favors greater than the merit he wins, and he will stay.
+
+@284.18.9
+You are right... Good, send an envoy at once and call Guan Yu here!
+
+@284.18.10
+The future of our army rests on this battle!
+
+@284.18.12
+Special defeat condition for this stage{R}- The player's officer is captured or retreats
+
+@284.19.0
+Is the general over there Yan Liang? Try your strength against me.
+
+@284.20.0
+You know I am Yan Liang and still dare to challenge me. You must be tired of living.
+
+@284.20.1
+Come!
+
+@284.21.0
+I heard you were formidable, but this is all. A frog at the bottom of a well.
+
+@284.22.0
+I hear you are a renowned warrior of Yuan Shao's army. Are you Wen Chou?
+
+@284.22.1
+Leave your life here, so that I may repay Lord Cao Cao for taking me in.
+
+@284.23.0
+You know I am the fiercest general of Yuan Shao's army, and yet you come looking for death!!
+
+@284.24.0
+Hmph. With this my debt to Lord Cao Cao is repaid. Now I shall return to my elder brother's side.
+
+@284.25.0
+I am Xu Huang, wielder of the great axe. Yan Liang, do not run!
+
+@284.26.0
+Another one who does not value his life. Hey, come and get it!
+
+@284.27.0
+Enemy though you are, I must admire your skill. I withdraw for today. Next time I will not lose!!
+
+@284.28.0
+In this battle for mastery of the realm, Cao Cao's army won a great victory. After it, Yuan Shao's power waned.
+
+@284.28.1
+Soon he fell ill and died. As Yuan Tan and Yuan Shang fought over the succession, Cao Cao destroyed the Yuan clan in one stroke.
+
+@284.28.2
+Cao Cao's next aim was to take Jingzhou, ruled by Liu Biao.
+
+@284.29.0
+In this battle for mastery of the realm, Cao Cao lost to Yuan Shao. Mastery of the Central Plains went to Yuan Shao.
+
+@284.29.1
+Cao Cao's home base Xuchang was occupied, and Emperor Xian was taken away. The age of war sank deeper into chaos.
+
+@284.30.0
+In the eight years after the Battle of Guandu, Cao Cao drove out Yuan Shao's forces. He set his next aim on Jingzhou.
+
+@284.30.1
+In Jingzhou, the Governor Liu Biao had just died, and his second son Liu Cong had only now succeeded him.
+
+@284.30.2
+When Liu Cong heard that Cao Cao's army was coming, he was terrified and surrendered without a single fight.
+
+@284.30.3
+So Liu Bei, to protect the people, fled with them from Xiangyang toward Jiangling, meaning to rebuild his army there.
+
+@284.30.4
+But with the people along, the march was slow. At Changban Cao Cao's pursuers caught up.
+
+@284.30.5
+Cao Cao's army has caught up with us after all.
+
+@284.30.6
+Now we can only make ready to fight to the death.
+
+@284.30.7
+Do not lose heart. Our army has famed generals such as Guan Yu, Zhang Fei and Zhao Yun.
+
+@284.30.8
+With them, we can surely drive back Cao Cao's pursuit.
+
+@284.30.9
+Please do not give up so easily!
+
+@284.30.11
+Special defeat condition for this stage{R}- The player's officer is captured or retreats
+
+@284.31.0
+That fine sword ill suits you. Leave it to me.
+
+@284.32.0
+Big words! How dare you boast before you have tasted my skill!
+
+@284.33.0
+A good-for-nothing like you has no place on the battlefield. Out of my way!
+
+@284.34.0
+Zhang Liao, I never thought we would meet here... No need for courtesies. Come at me.
+
+@284.35.0
+I will not hold back either. Come, no need for restraint!
+
+@284.36.0
+As expected of Zhang Liao. Your skill has grown.
+
+@284.36.1
+I must protect my elder brother. We shall meet again on the battlefield.
+
+@284.37.0
+Liu Bei's army escaped Cao Cao's pursuit at last.
+
+@284.37.1
+But Liu Bei's camp was still like a candle in the wind. The only way out was an alliance with Wu.
+
+@284.37.2
+So Zhuge Liang went to Wu alone and made an alliance with Sun Quan.
+
+@284.38.0
+Under Cao Cao's pursuit, Liu Bei's army was soon crushed.
+
+@284.38.1
+Cao Cao took almost all of Jingzhou. Next he would send his troops against Wu.
+
+@284.38.2
+The hour when Cao Cao would unite China drew nearer step by step.
+
+@284.39.0
+Having taken Jingzhou, Cao Cao sent a great army of 1,000,000 against Wu and pressed it to surrender.
+
+@284.39.1
+Sun Quan wavered between war and surrender. Persuaded by Liu Bei's envoy Zhuge Liang, he resolved to fight.
+
+@284.39.2
+Zhou Yu, you are the Grand Viceroy. I leave everything in your hands.
+
+@284.39.3
+Whether we can beat Cao Cao depends on you.
+
+@284.39.4
+All is ready. On land I could not be sure, but on the water we will not lose.
+
+@284.39.5
+If every officer gives his utmost, we are certain to win.
+
+@284.39.6
+Liu Bei's army will come to join the fight as well. Victory will be ours.
+
+@284.39.7
+Good, I leave it all to you. Cheng Pu, I name you Vice Viceroy. Support Zhou Yu well.
+
+@284.39.10
+Special defeat condition for this stage{R}- The player's officer is captured or retreats
+
+@284.40.0
+I am Ling Tong, a general of Wu. Enemy officer over there, try your skill against me!
+
+@284.41.0
+Just what I wished. I am Zhang Liao. I accept your challenge!
+
+@284.42.0
+Enough for today. When we fight again, it will be to the death.
+
+@284.43.0
+I am Taishi Ci, the one who rode alone through the siege at Beihai!
+
+@284.44.0
+You are worthy to be my opponent. I am Xu Chu, the foremost warrior of Cao Cao's army. Let us trade blows!
+
+@284.45.0
+You have opened my eyes. Not since Lord Bofu have I met an opponent like you.
+
+@284.46.0
+I am Gan Xingba, once chief of the Brocade Sail pirates, now a general of Wu. Today I will beat you and win merit!!
+
+@284.47.0
+Hmph, I will not lose to a pirate. I will finish you at once!
+
+@284.48.0
+To fight so well with only one eye... I did not expect it.
+
+@284.49.0
+Wu lost to Cao Cao on the water, where it was strongest. With the fleet of Wu smashed at Chibi, no enemy was left who could stand against Cao Cao.
+
+@284.49.1
+Sun Quan soon surrendered, and Liu Bei was killed by Cao Cao. The day when Cao Cao would unite China was at hand.
+
+@284.50.0
+Unused
+
+@284.51.0
+Victory
+
+@284.52.0
+Defeat
+
+@284.59.0
+{00e0:"N"} was routed.
+
+@284.60.0
+{01d7:00000000} was routed.
+
+@284.61.0
+Your officer is no longer on the battlefield, so you cannot fight on.
+

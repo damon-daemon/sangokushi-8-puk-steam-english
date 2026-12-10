@@ -1,0 +1,60 @@
+@229.0.1
+In an age of peace, military strength matters little.
+
+@229.0.2
+From now on we must foster industry and develop the cities.
+
+@229.0.3
+But as more people come and go, keeping the cities safe will grow important.
+
+@229.0.4
+Therefore, {055b}, I entrust you with the Safety of the city.
+
+@229.0.6
+Patrol the city and work to keep it safe.
+
+@229.0.7
+I order you to strengthen the walls against enemy attack.
+
+@229.0.9
+I will make this a good place where the people live and work in peace.
+
+@229.0.10
+{00ce:"N"}!
+
+@229.0.11
+Why have you all gathered here?
+
+@229.0.12
+Bandits have stolen what little money we had. We are left without a coin.
+
+@229.0.13
+They swing their swords from horseback, and we cannot even get near them.
+
+@229.0.14
+{00ce:"N"}, please help us.
+
+@229.0.15
+Catch those bandits, whatever it takes, and win back our money!
+
+@229.0.16
+I understand. I will bring the bandits in without fail.
+
+@229.0.17
+Such greedy rogues are surely still looting about {011e:"N"}.
+
+@229.0.18
+If I ride hard, I can still catch them!
+
+@229.0.20
+Bandits... I have found you at last!
+
+@229.0.21
+You think to escape from me, {00ce:"N"}?!
+
+@229.0.22
+Today again, {00ce:"N"} fights with all his might to subdue the wicked.
+
+@229.0.23
+Thanks to the efforts of {00ce:"N"} and the guard, {011e:"N"} was kept safe, a great contribution to the city's growth...
+

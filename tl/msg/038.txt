@@ -1,0 +1,531 @@
+@38.0.0
+This is a forced march. Keep up.
+
+@38.0.1
+From here we press on day and night. Stragglers will be left behind.
+
+@38.0.2
+The matter is urgent. All troops, follow me! Every moment counts. Onward!
+
+@38.0.3
+This is a forced march. Follow me.
+
+@38.0.4
+From here we march day and night. Stragglers will be left behind.
+
+@38.0.5
+The matter is urgent. Follow me, and do not fall behind!
+
+@38.1.0
+A trap was sprung.
+
+@38.2.0
+I never thought there would be a trap here. That was close.
+
+@38.2.1
+Careful, the enemy has set a trap here.
+
+@38.2.2
+I will not fall for so crude a trap.
+
+@38.3.0
+A trap! Good thing we chose the "Evasion" tactic.
+
+@38.3.1
+Careful, an enemy trap.
+
+@38.4.0
+A trap! Start from one side and tear it down!
+
+@38.4.1
+So there are traps here after all... Right, destroy them all!
+
+@38.4.2
+A trap! Destroy it, quickly.
+
+@38.4.3
+A trap! Let us destroy the whole of it!
+
+@38.4.4
+So there are traps here after all... Destroy them, so the units behind us are spared the trouble.
+
+@38.4.5
+There is a trap here! It must be destroyed.
+
+@38.5.0
+A Fire plot struck, but thanks to {01d7:00000000} there were no losses.
+
+@38.6.0
+{00e0:"N"} was snared.
+
+@38.7.0
+{00e0:"N"} fell into confusion.
+
+@38.8.0
+Hm, {00e0:"N"}'s unit. I will finish you off first.
+
+@38.8.1
+So there are enemy troops! Crush {00e0:"N"}'s unit for me.
+
+@38.8.2
+Ha ha ha, I have found {00e0:"N"}'s unit.
+
+@38.8.3
+That must be {00e0:"N"}'s unit! We will deal with you first.
+
+@38.8.4
+So there are enemy troops! Let us wipe out {00e0:"N"}'s unit!
+
+@38.9.0
+So we are found out... Then there is nothing for it but a proper, honest fight.
+
+@38.9.1
+The enemy is right in front of us. All troops, prepare for battle!
+
+@38.10.0
+Whoa, enemy troops here.
+
+@38.10.1
+Hm, the enemy. Must we cross blades here...?
+
+@38.10.2
+Blast, I never thought the enemy was so close.
+
+@38.10.3
+Eh? An enemy unit here as well?
+
+@38.10.4
+The enemy. Must we run into them here?
+
+@38.11.0
+Ha ha ha, I have been waiting here a long while.
+
+@38.11.1
+I knew you would pass this way. Come, have at you.
+
+@38.11.2
+Ah, enemy troops! I never thought to meet them here... All troops, prepare for battle!
+
+@38.12.0
+The Defender's {00de:"N"} occupied the Attacker's base.{R}The Attacker's Morale suffers.
+
+@38.13.0
+{00de:"N"} occupied the fort.
+
+@38.14.0
+We have taken the enemy's fort. To secure the supply line, destroy it.
+
+@38.14.1
+Good, the fort is ours. To secure the supply line, let us destroy it!
+
+@38.14.2
+We cannot let it serve the enemy as a forward base. Better to destroy this fort.
+
+@38.14.5
+This fort is the enemy's forward base. Better to destroy it.
+
+@38.15.0
+Going this far will be a forced move. Soldiers or Morale will be lost. Is that all right?
+
+@38.16.0
+Through the forced march, {01d7:00000000} of {00de:"N"}'s soldiers fell behind.{R}The unit's Morale fell by {01d7:01000000}.
+
+@38.17.0
+Through the forced march, the Morale of {00de:"N"}'s unit fell by {01d7:01000000}.
+
+@38.18.0
+{00e0:"N"}! Now is the time for my revenge. I will kill you myself!
+
+@38.18.1
+You are the one I cannot rest without striking down. {00e0:"N"}, prepare to die!
+
+@38.18.2
+You dare pass before my eyes without shame... {00e0:"N"}, your last day has come.
+
+@38.19.0
+Hah!
+
+@38.19.1
+Take this!
+
+@38.19.2
+Out of my way!
+
+@38.20.0
+Loose!
+
+@38.20.1
+Here, have some!
+
+@38.21.0
+Aim at the enemy soldiers above the gate and shoot!
+
+@38.21.1
+Aim at the enemy on the walls. Shoot!
+
+@38.21.2
+Aim at the defenders. Shoot!
+
+@38.22.0
+{00e0:"N"}'s unit fell into disorder.
+
+@38.23.0
+Change the unit type to {01d7:00000000}?
+
+@38.25.0
+The way before the gate is blocked. Cannot leave the castle.
+
+@38.26.0
+{00e0:"N"}, meeting me today is your end. I will cut you down!
+
+@38.26.1
+{00e0:"N"} is ahead! The hour of revenge has come. Move out!
+
+@38.26.2
+You dare stroll about before me as if nothing were amiss. {00e0:"N"}, your end has come!
+
+@38.27.0
+{055b}, I am going too!
+
+@38.27.1
+I cannot let you fight alone. I am going too!
+
+@38.27.2
+{055b}, please let me go and support you.
+
+@38.28.0
+How could we let {055b} take all the glory? We are moving out too!
+
+@38.28.1
+Move out! Do not fall behind {00e0:"N"}'s unit.
+
+@38.29.0
+Marching out again?! What reckless use of troops!
+
+@38.29.1
+What? Out again? At this rate there is not even time to eat!
+
+@38.29.2
+O-out again... I wonder if I will come back in one piece this time... Ah well, I must go!
+
+@38.30.0
+{00de:"N"} asks leave to fight!
+
+@38.30.1
+Good, our turn at last. My hands have been itching.
+
+@38.30.2
+{00de:"N"}'s unit, move out!
+
+@38.30.3
+{00de:"N"}, coming through!
+
+@38.30.4
+Good, it is our turn to move out. Do not fall behind the other units!
+
+@38.31.0
+Hear me, {00e0:"N"}. You have not beaten me yet!
+
+@38.31.1
+With {00e0:"N"} right before my eyes, I must fall back for now. What a pity!
+
+@38.31.2
+So I can only withdraw. To watch {00e0:"N"} get away is bitter indeed...
+
+@38.32.0
+{055b}, forgive me. I will withdraw for now.
+
+@38.32.1
+{055b}, I am pulling back into the castle for now. I leave the rest to you.
+
+@38.32.2
+{055b}, the rest is up to you. We will rest inside the castle for a while.
+
+@38.33.0
+It pains me to leave. {055b}, I leave the rest to you.
+
+@38.33.1
+Eager as I am for glory, I must not overreach... We are pulling back into the castle.
+
+@38.33.2
+{055b}, my unit is withdrawing for now. I leave the chance for glory to you.
+
+@38.34.0
+The moment is right! We pull back into the castle.
+
+@38.34.1
+All troops, into the castle to rest and regroup. We wait for a better chance.
+
+@38.34.2
+At last we can catch our breath. Let the soldiers have a meal while we can!
+
+@38.34.3
+Are you ready? We withdraw to the castle!
+
+@38.34.4
+All troops, into the castle to rest and regroup. We wait for a greater battle.
+
+@38.34.5
+At last we can catch our breath. Let the soldiers eat now!
+
+@38.35.0
+Select the units to delegate.
+
+@38.36.0
+End delegating?
+
+@38.37.0
+The commander who held the right to delegate has left the battlefield. The delegation will change.
+
+@38.37.1
+A unit left delegated cannot be used again until the battle ends.
+
+@38.38.0
+Some units are still delegated. End the changes anyway?
+
+@38.39.0
+Select the unit to give orders to.
+
+@38.40.0
+End giving orders?
+
+@38.41.0
+Enter the destination.
+
+@38.42.0
+End the operation?
+
+@38.43.0
+End {00de:"N"}'s turn?
+
+@38.44.0
+{00de:"N"} will fall back into {0120:"N"} and {00e0:"N"}'s Status will drop to Officer. Is that all right?
+
+@38.45.0
+Let {00de:"N"} fall back into {0120:"N"}?
+
+@38.46.0
+{00de:"N"} will withdraw to {0120:"N"} and {00f0:"N"}'s Status will drop to Officer. Is that all right?
+
+@38.47.0
+If you retreat, {00de:"N"}'s Status will drop from corps commander to Officer. Is that all right?
+
+@38.48.0
+{00de:"N"} will flee to {0120:"N"} and {00f0:"N"}'s Status will drop to Officer. Is that all right?
+
+@38.49.0
+{00de:"N"} will flee to {0120:"N"} and {00de:"N"}'s Status will drop to Officer. Is that all right?
+
+@38.50.0
+{00de:"N"} will flee to {0120:"N"}. Is that all right?
+
+@38.51.0
+Argh! My foe before me and no revenge. How bitter!
+
+@38.51.1
+Remember this, {00e0:"N"}. I withdraw today, but I will strike you down another day.
+
+@38.51.2
+To watch {00e0:"N"} get away is a true pity... So be it. Pull back.
+
+@38.52.0
+{055b}, we can fight no more. Please permit us to withdraw.
+
+@38.52.1
+Forgive me, {055b}. I have decided to withdraw. I leave the rest to you.
+
+@38.52.2
+{055b}, my unit has fought to its limit. I must leave the rest to you.
+
+@38.53.0
+To flee and abandon {055b}... What am I to do...?
+
+@38.53.1
+{055c}, I am withdrawing first. Do not push yourself too hard either.
+
+@38.54.0
+{055b}, permit me to withdraw ahead of you. Do not force things.
+
+@38.54.1
+I must flee and abandon {055b}... Ah, that it should come to this...
+
+@38.54.2
+{055b}, we can fight no more. Please permit me to withdraw!
+
+@38.55.0
+A pity! I must entrust the rest to {055b}. I am counting on you.
+
+@38.55.1
+Even in the race for glory one must not overreach. My unit pulls back first.
+
+@38.55.2
+My unit pulls back first. I leave the chance for glory to you.
+
+@38.56.0
+A pity, but we must withdraw now. I will rebuild the unit before long. This time it is a shame.
+
+@38.56.1
+I am truly ashamed to leave the other units behind. All troops, withdraw.
+
+@38.56.2
+Our army has done all it can. The other units will finish the battle.
+
+@38.57.0
+{0560} seems to have withdrawn. We must hold our ground.
+
+@38.58.0
+It cannot be helped. All troops, withdraw!
+
+@38.58.1
+We can fight no longer. All troops, withdraw!
+
+@38.58.2
+There is nothing to gain by fighting on. All troops, withdraw!
+
+@38.59.0
+Holding out alone any longer is too much. All troops, withdraw.
+
+@38.59.1
+The battle will not turn our way however long we stay. All troops, withdraw!
+
+@38.59.2
+A pity, but there is truly no other way. All troops, withdraw!
+
+@38.60.0
+Withdraw all units?
+
+@38.61.0
+{00e0:"N"} withdrew to {0121:"N"}.
+
+@38.62.0
+The officers captured by {00e0:"N"} were set free.
+
+@38.63.0
+What! {0561}'s unit is withdrawing...
+
+@38.63.1
+A friendly unit has pulled back, but the battle goes on. Stay calm, everyone.
+
+@38.63.2
+{0561} has pulled back, but we can still fight on. Let us strive together for victory!
+
+@38.64.0
+Because {0162:"N"}, commander of the {01d7:00000000} side, fled the battlefield, unrest is spreading among the {01d7:00000000} units.
+
+@38.65.0
+The shaken unit of {00e0:"N"} fell into confusion.
+
+@38.66.0
+Delegation and orders for the assigned officer's units were cancelled.
+
+@38.67.0
+The unit's delegation was cancelled.
+
+@38.68.0
+The orders to the unit were withdrawn.
+
+@38.69.0
+Challenge {00e0:"N"} to a duel?
+
+@38.70.0
+{055b}, do you dare duel me and settle which of us is the better?
+
+@38.70.1
+{055b}, what do you say to a duel with {00de:"N"}?
+
+@38.70.2
+{055b}, I would duel you.
+
+@38.71.0
+{00e0:"N"}, I have waited for this moment! Settle it with {00de:"N"}.
+
+@38.71.1
+We meet here today, and your end has come. {00e0:"N"}, come on!
+
+@38.71.2
+{00e0:"N"}, now is the time to take your head! Fight me one on one!
+
+@38.72.0
+Lord {00e0:"N"}, {00de:"N"} has come to challenge you and demands a duel.
+
+@38.72.1
+Accept the duel?{R}{01d7:00000000}{R}{01d7:01000000}
+
+@38.73.0
+You are a worthy opponent, {055b}. This is just what I hoped for.
+
+@38.73.1
+Very well, I will cut down this fool who dreams of revenge.
+
+@38.73.2
+What? A duel with me? Fine, I will humor you this once.
+
+@38.74.0
+Now is not the time.
+
+@38.74.1
+I have no time to cross blades with you now.
+
+@38.74.2
+You are ten years too early to trade blows with me! There is still time to think better of it.
+
+@38.75.0
+Shameless wretch. I cannot be bothered to fight the likes of you.
+
+@38.75.1
+I have no time to indulge your revenge.
+
+@38.75.2
+As if you were fit to fight me! Send another officer and try again.
+
+@38.76.0
+Coward! Have you no shame?
+
+@38.76.1
+Surely you will not refuse! {00e0:"N"}, you wretch! You are afraid, are you not?
+
+@38.76.2
+{00e0:"N"}, you wretch! And you call yourself a general who leads troops!
+
+@38.77.0
+{00e0:"N"} accepted the duel without leave.
+
+@38.78.0
+Our general is far too cautious. It seems we cannot rely on him.
+
+@38.78.1
+Why not accept the duel? Win it and the battle is won at a stroke.
+
+@38.78.2
+Oh dear, refused. I cannot tell if our general is careful or just a coward.
+
+@38.79.0
+It seems we follow a general with no confidence...
+
+@38.79.1
+Hey, hey, it cannot be that bad! Our general seems to have no faith in duels...
+
+@38.79.2
+Ah, our general seems to be no good at duels. It is hard on us who came here to fight.
+
+@38.80.0
+I hope our general holds out! If he is this unreliable, we will lose all hope...
+
+@38.80.1
+Ah, ah! Their general is tougher than ours...
+
+@38.80.2
+Our general is hopeless in a duel. Even we feel like running.
+
+@38.81.0
+{00e0:"N"}'s unit lost {01d7:00000000} soldiers.
+
+@38.82.0
+How shameful! They have lost their nerve.
+
+@38.82.1
+{00e0:"N"}! Ah, you disgrace your name!
+
+@38.82.2
+{00e0:"N"} seems to fear our renown.
+

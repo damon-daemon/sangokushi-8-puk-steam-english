@@ -1,0 +1,87 @@
+@196.0.0
+{00cf:"N"}, I have put you through so much. I truly am sorry.
+
+@196.0.1
+Why say such a thing, husband? To support her husband from behind is a wife's duty.
+
+@196.0.2
+By the way, husband, do you know the {01d7:02000000} called "{01d7:01000000}"?
+
+@196.0.3
+Why be so formal, husband? To support her husband from behind is a wife's duty.
+
+@196.0.4
+But {00ce:"N"}, you do not yet know
+
+@196.0.5
+By the way, {00ce:"N"}, you do not yet know
+
+@196.0.6
+{s}the {01d7:02000000} called "{01d7:01000000}", do you?
+
+@196.0.7
+Mm, I have never learned it.
+
+@196.0.8
+In truth, someone nearby knows "{01d7:01000000}", and I have been learning it.
+
+@196.0.9
+In truth, someone nearby has learned "{01d7:01000000}".
+
+@196.0.10
+I studied under him and have mastered it.
+
+@196.0.11
+If you like, I will teach it to you!
+
+@196.0.12
+If you like,
+
+@196.0.13
+If you like,
+
+@196.0.14
+{s}I will teach it to you too, {00ce:"N"}!
+
+@196.0.15
+Mm, you do so much for me. Please teach me!
+
+@196.0.16
+{00cf:"N"}, I am always putting you through hardship. I am sorry.
+
+@196.0.17
+What are you saying? Next to your hardships, this is nothing.
+
+@196.0.18
+But {00ce:"N"}, do you know
+
+@196.0.19
+By the way, {00ce:"N"}, do you know
+
+@196.0.20
+{s}the {01d7:02000000} called "{01d7:01000000}"?
+
+@196.0.21
+No, sadly I have never learned it.
+
+@196.0.22
+In truth, I heard that someone nearby knows "{01d7:01000000}".
+
+@196.0.23
+I was taught by him and have learned it.
+
+@196.0.24
+If you like,
+
+@196.0.25
+If you like,
+
+@196.0.26
+{s}I will teach it to you too!
+
+@196.0.27
+Oh, you do so much for me. Please teach me!
+
+@196.0.28
+Guided by {00cf:"N"}, {00ce:"N"} learned the {01d7:02000000} "{01d7:01000000}".
+

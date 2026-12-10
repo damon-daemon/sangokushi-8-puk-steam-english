@@ -1,0 +1,126 @@
+@268.0.0
+{055b}, I never thought you would come to serve me.
+
+@268.0.5
+{055b}, I have been waiting for you.
+
+@268.0.10
+The past is water under the bridge. I mean to fight for you now. Please let me serve you!
+
+@268.0.12
+I apologize here and now for my past wrongs. Please let me serve you!
+
+@268.0.14
+Now that I am here, you may set your mind at ease.
+
+@268.0.15
+Now that I serve here, I will do great deeds. Give me any order you like!
+
+@268.0.16
+From now on we are lord and retainer. Command me as you please!
+
+@268.0.17
+From now on I will aid you as your retainer, {055b}. Do not hold back.
+
+@268.0.18
+I, {00cf:"N"}, will serve you like a faithful hound and horse, {055b}!
+
+@268.0.19
+Wherever you are, {055b}, I will rush there at any cost. Tell me whatever needs doing!
+
+@268.0.20
+I am endlessly grateful to work under you, {055b}.
+
+@268.0.21
+I am resolved to give my all for you, {055b}. Command me as you please!
+
+@268.0.22
+Now that I have come, you may set your mind at ease.
+
+@268.0.23
+Now that I serve here, I will do great deeds. Look forward to it!
+
+@268.0.24
+{00ce:"N"} is the truly wise lord I ought to follow.
+
+@268.0.25
+I am endlessly grateful to follow a wise lord like {00ce:"N"}.
+
+@268.0.26
+It is a boundless honor to work under {00ce:"N"}.
+
+@268.0.27
+From this day I am resolved to stake my life and all I have on {00ce:"N"}.
+
+@268.0.28
+Good. I too have forgotten our grudge. Serve me well!
+
+@268.0.29
+Good. Welcome, {055b}. Serve me well!
+
+@268.0.30
+Mm. Show me what you can do.
+
+@268.0.31
+I look forward to seeing your talent.
+
+@268.0.32
+Having you is worth more than a thousand troops and horses. I count on you.
+
+@268.0.33
+I wish to be of one heart and strength with you, {055b}. I rely on you.
+
+@268.0.35
+I have great faith in you. It is all up to you.
+
+@268.0.36
+My thanks. Then I leave it to you.
+
+@268.0.38
+Having you, {055b}, is worth more than a thousand troops and horses. I expect much of you.
+
+@268.0.39
+I look forward to your deeds, {055b}.
+
+@268.0.41
+Leave everything to me!
+
+@268.0.42
+I will work hard so as not to betray your hopes, {055b}.
+
+@268.0.47
+Yes, I will not fail your expectations.
+
+@268.0.51
+{055b}, it is splendid that you brought {0561} here.
+
+@268.0.52
+Thank you for your trouble.
+
+@268.0.53
+{055b}, you have done your task. Well done.
+
+@268.0.59
+{055b}, well done on your task. I will call on you again next time.
+
+@268.0.60
+It was nothing. Once I put my back into it, there is no trouble at all.
+
+@268.0.61
+Not at all, I do not deserve it.
+
+@268.0.62
+I do not deserve it. You are too courteous.
+
+@268.0.63
+To be of help to you, {055b}, is all I wish.
+
+@268.0.64
+No, you are too courteous.
+
+@268.0.66
+You are too courteous.
+
+@268.0.67
+I am most honored to be praised so by you.
+

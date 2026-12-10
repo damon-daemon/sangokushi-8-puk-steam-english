@@ -1,0 +1,87 @@
+@281.0.0
+In 214, Cao Cao hears that Liu Bei has entered Shu and, fearing his growing power, plans to invade Yizhou by way of Zhang Lu's Hanzhong. In 215 he sends Xiahou Yuan and Zhang He ahead against Hanzhong, and Zhang Lu meets them at Yangping Pass. The first stage of the Yizhou campaign, the battle for Hanzhong, begins.{R}Turn limit: {01d7:00000000}
+
+@281.1.0
+Cao Cao hopes to ride on into Shu, but Zhang Lu is stronger than expected: he loses Yangping Pass, flees to Nanzheng and fights on. By the time Cao Cao holds Hanzhong, Shu is ready. Seeing Hanzhong still unsettled, Fa Zheng urges an attack, and Shu sends an army under Huang Zhong.{R}Turn limit: {01d7:00000000}
+
+@281.2.0
+Cao Cao bribes Zhang Lu's treacherous retainer Yang Song and makes Zhang Lu surrender. Hanzhong settles quickly, and Cao Cao gains Pang De, once Ma Chao's general. Pressing on toward Shu, he first sends Zhang He against Jiameng Pass. But the pass is held by Shu's elite under Zhang Fei of Yan.{R}Turn limit: {01d7:00000000}
+
+@281.3.0
+Hanzhong is where Liu Bang, the Han founder, built up his strength against Xiang Yu. Wei wants it as a road into Shu, Shu to secure the way to Chang'an. Should Wei lose, Shu could pass east and take Chang'an in one stroke. Knowing the stakes, Cao Cao gathers his best generals.{R}Turn limit: {01d7:00000000}
+
+@281.4.0
+With Hanzhong his at last, Cao Cao begins the conquest of Shu. From Chang'an the only way in is Jiange Pass, a fortress famed as impregnable. His army must take the narrow, winding "plank roads of Shu", where even moving food is hard. The expedition is harder than anyone imagined.{R}Turn limit: {01d7:00000000}
+
+@281.5.0
+Dreaming of restoring the Han, Liu Bei wants Chang'an as his base and strikes it swiftly through the Ziwu Valley. Cao Cao hurries back from Hanzhong at the news and gathers his generals to hold Chang'an to the last, while Shu gathers Guan Yu and its other armies. The great battle for Chang'an begins.{R}Turn limit: {01d7:00000000}
+
+@281.6.0
+While Wei schemes for Hanzhong, Shu holds Mount Tiandang, a key point, stocking food and arms there to strike whenever Wei slips. Wei must watch Wu, and Guan Yu in Jingzhou waits to march on the Central Plains: to guard its back, Wei must take Hanzhong with only a small army.{R}Turn limit: {01d7:00000000}
+
+@281.7.0
+Having taken Jiange, Cao Cao secures his supply road and takes the cities on the way to Chengdu one by one. Shu is nearly his. For Liu Bei, losing Shu would end his plan of three kingdoms and his hope for the Han: he must hold it at any cost, and calls reinforcements from Jingzhou and the Nanman.{R}Turn limit: {01d7:00000000}
+
+@281.8.0
+Having put down the Nanman, Zhuge Liang uses Ma Su's plan to get Sima Yi dismissed, presents the "Chu Shi Biao" to Liu Chan and marches on Chang'an. Wei sends Xiahou Mao, Xiahou Yuan's son and Xiahou Dun's adopted son, with Cheng Wu, son of Cheng Yu. They meet at Mount Fengming: the Northern Campaign begins.{R}Turn limit: {01d7:00000000}
+
+@281.9.0
+At Mount Fengming the outnumbered Shu army defeats Wei, and Zhuge Liang pursues Xiahou Mao to Tianshui. He wants Tianshui as a base for taking Chang'an, to narrow the gap with Wei. It should fall easily, but there hides an officer Zhuge Liang will call a young qilin.{R}Turn limit: {01d7:00000000}
+
+@281.10.0
+Zhuge Liang spared Xiahou Mao at Mount Fengming and traded him, hoping to win Jiang Wei, a young man of Tianshui. Now he marches on Mount Qi, held by Cao Zhen with his Tactician Wang Lang and Deputy Viceroy Guo Huai. In the Wei capital, Zhong Yao and others urge that Sima Yi be restored.{R}Turn limit: {01d7:00000000}
+
+@281.11.0
+Giving up the first Northern Campaign, Zhuge Liang withdraws to Hanzhong, but Sima Yi moves fast and battle is certain. The rear guard is old Zhao Yun, last of the Five Tiger Generals, and Shu's fate rests on his escape. Zhuge Liang sends Guan Xing and Zhang Bao, sworn to save him or die.{R}Turn limit: {01d7:00000000}
+
+@281.12.0
+Victorious over Cao Zhen at Mount Qi, Zhuge Liang at last faces Sima Yi. Whoever holds Jieting will win, and both send their main force there. Zhuge Liang sends the young Ma Su with able generals such as Wang Ping, Wei Yan and Gao Xiang. But Ma Su defies his orders in deploying, and disaster looms.{R}Turn limit: {01d7:00000000}
+
+@281.13.0
+The Shu army is back in Hanzhong, at a heavy price: the loss of Zhao Yun, Shu's greatest hero, grieves Zhuge Liang and the people alike. Wei means to strike Hanzhong at once, and Shu after it. With the state in danger, Zhuge Liang leads the army himself to repay the late Emperor's kindness.{R}Turn limit: {01d7:00000000}
+
+@281.14.0
+Years have passed. Zhao Yun, Zhang Bao and Guan Xing have died one after another, and Zhuge Liang's own life is near its end. Yet to fulfil his duty he takes a last leave of Liu Chan and marches north. Past Hanzhong he makes camp at the Wuzhang Plains, while Sima Yi settles in for a long war.{R}Turn limit: {01d7:00000000}
+
+@281.15.0
+Ma Su broke orders, but the generals fought hard and took Jieting. Still, Zhuge Liang had Ma Su executed to uphold discipline. Now he marches on Chang'an, the great goal of the campaign. Cao Rui takes the field himself with Sima Yi as Adviser, and Shu faces a fight like no other.{R}Turn limit: {01d7:00000000}
+
+@281.16.0
+Since the victory at Chibi, Jingzhou has been Liu Bei's. But Wu only lent it to him, on his promise to return it once he took Shu. Now Liu Bei holds Shu, yet Guan Yu sits in Jingzhou with no thought of giving it back. The angry Sun Quan forms an army under Lu Meng to seize Jingzhou while Guan Yu is away attacking Fancheng.{R}Turn limit: {01d7:00000000}
+
+@281.17.0
+The plan to strike Jingzhou in Guan Yu's absence worked, but Guan Yu sensed trouble and fell back to Shangyong. Now his regrouped army, helped by Meng Da, Prefect of Shangyong, and Liu Feng, marches on Jingzhou. Lu Xun, who planned its capture, judges that Guan Yu must be taken.{R}Turn limit: {01d7:00000000}
+
+@281.18.0
+Beaten at Fancheng, Guan Yu finds Jingzhou taken by Wu. Lu Meng's ruse has made most of his men desert, and he holds the small fort of Maicheng with the rest as Wu tightens its ring. Some of his men try to call for help: his sworn brothers Liu Bei and Zhang Fei must be kept away.{R}Turn limit: {01d7:00000000}
+
+@281.19.0
+Guan Yu slipped away at Shangyong and returned to Shu. Shu holds Wu's seizure of Jingzhou a betrayal, and Liu Bei at last leads an army himself to retake it. With Guan Yu, Zhang Fei, Huang Zhong and other famous Shu generals follow him, sworn to "destroy Wu or die". In Wu, Lu Meng resolves to hold Jingzhou to the end, with Lu Xun at his side.{R}Turn limit: {01d7:00000000}
+
+@281.20.0
+Guan Yu, long master of Jingzhou, has been destroyed by Wu. Liu Bei and Zhang Fei, deaf to Zhuge Liang and Zhao Yun, march out for revenge. Frightened, Sun Quan offers to return Jingzhou and sue for peace, but Liu Bei ignores him. As a last resort, Sun Quan gives Lu Xun full command.{R}Turn limit: {01d7:00000000}
+
+@281.21.0
+Xiling has held, but the vast Shu army now marches on Jiangling, the heart of Jingzhou. If Jiangling falls, the rest of Jingzhou will soon follow. Sun Quan of Wu takes the field himself, with Lu Xun as Adviser, ready for anything. So as not to waste the deeds of Zhou Yu, victor of Chibi, and Lu Meng, who won Jingzhou, this battle must be won.{R}Turn limit: {01d7:00000000}
+
+@281.22.0
+After its defeat the Shu army falls back to Baidi, with Lu Xun in pursuit. Baidi, built late in the Former Han, stands by Qutang Gorge, one of the steepest of the Three Gorges. Lu Xun sails up the Yangtze for the final battle for Jingzhou, against Zhuge Liang, Zhao Yun and Shu's great generals.{R}Turn limit: {01d7:00000000}
+
+@281.23.0
+Captured at Yiling, Liu Bei sees he had forgotten the cause of fighting Wei for the Han. He makes peace with Wu, and to seal it Wu and Shu attack Fancheng in northern Jingzhou, the city Guan Yu never took. Shocked by the alliance, Wei gathers famous generals to hold it.{R}Turn limit: {01d7:00000000}
+
+@281.24.0
+Dong Zhuo has set up Emperor Xian and rules with cruelty. Cao Cao fails to kill him, flees to Chenliu and calls the land to arms. Yuan Shao and heroes everywhere form the Coalition against Dong Zhuo and march on Hulao Pass, where Dong Zhuo has posted the fierce Lu Bu. A great battle is at hand.{R}Turn limit: {01d7:00000000}
+
+@281.25.0
+Yuan Shao of Hebei has destroyed Gongsun Zan; Cao Cao has beaten Lu Bu. The two now fight to rule the Central Plains. Yuan Shao's plan to crush Cao Cao with Sun Ce died with Sun Ce, while Cao Cao, allied with Zhang Xiu, has beaten Liu Bei in Xuzhou. Now they meet at Guandu.{R}Turn limit: {01d7:00000000}
+
+@281.26.0
+With the Yuan clan destroyed, Cao Cao rules the Central Plains. In Month 7 of 208 he marches into Jingzhou to unify the land. Liu Biao has died and his heir Liu Cong surrenders. Liu Bei, a guest in Jingzhou, flees for Jiangling, but slowed by the people with him, he is caught at Changban.{R}Turn limit: {01d7:00000000}
+
+@281.27.0
+Holding Jingzhou, Cao Cao attacks Wu. Sun Quan cannot decide, as Zhou Yu's war party and Zhang Zhao's peace party argue. Then Zhuge Liang comes as Liu Bei's envoy and persuades him to fight. At Chibi, Grand Viceroy Zhou Yu leads his navy against Cao Cao. The greatest battle of the era begins.{R}Turn limit: {01d7:00000000}
+
+@281.28.0
+Dummy message
+

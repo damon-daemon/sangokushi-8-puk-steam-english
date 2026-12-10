@@ -1,0 +1,396 @@
+@17.0.0
+Proposer: {00de:"N"}{R}Target city: {0120:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:00000000}{R}Skill: {01d7:01000000}
+
+@17.1.0
+Lord {00ee:"N"}, will you carry out destruction at {0120:"N"}?
+
+@17.1.1
+Lord {00ee:"N"}, {00df:"N"} wishes to carry out destruction at {0120:"N"}. Do you agree?
+
+@17.1.2
+Lord {00ee:"N"}, will you order {00df:"N"} to carry out destruction at {0120:"N"}?
+
+@17.2.0
+I have nothing to say.
+
+@17.2.1
+I offer no opinion!
+
+@17.3.0
+A good idea. Let us destroy the walls of {0120:"N"}!
+
+@17.3.1
+It is the first step to taking {0120:"N"}. It is worth a try.
+
+@17.3.2
+Leave it to me! I am confident it will succeed.
+
+@17.3.3
+A good idea. The walls of {0120:"N"} can surely be destroyed!
+
+@17.3.4
+It will be the first step to taking {0120:"N"}. It is well worth a try.
+
+@17.3.5
+It may very well succeed!
+
+@17.4.0
+Forgive me! I have no confidence that I can destroy the walls of {0120:"N"}.
+
+@17.4.1
+{0120:"N"} is closely guarded. It is hardly possible!
+
+@17.4.2
+It is bound to fail. Better to think of another plan!
+
+@17.4.3
+Most regrettably, destroying the walls of {0120:"N"} is hardly possible.
+
+@17.4.5
+It is bound to fail. We had better think of another plan!
+
+@17.5.0
+{0561} will not accept this task.
+
+@17.5.1
+I do not think {0561} will accept this plot.
+
+@17.6.0
+We lack information. To judge like this is unsound!
+
+@17.6.1
+We lack information. I think we should gather intelligence first.
+
+@17.7.0
+{055b}, I want to destroy the walls of {0120:"N"} with my own hands.
+
+@17.7.1
+Do you think it will succeed?
+
+@17.7.2
+{055b}, I want to take {0120:"N"}, and for that its walls must be destroyed.
+
+@17.7.3
+I will make the arrangements myself. Will it succeed?
+
+@17.7.4
+{055b}, I want to send you to destroy the walls of {0120:"N"}.
+
+@17.7.5
+Are you confident of success?
+
+@17.7.7
+I leave the details to you, {055b}. Will you accept?
+
+@17.7.8
+{055b}, I want to have {0561} destroy the walls of {0120:"N"}.
+
+@17.7.10
+{055b}, I want to take {0120:"N"}, and its walls must be destroyed.
+
+@17.7.11
+I would leave the details to {0561}. What do you say?
+
+@17.8.0
+(...I am confident of success.)
+
+@17.8.1
+(...It may very well succeed.)
+
+@17.8.2
+(...With {0561}, it will succeed.)
+
+@17.9.0
+(...I have no confidence that it can succeed.)
+
+@17.9.1
+(...The chance of success is slight indeed.)
+
+@17.9.2
+(...I do not think it will succeed.)
+
+@17.10.0
+(...Whether it will succeed is hard to say.)
+
+@17.11.0
+(...I do not think {0561} will accept this task.)
+
+@17.12.0
+(...We lack information. I cannot judge.)
+
+@17.13.0
+Lord {0152:"N"},{R}the destruction at {0120:"N"}:{R}what is your counsel?{R}Approve{R}Oppose
+
+@17.14.0
+If you are in favor, {055b}, I feel sure of it. I will carry out the plan at once.
+
+@17.14.1
+If you are in favor, {055b}, I feel sure of it. Prepare to carry it out at once.
+
+@17.14.2
+If you are in favor, {055b}, I feel sure of it. Have {0561} prepare to carry it out at once.
+
+@17.15.0
+If you are against it, {055b}, there is nothing for it. Let us confer again!
+
+@17.15.1
+Understood. As you say, {055b}, we will drop it this time!
+
+@17.16.1
+At least you do not object, then!
+
+@17.16.2
+Then go and prepare to carry it out at once.
+
+@17.16.3
+Is that so? In that case, send {0561} as first planned!
+
+@17.17.0
+{055b}, order me to carry out destruction at {0120:"N"}!
+
+@17.17.1
+{055b}, I want to go and destroy the walls of {0120:"N"}.
+
+@17.17.2
+Will you allow it?
+
+@17.17.3
+{055b}, how about going yourself to destroy the walls of {0120:"N"}?
+
+@17.17.4
+{055b}, once the walls are destroyed, taking {0120:"N"} will be within reach!
+
+@17.17.5
+{055b}, could you make the arrangements yourself?
+
+@17.17.6
+{055b}, how about having {0561} destroy the walls of {0120:"N"}?
+
+@17.17.7
+{055b}, once the walls are destroyed, taking {0120:"N"} will be within reach.
+
+@17.17.8
+I believe this plan will surely succeed in the hands of {0561}. What do you say?
+
+@17.18.0
+A fine idea. Leave this to me!
+
+@17.18.1
+A fine thought. I will prepare at once.
+
+@17.18.2
+Now that is a fine idea! I leave it all to you, {055b}.
+
+@17.18.3
+Agreed! I await your good news.
+
+@17.18.4
+Now that is a fine idea! Go and prepare at once!
+
+@17.18.5
+Now that is a fine idea! Have {0561} carry it out at once.
+
+@17.18.6
+Understood. I will give the task to {0561} at once.
+
+@17.18.7
+Now that is a fine thought! {0561} will surely see this task through.
+
+@17.19.0
+There are other things that must be done. I do not approve that proposal!
+
+@17.19.1
+It does not much interest me. We will speak of it another time!
+
+@17.19.3
+I have my own thoughts on this. I do not approve that proposal.
+
+@17.20.0
+{055b}, I have something to put to you once more.
+
+@17.20.1
+For the sake of my past service, please approve the destruction at {0120:"N"}!
+
+@17.20.2
+{055b}, your servant has a bold request.
+
+@17.20.3
+Will you approve my going to {0120:"N"} to carry out destruction?
+
+@17.21.0
+Since you go so far as to say so, I approve! I await your good news.
+
+@17.21.1
+Since you wish it so much, I cannot ignore it. I approve!
+
+@17.22.0
+{055b}, {0561} has proposed carrying out destruction at {0120:"N"}.
+
+@17.22.1
+May I hear your opinion?
+
+@17.22.2
+Do you think it will succeed?
+
+@17.23.0
+Is that what you think, {055b}? This time I will leave it to {0561} and wait for the result!
+
+@17.24.0
+For you, {055b}, destruction at {0120:"N"} should be no hard matter!
+
+@17.24.1
+A fine idea. The walls of {0120:"N"} can be destroyed.
+
+@17.24.2
+It will be the first step to taking {0120:"N"}. It is well worth trying.
+
+@17.24.3
+It may very well succeed.
+
+@17.25.0
+Most regrettably, the walls of {0120:"N"} cannot be destroyed!
+
+@17.25.2
+It is bound to fail. We had better think of another plan.
+
+@17.26.1
+I have no counsel to offer.
+
+@17.26.2
+I have nothing to say!
+
+@17.26.3
+There is nothing I wish to say.
+
+@17.27.0
+We lack information. To judge like this is surely unsound!
+
+@17.27.1
+We lack information. First we must find out how things stand.
+
+@17.28.0
+{055b}, do you wish to carry out destruction at {0120:"N"}?
+
+@17.28.1
+{055b}, I want to destroy the walls of {0120:"N"} to prepare for our advance.
+
+@17.28.2
+Can you go and carry it out?
+
+@17.29.0
+Lord {00df:"N"}, will you accept the task of destruction at {0120:"N"}?
+
+@17.30.0
+Understood. I will surely succeed.
+
+@17.30.1
+This is the very time to show my skill. I will see to it at once.
+
+@17.30.2
+I gladly accept. Await good news!
+
+@17.30.3
+Understood. I will most surely succeed.
+
+@17.30.5
+I gladly accept. Please await good news!
+
+@17.31.0
+I have no confidence of success. Find someone abler!
+
+@17.31.1
+There are those fitter for it than I. Find someone abler!
+
+@17.31.2
+This task is too heavy for me. I cannot accept.
+
+@17.31.3
+I have my own thoughts on this. I cannot accept this time.
+
+@17.31.4
+I have no confidence of success, and so I decline.
+
+@17.31.5
+There are those fitter for it than I. Please find someone abler.
+
+@17.31.6
+I think the burden too heavy for me. I cannot accept this time.
+
+@17.31.7
+I have my own thoughts on this. This time I cannot accept.
+
+@17.32.0
+That is a great pity.
+
+@17.32.2
+Is that so? Then truly it cannot be helped!
+
+@17.33.0
+Someone destroyed the walls of {0120:"N"}. The damage is severe.
+
+@17.34.0
+Someone destroyed the walls of {0120:"N"}.
+
+@17.35.0
+A suspect was arrested in {0120:"N"}.{R}It seems to be the work of {00df:"N"}'s men.
+
+@17.36.0
+The walls of {0120:"N"} suffered severe damage.
+
+@17.36.1
+The walls of {0120:"N"} took severe damage.
+
+@17.37.0
+The destruction of the walls of {0120:"N"} succeeded.
+
+@17.38.0
+Most regrettably, the destruction of the walls of {0120:"N"} failed.
+
+@17.38.1
+Forgive me. The destruction of the walls of {0120:"N"} ended in failure.
+
+@17.39.1
+As expected of you, {055b}! You can be relied on.
+
+@17.39.2
+Well done! This service will be richly rewarded in time.
+
+@17.40.0
+Can it be that my plot has failed...
+
+@17.40.1
+My judgment was too hopeful...
+
+@17.40.2
+{055b}, the plot you proposed has gone against our hopes.
+
+@17.40.3
+How do you mean to answer for this!?
+
+@17.40.4
+One way or another, you must answer for this blunder!
+
+@17.40.5
+I never thought my plot would fail...
+
+@17.40.9
+You too must answer for this blunder!
+
+@17.40.11
+My judgment was far too hopeful...
+
+@17.40.12
+{055b}, regrettably, the plot you proposed has gone against our hopes.
+
+@17.40.13
+Let nothing like this happen again. Think it over with care before you propose!
+
+@17.40.14
+Whatever comes, you must answer for this blunder.
+
+@17.41.0
+The Defense of {0120:"N"} became {01d7:00000000} ({01d7:01000000}).
+
+@17.42.0
+{011f:"N"}, a spy sent by {00df:"N"} was caught in {0120:"N"}.
+

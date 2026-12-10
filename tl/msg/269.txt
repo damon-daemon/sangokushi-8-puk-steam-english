@@ -1,0 +1,27 @@
+@269.0.7
+Now that I serve here, I will do great deeds.
+
+@269.0.8
+From now on we are lord and retainer. Command me as you please!
+
+@269.0.9
+From now on I will aid you as your retainer, {055b}. Do not hold back.
+
+@269.0.10
+I, {00cf:"N"}, will serve you like a faithful hound and horse, {055b}.
+
+@269.0.14
+Now that I have come, set your mind at ease!
+
+@269.0.15
+Now that I serve here, I will do great deeds.
+
+@269.0.18
+It is a boundless honor to work under {00ce:"N"}.
+
+@269.0.22
+My thanks. Having you is worth more than a thousand troops and horses.
+
+@269.0.24
+My thanks! Having you is worth more than a thousand troops and horses.
+

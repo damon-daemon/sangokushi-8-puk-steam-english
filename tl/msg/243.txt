@@ -1,0 +1,63 @@
+@243.0.0
+Tactician {00ce:"N"}, afterwards
+
+@243.0.1
+What is your wish? Speak.
+
+@243.0.2
+I wish to leave the affairs of state and spend the rest of my days in ease.
+
+@243.0.3
+Is that so...
+
+@243.0.4
+The great work of unification is done. I would like to do the things I wish to do.
+
+@243.0.5
+But when I have need of you, please lend me your help.
+
+@243.0.6
+As you command. I am deeply grateful.
+
+@243.0.7
+I never thought that life far from the city would be such a joy...
+
+@243.0.8
+You look in better spirits than when you were an official, {00ce:"N"}.
+
+@243.0.9
+It seems this life suits me after all.
+
+@243.0.10
+Well then, off to plow the fields.
+
+@243.0.11
+All right. I will help, but I do not want to throw out my back!
+
+@243.0.12
+On fine days he took his hoe and tilled the fields at leisure, bathed in sunlight.
+
+@243.0.13
+And so, in the long-awaited autumn, {00ce:"N"} at last had a rich harvest.
+
+@243.0.14
+What a great harvest this year! Every field has grown well!
+
+@243.0.15
+I never thought they would grow so well.
+
+@243.0.16
+It is thanks to everyone's guidance.
+
+@243.0.17
+Not at all. It is the fruit of your own careful tending, {00ce:"N"}.
+
+@243.0.18
+{00ce:"N"} lived in harmony with the villagers and became one of them.
+
+@243.0.19
+No trace was left of the Tactician who once handled the affairs of state alone.
+
+@243.0.20
+{00ce:"N"} later put down roots in {011e:"N"} as a commoner and lived a plain and simple life...
+

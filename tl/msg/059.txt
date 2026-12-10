@@ -1,0 +1,213 @@
+@59.0.0
+Annex
+
+@59.1.0
+Send an envoy to urge surrender! If it works, you subdue the enemy without a fight: the very best of strategies!
+
+@59.2.0
+　　　　　　　◆What is Annex?{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　■Details
+
+@59.3.0
+ａ◆What is Annex?{R}　Going to a city of another force and urging it to surrender.{R}　If it works, that city joins your force.{R}　If you win over the city where the ｃRuler resides, you take in ｃthe whole forceｄ. Impressive, no?{R}{R}{R}　Rulers, corps commanders and the Tacticians serving them can do this.{R}　A Tactician needs a superior's permission, though.
+
+@59.4.0
+ａ◆How to succeed{R}　As envoy, pick someone with political vision who has the "Eloquence" skill.{R}{R}　Naturally, the target should be a force you are on good terms with.{R}　Urging a hostile rival to surrender will only anger it.{R}　And it will not work unless you are stronger than the other side.{R}{R}　Isn't a clear difference in strength just right for an attack?{R}　"To subdue the enemy without fighting is the acme of skill."{R}　Wasting time, supplies and even soldiers is utter folly!
+
+@59.5.0
+ａ■Details{R}{R}ｂ[Factors]{R}　Coalition and alliance between agent's force and target force{R}　Gold, Food and Troops of the agent's city{R}　Gold, Food and Troops of the target city{R}　Agent's POL and "Eloquence" skill{R}　Sworn-foe relation of agent and target Prefect{R}　Sworn-foe relation of issuer (Ruler, corps commander) and Prefect
+
+@59.6.0
+ｂ[Effects]{R}　↑Agent's POL XP{R}　↓Friendship of agent's force and target force (if any){R}{R}ｂ[On success]{R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Agent's AP: 50
+
+@59.7.0
+Alliance
+
+@59.8.0
+Yes, yes, let us be friends! If we stand together, we need fear no force, however big... perhaps.
+
+@59.9.0
+　　　　　　　◆What is an alliance?{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　◇About coalitions{R}{R}　　　　　　　■Details
+
+@59.10.0
+ａ◆What is an alliance?{R}　A pact between two forces to help each other.{R}{R}　Allies cannot attack each other and can send reinforcements in war.{R}　To ally, send an envoy with gold, Food and so on, and propose a term for the alliance.{R}{R}　This is the Ruler's matter. A Tactician serving the Ruler can also propose it.
+
+@59.11.0
+ａ◆How to succeed{R}　The two forces must be on very friendly terms.{R}　Win them over with "Gift" under "Diplomacy" many times... it takes steady effort.{R}{R}　When at last you can send an envoy, choose someone with a political mind.{R}　The "Eloquence" skill makes it easier.
+
+@59.12.0
+ｂ◇About coalitions{R}　The larger diplomatic operation is the "Coalition".{R}　Three or more forces join hands against one particular force.{R}　It is the "Vertical Alliance" of the late Warring States.{R}　A coalition is formed with "Coalition" under "Diplomacy"; to join an existing one, use "Join" under "Diplomacy".
+
+@59.13.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's POL and "Eloquence" skill{R}　‧Sworn-foe relation of agent and target Ruler{R}　‧Sworn-foe relation of issuing Ruler and target Ruler{R}{R}ｂ[On success]{R}　↑Alliance term of agent's force and target force{R}　↑Friendship of agent's force and target force{R}　↓Gold of the agent's city (if gold is given)
+
+@59.14.0
+ｂ[On success]{R}　↑Food of the target city (if Food is given){R}　↑Troops of the target city (if troops are given){R}　↑Gold of the target city (if gold is given){R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↑Issuing Ruler's Fame{R}　↑Target Ruler's items (if an item is given){R}　↓Food of the agent's city (if Food is given){R}　↓Troops of the agent's city (if troops are given){R}　↓Issuer's (proposer's) items (if an item is given)
+
+@59.15.0
+ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Agent's AP: 50
+
+@59.16.0
+Break treaty
+
+@59.17.0
+You no longer want this alliance...? Can it be... they are of no more use to you? Won't you regret it later?
+
+@59.18.0
+　　　　　　　◆Ending an alliance{R}{R}　　　　　　　■Details
+
+@59.19.0
+ａ◆Ending an alliance{R}　The other side will of course be very angry.{R}　The Ruler decides it, or the Ruler's Tactician proposes it...{R}{R}　"Befriend the distant, attack the near" is the basic rule; but once the "near" falls, the "distant" may become the "near"...{R}　An alliance has a term and ends by itself when it runs out.{R}　If you cannot wait that long, or if you anger the other side, it ends...
+
+@59.20.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's POL and "Eloquence" skill{R}{R}ｂ[Effects]{R}　↑Agent's Deeds and Fame{R}　↑Agent's POL XP{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↓Alliance term of agent's force and target force{R}　↓Friendship of agent's force and target force
+
+@59.21.0
+ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Agent's AP: 50
+
+@59.22.0
+Coalition
+
+@59.23.0
+The Vertical Alliance. Swarming ants can bring down a tiger, so it is thought a fine way to wage war.
+
+@59.24.0
+　　　　　　　◆What is a coalition?{R}　　　　　　　◆How to form a coalition{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　◇Joining a coalition{R}{R}　　　　　　　■Details
+
+@59.25.0
+ａ◆What is a coalition?{R}　Three or more forces pledged to defeat one force together.{R}　ｃReinforcements can be sent however far awayｄ: very powerful!{R}{R}　The Ruler and the Ruler's Tactician can do this.{R}　A Tactician needs the Ruler's permission.{R}{R}ａ◆How to form a coalition{R}　Decide the "Target force" and the "Invited forces".{R}　You can choose 2 or more "Invited forces".{R}　The Ruler sends a call to arms; forces that answer in time join.
+
+@59.26.0
+ａ◆How to succeed{R}　The Ruler's political vision and good relations with each of the other forces are vital.{R}　Propose so great a matter to the unwilling and it is bound to fail.{R}{R}ｂ◇Joining a coalition{R}　To join a coalition that already exists, use "Join" under "Diplomacy".
+
+@59.27.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Alliance between agent's force and target force{R}　‧Alliance between invited forces and target force{R}　‧Friendship of agent's force and target force{R}　‧Friendship of invited forces and target force{R}　‧Sworn-foe relation of acting Ruler and target Ruler{R}　‧Sworn-foe relation of invited Rulers and target Ruler{R}　‧Kinship or sworn brotherhood: acting and target Ruler{R}　‧Kinship or sworn brotherhood: invited and target Rulers
+
+@59.28.0
+ｂ[On success]{R}　↑Coalition term of agent's and invited forces: 24{R}　↑Friendship of agent's force and invited forces{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↓Friendship of agent's force and target force{R}　↓Friendship of invited forces and target force{R}{R}ｂ[On failure]{R}　↓Friendship of agent's force and target force{R}　↓Friendship of agent's force and invited forces
+
+@59.29.0
+ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Acting Ruler's AP: 50
+
+@59.30.0
+Leave
+
+@59.31.0
+Leaving a coalition you have joined. Well, with so many forces together, there must be plenty of quarrels.
+
+@59.32.0
+　　　　　　　◆Leaving a coalition{R}{R}　　　　　　　■Details
+
+@59.33.0
+ａ◆Leaving a coalition{R}　You can no longer get reinforcements against the target force.{R}　It has drawbacks, but some benefits too...{R}{R}　Often asked for help? You can also send troops that do not fight...{R}{R}　The Ruler and the Ruler's Tactician can do this; a Tactician needs the Ruler's permission.{R}{R}Surely you are not joining hands with the target force?{R}You know how the Six States fared with the Horizontal Alliance...
+
+@59.34.0
+ａ■Details{R}{R}ｂ[Effects]{R}　‧Coalition dissolved (if only 1 force is left after you leave){R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↑Agent's CHA XP{R}　↓Friendship of agent's force and all coalition forces{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Agent's AP: 50
+
+@59.35.0
+Join
+
+@59.36.0
+Joining a coalition. Not a bad way to face a great force.
+
+@59.37.0
+　　　　　　　◆Joining a coalition{R}　　　　　　　◆Getting accepted{R}{R}　　　　　　　◇Forming a coalition{R}{R}　　　　　　　■Details
+
+@59.38.0
+ａ◆Joining a coalition{R}　A coalition is a group of three or more forces that bind themselves to help each other in order to defeat one force.{R}　ｃReinforcements can be sent however far awayｄ: very powerful!{R}　Choose the coalition you want to join and apply.{R}{R}　The Ruler and the Ruler's Tactician can do this.{R}　A Tactician needs the Ruler's permission.
+
+@59.39.0
+ａ◆Getting accepted{R}　An envoy with high charisma and the "Eloquence" skill will get it done more smoothly.{R}　Good relations with the coalition's forces are also very important.{R}{R}ｂ◇Forming a coalition{R}　To found a new coalition with yourself as leader, click "Coalition" under "Diplomacy".{R}　You can invite 2 or more forces to form it.
+
+@59.40.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Friendship of agent's force and target force{R}　‧Agent's CHA and "Eloquence" skill{R}　‧Sworn-foe relation of acting Ruler and target Ruler{R}　‧Sworn-foe relation of agent and target Ruler{R}{R}ｂ[Effects]{R}　↑Agent's CHA XP
+
+@59.41.0
+ｂ[On success]{R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↑Friendship of agent's force and the coalition's forces{R}{R}ｂ[On failure]{R}　↓Friendship of agent's force and the coalition's forces{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Agent's AP: 50
+
+@59.42.0
+Spy
+
+@59.43.0
+Spying is the basis of all strategy! Whenever you have time, go and gather information! Sunzi said: know the enemy and know yourself, and you will win every battle.
+
+@59.44.0
+　　　　　　　◆What is Spy?{R}　　　　　　　◆Which cities to spy on{R}{R}　　　　　　　◇Information without spying{R}{R}　　　　　　　■Details
+
+@59.45.0
+ａ◆What is Spy?{R}　Gathering information on a city of another force.{R}　After a successful Spy you can see that city's data at any time for a year.{R}　ｃSpying makes plots easier to carry outｄ. Whether you attack or are attacked, knowing the facts beforehand makes all the difference.{R}　Information is the basis of everything.{R}{R}　Anyone can do this. Officers must do it themselves.{R}　With the "Scout" skill you also learn about the surrounding area.
+
+@59.46.0
+ａ◆Which cities to spy on{R}　Do not stop at one city: better look into its neighbours as well.{R}　Attack a city because it has few troops, and reinforcements may pour in from behind.{R}{R}　Remember to spy on forces that are not hostile, too.{R}　When you count on reinforcements, you should know who can come.{R}{R}　As said above, the information goes stale after a year: keep spying.
+
+@59.47.0
+ｂ◇Information without spying{R}　When you go to another city with "Visit" at the city's "Gate", you learn about that city: you see it with your own eyes.{R}{R}　Visiting costs a lot of AP, so do not overdo it.{R}　In spare time, a look at other forces' bases can help.
+
+@59.48.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's "Scout" skill{R}{R}ｂ[Effects]{R}　↑Agent's Deeds and Fame{R}　↑Agent's INT XP{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↑Spy period
+
+@59.49.0
+ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Issuer's (proposer's) privileges (if one is used){R}　↓Agent's AP: 50
+
+@59.50.0
+Sow Discord
+
+@59.51.0
+Breaking the bond between an officer of another force and the Ruler. It may seem cruel at the time, but bear it for a while!
+
+@59.52.0
+　　　　　　　◆What is Sow Discord?{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　◇Officers with low Loyalty{R}{R}　　　　　　　■Details
+
+@59.53.0
+ａ◆What is Sow Discord?{R}　Spreading rumors about an officer of another force to make him disloyal.{R}　Choose the "Target city", then an officer in that city.{R}　Anyone can do this. Officers must do it themselves.{R}{R}ａ◆How to succeed{R}　Have spied on the city; send a cunning officer;{R}　have the "Rumor" skill; the city's Safety is poor;{R}　the city's Prefect and Tactician are dull.{R}　The more of these apply, the easier it is.{R}　Lowering Safety first with "Stir Up" under "Plot" may help.
+
+@59.54.0
+ｂ◇Officers with low Loyalty{R}　Once Loyalty has fallen, act on it at once!{R}　You might consider the following:{R}　‧"Hire" under "Personnel" at a council{R}　‧"Turncoat" under "Plot" at a council{R}{R}　Either way, you must be very close to the officer.{R}　At councils, repeat Stir Up and Sow Discord; after the council, visit the officer to build a good relationship.{R}　Very earnest people are hard to meet.
+
+@59.55.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Safety of the target city{R}　‧Agent's INT and "Rumor" skill{R}　‧Target officer's Loyalty{R}　‧Target officer's INT{R}　‧Target Ruler's INT{R}{R}ｂ[Effects]{R}　↑Agent's INT XP
+
+@59.56.0
+ｂ[On success]{R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↓Target officer's Loyalty{R}{R}ｂ[On failure]{R}　↓Friendship of agent's force and target force{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Issuer's (proposer's) privileges (if one is used){R}　↓Agent's AP: 50
+
+@59.57.0
+Destroy
+
+@59.58.0
+Wrecking the walls of an enemy city. To win a siege, wear them down bit by bit before the battle.
+
+@59.59.0
+　　　　　　　◆What is Destroy?{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　◇About sieges{R}{R}　　　　　　　■Details
+
+@59.60.0
+ａ◆What is Destroy?{R}　Wrecking the walls of an enemy city to lower its Defense.{R}　A plot you will need before any siege.{R}{R}　Anyone can do this. Officers must do it themselves.{R}{R}ａ◆How to succeed{R}　Have spied on the city; send a cunning officer with the "Building" skill; the city's Safety is poor; its Prefect or Tactician is dull. The more of these apply, the easier it is.{R}　Lowering Safety with a "Plot" first is even better.
+
+@59.61.0
+ｂ◇About sieges{R}　A siege: breaking through a city's forts and assaulting its walls.{R}　When a wall's Defense reaches 0, the city falls.{R}　A wall with about 700 Defense will hardly fall to one attack: wreck it beforehand.{R}{R}　Units with the "Siege" Tactic and siege weapons have a big edge.{R}　Building siege weapons needs the force's Tech, and gold to form the units.{R}{R}　No easy matter!
+
+@59.62.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Safety of the target city{R}　‧Agent's INT and "Building" skill{R}　‧Target Tactician's INT{R}　‧Target Prefect's INT{R}{R}ｂ[Effects]{R}　↑Agent's INT XP
+
+@59.63.0
+ｂ[On success]{R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↓Defense of the target city{R}{R}ｂ[On failure]{R}　↓Friendship of agent's force and target force{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Issuer's (proposer's) privileges (if one is used){R}　↓Agent's AP: 50
+
+@59.64.0
+Stir Up
+
+@59.65.0
+A plot that lowers the Safety of an enemy city. The basis of all plots... though a nuisance for the people living there.
+
+@59.66.0
+　　　　　　　◆What is Stir Up?{R}　　　　　　　◆How to succeed{R}　　　　　　　◆A great success{R}{R}　　　　　　　■Details
+
+@59.67.0
+ａ◆What is Stir Up?{R}　Stirring up the people of another force's city to ruin its Safety; poor Safety in a city helps nearly every plot.{R}　It is usually done ｃbefore other plotsｄ: the plot behind the plots.{R}{R}　Anyone can do this. Officers must do it themselves.{R}{R}ａ◆How to succeed{R}　Have spied on the city; send a cunning officer with the "Provoke" skill; the city's Safety is poor; its Prefect and Tactician are dull. The more of these apply, the easier it is.
+
+@59.68.0
+ａ◆A great success{R}　Safety collapses at once, and the people of the city may even rise in revolt.{R}　Safety drops sharply.{R}{R}　There is no special trick to using plots well...{R}　The better they go, the more the local people suffer.{R}　So if your plots have left a city in ruins, set to work on domestic affairs at once and restore it.
+
+@59.69.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Safety of the target city{R}　‧Agent's INT and "Provoke" skill{R}　‧Target officer's INT{R}　‧Target Ruler's INT{R}{R}ｂ[Effects]{R}　↑Agent's INT XP
+
+@59.70.0
+ｂ[On success]{R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↓Safety of the target city{R}{R}ｂ[On failure]{R}　↓Friendship of agent's force and target force{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Issuer's (proposer's) privileges (if one is used){R}　↓Agent's AP: 50
+

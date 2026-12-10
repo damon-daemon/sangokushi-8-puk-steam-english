@@ -1,0 +1,249 @@
+@266.0.0
+Select whom to ask for reinforcements.
+
+@266.6.0
+Select the officer to propose moving to {01d7:00000000}.
+
+@266.7.0
+Select the officer to move to {01d7:00000000}.
+
+@266.8.0
+Select the officer to grant the item to.
+
+@266.9.0
+Select the officer for Prefect.
+
+@266.11.0
+Select the Prefect for corps commander.
+
+@266.12.0
+Select the officer to dismiss.
+
+@266.13.0
+Select the officer to hire.
+
+@266.14.0
+Select the officer for Hire.
+
+@266.15.0
+Select the officer for Transport.
+
+@266.16.0
+Select the officer for Conscript.
+
+@266.17.0
+Select the officers to march.
+
+@266.18.0
+Select the officer for commander.
+
+@266.19.0
+Select the officer for Adviser.
+
+@266.20.0
+Select the officer for Buy.
+
+@266.21.0
+Select the officer for Sell.
+
+@266.22.0
+Select the envoy for the gift.
+
+@266.23.0
+Select the envoy for the demand.
+
+@266.24.0
+Select the envoy for the alliance.
+
+@266.25.0
+Select the envoy for Annex.
+
+@266.26.0
+Select the envoy for Break treaty.
+
+@266.27.0
+Select the envoy for leaving the coalition.
+
+@266.28.0
+Select the envoy for joining the coalition.
+
+@266.29.0
+Select the officer for Sow Discord.
+
+@266.30.0
+Select the target officer for Sow Discord.
+
+@266.31.0
+Select the officer for Destroy.
+
+@266.32.0
+Select the officer for Stir Up.
+
+@266.33.0
+Select the officer for Turncoat.
+
+@266.34.0
+Select the target officer for Turncoat.
+
+@266.35.0
+Select the officer for Ambush.
+
+@266.36.0
+Select the target officer for Ambush.
+
+@266.37.0
+Select the officer for Spy.
+
+@266.38.0
+Select the officer to invite into the wandering army.
+
+@266.39.0
+Select the target officer for Rumor.
+
+@266.40.0
+Select the officers to invite to the banquet.
+
+@266.41.0
+Select the officer for Heir.
+
+@266.42.0
+Select the officer to recommend.
+
+@266.43.0
+Select the officer to talk with.
+
+@266.44.0
+Select the officer to give the item to.
+
+@266.45.0
+Select the item to sell to the merchant.
+
+@266.51.0
+Select the item to give as an alliance term.
+
+@266.53.0
+Select the unit type.
+
+@266.54.0
+Select the weapon.
+
+@266.55.0
+Select the officers in charge ({01d7:00000000}/8).
+
+@266.56.0
+Select the force to give to.
+
+@266.57.0
+Select the wandering army.
+
+@266.58.0
+Select the corps for the corps policy.
+
+@266.59.0
+Select the target force for Defeat Force.
+
+@266.60.0
+Select the target for Conquer Province.
+
+@266.61.0
+Select the city for the city policy.
+
+@266.62.0
+Select the city to attack for War.
+
+@266.63.0
+Select the city to transport to for Transport.
+
+@266.64.0
+Select the city to add to {01d7:00000000}.
+
+@266.65.0
+Select the destination.
+
+@266.66.0
+Select the city of the officer to hire.
+
+@266.67.0
+Select the corps to appoint a commander for.
+
+@266.68.0
+Select the city to appoint a Prefect for.
+
+@266.71.0
+Select the city to ask for reinforcements.
+
+@266.72.0
+Select the city to retreat to.
+
+@266.73.0
+Select the city to move to.
+
+@266.74.0
+Select the city to transport from.
+
+@266.75.0
+Select the city to transport to.
+
+@266.76.0
+Select the target force for the gift.
+
+@266.77.0
+Select the target force for the alliance.
+
+@266.78.0
+Select the target force for Break treaty.
+
+@266.79.0
+Select the target city for the demand.
+
+@266.80.0
+Select the target city for Annex.
+
+@266.81.0
+Select the target force of the coalition.
+
+@266.82.0
+Select the force to invite to the coalition.
+
+@266.83.0
+Select the leader force of the coalition to join.
+
+@266.84.0
+Select the target city for Sow Discord.
+
+@266.85.0
+Select the target city for Destroy.
+
+@266.86.0
+Select the target city for Stir Up.
+
+@266.87.0
+Select the city of the target officer for Turncoat.
+
+@266.88.0
+Select the city of the target officer for Ambush.
+
+@266.89.0
+Select the target city for Spy.
+
+@266.90.0
+Select the city to visit.
+
+@266.91.0
+Select the target city for Plunder.
+
+@266.92.0
+Select the city to move to.
+
+@266.93.0
+Select the city of the new force.
+
+@266.94.0
+Select the officer for Ruler of the new force.
+
+@266.95.0
+Select the officers to become retainers.
+
+@266.96.0
+Select the officers of like mind.
+

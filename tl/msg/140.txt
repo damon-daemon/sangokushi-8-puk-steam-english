@@ -1,0 +1,57 @@
+@140.0.0
+{055b}, half of the land is now in our hands.
+
+@140.0.1
+The Han has perished and the people have no master. Restoring order to the realm is our mission.
+
+@140.0.3
+The Han has perished and the people have no master. Is restoring order to the realm not our mission?
+
+@140.0.4
+{00ce:"N"}, half of the land is now in our hands.
+
+@140.0.5
+The Han has perished and the people have no master. Might restoring order to the realm be our mission?
+
+@140.0.8
+Of course.
+
+@140.0.9
+For the land is mine.
+
+@140.0.12
+Mm. And for that very reason, many battles still await us.
+
+@140.0.13
+Then, to answer the will of Heaven and the hearts of men, why not name yourself {01d7:02000000},
+
+@140.0.14
+and in the name of that just cause advance toward uniting the land?
+
+@140.0.15
+Then, to heed the will of Heaven and the hearts of men, why not name yourself {01d7:02000000},
+
+@140.0.17
+Then, to heed the will of Heaven and the hearts of the people, why not name yourself {01d7:02000000},
+
+@140.0.19
+Indeed, {01d7:02000000} suits the position I hold today.
+
+@140.0.21
+Mm. Perhaps now is the time to show the land my just cause.
+
+@140.0.22
+Good. I declare myself {01d7:02000000}.
+
+@140.0.24
+Good. I hereby declare myself {01d7:02000000}.
+
+@140.0.25
+All of you, I count on you from now on as well.
+
+@140.0.26
+{00ce:"N"} assumed the title of {01d7:02000000}.
+
+@140.0.27
+{00ce:"N"}'s Fame rose by 500.
+

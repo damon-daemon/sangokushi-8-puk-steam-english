@@ -1,0 +1,36 @@
+@201.0.0
+One night two strange men stood before the house of {00ce:"N"}.
+
+@201.0.1
+This seems to be the house of {00ce:"N"}.
+
+@201.0.2
+Mm. Well then, Northern Dipper, let us begin!
+
+@201.0.3
+The fortunes of the realm cannot yet do without {00ce:"N"}.
+
+@201.0.4
+Indeed. Is this not just what Guan Lu hoped for?
+
+@201.0.5
+This life is not fated to end yet.
+
+@201.0.6
+The old man in white took out a ledger and wrote something with his brush.
+
+@201.0.7
+Mm, done. The life of {00ce:"N"} has been lengthened.
+
+@201.0.8
+Good. Then let us be off!
+
+@201.0.9
+Yes. Let us quietly watch what becomes of {00ce:"N"}!
+
+@201.0.10
+The two slipped away as if nothing had happened.
+
+@201.0.11
+{00ce:"N"}'s Lifespan was extended.
+

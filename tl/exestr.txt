@@ -1,0 +1,1067 @@
+# San8WPK.exe strings: VA<TAB>English (tools/exestr.py; "-" = keep the original)
+6d0c58	-
+6d0c6c	Courage
+6d0cd0	Charge
+6d0cd8	Flurry
+6d0ce0	Disrupt
+6d0ce8	Surprise
+6d0cf0	Spear Wall
+6d0cf8	Wheel
+6d0d00	Fire Arrow
+6d0d08	Salvo
+6d0d10	Volley
+6d0d18	Arrow Storm
+6d0d20	Torrent
+6d0d28	Blaze
+6d0d30	Rockfall
+6d0d38	Witchcraft
+6d0d40	Siege
+6d0d48	WAR
+6d0d50	INT
+6d0d58	POL
+6d0d60	CHA
+6d0d68	Calm
+6d0e18	-
+6d1060	Not set
+6d10b8	-
+6d10c8	-
+6d10d8	-
+6d10e4	-
+6d10f0	-
+6d10f8	-
+6d1100	-
+6d110c	SW
+6d1114	SE
+6d111c	NW
+6d1124	-
+6d112c	S
+6d1130	E
+6d1134	N
+6d1138	-
+6d113c	-
+6d1140	-
+6d1144	-
+6d1148	-
+6d114c	-
+6d1150	-
+6d1154	-
+6d1158	-
+6d115c	-
+6d1160	Discord
+6d1168	Bond
+6d1170	Close
+6d1178	Slight
+6d1188	F
+6d118c	M
+6d1190	No
+6d1194	Yes
+6d1198	-
+6d119c	-
+6d1600	Daughter
+6d1608	Son
+6d1c9c	City
+6d1eb8	Please set the screen resolution to %d x %d or higher.
+6d1ee0	Please set the color depth to High Color.
+6d1f08	Romance of the Three Kingdoms VIII with Power Up Kit needs a screen\nof 800 x 600 or more and High Color or more.
+6d1f70	Romance of the Three Kingdoms VIII with Power Up Kit needs\nWindows 95/98/2000/Me or Windows NT 4.0.
+6d1fd0	%s failed
+6d1fdc	Sound library setup
+6d1fec	Sound effects are not available in this environment,\nbut you can play the game.
+6d201c	No disc, or the CD drive could not be set up.\nBGM is disabled.
+6d2098	 256 colors
+6d20a0	  16 colors
+6d20a8	\r\n  %4d x %4d
+6d20b8	\r\n* %4d x %4d
+6d20c8	\r\n\r\nAvailable screen modes
+6d210c	\r\nMemory: %ldM\r\n
+6d21a0	Unknown
+6d21d4	\r\nPlease fill in the repair form and send it with this file.\r\n
+6d21fc	\r\nIf the product has a problem
+6d2214	\r\n\r\nThis file was made to help with repair requests.
+6d2244	Thank you for buying Romance of the Three Kingdoms VIII with Power Up Kit
+6d22e8	None
+6d22ec	Found State
+6d22f4	Transfer
+6d22fc	Rest
+6d2304	Travel
+6d230c	Recommend
+6d2314	Gift
+6d231c	Talk
+6d2324	Rise
+6d232c	Resign
+6d2334	Slander
+6d233c	Banquet
+6d2344	Train
+6d234c	Relocate
+6d2354	Visit
+6d235c	Plunder
+6d2364	Withdraw
+6d236c	Deposit
+6d2374	Recruit
+6d237c	Drill
+6d2384	Subjugate
+6d238c	Sell
+6d2394	Buy
+6d239c	Take
+6d23a4	Store
+6d23ac	Service
+6d23b4	Safety
+6d23bc	Fortify
+6d23c4	Tech
+6d23cc	Commerce
+6d23d4	Cultivate
+6d23dc	Spy
+6d23e4	Ambush
+6d23ec	Turncoat
+6d23f4	Riot
+6d23fc	Destroy
+6d2404	Discord
+6d240c	Join
+6d2414	Leave
+6d241c	Coalition
+6d2424	Annex
+6d242c	Break treaty
+6d2434	Alliance
+6d243c	Request
+6d2444	Present
+6d244c	Wander
+6d2454	Rebel
+6d245c	Conscript
+6d2464	Sell Food
+6d246c	Buy Food
+6d2474	March
+6d247c	Transport
+6d2484	Dismiss
+6d248c	Appoint
+6d2494	Confiscate
+6d249c	Grant
+6d24a4	Hire
+6d24ac	Reassign
+6d24b4	Form Corps
+6d24c0	City Policy
+6d24cc	Corps Policy
+6d2514	-
+6d2554	-
+6d2858	The biography file version differs (%d->%d).\nDelete the system file?
+6d2888	The system data version differs (%d->%d).\nDelete the system file?
+6d28b8	Could not create the system file\n
+6d28cc	Save data version differs (%d->%d)\n
+6d28ec	Saves of version %d or lower cannot be kept
+6d290c	Save data version differs (SaveID=%d)(%d->%d)\n
+6d3f98	Sound setup failed
+6d3fac	Could not create the SE sound object
+6d3fc4	BGM setup failed
+6d3fd4	Could not create the BGM sound object
+6d8df8	Show help
+6d8e08	Close
+6d9518	Friendship with...
+6d9c8c	Yes
+6d9c90	 relations
+6d9c98	with 
+6d9c9c	Fort
+6d9ca0	Castle
+6d9ca4	Lake
+6d9ca8	River
+6d9cac	Shallows
+6d9cb4	Hill
+6d9cb8	Marsh
+6d9cc0	Forest
+6d9cc8	Grass
+6d9cd0	Wasteland
+6d9cd8	Plain
+6d9ce0	Road
+6d9ce8	Boat
+6d9cf0	Upkeep
+6d9cf8	Power
+6d9d00	XP
+6d9d08	Mastery
+6d9d10	Tactic
+6d9d18	Leader
+6d9d20	Reinforcements
+6d9d28	Siege
+6d9d30	Description
+6d9d38	Unit Cost
+6d9d40	System
+6d9d48	Data
+6d9d50	Wanderers
+6d9d5c	Mtn Cav
+6d9d64	Buy rate
+6d9d6c	Sell rate
+6d9d74	Data
+6d9d7c	Trade
+6d9d84	Excavate
+6d9d8c	Skills
+6d9d94	Price
+6d9d9c	Effect
+6d9da4	CG
+6d9dac	Type
+6d9db4	Tower Ship
+6d9dbc	Assault Ship
+6d9dc4	Siege Tower
+6d9dcc	Catapult
+6d9dd4	Ram
+6d9ddc	Elephants
+6d9de4	Rep. Xbow
+6d9dec	Mtn Cav
+6d9df4	Hvy Cav
+6d9dfc	Lt Cav
+6d9e04	Nanman
+6d9e0c	Hvy Inf
+6d9e14	Lt Inf
+6d9e1c	Adjacent
+6d9e24	Flag No.
+6d9e2c	Coal. left
+6d9e38	Members
+6d9e44	Coal. goal
+6d9e50	Leader
+6d9e5c	Ally left
+6d9e68	Friendship
+6d9e70	Emperor
+6d9e78	Ruler
+6d9e80	Court Rank
+6d9e88	State name
+6d9e90	Gold
+6d9e94	Goal
+6d9e9c	Goal left
+6d9ea8	Target city
+6d9eb4	Gold sent
+6d9ebc	To
+6d9ec4	Attack
+6d9ecc	Defense goal
+6d9ed8	Tech goal
+6d9ee4	Comm. goal
+6d9ef0	Land goal
+6d9efc	Policy left
+6d9f08	Policy
+6d9f10	Merchant
+6d9f18	Tech Lv
+6d9f20	Safety/Max
+6d9f30	Tech/Max
+6d9f40	Max Tech
+6d9f4c	Defense/Max
+6d9f5c	Max Defense
+6d9f68	Defense
+6d9f70	Comm./Max
+6d9f80	Max Commerce
+6d9f8c	Land/Max
+6d9f9c	Max Land
+6d9fa8	Land
+6d9fb0	Troops
+6d9fb8	Population
+6d9fc0	Food +/-
+6d9fcc	Gold +/-
+6d9fd4	Food
+6d9fdc	Funds
+6d9fe4	Barracks
+6d9fec	Gate
+6d9ff4	Workshop
+6d9ffc	Guard Post
+6da004	Market
+6da00c	Farm
+6da014	Spy left
+6da020	Capture
+6da028	Front
+6da030	Adjacency type
+6da03c	Adjacent cities
+6da048	Province
+6da050	Resident merchant
+6da05c	Plague
+6da064	Locusts
+6da06c	Blizzard
+6da074	Bounty
+6da07c	Typhoon
+6da084	Flood
+6da08c	Bandit
+6da090	Ronin
+6da098	Tactician
+6da0a0	Prefect
+6da0a8	Cmdr
+6da0b0	Features
+6da0b8	Size
+6da0c0	Historical
+6da0c8	Edited
+6da0d8	Scout
+6da0e0	Navy
+6da0e8	Crossbow
+6da0f0	Cavalry
+6da0f8	Infantry
+6da100	Rumor
+6da108	Confusion
+6da110	Provoke
+6da118	Counter
+6da120	Eloquence
+6da128	Majesty
+6da130	Invent
+6da138	Guard
+6da140	Building
+6da148	Trade
+6da150	Farming
+6da158	Astronomy
+6da160	Medicine
+6da168	Virtue
+6da170	Statecraft
+6da178	Counselor
+6da180	Warrior
+6da188	Items
+6da190	Work
+6da198	Money
+6da1a0	AP
+6da1a8	Acted
+6da1b0	Max Troops
+6da1bc	Unit type
+6da1c4	Health
+6da1cc	Fame
+6da1d4	Failures
+6da1dc	Deeds
+6da1e4	Wages
+6da1ec	Class
+6da1f4	Loyalty
+6da1fc	CHA XP
+6da208	POL XP
+6da214	INT XP
+6da220	WAR XP
+6da22c	Age
+6da234	Birth
+6da23c	Close
+6da244	Results
+6da24c	Results 2
+6da254	Results 1
+6da25c	Results 0
+6da264	Orders
+6da26c	Zeal
+6da274	Proposal
+6da27c	Last result
+6da284	Last work
+6da28c	Banned until
+6da29c	Banned from
+6da2ac	Bandits
+6da2b4	Character
+6da2c0	Strategy type
+6da2cc	Growth
+6da2d4	Fame
+6da2dc	Lifespan
+6da2e4	Ambition
+6da2ec	Duty
+6da2f4	Affinity
+6da2fc	Kin
+6da304	Infamy
+6da30c	Turncoat left
+6da318	Ambush left
+6da324	Force
+6da32c	Corps
+6da334	Location
+6da33c	Status
+6da344	Sex
+6da34c	Face
+6da354	Reading
+6da35c	Style
+6da360	Officer
+6da368	Officer ID
+6da370	No.
+6db458	Basic
+6db460	Record
+6db468	Personal
+6db470	Skill 1
+6db478	Skill 2
+6db480	Grant
+6db488	Dismiss
+6db490	Buy
+6db498	Demand
+6db4a0	Talk
+6db4a8	Heir
+6db4b0	New officer
+6db4b8	Kin
+6db4c4	New force
+6db4cc	Deploy
+6db4d4	All historical
+6db4dc	Wanderers
+6db4e4	Register all
+6db4f0	Edit officers
+6db4fc	New officers
+6db508	Affiliation
+6db510	Status
+6db518	Domestic
+6db520	Disaster
+6db528	Trust
+6db530	Formation
+6db538	Diplomacy
+6db540	Arms
+6db548	Joint
+6db550	Sell
+6db554	Appoint
+6db55c	Terrain
+6df2a8	Become Tactician
+6df2b4	Become Prefect
+6df2c0	Become Corps Commander
+6df2cc	Found a Force
+6df2d8	Hire Talent
+6df2e4	Defeat the Foe
+6df924	Could not open the chronology file
+6df938	%3d          
+6df944	%3d, Month %2d 
+6df960	%s Chronicle\n\n
+6df96c	%d, Month %2d
+6df978	%d
+6e0bd0	Reinforcements
+6e0bd8	Support army
+6e0be0	Main army
+6e2330	Attacker troops
+6e2340	Defender troops
+6e5fb0	%s's proposal
+6e5fbc	Agent: %s
+6e61f8	Done
+6e6204	Merchant present\nMerchant
+6e6230	Neutral
+6e6a78	Region
+6e6a80	-
+6e6a88	Ruxukou
+6e6a90	-
+6e6a98	-
+6e6aa0	-
+6e6aa8	S. Jingzhou
+6e6ab0	N. Jingzhou
+6e6ab8	-
+6e6ac0	-
+6e6ac8	-
+6e6ad0	-
+6e6ad8	Central Plains
+6e6ae0	-
+6e6ae8	Yanzhou
+6e6af0	-
+6e6af8	-
+6e6b00	-
+6e6b08	-
+6e6b10	-
+6e6b18	-
+6e6b20	-
+6e6b28	Han
+6e6b44	Boy
+6e6b4c	Girl
+6e6b54	Wife
+6e6b58	Husband
+6e6b5c	Tactic "%s"
+6e6b68	Skill "%s"
+6e6b74	No talent
+6e6b88	Average
+6e6b9c	Skilled
+6e6bb0	Brave warrior
+6e6bc4	Bold warrior
+6e6bd8	Match for thousands
+6e6bec	Peerless
+6e6c00	Talented
+6e6c14	Wise
+6e6c28	Resourceful counselor
+6e6c3c	Rare genius
+6e6c50	No talent at all
+6e6c64	Counselor
+6e6c78	Master schemer
+6e6c8c	Good ruler
+6e6ca0	Sage ruler
+6e6cb4	Brilliant star
+6e6cc8	Natural renown
+6e6cdc	Born virtuous
+6e6cf0	Favored by heaven
+6e6d04	Cannot grow
+6e6d18	Can grow a little
+6e6d2c	Much room to grow
+6e6d40	Great promise
+6e6d54	Can grow a little
+6e6d68	Wei
+6e6d6c	W. Liang
+6e6d74	E. Liang
+6e6d7c	S. Liang
+6e6d84	N. Liang
+6e6d8c	W. Liao
+6e6d94	E. Liao
+6e6d9c	S. Liao
+6e6da4	N. Liao
+6e6dac	W. Xia
+6e6db4	E. Xia
+6e6dbc	W. Jin
+6e6dc4	E. Jin
+6e6dcc	S. Jin
+6e6dd4	N. Jin
+6e6ddc	W. Zhou
+6e6de4	E. Zhou
+6e6dec	S. Zhou
+6e6df4	N. Zhou
+6e6dfc	S. Liang
+6e6e04	N. Liang
+6e6e0c	W. Yue
+6e6e14	E. Yue
+6e6e1c	S. Yue
+6e6e24	N. Yue
+6e6e2c	S. Qin
+6e6e34	N. Qin
+6e6e3c	E. Chu
+6e6e44	N. Chu
+6e6e4c	S. Song
+6e6e54	N. Song
+6e6e5c	S. Qi
+6e6e64	E. Qi
+6e6e6c	N. Qi
+6e6e74	S. Zhao
+6e6e7c	N. Zhao
+6e6e84	E. Yan
+6e6e8c	N. Yan
+6e6e94	W. Shu
+6e6e9c	E. Wu
+6e6ea4	W. Wei
+6e6eac	E. Wei
+6e6eb4	N. Wei
+6e6ebc	Li
+6e6ec0	Xian
+6e6ec4	Xin
+6e6ec8	Yin
+6e6ecc	Liang
+6e6ed0	Liao
+6e6ed4	Xia
+6e6ed8	Yang
+6e6edc	Shang
+6e6ee0	Huang
+6e6ee4	Pei
+6e6ee8	Chen
+6e6eec	Sui
+6e6ef0	Ba
+6e6ef4	Lu
+6e6ef8	Zhou
+6e6efc	-
+6e6f00	Da Yue
+6e6f08	Liang
+6e6f0c	Yue
+6e6f10	Qin
+6e6f14	Han
+6e6f18	Chu
+6e6f1c	Song
+6e6f20	Qi
+6e6f24	Zhao
+6e6f28	Yan
+6e6f2c	Shu
+6e6f30	Wu
+6e6fac	Choose the officers for the new game. (Up to %d)
+6e6ff0	-
+6e6ff8	Large
+6e6ffc	Medium
+6e7000	Small
+6e7004	Large
+6e700c	Medium
+6e7014	Small
+6e701c	Plank road
+6e7024	Sea
+6e702c	River
+6e7034	Mountain
+6e703c	Normal
+6e7044	Ranch
+6e704c	Fortress
+6e7054	Farming
+6e705c	Ranch city
+6e7068	Fortress city
+6e7074	Tech city
+6e7080	Trade city
+6e708c	Farming city
+6e7098	Transport
+6e70a4	Domestic
+6e70b0	War
+6e70bc	Delegate
+6e7258	*
+6e725c	Defeat Force
+6e7268	Conquer Prov.
+6e7270	8th
+6e7278	7th
+6e7280	6th
+6e7288	5th
+6e7290	4th
+6e7298	3rd
+6e72a0	2nd
+6e72a8	1st
+6e72b0	8th Corps
+6e72bc	7th Corps
+6e72c8	6th Corps
+6e72d4	5th Corps
+6e72e0	4th Corps
+6e72ec	3rd Corps
+6e72f8	2nd Corps
+6e7304	1st Corps
+6e7310	Unknown
+6e7318	Cold
+6e7320	Liked
+6e7328	Friend
+6e7330	Trusted
+6e7338	Devoted
+6e74e4	Choose the Prefect of %s
+6e74f4	Choose the corps commander of %s
+6e7508	Choose the officer to continue the game with
+6e7520	Keep watching what happens next?
+6e7534	%s: 
+6e7540	%s: %s's wanderers
+6e7554	%s: retainer of the %s army
+6e7568	%s: %s army, %s
+6e757c	%s: %s
+6e7590	Defend
+6e7598	Boat
+6e759c	Siege weapon
+6e75cc	%d, Month %d
+6e75f0	Ornament
+6e75f8	Imperial Seal
+6e7600	Treatise
+6e7608	History
+6e7610	Classic
+6e7618	War Manual
+6e7620	Mystic Book
+6e7628	Medical Book
+6e7630	Map
+6e7638	Arms
+6e7640	Steed
+6e7a4c	Girl
+6e7a54	Ruffian
+6e7a60	Fisherman
+6e7a6c	Xiaomei
+6e7a74	Master
+6e7a7c	Inn girl
+6e7a88	Tavern girl
+6e7a94	Traveler
+6e7a9c	Thief
+6e7aa4	Smith
+6e7aac	Maid
+6e7ab4	Boy
+6e7abc	Rich man
+6e7ac4	Young lady
+6e7acc	Young man
+6e7ad8	Old man
+6e7ae0	Laborer
+6e7ae8	Farmer
+6e7af0	Guard
+6e7af8	Envoy
+6e7b00	-
+6e7b08	Tribesmen
+6e7b10	Lake pirate
+6e7b18	Resident
+6e7b20	Civil officer
+6e7b28	Eunuch
+6e7b30	Evil minister
+6e7b38	Drunkard
+6e7b40	Max
+6e7b44	V
+6e7b48	IV
+6e7b4c	III
+6e7b50	II
+6e7b54	I
+6e7b58	Inn
+6e7b60	Tavern
+6e7b68	Palace
+6e7b70	House
+6e7b78	Random
+6e7b80	Low on loyalty
+6e7b90	Fame-minded
+6e7b9c	Ability-minded
+6e7ba8	Greedy
+6e7bb0	Schemer
+6e7bb8	Military
+6e7bc0	Balanced, aggressive
+6e7bcc	Balanced
+6e7bd4	Domestic
+6e7bdc	Indifferent
+6e7be8	1st Class
+6e7bf0	2nd Class
+6e7bf8	3rd Class
+6e7c00	4th Class
+6e7c08	5th Class
+6e7c10	6th Class
+6e7c18	7th Class
+6e7c20	8th Class
+6e7c28	9th Class
+6e7c30	Very Ill
+6e7c38	Ill
+6e7c40	Good
+6e7c44	Average
+6e7c4c	All-round
+6e7c54	Tactician
+6e7c5c	General
+6e7c64	Charismatic
+6e7c6c	Statesman
+6e7c74	Scholar
+6e7c7c	Warrior
+6e7c84	Catapult
+6e7c8c	Crossbow~
+6e7c94	Nanman~
+6e7c9c	Hvy Inf~
+6e7ca4	Gate guard
+6e7cac	Wall
+6e7cb4	Dead
+6e7cbc	Standby
+6e7cc4	Undiscovered
+6e7ccc	Comrade
+6e7cd4	Chief
+6e7cdc	Officer
+6e7ce4	Close
+6e7ce8	Insight
+6e7cf0	Genius
+6e7cf8	Divine Eye
+6e7d00	All-round
+6e7d08	Rehire ban period
+6e7d1c	Officer banned
+6e7dac	Friend
+6e7db0	Clan
+6e7db8	Sister
+6e7dbc	Brother
+6e7dc0	Sister
+6e7dc4	Brother
+6e7dc8	Mother
+6e7dcc	Father
+6e7dd0	Sworn sister
+6e7dd8	Sworn brother
+6e7de0	Sworn sister
+6e7de8	Sworn brother
+6e7df0	Marriage
+6e7df8	Rival
+6e7e00	Sworn foe
+6e7e08	Sworn brothers
+6e7e10	Goal 3
+6e7e18	Goal 2
+6e7e20	Goal 1
+6e8018	Event
+6e8020	Month
+6e8024	Year
+6e8028	Date
+6e8090	Hire deadline
+6e809c	Cities captured
+6e80ac	Target
+6e80b8	Form wanderers
+6e80c4	Battles lost
+6e80d0	Battles won
+6e80dc	Times captured
+6e80e8	Captures
+6e80f4	Affiliation
+6e80fc	Name
+6e8104	Person No.
+6e8110	Choose the Tactician of %s
+6e8120	+%d
+6e8128	-%d
+6e8134	moved\n
+6e813c	These officers moved to
+6e8148	These officers became regular officers.\n
+6e8174	No officer can do this
+6e8188	2nd reinforcements: %s army, %s
+6e819c	2nd reinforcements: %s
+6e81ac	1st reinforcements: %s army, %s
+6e81c0	1st reinforcements: %s
+6e81d0	Coalition battle
+6e81dc	Troops %d
+6e81e4	Food %d
+6e81ec	Gold %d
+6e8204	Own force
+6e8210	Own corps
+6e821c	Defense
+6e8224	Funds %d
+6e8238	%s and %s
+6e8248	Forces taking part: 
+6e8254	Alias %d
+6e83b0	%s's %s now\nbelongs to %s.
+6e83c8	Items held.
+6e83d8	Choose a city to edit
+6e83ec	Choose an officer to edit
+6e8400	, %d other forces
+6e8410	Also, 
+6e8440	Funds +/-
+6e844c	Back the Emperor
+6e8458	City
+6e8464	army
+6e8bcc	Choose a province.
+6e8bdc	Alliance: %d months
+6e8f4c	Choose %s
+6e8f58	a force or wanderers
+6e8f68	%d other armies
+6e92cc	%s spied (Divine Eye)
+6e92e0	%s spied for %d months
+6e92f4	Choose a city
+6e9654	Choose a corps.
+6e9e4c	Choose a force
+6ea99c	Choose wanderers
+6eab68	Leave without saving?
+6eb510	Discard the changes?
+6ecf34	%3d
+6ed728	Choose the player officer
+6ed750	Nanman Pacified
+6ed75c	Battle of Yiling
+6ed768	Revenge at the Wei
+6ed774	Battle for Yanzhou
+6ed780	Coalition vs Dong Zhuo
+6ed78c	Little Conqueror
+6ed798	Before Yiling
+6ed7a4	Peach Garden Oath
+6ed7b0	First N. Campaign
+6ed7bc	Battle for Jingzhou
+6ed7c8	Battle of Chibi
+6ed7d4	Battle of Guandu
+6ed7e0	Cao Cao Rises
+6ed7ec	%3d %s
+6edf10	Make %s part of the %s army?
+6edfc0	%3d, Month %2d  %s
+6ee2cc	Continue without saving?
+6ee2e0	Update the data?
+6ee660	Discard the changes?
+6ee674	Delete %s?
+6eef30	Change the kinship settings?
+6eef44	The kinship settings changed. Continue without saving?
+6eef6c	Registered officers
+6eef78	Historical officers
+6f192c	+
+6f3384	Funds %d, Food %d
+6f3a3c	Zhu
+6f3a40	Meifang
+6f3a48	Ruolan
+6f3a50	Pi
+6f3a54	Youling
+6f3a5c	E
+6f3a60	Na
+6f3a64	Zhiyan
+6f3a6c	Wan
+6f3a70	Meiniang
+6f3a7c	Fei
+6f3a80	Sihan
+6f3a88	Qiuxiang
+6f3a90	Zhi
+6f3a94	Zhen
+6f3a98	Yulian
+6f3aa0	Zhen
+6f3aa4	Shu
+6f3aa8	Ruyu
+6f3ab0	Hou
+6f3ab4	Hong
+6f3ab8	Qu
+6f3abc	Xu
+6f3ac0	Wu
+6f3ac4	Feng
+6f3ac8	Shen
+6f3acc	Murong
+6f3ad4	Di
+6f3ad8	Li
+6f3adc	Lu
+6f3ae0	Wang
+6f3ae4	Fan
+6f3ae8	Shi
+6f3aec	Xu
+6f3af0	An
+6f3af4	Wei
+6f3af8	Yan
+6f3afc	Bo
+6f3b00	Ji
+6f3b04	Chao
+6f3b08	Zhong
+6f3b0c	Hua
+6f3b10	Feng
+6f3b14	Wuji
+6f3b1c	Yongqing
+6f3b24	Lu
+6f3b28	Zhitui
+6f3b30	Qian
+6f3b34	Zheng
+6f3b38	Lin
+6f3b3c	Sheng
+6f3b40	Dan
+6f3b44	Buwei
+6f3b4c	Ren
+6f3b50	Zhao
+6f3b54	Wu
+6f3b58	Huo
+6f3b5c	Che
+6f3b60	Jiang
+6f3b64	Ouyang
+6f3b6c	Zhangsun
+6f3b74	Zheng
+6f3b78	Tian
+6f3b7c	Zuo
+6f3b80	Su
+6f3b84	Zhang
+6f3b88	Xie
+6f3b8c	Feng
+6f3b90	Qi
+6f3b94	Tong
+6f3b98	Meng
+6f3b9c	Yu
+6f3ba0	Jiang
+6f3bb8	%s's %s now belongs to %s
+6f3bd0	Items held
+6f3d18	What will you teach me?
+6f55bc	Giant panda
+6f55c4	Bear
+6f55c8	Tiger
+6f55cc	Wolf
+6f6664	Robbers
+6f666c	Bandits
+6f6674	Bandit chief
+6f7ecc	Move
+6f7ed4	Attack castle
+6f7edc	Attack fort
+6f7ee4	Hold base
+6f7ef0	Attack base
+6f7efc	Hold castle
+6f7f04	Hold fort
+6f7f0c	Ordered
+6f7f14	Delegated
+6f7f1c	Left the field
+6f7f28	Standby
+6f7f30	Not arrived
+6f7f38	Adviser
+6f7f40	Commander
+6f7f48	Panic
+6f7f50	Snared
+6f7f58	Normal
+6f7f60	Garrison
+6f7f68	Defense
+6f7f70	Attack
+6f7f78	Merit
+6f7f80	Place
+6f7f88	Action
+6f7f90	Mission
+6f7f98	Tactic P
+6f7fa0	Morale
+6f7fa8	Wounded
+6f7fb0	Vigor
+6f7fb8	Unit
+6f7fc8	Base
+6f7ff4	Field
+6f7ffc	Hold castle
+6f81f4	Council P
+6f81fc	Left
+6f8204	Applies
+6f820c	Name
+6f8214	Status
+6f84f0	Strength
+6f8db0	Normal
+6f8db8	Intercept
+6f8dc0	All units
+6f8dc8	Weather
+6f8dd0	Main army
+6f8dd8	Enemy
+6f8de0	Morale up
+6f8dec	Return
+6f8df4	Attack
+6f8dfc	Def. up
+6f8e04	Troops up
+6f8e0c	Low morale
+6f8e14	Def. down
+6f8e1c	Lightning
+6f8e24	Illusion
+6f8e2c	Weather
+6f8e34	Wind
+6f8e3c	Rally
+6f8e44	Chain
+6f8e4c	Shortcut
+6f8e54	Discord
+6f8e5c	Firm
+6f8e64	False report
+6f8e6c	Tunnel
+6f8e74	Breach
+6f8ed0	Cliff
+6f8ed8	Mountain
+6f8ee0	No effect
+6f8ee8	Priority
+6f8f14	Poison
+6f8f1c	Trap
+6f8f24	Rock plot
+6f8f2c	Flood
+6f8f34	Fire
+6f8f60	-
+6f8f68	-
+6f8f70	-
+6f8f78	-
+6f8f80	Bowang Slope
+6f8f88	-
+6f8f90	-
+6f8f98	-
+6f8fa0	-
+6f8fa8	-
+6f8fb0	Chencang
+6f8fb8	-
+6f8fc0	-
+6f8fc8	-
+6f8fd0	-
+6f8fd8	-
+6f8fe0	Mount Dingtao
+6f8fe8	-
+6f8ff0	-
+6f8ff8	-
+6f9000	-
+6f9008	-
+6f9010	Firm Stand
+6f9018	Trap-breaking
+6f9020	Dragon Boat
+6f9028	Clever Plan
+6f9030	Incite
+6f9038	Recon
+6f9040	Long Shot
+6f9048	Hold Fast
+6f9050	Gale
+6f9058	Sortie
+6f9060	Evade
+6f9068	Blitz
+6f9070	Defender support
+6f9080	Defender reinf.
+6f9090	Defender main
+6f90a0	Attacker support
+6f90b0	Attacker reinf.
+6f90c0	Attacker main
+6f9124	Commander %s has left the field; the army is wavering.
+6f94c0	Choose a unit.
+6f94d0	Undecided
+6f9a88	Enter the castle?
+6f9a94	Leave the castle?
+6f9aa8	Who surrenders?
+6f9ab4	Retreat to which city?
+6f9ac8	Attacker reinf.
+6f9ad4	Defender reinf.
+6f9ae0	Coalition army
+6f9ae8	Morale is low; soldiers seem to be deserting some units.
+6f9b30	Storm
+6f9b38	Rain
+6fa020	Choose a unit
+6fac60	-
+6fac64	-
+6fb510	1st merit %s%s Merit %*s\n2nd merit %s%s Merit %*s\n3rd merit %s%s Merit %*s
+6fb55c	Items held
+6fc960	%s army
+6fc968	Battle of %s
+6fcc08	Continue
+6fcc10	Off guard
+6fcc18	Guard, damaged (heavy)
+6fcc28	Guard, damaged (light)
+6fcc38	Opening, thrust (heavy)
+6fcc48	Opening, thrust (light)
+6fcc58	Thrust (heavy)
+6fcc60	Thrust (light)
+6fcc68	Slash (heavy)
+6fcc70	Slash (light)
+6fcc78	Bully
+6fcc80	Taunt
+6fcc88	Flee
+6fcc90	Recover
+6fcee8	Overwrite?
+6fcef8	Out of memory
+6fd0bc	Saving finished
+6fd174	Unused
+6fde28	Win over
+6fde30	Rumor
+6fde38	Win over
+6fde40	Rebellion
+6fde48	Buy
+6fde84	Cannot carry out the command
+6fdec0	Comrade officer strategy
+6fded0	Leader officer strategy
+6fdee0	Officer strategy
+6fdef0	Tactician strategy
+6fdf00	Prefect strategy
+6fdf10	Corps commander strategy
+6fdf20	Ruler strategy
+6fdf30	Officer strategy
+6fdf3c	City strategy
+6fdf48	Wanderer strategy
+6fdf54	Force strategy
+6fdf60	Game progress control
+6ff178	Could not start the application
+746ea0	-
+746eac	-
+7494e8	Text files (*.txt)|*.txt||
+75ba1c	%s (born %d)
+76285c	Attack
+762864	Defend

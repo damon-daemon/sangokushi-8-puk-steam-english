@@ -1,0 +1,72 @@
+@160.0.0
+{00ce:"N"}, something unusual was just found outside the city. Please look at it.
+
+@160.0.1
+{055b}, something unusual was just found in Luoyang.
+
+@160.0.2
+Please look at it.
+
+@160.0.3
+{055b}, something unusual was just found outside the city.
+
+@160.0.4
+Take a look at this first!
+
+@160.0.5
+Take a look at this first!
+
+@160.0.6
+Take a look at this first!
+
+@160.0.7
+{055b}, something unusual was just found outside the city.
+
+@160.0.8
+Take a look at this first!
+
+@160.0.9
+Take a look at this first!
+
+@160.0.10
+Take a look at this first!
+
+@160.0.11
+What {00cf:"N"} handed over was a resplendent seal adorned with five dragons, engraved: "Mandated by Heaven, may he live long and prosper forever."
+
+@160.0.12
+Mandated by Heaven... Can this be?!
+
+@160.0.13
+Yes. This is the Imperial Seal, held by all who have ascended the throne.
+
+@160.0.14
+Yes, indeed. This is the Imperial Seal, held by all who have ascended the throne.
+
+@160.0.15
+Is it truly so? But why would the Imperial Seal come into my hands?
+
+@160.0.16
+Surely it is a gift from Heaven to you, {055b}.
+
+@160.0.17
+This is surely a gift from Heaven to you, {055b}.
+
+@160.0.18
+This is surely a gift from Heaven to you, {00ce:"N"}.
+
+@160.0.19
+This is surely a gift from Heaven to you, {055b}.
+
+@160.0.20
+It is proof that Heaven wishes {00ce:"N"} to be the next Emperor!
+
+@160.0.21
+It is proof that Heaven wishes you, {055b}, to be the next Emperor!
+
+@160.0.22
+Hm... I see. I will keep this matter to myself for now.
+
+@160.0.23
+{00ce:"N"} obtained the Imperial Seal.
+

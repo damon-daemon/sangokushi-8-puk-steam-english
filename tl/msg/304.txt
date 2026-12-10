@@ -1,0 +1,84 @@
+@304.0.0
+{00ce:"N"}'s child {00d0:"N"} will soon turn seven.
+
+@304.0.3
+It is late at night. Go back home.
+
+@304.0.5
+It is late at night. Let us go home.
+
+@304.0.8
+Ah, {055b}.
+
+@304.0.9
+You have come at just the right time.
+
+@304.0.10
+I was looking at this strange leaf.
+
+@304.0.11
+What is this leaf called?
+
+@304.0.12
+Hm? Let me see...
+
+@304.0.13
+Oh... This may be a kind of broadleaf.
+
+@304.0.17
+This one... This may be a kind of broadleaf.
+
+@304.0.18
+Broadleaf...?
+
+@304.0.21
+Boiled in hot water, it might make a very pleasant drink.
+
+@304.0.22
+That reminds me.
+
+@304.0.23
+This is a good chance.
+
+@304.0.28
+Yes, let us do this.
+
+@304.0.31
+Now is a good chance.
+
+@304.0.32
+While we are at it...{R}Let me tell you the history of tea{R}Let me tell you the virtues of tea{R}Let us take it home and brew it{R}Take it home to your mother
+
+@304.0.33
+While we are at it...{R}Let me tell you the history of tea{R}Let me tell you the virtues of tea{R}Let us take it home and brew it{R}Take it home to your father
+
+@304.0.34
+Let me tell you the history of tea, {00d0:"N"}.
+
+@304.0.37
+Yes, {055b}!
+
+@304.0.39
+{00ce:"N"} explained the history of tea to {00d0:"N"}.
+
+@304.0.40
+Let me tell you the virtues of tea, {00d0:"N"}.
+
+@304.0.45
+{00ce:"N"} explained the virtues of tea to {00d0:"N"}.
+
+@304.0.46
+Let us take it home and brew tea right away.
+
+@304.0.51
+{00ce:"N"} and {00d0:"N"} took the leaf home and brewed tea from it.
+
+@304.0.52
+Take it home to your mother.
+
+@304.0.54
+Take it home to your father.
+
+@304.0.57
+{00ce:"N"} and {00d0:"N"} took the leaf home and brewed tea for the whole family, together with {00cf:"N"}.
+

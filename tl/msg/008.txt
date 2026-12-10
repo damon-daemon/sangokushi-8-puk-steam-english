@@ -1,0 +1,1476 @@
+@8.0.0
+Lord {00e0:"N"}, someone calling himself {00df:"N"} is here. Will you receive him?
+
+@8.0.1
+Lord {00e0:"N"}, {00df:"N"} has come to visit. Will you receive him?
+
+@8.1.0
+{0560}, is it? I do not wish to see anyone this time. Please go.
+
+@8.1.1
+{0560}, is it? I am afraid I am too busy just now. Another time.
+
+@8.1.2
+I am honored that you came all this way, but I am afraid I am far too busy.
+
+@8.1.3
+Forgive me today. I must take my leave.
+
+@8.1.4
+I will remember you. Forgive me, I must go.
+
+@8.2.0
+Lord {00e0:"N"} says he is busy and cannot receive guests today.
+
+@8.2.1
+Lord {00e0:"N"} says he is weary and wishes to see no one today.
+
+@8.3.0
+{0560}, is it? I do not wish to see anyone today. Please go home.
+
+@8.3.1
+{0560}, is it? I am afraid I am busy just now. Another time.
+
+@8.3.2
+I am sorry, I am busy just now. Please go.
+
+@8.3.3
+I do not care to deal with the likes of {055b}. Excuse me.
+
+@8.3.4
+...{055b}, I have nothing to say to someone as notorious as you.
+
+@8.4.0
+Lord {00e0:"N"} has given orders that you are not to be let in.
+
+@8.4.1
+Lord {00e0:"N"} says he will not see a notorious wretch like you.
+
+@8.4.2
+Lord {00e0:"N"} has ordered that you are not to be let in.
+
+@8.4.3
+Lord {00e0:"N"} says he does not wish to see a notorious wretch like you.
+
+@8.4.4
+Lord {00e0:"N"} has ordered that you are not to be let in.
+
+@8.4.5
+Lord {00e0:"N"} says he does not wish to see a notorious wretch like you.
+
+@8.5.0
+{0560}, is it? I am not receiving guests today. Go home.
+
+@8.5.2
+{055b}? A nobody I have never heard of.
+
+@8.5.3
+Sorry, I am busy just now. Another time.
+
+@8.5.4
+I am sorry, but I have no time to talk with you now.
+
+@8.5.5
+If you have business, come again another time.
+
+@8.6.0
+Lord {00e0:"N"} has ordered that you are not to be let in.
+
+@8.6.1
+Lord {00e0:"N"} said he is busy and cannot receive guests now.
+
+@8.6.2
+Lord {00e0:"N"} says he is tired and wishes to see no one now.
+
+@8.6.3
+I am sorry. Perhaps you could call again once your Fame has risen a little?
+
+@8.6.4
+Lord {00e0:"N"} said he is busy now and cannot receive guests today.
+
+@8.6.5
+Lord {00e0:"N"} says he is tired now and wishes to see no one. Nobody may enter at present.
+
+@8.6.7
+Lord {00e0:"N"} says he is busy and cannot receive guests today.
+
+@8.6.8
+Lord {00e0:"N"} says he is tired and wishes to see no one. Nobody may enter at present.
+
+@8.7.0
+{0560}, is it? I do not wish to receive guests now. Please go.
+
+@8.7.2
+I do not wish to see people of another force.
+
+@8.7.3
+I would rather not see people of another force.
+
+@8.7.6
+I am very sorry, I am busy. Come again another time.
+
+@8.7.8
+We may be allies, but I do not wish to see people of another force.
+
+@8.7.9
+We may be allies, but I would rather not see people of another force.
+
+@8.7.10
+We may be allies, but I do not wish to see people of another force.
+
+@8.7.12
+We may be allies, but I do not wish to see people of another camp.
+
+@8.7.13
+We may be allies, but we serve different rulers. It is best that we do not meet.
+
+@8.7.14
+We may be allies, but each of us serves his own lord. It is better not to meet.
+
+@8.8.0
+{0560}, is it? I do not wish to receive guests today. Please go.
+
+@8.8.2
+I do not wish to see people of another force. Please go.
+
+@8.8.3
+I do not wish to see people of another force. Please go!
+
+@8.8.4
+I do not wish to see anyone of another force.
+
+@8.8.5
+I would rather not see anyone of another force.
+
+@8.8.6
+I am very sorry, I am busy. Another time.
+
+@8.8.8
+Meeting people of another force so casually might start rumors.
+
+@8.8.9
+I cannot see people of another force. I am very sorry.
+
+@8.8.10
+Each of us serves his own lord. It is better not to meet.
+
+@8.9.0
+Lord {00e0:"N"} says he does not wish to see people of another force.
+
+@8.9.1
+Lord {00e0:"N"} has given orders that people of another force are not to be let in.
+
+@8.10.0
+Lord {00e0:"N"} says you are not to be let in.
+
+@8.10.1
+Lord {00e0:"N"} has said he does not wish to see people of another force.
+
+@8.10.2
+{00e0:"N"} has ordered that people of another force are not to be let in.
+
+@8.10.4
+Lord {00e0:"N"} says people of another force are not to be let in.
+
+@8.11.0
+{0560}, is it? I do not wish to receive guests now. Go home.
+
+@8.11.1
+{0560}, is it? I am very sorry, I am busy just now. Another time.
+
+@8.11.2
+{00df:"N"}? Your standing and mine are not the same. Go home!
+
+@8.11.3
+{00df:"N"}? I do not speak with people of low standing.
+
+@8.12.0
+Lord {00e0:"N"} says he does not speak with people of low standing.
+
+@8.12.1
+Lord {00e0:"N"} has given orders that people of low standing are not to be let in.
+
+@8.13.0
+{0560}, is it? I do not wish to receive guests today. Please go home.
+
+@8.13.1
+{0560}, is it? I am busy just now. Another time.
+
+@8.13.2
+So you are Lord {00df:"N"}? I have long heard your name, but unluckily I have duties to attend to. Excuse me.
+
+@8.13.3
+I am sorry, I am busy just now. I must excuse myself today. Let us talk when there is a chance.
+
+@8.14.0
+Lord {00e0:"N"} says you must not be let in.
+
+@8.14.1
+Lord {00e0:"N"} says he is busy now and cannot receive guests today.
+
+@8.14.2
+Lord {00e0:"N"} says he is very tired today, and no one may be let in.
+
+@8.15.0
+So you are {0560}? I do not wish to receive guests now. Go home!
+
+@8.15.1
+So you are {0560}? How unlucky, I am busy just now. Let us talk another time.
+
+@8.15.2
+So you are Lord {00df:"N"}? I am busy just now. Please come again another time.
+
+@8.15.3
+We meet for the first time, and I am sorry, but I have no time for idle talk. Excuse me.
+
+@8.16.1
+I have no time to talk with you, {055b}. Another time.
+
+@8.16.2
+If you have time to call on me, why not prepare for the next council instead?
+
+@8.16.3
+{055b}, I am busy today. Come again another time.
+
+@8.16.4
+{055b}, I would gladly chat with you, but sadly I have no time. Excuse me.
+
+@8.16.5
+I am sorry. Another time, when there is a chance.
+
+@8.16.6
+{055b}, I am truly sorry. I really am busy today.
+
+@8.16.7
+Let us talk when there is a chance.
+
+@8.18.1
+{055b}, I have business today. Let us talk when there is a chance.
+
+@8.19.1
+...I have nothing to say to you. Go!
+
+@8.19.2
+...{055b}, is it? I do not wish to see you today. Please go.
+
+@8.19.3
+{055b}, is it? I do not wish to see you.
+
+@8.20.0
+So you are {0560}? I do not wish to see you today. Please go.
+
+@8.20.2
+So you are {0560}? Sorry, I am busy. Another time.
+
+@8.20.4
+I am sorry, I have business. Let us talk another time.
+
+@8.20.5
+I am busy with my duties today. Let us talk when there is a chance.
+
+@8.21.0
+A cautious one, as I thought...
+
+@8.21.1
+To turn away someone who came all this way...
+
+@8.21.2
+Shutting the door in a caller's face... That is going too far...
+
+@8.22.1
+To shut the door in the face of {00df:"N"}...
+
+@8.22.2
+That busy... I must not fall behind, then.
+
+@8.22.3
+Is that so? A pity.
+
+@8.22.4
+Perhaps I came at a bad time. Another day, then.
+
+@8.22.5
+Oh? Never mind, then. Another time, when there is a chance.
+
+@8.23.0
+{0560}, what brings you here today?
+
+@8.23.2
+...{055c}, do you want something of me?
+
+@8.23.3
+...{055c}, if you have business, keep it short.
+
+@8.24.0
+...What do you want of me?
+
+@8.24.1
+So you are that {0560}? ...What do you want of me?
+
+@8.24.2
+Why, it is {055b}. I have long admired your name.
+
+@8.24.3
+Well, well, if it is not {055b} of {011e:"N"}.
+
+@8.24.4
+You came all this way, and I failed to come out and greet you. Forgive me.
+
+@8.25.2
+{055b}, what brings you here today?
+
+@8.25.3
+{055b}, welcome, welcome.
+
+@8.25.6
+{055b}, I am humbled that you honor me with a visit.
+
+@8.25.7
+Why, it is {055b}. Forgive me for not coming out to greet you.
+
+@8.26.0
+...Do you want something of me?
+
+@8.26.2
+So you are {055b}? I have long heard your name.
+
+@8.26.3
+{055b}, I have long heard your name. Welcome, welcome.
+
+@8.27.2
+{055b}, I am busy today. If you have something to say, keep it short.
+
+@8.27.4
+{055b}, welcome, welcome.
+
+@8.27.7
+{055c}, is it? You come at a good time. I was just about to look for you.
+
+@8.27.8
+{055b}, welcome, welcome. What brings you here today?
+
+@8.28.0
+{0560}, what is your business today?
+
+@8.28.3
+{055b}, is there something you wish to ask me?
+
+@8.28.4
+{055b}, is it? Welcome, welcome.
+
+@8.29.0
+{0560}, what is your business today?
+
+@8.29.3
+{055b}, is there something you wish to ask me?
+
+@8.29.4
+{055c}, is it? I was just about to look for you.
+
+@8.29.5
+{055c}, what luck. I was just about to look for you.
+
+@8.29.6
+{055c}, you come at a good time. I was just about to look for you.
+
+@8.29.13
+{055c}, I was just about to look for you.
+
+@8.29.17
+{055c}, you come at a good time. I was just about to look for you.
+
+@8.30.0
+...What do you want of me?
+
+@8.30.1
+So you are that {0560}? ...What do you want of me?
+
+@8.30.2
+Are you the illustrious Lord {00df:"N"}? Forgive my rudeness.
+
+@8.30.3
+My name is {00e0:"N"}. I would be glad of your guidance.
+
+@8.30.4
+Lord {00df:"N"}, I have long heard your name. I am {00e0:"N"}.
+
+@8.30.5
+I have long admired your name and hoped only to meet you in person. Today my wish is granted at last.
+
+@8.31.2
+{055b}, I am busy today. If you have something to say, keep it short.
+
+@8.31.5
+{055b}, what is it today?
+
+@8.31.7
+Why, it is {055b}. Welcome, welcome.
+
+@8.32.1
+So you are that {0560}? ...What is your business with me?
+
+@8.32.2
+We meet for the first time. My name is {00e0:"N"}.
+
+@8.34.0
+So you are {055b}? I have long wished to meet you, so I came to call on you.
+
+@8.34.1
+{055b}, my name is {00e0:"N"}. I have long admired your name.
+
+@8.35.0
+{055b}, I have come to see you.
+
+@8.35.2
+{055b}, I wondered how you were doing, so I stopped by.
+
+@8.36.0
+{055b}, how have you been lately?
+
+@8.36.2
+{055b}, I wished to chat with you, so I stopped by.
+
+@8.36.3
+{055b}, so this is where you are. I came all this way to find you.
+
+@8.36.5
+{055b}, forgive me for calling so suddenly.
+
+@8.36.6
+{055b}, I wished to talk with you, so I stopped by.
+
+@8.37.0
+{055b}, how have things been lately?
+
+@8.37.1
+{055b}, I wondered how you have been of late, so I stopped by.
+
+@8.37.2
+{055c}, I wished to see you, so I came.
+
+@8.37.6
+{055c}, I wished to see you, so I came.
+
+@8.38.0
+You must be the famous Lord {00df:"N"}! We meet for the first time.
+
+@8.38.2
+Lord {00df:"N"}, I have long heard your name, and so I have come to call.
+
+@8.38.3
+My name is {00e0:"N"}. I would welcome your guidance.
+
+@8.38.4
+Are you the illustrious {00df:"N"}? My name is {00e0:"N"}. I would be glad of your guidance.
+
+@8.39.0
+{055b}, I was passing nearby, so I came to look in on you.
+
+@8.39.1
+{055b}, I happened to catch sight of you, so I came over.
+
+@8.39.4
+{055b}, I was passing nearby, so I came to have a look.
+
+@8.39.6
+{055b}, I was passing nearby, so I came to pay a call.
+
+@8.40.0
+We meet for the first time. My name is {00e0:"N"}.
+
+@8.40.1
+My name is {00e0:"N"}. I hope for your guidance.
+
+@8.41.1
+{055b}, I wondered how you have been of late, so I dropped by.
+
+@8.41.2
+{055b}, I had been meaning to pay my respects.
+
+@8.41.3
+{055b}, forgive me for disturbing you so suddenly.
+
+@8.42.0
+I expect you are busy too, {055b}, but next time it is your turn to call on me!
+
+@8.42.1
+{055b}, I expect you are busy too, but do come and see me now and then!
+
+@8.43.0
+It seems I am the one fit to be the right hand of {0561}.
+
+@8.43.1
+{055b}, if you do not work harder, you will put me in a difficult spot.
+
+@8.44.0
+My Deeds seem to fall short of yours, {055b}.
+
+@8.44.1
+I too must work harder.
+
+@8.45.0
+My plot to sow discord against {0566} succeeded this time.
+
+@8.45.1
+Why not offer a plan of your own, {055b}?
+
+@8.46.0
+This time I succeeded in destroying the walls of {01d7:00000000}.
+
+@8.47.0
+This time my plot to stir up {01d7:00000000} succeeded.
+
+@8.48.0
+This time my ambush plot against {0566} succeeded.
+
+@8.49.0
+This time my plot to win over {0566} in secret succeeded.
+
+@8.50.0
+This time I succeeded in hiring {0566}.
+
+@8.51.0
+This time I succeeded in persuading {01d7:00000000} to submit.
+
+@8.52.0
+You seem to be at leisure, {055b}. Why not use the chance to train?
+
+@8.53.0
+So you are at work, {055b}... I mean to build up my strength for now.
+
+@8.54.0
+Since the policy is Domestic, let us devote ourselves to domestic affairs!
+
+@8.55.0
+Since the policy is War, let us do some drilling for war!
+
+@8.56.0
+Since the policy is Transport, let us devote ourselves to domestic affairs!
+
+@8.57.0
+Let us work together to do well at the next council!
+
+@8.58.0
+If my {0130:"N"} is to stand level with your {012f:"N"}...
+
+@8.58.1
+...I must expand our territory quickly.
+
+@8.59.0
+So that our {0130:"N"} can support the front as the pillar of {010f:"N"}'s army...
+
+@8.59.1
+...we are putting all our effort into domestic affairs.
+
+@8.60.0
+We may be rivals within {010f:"N"}'s army, but let us cheer each other on!
+
+@8.61.0
+Your corps should expand its territory too, and strive for the unification of China under {0561}.
+
+@8.62.0
+The growth of our side is closely bound to {012f:"N"}.
+
+@8.62.1
+You are a corps commander, {055b}, so do your best!
+
+@8.63.0
+If possible, I too would like to serve in your {012f:"N"}, {055b}.
+
+@8.63.1
+If you can, please call me to {012f:"N"} at any time.
+
+@8.64.0
+The policy of {011f:"N"} is {01d7:00000000}, is it not? I wish you well, and hope you fulfil it within the term.
+
+@8.65.0
+It seems you did not fulfil the city policy within the term.
+
+@8.65.1
+I hope you keep at it. You will reach the goal in the end.
+
+@8.65.2
+It seems you did not fulfil the city policy within the term.
+
+@8.65.3
+But as long as you do not give up hope, you will reach the goal one day. Keep at it!
+
+@8.66.0
+{055b}, your {01d7:00000000} still has room to grow. Train it well!
+
+@8.67.0
+{055b}, it seems you have not yet grasped the knack of {01d7:00000000}.
+
+@8.67.1
+Drill it well, so that it serves you better in real battle!
+
+@8.68.0
+Lord {00df:"N"},{R}what will you discuss with {00e0:"N"}?{R}Martial arts{R}People{R}Work
+
+@8.69.0
+Lord {00df:"N"},{R}what will you discuss with {00e0:"N"}?{R}Martial arts{R}People{R}Serve {0110:"N"}
+
+@8.70.0
+Lord {00df:"N"},{R}what will you discuss with {00e0:"N"}?{R}Martial arts{R}People
+
+@8.71.0
+Lord {00df:"N"},{R}what will you discuss with {00e0:"N"}?{R}Martial arts{R}People{R}Offer to hire
+
+@8.72.0
+Hmm,{s}
+
+@8.72.2
+let me see...
+
+@8.72.3
+Hmm, let me see...
+
+@8.72.4
+As expected of you, {055b}. You know my interests well.
+
+@8.72.7
+how interesting.
+
+@8.72.8
+Oh, now that interests me.
+
+@8.73.4
+You know full well that such talk does not interest me...
+
+@8.73.5
+So that is what interests you, {055b}...
+
+@8.74.0
+Lord {00df:"N"}, will you have a bout with Lord {00e0:"N"}?
+
+@8.75.0
+As expected of you, {055b}. You have won this round.
+
+@8.75.1
+As expected of you, {055b}. As formidable as ever.
+
+@8.75.2
+Hm, I yield.
+
+@8.75.3
+Hm, I have lost.
+
+@8.76.0
+My, my! Your skill is out of the ordinary too, {055b}.
+
+@8.76.1
+My, my! I was merely lucky this time.
+
+@8.76.2
+I am not about to lose to you yet, {055b}.
+
+@8.77.0
+I have worked up quite a sweat. Let us have another bout some time!
+
+@8.77.1
+Let us both hone our skills well, and have another bout when there is a chance!
+
+@8.80.0
+I have sweated a great deal. Let us have another bout some time!
+
+@8.81.0
+Well then, today I will teach you one of the Tactics I know!
+
+@8.82.0
+{055b}, I would really rather not bring this up... ...but could you teach me {01d7:00000000}?
+
+@8.82.1
+You know {01d7:00000000}, {055b}, do you not? Could you teach me?
+
+@8.82.2
+I would very much like to learn {01d7:00000000}. Please teach me!
+
+@8.82.3
+You know {01d7:00000000}, {055b}, do you not? Please teach me!
+
+@8.82.4
+I would dearly like to learn {01d7:00000000}. Please teach me!
+
+@8.82.5
+You know {01d7:00000000}, {055b}, do you not? Please, you must teach me.
+
+@8.83.0
+Lord {00df:"N"}, will you ask to be taught a Tactic?
+
+@8.84.0
+Lord {00e0:"N"}, will you teach {01d7:00000000} to {00df:"N"}?
+
+@8.85.0
+Hm, very well. If you cannot even use {01d7:00000000}, there is no sport in matching myself against you.
+
+@8.85.1
+Hm, all right. I will teach you the essentials of {01d7:00000000}.
+
+@8.85.2
+Seeing you so earnest, I can hardly refuse. I will teach you {01d7:00000000}.
+
+@8.85.3
+All right. Listen closely to my explanation.
+
+@8.85.4
+Seeing you so earnest, I cannot refuse. I will teach you {01d7:00000000}.
+
+@8.85.5
+Very well. Please listen closely to my explanation.
+
+@8.85.6
+No trouble at all. {01d7:00000000}, is it?
+
+@8.85.7
+Good. Listen closely to my explanation.
+
+@8.86.0
+The key to Charge is that the commander rushes in without a trace of fear.
+
+@8.87.0
+The key to Flurry is a firm grasp of where the enemy units are.
+
+@8.88.0
+The key to Disrupt is to circle round deftly and cut into the enemy units.
+
+@8.89.0
+The key to Surprise is speed. You must act swiftly.
+
+@8.90.0
+The key to Spear Wall is complete control of the whole unit.
+
+@8.91.0
+The key to Wheel is resolve. You must never hesitate.
+
+@8.92.0
+The key to Fire Arrow is to keep shooting and never let the fire die.
+
+@8.93.0
+The key to Salvo is to keep in step and loose all arrows at the same moment.
+
+@8.94.0
+The key to Volley is knowing where the enemy units and your own units stand.
+
+@8.95.0
+For Arrow Storm, you need only keep shooting without pause.
+
+@8.96.0
+The key to Torrent is to know which way the river flows.
+
+@8.97.0
+The key to Blaze is to know which way the wind blows.
+
+@8.98.0
+The key to Rockfall is to judge exactly where to place the rocks and which way they will fall.
+
+@8.99.0
+The key to Witchcraft is to light the fires quickly, so as to raise a great deal of smoke.
+
+@8.100.0
+The key to Siege is to know well how the walls are built.
+
+@8.101.0
+Also, terrify the enemy thoroughly, and only then advance.
+
+@8.102.0
+Then strike the enemy units again and again.
+
+@8.103.0
+And once you have harried the enemy, break away quickly to re-form your ranks.
+
+@8.104.0
+If you catch the enemy off guard and throw their ranks into disorder, you have succeeded.
+
+@8.105.0
+Then advance steadily, with your mind on nothing else, and you become a wall of iron.
+
+@8.106.0
+After that, think of nothing at all. Just rush forward.
+
+@8.107.0
+Take proper account of the wind, and the enemy units will have nowhere to run.
+
+@8.108.0
+Simply aim squarely at the spot where the enemy is massed.
+
+@8.109.0
+Otherwise you will hit your own men.
+
+@8.110.0
+Keep shooting even when you tire. It sounds simple, but it is a Tactic that takes a good deal of stamina.
+
+@8.111.0
+Then drive the enemy ships into the torrent, and that is all. You need only watch.
+
+@8.112.0
+Never let your own troops stand downwind, or you will burn yourselves.
+
+@8.113.0
+Also, draw in as many enemy units as you can, then wipe them out at one stroke.
+
+@8.114.0
+When the smoke has spread all around, have the whole army raise eerie cries to strike fear into the enemy.
+
+@8.115.0
+That way you can see where the weak point lies and break through at one stroke.
+
+@8.116.0
+It seems you have learned {01d7:00000000}. From here on you need only drill it.
+
+@8.116.1
+It seems you have the knack of it. Whether it works in real battle depends entirely on your daily drill.
+
+@8.116.2
+It seems you have grasped the essentials. Gain experience in real battle, and I am sure it will come ever more easily.
+
+@8.117.0
+Still do not understand? Then I can do no more. That is all for today!
+
+@8.117.1
+Hm, you still do not follow? I will teach you again when there is a chance.
+
+@8.117.2
+Hm, still do not understand? I will teach you again when there is a chance.
+
+@8.118.0
+Why should I teach you? See yourself out.
+
+@8.118.1
+No, I am busy just now. Another time, when there is a chance.
+
+@8.118.2
+Sorry, today is not convenient. Another time.
+
+@8.118.3
+I am sorry, I am busy today. Please forgive me.
+
+@8.118.4
+I am sorry, today is not convenient. Another time.
+
+@8.118.5
+No, I am busy today. Another time, when there is a chance.
+
+@8.119.0
+{00df:"N"} learned {01d7:00000000}.
+
+@8.120.0
+I have seen {0561} use the Tactic {01d7:00000000}. The effect was remarkable.
+
+@8.121.0
+Is that truly so?
+
+@8.122.0
+I am sure you could grasp its secrets, {055b}. Why not ask {0561} about it?
+
+@8.123.0
+Have you heard of the Tactic {01d7:00000000}?
+
+@8.123.1
+It is called {01d7:01000000}.
+
+@8.124.0
+Have you heard of the Tactic Charge?
+
+@8.124.1
+If it succeeds, it is a Tactic that deals heavy damage to the enemy.
+
+@8.125.0
+Have you heard of the Tactic Flurry?
+
+@8.125.1
+If it succeeds, it is a Tactic that damages the enemy several times over.
+
+@8.126.0
+Have you heard of the Tactic Disrupt?
+
+@8.126.1
+If it succeeds, it is a Tactic that confuses the enemy and deals damage.
+
+@8.127.0
+Have you heard of the Tactic Surprise?
+
+@8.127.1
+If it succeeds, it is a Tactic that panics the enemy and deals damage.
+
+@8.128.0
+Have you heard of the Tactic Spear Wall?
+
+@8.128.1
+If it succeeds, it panics the enemy and deals great damage: the strongest Tactic of the infantry.
+
+@8.129.0
+Have you heard of the Tactic Wheel?
+
+@8.129.1
+If it succeeds, it confuses the enemy and deals great damage: the strongest Tactic of the cavalry.
+
+@8.130.0
+Have you heard of the Tactic Fire Arrow?
+
+@8.130.1
+It uses burning arrows. If it succeeds, it is a Tactic that rings the enemy with fire.
+
+@8.131.0
+Have you heard of the Tactic Salvo?
+
+@8.131.1
+It is no more than loosing arrows together, but if all keep in step, it deals heavy damage to the enemy.
+
+@8.132.0
+Have you heard of the Tactic Volley?
+
+@8.132.1
+As the name says, you shoot without pause. If it succeeds, it damages the enemy several times over.
+
+@8.133.0
+Have you heard of the Tactic Arrow Storm?
+
+@8.133.1
+You shoot in step, again and again. If it succeeds, it confuses the enemy and deals heavy damage.
+
+@8.134.0
+Have you heard of the Tactic Torrent?
+
+@8.134.1
+If it succeeds, it is a Tactic that confuses enemies aboard ships.
+
+@8.135.0
+Have you heard of the Tactic Blaze?
+
+@8.135.1
+If it succeeds, it rings the enemy with fire and deals heavy damage.
+
+@8.136.0
+Have you heard of the Tactic Rockfall?
+
+@8.136.1
+You hurl huge rocks down on the enemy units. If it succeeds, it confuses the enemy and deals damage.
+
+@8.137.0
+Have you heard of the Tactic Witchcraft?
+
+@8.137.1
+If it succeeds, it is a Tactic that confuses the enemy and deals damage.
+
+@8.138.0
+Have you heard of the Tactic Siege?
+
+@8.138.1
+You storm the weak places in the walls. If it succeeds, it deals heavy damage to the enemy castle.
+
+@8.139.0
+I see. I understand.
+
+@8.140.0
+They say that learning "Warrior" raises the limit of your WAR.
+
+@8.140.1
+I once heard that you may learn it by seeing and hearing much at the Guard Post.
+
+@8.141.0
+They say that learning "Counselor" raises the limit of your INT.
+
+@8.141.1
+I once heard that you may learn it by seeing and hearing much at the Workshop.
+
+@8.142.0
+They say that learning "Statecraft" raises the limit of your POL.
+
+@8.142.1
+I once heard that you may learn it by seeing and hearing much at the Market.
+
+@8.143.0
+They say that learning "Virtue" raises the limit of your CHA.
+
+@8.143.1
+I once heard that you may learn it by seeing and hearing much at the Farm.
+
+@8.144.0
+They say that learning "Medicine" lets you cure wounds and illness quickly.
+
+@8.144.1
+If you meet someone who knows "Medicine", you can ask to be taught.
+
+@8.145.0
+They say that learning "Astronomy" lets you command weather and wind at will.
+
+@8.145.1
+If you meet someone who knows "Astronomy", you can ask to be taught.
+
+@8.146.0
+They say that learning "Farming" lets you Cultivate to good effect.
+
+@8.146.1
+To master it, you must understand the hearts of the farmers.
+
+@8.147.0
+They say that learning "Trade" lets you advance Commerce to good effect.
+
+@8.147.1
+To master it, you must understand the hearts of the merchants.
+
+@8.148.0
+They say that learning "Building" lets you Fortify the walls to good effect.
+
+@8.148.1
+To master it, you must understand the hearts of the laborers.
+
+@8.149.0
+They say that learning "Guard" lets you advance Safety to good effect.
+
+@8.149.1
+To master it, you must understand the hearts of the soldiers.
+
+@8.150.0
+They say that learning "Invent" lets you advance Tech to good effect.
+
+@8.150.1
+To master it, you had best listen often to the people at the Workshop.
+
+@8.151.0
+They say there is a skill that only one versed in every kind of soldiering can learn.
+
+@8.152.0
+They say that learning "Eloquence" lets you negotiate to advantage.
+
+@8.152.1
+To master it, you must keep training your politics.
+
+@8.153.0
+They say that learning "Counter" lets you turn the enemy's plots back on them in war.
+
+@8.153.1
+To master it, you must keep training your intelligence.
+
+@8.154.0
+They say that learning "Provoke" lets you lure the enemy out in war.
+
+@8.154.1
+I once heard that you may learn it if you keep training your strength.
+
+@8.155.0
+They say that learning "Confusion" lets you confuse enemy units in war.
+
+@8.155.1
+I once heard that you may learn it if you keep training your charisma.
+
+@8.156.0
+They say that learning "Rumor" lets you spread false reports in battle to deceive the enemy.
+
+@8.156.1
+I once heard that a certain scholar seems to know this skill.
+
+@8.157.0
+They say that learning "Infantry" lets you move units on foot swiftly.
+
+@8.157.1
+I once heard that you may learn it if you keep drilling your Tactics.
+
+@8.158.0
+They say that learning "Cavalry" lets you move mounted units swiftly.
+
+@8.159.0
+They say that mastering "Crossbow" lets you move crossbow and repeating crossbow cart units swiftly.
+
+@8.160.0
+They say that learning "Navy" lets you keep up Morale and fight on even in battles on the water.
+
+@8.161.0
+They say that learning "Scout" lets you spy on several cities at once.
+
+@8.161.1
+To master it, you must use plots often.
+
+@8.162.0
+They say that constant training can raise the limits of all your abilities.
+
+@8.163.0
+I once heard of a skill that only one who has mastered every field of domestic affairs can learn.
+
+@8.164.0
+I once heard of a skill that only one who has mastered every kind of stratagem can learn.
+
+@8.165.0
+They say that learning "Majesty" lets you overawe the enemy army in war.
+
+@8.165.1
+I once heard that you may learn it by seeing and hearing much at the Barracks.
+
+@8.166.0
+I see. I will remember that.
+
+@8.167.0
+The more enemies you defeat, the higher your Morale rises.
+
+@8.167.1
+To turn a battle around, it may be a good idea to wipe out the weaker enemy units first.
+
+@8.167.2
+With the Blitz tactic, Morale is high at the start, but after about 10 days it falls sharply.
+
+@8.167.3
+Unless you destroy the enemy early, it works against your own side.
+
+@8.167.4
+When Morale is low, the Rally stratagem can raise it.
+
+@8.167.5
+The road to the battlefield affects Morale in the battle.
+
+@8.167.6
+Above all when you advance by water: without Tower Ships, Morale falls sharply.
+
+@8.167.7
+A forced march in war lets you move quickly on the field, but many soldiers fall out of the ranks.
+
+@8.167.8
+Morale falls as well, so it is best used only when needed.
+
+@8.167.9
+Even when you are invaded, you can lower the enemy's Morale by occupying the bases of their units.
+
+@8.167.10
+When Morale falls in war, soldiers are likely to desert.
+
+@8.167.11
+Even under a strong general, a unit with low Morale cannot fight well.
+
+@8.167.12
+Should Morale fall too low in war, all manner of trouble follows.
+
+@8.167.13
+In war, the level of Morale matters a great deal.
+
+@8.168.0
+By the way, I hear there is a Ronin named {01d7:01000000} in {01d7:00000000}.
+
+@8.168.1
+They say there is a Ronin named {01d7:01000000} in {01d7:00000000}.
+
+@8.169.0
+In {01d7:01000000} there is someone I know, by the name of {01d7:00000000}.
+
+@8.169.1
+{055b}, why not go and see for yourself?
+
+@8.170.0
+I have obtained information on {01d7:00000000}. Let me share it with you, {055b}!
+
+@8.170.1
+With luck, you may even meet some officers of like mind there.
+
+@8.170.2
+I was in {01d7:00000000} only a few days ago. Let me give you what I learned!
+
+@8.170.3
+If you have time, you might wander about. It does no harm to see and hear more.
+
+@8.171.0
+If someone does not think well of you, a gift or two to show your sincerity should change their mind.
+
+@8.171.1
+If someone does not think well of you, visit a few more times, and their mind should slowly change.
+
+@8.171.2
+Keep people too much at arm's length, and everyone will come to dislike you.
+
+@8.171.3
+Become good friends with the Prefect, and you may well be given the work you want.
+
+@8.171.4
+If you want someone's help with your work, make friends with them first.
+
+@8.171.5
+Keep asking the same person to help with your work, and even they will grow weary of it.
+
+@8.171.6
+These may be troubled times, but the ties of blood run very deep.
+
+@8.171.7
+When kin or sworn brothers are killed, no doubt many come to hate the killer!
+
+@8.171.8
+Kill too many people, and you will naturally be hated, and become a target for revenge, a life for a life.
+
+@8.171.9
+With someone who may feel that way, the best course is not to meet at all.
+
+@8.171.10
+Visit a few more times, and someone who would not see you before may well do so.
+
+@8.171.11
+Talking with a good friend is truly one of life's great pleasures.
+
+@8.171.12
+Talk with someone whose temper does not suit yours, and half a sentence is already too much.
+
+@8.172.0
+Ah, the work? How could I forget an order of yours, {055c}?
+
+@8.172.1
+The work? I am just about to set to it. Look forward to the results!
+
+@8.172.2
+The work? I am just about to begin. Leave it all to me!
+
+@8.173.0
+{00e0:"N"} seems to be slacking off.
+
+@8.174.0
+{055c}, I have no work this time.
+
+@8.174.1
+At the next council, please give me a task. Anything will do.
+
+@8.174.2
+Having no duties is easy enough, but unless I do something, I feel I am letting everyone down.
+
+@8.174.3
+At the next council, please assign me some work.
+
+@8.175.0
+Your work is Cultivate, is it not? The farmland of {011f:"N"} seems to be fully developed already.
+
+@8.175.1
+If there is nothing left to do, do not cling to results. Go and find something else to do yourself!
+
+@8.176.0
+Your work is Commerce, is it not? The market of {011f:"N"} is already thriving.
+
+@8.177.0
+Your work is Tech, is it not? The workshops of {011f:"N"} have already reached a fine standard.
+
+@8.178.0
+Your work is Fortify, is it not? The walls of {011f:"N"} are already very strong.
+
+@8.179.0
+Your work is Safety, is it not? {011f:"N"} is very safe, and the people live and work in peace.
+
+@8.180.0
+{055c}, your work is {01d7:00000000}, is it not? Do not forget your task.
+
+@8.180.1
+Is the work going well? I expect much of you, {055b}.
+
+@8.180.2
+Your work is {01d7:00000000}, {055b}? Do your best!
+
+@8.181.0
+{055b}, you seem to be making good progress.
+
+@8.181.1
+I look forward to the results at the next council.
+
+@8.181.2
+Things seem to be going rather well. Keep it up!
+
+@8.182.0
+{055b}, I had a reason for giving you no work.
+
+@8.182.1
+I want you to train yourself a great deal, and to see and hear as much as you can.
+
+@8.182.2
+When you have no work, I hope you will train yourself hard.
+
+@8.182.3
+When you have no work, I hope you will travel round the other cities and broaden your knowledge.
+
+@8.183.0
+It seems my work is going better than yours.
+
+@8.183.1
+I doubt you can catch up now, but do try your best!
+
+@8.183.2
+Unless you put more into it, there is no fun in competing.
+
+@8.183.4
+Surely you are capable of more than this, {055b}! Please put a little more into it.
+
+@8.183.5
+You may have other plans, {055b}, but do not forget your work.
+
+@8.184.0
+For now your work seems to be going better, {055b}.
+
+@8.184.1
+But I will surpass you, just watch. Do not grow careless.
+
+@8.184.2
+Before the next council, I will surely overtake you.
+
+@8.184.3
+Hm, your work seems to have overtaken mine, {055b}.
+
+@8.184.4
+I must work harder so as not to lose to you, {055b}.
+
+@8.185.0
+I am putting my heart into cultivation, but the farmland has hardly grown. I do not know what to do.
+
+@8.185.1
+If only the farmers would work a little harder, I could reach the goal...
+
+@8.185.2
+The farmland has hardly grown at all. Unless I find a way to rouse the farmers...
+
+@8.186.0
+My work is Cultivate, and the farmland has grown a good deal. My results should be rather good.
+
+@8.186.1
+My work is Cultivate. Thanks to the farmers' hard toil, I should reach the goal this time.
+
+@8.186.2
+The fields have grown nicely. Listening to the villagers at the Farm does help after all.
+
+@8.187.0
+My work is Commerce, but the merchants have no spirit. It leaves me at a loss.
+
+@8.187.1
+If only the merchants would work a little harder, I could reach the goal...
+
+@8.187.2
+The market has no life in it at all. The merchants simply do not do as I direct.
+
+@8.188.0
+My efforts have paid off at last. The merchants are busy and lively. My results should be rather good.
+
+@8.188.1
+My work is Commerce. Thanks to the merchants' hard work, I should reach the goal this time.
+
+@8.188.2
+The merchants are full of spirit. Listening to the people at the Market does help after all.
+
+@8.189.0
+I was assigned to develop Tech, but the craftsmen's skill has not improved. I do not know what to do.
+
+@8.189.1
+If only the craftsmen would work a little harder, I could reach the goal...
+
+@8.189.2
+The craftsmen's skill has not improved. My knowledge is of no use to them at all.
+
+@8.190.0
+My efforts have paid off at last. The craftsmen's skill has improved. My results should be rather good.
+
+@8.190.1
+My work is Tech. Thanks to the craftsmen's efforts, I should reach the goal this time.
+
+@8.190.2
+Tech has risen a good deal this time. Listening to the craftsmen at the Workshop does help after all.
+
+@8.191.0
+My work is Fortify, but there is hardly any progress. Hm, this is troubling.
+
+@8.191.1
+If only the workers would put more heart into it, I could reach the goal...
+
+@8.191.2
+The repair of the walls has hardly progressed. I may have to rethink my methods.
+
+@8.192.0
+The repair of the walls is going smoothly. They are stronger than before. My results should be rather good.
+
+@8.192.1
+My work is Fortify. Thanks to the workers' hard toil, I should reach the goal this time.
+
+@8.192.2
+The walls are now very solid. Listening to the workers at the Gate does help after all.
+
+@8.193.0
+I was assigned to see to Safety, but nothing has improved at all. This is troubling.
+
+@8.193.1
+If only the guards would work harder, I could reach the Safety goal...
+
+@8.193.2
+Safety has not improved at all. Could it be that my methods are at fault...
+
+@8.194.0
+I was assigned the work of Safety, and the city is much safer now. My results should be rather good.
+
+@8.194.1
+My work is Safety. Thanks to the guards' efforts, I should reach the goal this time.
+
+@8.194.2
+The guards are all hard at work. Listening to the soldiers at the Guard Post does help after all.
+
+@8.195.0
+I was given no work, so I will probably do some training today!
+
+@8.195.1
+I have no duties this time, so I mean to train hard and build up my abilities.
+
+@8.195.2
+I have no particular work this time, so I mean to travel round the other cities and broaden my knowledge.
+
+@8.196.0
+Lord {00df:"N"}, will you ask {00e0:"N"} to help with your work?
+
+@8.197.0
+I have been put in charge of {01d7:00000000}. Could you help me?
+
+@8.198.0
+I am in charge of {01d7:00000000} this time. Could you lend me a hand?
+
+@8.199.0
+Lord {00e0:"N"}, will you agree to help {00df:"N"} with the work of {01d7:00000000}?
+
+@8.200.0
+Once in a while does no harm. I will help you this once.
+
+@8.200.1
+This too is for the good of our force. Very well, I agree!
+
+@8.200.2
+No trouble at all. Since you ask, {055b}, I will naturally give it my all.
+
+@8.200.3
+Of course. Since you ask, {055b}, I am glad to join you.
+
+@8.200.4
+Of course. You need only ask, {055b}, and I am glad to join you.
+
+@8.200.5
+Very well. When you begin the work, {055b}, I will be there without fail.
+
+@8.201.0
+I have no need to help you, {055b}. Sorry.
+
+@8.201.1
+I have business of my own to attend to. Sorry, do not take it amiss.
+
+@8.201.2
+I am sorry, I truly cannot be in two places at once. The will is there, but not the means.
+
+@8.201.3
+I would like to help, but I have much to do today. Another time, when there is a chance.
+
+@8.201.4
+I am sorry, not this time.
+
+@8.201.5
+I am sorry, I have business I cannot put off, and cannot assist you.
+
+@8.201.6
+I am busy and have no time. Another time.
+
+@8.202.0
+Did I not help you last time? You cannot keep asking others for help!
+
+@8.202.1
+I have helped you before. It is not good to lean on others so much, is it?
+
+@8.202.2
+Even a sworn brother cannot help you every time. Do it yourself this time!
+
+@8.202.3
+I would like to help, but I have much to do today. Another time, when there is a chance.
+
+@8.202.4
+{055b}, I cannot help every time. Go and ask someone else!
+
+@8.202.5
+{055b}, I have business of my own as well. Try asking someone else!
+

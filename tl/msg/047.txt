@@ -1,0 +1,2244 @@
+@47.0.0
+The camp of {013f:"N"}'s army...
+
+@47.1.0
+Our army now marches on {0120:"N"}.
+
+@47.1.1
+Our army now sets out to take {0120:"N"}.
+
+@47.1.2
+Our army is now on the march to attack {0120:"N"}.
+
+@47.1.4
+Our army now sets out to attack {0120:"N"}.
+
+@47.1.5
+Our army is now on its way to attack {0120:"N"}.
+
+@47.1.6
+I, {0112:"N"}, will command this battle myself. Stay sharp, all of you.
+
+@47.1.7
+I will lead this campaign myself. Let no officer fail me!
+
+@47.1.8
+I will lead this campaign myself. Know how much this battle decides.
+
+@47.1.9
+I, {0112:"N"}, will command this one myself. Stay sharp, and do not grow careless.
+
+@47.1.10
+I will take command myself. I hope every one of you fights hard.
+
+@47.1.11
+I will take command myself this time. Remember how much this battle matters!
+
+@47.2.0
+Because of the {01d7:00000000}, it seems our arrival was delayed by {01d7:01000000} days.
+
+@47.3.2
+Our army is now on its way to attack {0120:"N"}.
+
+@47.3.5
+Our army is now heading out to attack {0120:"N"}.
+
+@47.3.6
+I, {0165:"N"}, will serve as commander.
+
+@47.3.7
+I, {0165:"N"}, will command this operation.
+
+@47.3.8
+I will take command myself. Treat my orders as absolute.
+
+@47.3.9
+{0165:"N"} will serve as commander.
+
+@47.3.10
+{0165:"N"} will command this operation in person.
+
+@47.3.11
+I will take command myself this time. Please obey my orders as absolute.
+
+@47.4.0
+{0142:"N"}'s army is marching on us here at {0120:"N"}.
+
+@47.4.1
+A report has come: {0142:"N"}'s army is marching on {0120:"N"}.
+
+@47.4.2
+{0142:"N"}'s army is closing in to attack {0120:"N"}.
+
+@47.4.3
+{0142:"N"}'s army is marching on {0120:"N"}.
+
+@47.4.5
+{0142:"N"}'s army is drawing near to attack {0120:"N"}.
+
+@47.4.6
+I, {0113:"N"}, will take command myself. We must defeat {0142:"N"}'s army.
+
+@47.4.7
+We cannot lose {0120:"N"}. I, {0113:"N"}, will take command myself. We have to hold it at all costs.
+
+@47.4.8
+I will take command myself this time. Remember how much this battle matters.
+
+@47.4.10
+We cannot lose {0120:"N"}. I, {0113:"N"}, will take command myself. We must hold it.
+
+@47.4.11
+I will take command myself this time. Keep the weight of this battle in your hearts.
+
+@47.5.0
+{0142:"N"}'s army is marching on us here at {0120:"N"}.
+
+@47.5.2
+{0142:"N"}'s army is closing in to attack {0120:"N"}.
+
+@47.5.5
+{0142:"N"}'s army is closing in to attack {0120:"N"}.
+
+@47.5.6
+{0166:"N"} will command the defense.
+
+@47.5.7
+We cannot lose {0120:"N"}. As commander, I have to hold it at all costs.
+
+@47.5.8
+To hold {0120:"N"}, I ask you all to follow my command.
+
+@47.5.9
+I, {0166:"N"}, will command the defense.
+
+@47.5.10
+We cannot lose {0120:"N"}. As commander, I must hold it.
+
+@47.6.0
+The Adviser is {0561}.
+
+@47.6.1
+{055b}, I am counting on you.
+
+@47.6.2
+{055b}, draw up a plan that fits the moment.
+
+@47.6.3
+{055b}, you will propose our plan of battle.
+
+@47.7.0
+Understood.
+
+@47.7.1
+Then I shall see to it!
+
+@47.7.3
+Leave it to me!
+
+@47.8.0
+Now then, let us hold a war council on how to attack {0120:"N"}.
+
+@47.8.1
+Before we attack {0120:"N"}, let us begin a war council to set our plan of attack.
+
+@47.8.2
+Let us hold a war council to decide the whole army's course in this operation.
+
+@47.8.3
+Now then, let us hold a war council on how to attack {0120:"N"}.
+
+@47.8.4
+Before we attack {0120:"N"}, let us begin a war council to decide our plan of attack.
+
+@47.8.5
+First, let us hold a war council to decide the whole army's course in this operation.
+
+@47.9.0
+Now then, let us hold a war council on how to defend {0120:"N"}.
+
+@47.9.1
+Before we defend {0120:"N"}, let us begin a war council to decide our plan of defense.
+
+@47.9.4
+Before we defend {0120:"N"}, let us begin a war council to decide our plan of defense.
+
+@47.10.0
+The {01d7:01000000} tactic would serve us best in this operation.{05d9}
+
+@47.10.1
+Given the state of both sides, should we not use the {01d7:01000000} tactic this time?
+
+@47.10.2
+The {01d7:01000000} tactic alone is the key that will lead this operation to victory.
+
+@47.10.3
+The {01d7:01000000} tactic would be best for this operation.
+
+@47.10.4
+Given the state of both sides, would the {01d7:01000000} tactic not suit us best this time?
+
+@47.10.5
+Only the {01d7:01000000} tactic can win us this operation.
+
+@47.11.0
+Also, choose the stratagems we will need, then decide whether to adopt the plan.
+
+@47.11.1
+We should also choose plots that work well with this tactic. Please confirm them.
+
+@47.11.2
+I have already judged which plots to use in the battle. Please confirm them.
+
+@47.11.4
+We should also choose plots that work well with this tactic, and then confirm them.
+
+@47.12.0
+Hm. Well then, each of you, check the state of the battle!
+
+@47.12.1
+Each of you, check the battle situation, and get a firm grasp of both sides and of this operation.
+
+@47.12.2
+Foresee the course of battle from the terrain and the enemy's position, and think of tactics that will work.
+
+@47.12.3
+Good. Well then, each of you, check the state of the battle!
+
+@47.12.4
+Each of you, check the battle situation, and grasp fully the state of both sides and this operation.
+
+@47.12.5
+Foresee the course of battle from the terrain and where the enemy stands, and think of tactics that will work.
+
+@47.13.0
+Well then, let us hold the war council while checking the battle situation.
+
+@47.13.1
+Each of you, grasp the situation first; then we will hold the war council.
+
+@47.13.2
+Check the terrain of the field and the enemy's movements as sound grounds for our plan; then we will hold the war council.
+
+@47.14.0
+{00de:"N"}'s turn. Please decide the tactic to adopt.
+
+@47.15.0
+{00de:"N"}'s turn. Please decide the tactic to propose.
+
+@47.16.0
+{00de:"N"}'s turn. Please check the battle situation.
+
+@47.16.1
+When the player's Adviser is the attacker
+
+@47.17.0
+No plot has been chosen. Confirm anyway?
+
+@47.18.0
+No traps are set and no plot is chosen. Confirm anyway?
+
+@47.19.0
+End the war council and begin the battle?
+
+@47.19.1
+End the proposal, settle the plan and begin the battle?
+
+@47.19.2
+End the battle check, settle the plan and begin the battle?
+
+@47.20.0
+Select a tactic.
+
+@47.21.0
+Mobility is 1.5 times normal. Morale rises.
+
+@47.22.0
+Advance in answer to the enemy's tactic. No bonus.
+
+@47.23.0
+Advance with care. Trap evasion up, mobility down.
+
+@47.24.0
+All units deploy before the gate. Defense up, Morale down.
+
+@47.25.0
+Units deploy around the forts or at the front. No bonus.
+
+@47.26.0
+All units deploy inside and hold the castle. Morale down.
+
+@47.27.0
+Special tactic: Blitz. Mobility and Morale up.
+
+@47.28.0
+Special tactic: Sortie. Defense up, Morale down.
+
+@47.29.0
+Special tactic: Intercept. Range up.
+
+@47.30.0
+Special tactic: Normal. Sight up; can evade attacks.
+
+@47.31.0
+Special tactic: {01d7:01000000}. Plot evasion up.
+
+@47.33.0
+Special tactic: {01d7:01000000}. Mobility and defense on water up.
+
+@47.34.0
+Special tactic: Trap-breaking. Clears all traps; normal mobility.
+
+@47.35.0
+Special tactic: Hold castle. Castle defense up, Morale down.
+
+@47.36.0
+Deploy {00e0:"N"}'s unit.
+
+@47.37.0
+Select where to set it.
+
+@47.38.0
+Not enough council points.{R}(30 council points needed)
+
+@47.39.0
+A trap cannot be set there.
+
+@47.40.0
+Trap setting finished.
+
+@47.41.0
+We do not yet know who the enemy's commander and Adviser are.
+
+@47.41.1
+The enemy commander is unknown, and we do not know their Adviser either.
+
+@47.41.2
+Neither the enemy's commander nor Adviser is known.
+
+@47.41.3
+We have no word yet on who the enemy's commander and Adviser are.
+
+@47.41.4
+The enemy commander is unknown, and their Adviser is unclear too.
+
+@47.41.6
+It is still unclear who the enemy's commander and Adviser are.
+
+@47.41.9
+We still do not know who the enemy's commander or Adviser is.
+
+@47.41.10
+The enemy commander is unknown, and their Adviser is anyone's guess.
+
+@47.41.11
+We have no idea who the enemy's commander or Adviser is.
+
+@47.42.0
+About the one who commands the enemy army.
+
+@47.42.1
+We have word of the enemy's commanders.
+
+@47.42.2
+As for the enemy's line-up...
+
+@47.42.3
+About the one who commands the enemy army...
+
+@47.42.4
+We have word on the enemy's commanders.
+
+@47.42.6
+It seems the commander is {0166:"N"} and the Adviser is {0176:"N"}.
+
+@47.42.7
+It seems the enemy commander is {0166:"N"}, with {0176:"N"} along as Adviser.
+
+@47.42.8
+A report has come: the commander is {0166:"N"}, the Adviser {0176:"N"}.
+
+@47.42.10
+It seems the enemy commander is {0166:"N"}, and {0176:"N"} is along as Adviser.
+
+@47.42.12
+About the one who commands the enemy army...
+
+@47.42.14
+As for the enemy's line-up...
+
+@47.42.20
+We have word: the commander is {0166:"N"}, the Adviser {0176:"N"}.
+
+@47.42.21
+The commander appears to be {0166:"N"}, and the Adviser {0176:"N"}.
+
+@47.42.22
+The enemy commander appears to be {0166:"N"}, and {0176:"N"} is along as Adviser.
+
+@47.42.23
+The commander is {0166:"N"}, the Adviser {0176:"N"}.
+
+@47.43.0
+The enemy commander is {0166:"N"}.
+
+@47.43.1
+The one commanding the enemy army seems to be {0166:"N"}.
+
+@47.43.2
+A report has come: the enemy's commander is {0166:"N"}.
+
+@47.43.4
+The one commanding the enemy army is {0166:"N"}.
+
+@47.43.6
+A report has come: {0166:"N"} holds overall command of the enemy.
+
+@47.43.9
+The scouts report: {0166:"N"} holds overall command of the enemy.
+
+@47.44.6
+It seems the commander is {0165:"N"} and the Adviser is {0175:"N"}.
+
+@47.44.7
+It seems the enemy commander is {0165:"N"} and the Adviser is {0175:"N"}.
+
+@47.44.8
+The scouts report: the commander is {0165:"N"}, the Adviser {0175:"N"}.
+
+@47.44.10
+It seems the enemy commander is {0165:"N"}, and {0175:"N"} is along as Adviser.
+
+@47.44.11
+A report has come: the commander is {0165:"N"}, the Adviser {0175:"N"}.
+
+@47.44.20
+Word has reached us: the commander is {0165:"N"}, the Adviser {0175:"N"}.
+
+@47.45.0
+The enemy commander is {0165:"N"}.
+
+@47.45.2
+A report has come: the enemy commander is {0165:"N"}.
+
+@47.45.4
+The one commanding the enemy army seems to be {0165:"N"}.
+
+@47.45.6
+The scouts report: {0165:"N"} holds overall command of the enemy.
+
+@47.45.7
+The one commanding the enemy army is {0165:"N"}.
+
+@47.45.8
+A report has come: the enemy's commander is {0165:"N"}.
+
+@47.46.0
+We have no reinforcements. We must find a way to break the enemy with the strength we have.
+
+@47.46.1
+We are on enemy ground with no reinforcements. Our army fights alone.
+
+@47.46.2
+No reinforcements are planned. We must settle this with the troops we have.
+
+@47.46.3
+We have no reinforcements. We must find a way to break the enemy with the fighting strength we have.
+
+@47.46.4
+We are on enemy ground and can expect no reinforcements. Our army fights alone.
+
+@47.46.5
+We can expect no reinforcements. We must attack with only the troops we have.
+
+@47.46.6
+We have no reinforcements. We must find a way to beat the enemy with the fighting strength we have.
+
+@47.46.8
+We can expect no reinforcements. We must settle this with the troops we have now.
+
+@47.46.10
+We are in enemy land and can expect no reinforcements. Our army fights alone.
+
+@47.46.11
+We can expect no reinforcements. We must settle this with the troops at hand.
+
+@47.47.0
+Our reinforcements are marching here from {0126:"N"}.
+
+@47.47.1
+We have reinforcements. They have already left {0126:"N"} and are on the march.
+
+@47.47.2
+Take heart. Reinforcements have left {0126:"N"} and are marching here.
+
+@47.47.4
+We have reinforcements. They have already left {0126:"N"}. Fight hard, everyone!
+
+@47.47.5
+Take heart. Reinforcements have left {0126:"N"} and are marching here!
+
+@47.47.6
+It seems they need {01d7:00000000} more days to reach the field.
+
+@47.47.7
+In {01d7:00000000} days they will reach the field and join the battle.
+
+@47.47.8
+They are due here in {01d7:00000000} days.
+
+@47.47.9
+It seems they need {01d7:00000000} days to reach the field.
+
+@47.47.10
+In another {01d7:00000000} days they will reach the field and join the battle.
+
+@47.47.11
+They are due to arrive here in {01d7:00000000} days.
+
+@47.47.12
+Our reinforcements are advancing here from {0126:"N"}.
+
+@47.47.13
+We have reinforcements. They have already left {0126:"N"} and are advancing.
+
+@47.47.14
+Take heart. Reinforcements have already left {0126:"N"} and are marching here!
+
+@47.47.15
+Our reinforcements are already advancing here from {0126:"N"}.
+
+@47.47.16
+We have reinforcements. They have already left {0126:"N"} and begun their march.
+
+@47.47.17
+Take heart, all of you. Reinforcements have left {0126:"N"} and are heading here.
+
+@47.47.18
+I reckon they need {01d7:00000000} more days to reach the field.
+
+@47.47.19
+{01d7:00000000} days from now they will reach the field and join the battle.
+
+@47.47.22
+In another {01d7:00000000} days they will begin reaching the field and join the battle.
+
+@47.48.0
+Reinforcements are marching here from {0126:"N"} and {0128:"N"}, so we can rest easy.
+
+@47.48.1
+We have reinforcements. They have left {0126:"N"} and {0128:"N"} and are marching here.
+
+@47.48.2
+Reinforcements are hurrying here from {0126:"N"} and {0128:"N"}.
+
+@47.48.3
+Reinforcements are marching here from {0126:"N"} and {0128:"N"}, so fight on with easy hearts.
+
+@47.48.4
+We have reinforcements. They have left {0126:"N"} and {0128:"N"} and are heading here.
+
+@47.48.5
+Reinforcements are advancing here at speed from {0126:"N"} and {0128:"N"}.
+
+@47.48.6
+It seems the first reinforcements need {01d7:00000000} more days to get here.
+
+@47.48.8
+The first reinforcements are due here in {01d7:00000000} days.
+
+@47.48.9
+It seems the fastest reinforcements need {01d7:00000000} more days to arrive.
+
+@47.48.10
+{01d7:00000000} days from now they will begin reaching the field and join the battle.
+
+@47.48.11
+The first reinforcements are due to reach this place in {01d7:00000000} days.
+
+@47.48.12
+Reinforcements are marching here from {0126:"N"} and {0128:"N"}. Everyone can rest easy.
+
+@47.48.13
+We have reinforcements. They have left {0126:"N"} and {0128:"N"} and are on the march here.
+
+@47.48.14
+Reinforcements are heading here at speed from {0126:"N"} and {0128:"N"}.
+
+@47.48.15
+Reinforcements are marching here from {0126:"N"} and {0128:"N"}. We can rest easy.
+
+@47.48.16
+We have reinforcements. They have left {0126:"N"} and {0128:"N"} and are now marching here.
+
+@47.48.18
+The first reinforcements will need {01d7:00000000} more days to arrive, I expect!
+
+@47.48.19
+{01d7:00000000} days from now they will start reaching the field and join the battle.
+
+@47.48.20
+The first reinforcements should reach this place in {01d7:00000000} days.
+
+@47.48.21
+The first reinforcements need {01d7:00000000} more days to arrive.
+
+@47.49.0
+Reinforcements are now marching here from {0128:"N"}, in the lands of our ally {0148:"N"}.
+
+@47.49.1
+{0148:"N"}'s army, sent from {0128:"N"}, is now marching here as reinforcements.
+
+@47.49.2
+Happily, {0148:"N"}'s army has left {0128:"N"} as reinforcements and is on the march.
+
+@47.49.6
+According to the Messenger, they should reach the field in {01d7:01000000} days.
+
+@47.49.7
+{01d7:01000000} days from now they can reach the field and join the battle.
+
+@47.49.8
+They are expected here in {01d7:01000000} days.
+
+@47.49.9
+By the Messenger's word, they should reach the field in {01d7:01000000} days.
+
+@47.49.10
+In {01d7:01000000} days they can reach the field and join the battle.
+
+@47.49.11
+They are due here in {01d7:01000000} days.
+
+@47.49.14
+Happily, {0148:"N"}'s army has left {0128:"N"} as reinforcements and is marching here.
+
+@47.49.15
+Reinforcements are now marching here from {0128:"N"}, in the lands of our ally {0148:"N"}.
+
+@47.49.17
+Happily, {0148:"N"}'s army has left {0128:"N"} and is marching here.
+
+@47.49.19
+In another {01d7:01000000} days they will reach the field and join the battle.
+
+@47.49.20
+They are due to arrive here in {01d7:01000000} days.
+
+@47.49.22
+In another {01d7:01000000} days they will be on the field and join the battle.
+
+@47.50.0
+This time we have arranged for {0146:"N"}'s wandering army to come as reinforcements.
+
+@47.50.1
+We have managed to win {0146:"N"}'s wandering army over to our side.
+
+@47.50.2
+{0146:"N"}'s wandering army has promised to join the battle as our comrades.
+
+@47.50.3
+This time we have arranged for {0146:"N"}'s wandering army to come as reinforcements.
+
+@47.50.5
+{0146:"N"}'s wandering army has given its word to join the battle as our comrades.
+
+@47.50.6
+They should reach the field in {01d7:02000000} days.
+
+@47.50.7
+In another {01d7:02000000} days they will reach the field and join the battle.
+
+@47.50.8
+They are due here in {01d7:02000000} days.
+
+@47.50.14
+{0146:"N"}'s wandering army has promised to join the battle as our comrades.
+
+@47.50.16
+We have managed to win {0146:"N"}'s wandering army to our side.
+
+@47.51.0
+This time we have arranged for the wandering armies of {0146:"N"} and {0148:"N"} to come as reinforcements.
+
+@47.51.1
+In this battle the wandering armies of {0146:"N"} and {0148:"N"} will fight on our side.
+
+@47.51.2
+The wandering armies of {0146:"N"} and {0148:"N"} have promised to join the battle as our comrades.
+
+@47.51.10
+{01d7:02000000} days from now they will reach the field and join the battle.
+
+@47.51.12
+This time we have arranged for the wandering armies of {0146:"N"} and {0148:"N"} to come as reinforcements.
+
+@47.51.16
+In this battle the wandering armies of {0146:"N"} and {0148:"N"} will fight on our side.
+
+@47.51.17
+The wandering armies of {0146:"N"} and {0148:"N"} have promised to join the battle on our side.
+
+@47.51.19
+In another {01d7:02000000} days they can reach the field and join the battle.
+
+@47.52.0
+Our reinforcements are on their way here from {0126:"N"}.
+
+@47.52.1
+Our reinforcements have left {0126:"N"} and begun their march here.
+
+@47.52.2
+Take heart, all of you. Reinforcements have left {0126:"N"} and are marching here.
+
+@47.52.3
+Our reinforcements are marching here from {0126:"N"}.
+
+@47.52.4
+Our reinforcements have left {0126:"N"} and begun their march.
+
+@47.52.6
+It seems they need {01d7:00000000} more days to reach the field.
+
+@47.52.7
+In another {01d7:00000000} days they will reach the field and join the battle.
+
+@47.52.8
+They are due here in {01d7:00000000} days.
+
+@47.52.9
+It seems they still need {01d7:00000000} days before they reach the field.
+
+@47.52.10
+In another {01d7:00000000} days they can reach the field and join the battle.
+
+@47.52.12
+Also, reinforcements are now marching here from {0128:"N"}, in the lands of our ally {0148:"N"}.
+
+@47.52.14
+Happily, {0148:"N"}'s army has also left {0128:"N"} and is marching here.
+
+@47.52.16
+{0148:"N"}'s army, sent from {0128:"N"}, is also marching here now as reinforcements.
+
+@47.52.17
+Happily, {0148:"N"}'s army has also left {0128:"N"} as reinforcements and is marching here.
+
+@47.52.18
+According to the Messenger, {0148:"N"}'s army should reach the field in {01d7:01000000} days.
+
+@47.52.19
+In another {01d7:01000000} days {0148:"N"}'s army too will reach the field and join the battle.
+
+@47.52.20
+{0148:"N"}'s army is also due here in {01d7:01000000} days.
+
+@47.52.22
+In another {01d7:01000000} days {0148:"N"}'s army too can reach the field and join the battle.
+
+@47.52.25
+We have reinforcements. They have already left {0126:"N"} and begun their march.
+
+@47.52.28
+We have reinforcements now. They have left {0126:"N"} and are marching here.
+
+@47.52.31
+{01d7:00000000} days from now they can reach the field and join the battle.
+
+@47.52.34
+{01d7:00000000} days from now they can reach the field and join the battle.
+
+@47.52.36
+Also, reinforcements are marching here as well from {0128:"N"}, in the lands of our ally {0148:"N"}.
+
+@47.52.37
+{0148:"N"}'s army, sent from {0128:"N"}, is also marching here now as reinforcements.
+
+@47.52.38
+Happily, {0148:"N"}'s army has also left {0128:"N"} and is marching here as reinforcements.
+
+@47.52.40
+{0148:"N"}'s army, sent from {0128:"N"}, is also on the march here now as reinforcements.
+
+@47.52.43
+{01d7:01000000} days from now {0148:"N"}'s army too can reach the field and join the battle.
+
+@47.52.44
+{0148:"N"}'s army is due here in {01d7:01000000} days.
+
+@47.52.46
+In {01d7:01000000} days {0148:"N"}'s army too will reach the field and join the battle.
+
+@47.52.47
+{0148:"N"}'s army is also due here in {01d7:01000000} days.
+
+@47.53.1
+We have reinforcements now. They have already left {0126:"N"} and begun their march.
+
+@47.53.5
+Take heart. Reinforcements have left {0126:"N"} and are marching here.
+
+@47.53.7
+{01d7:00000000} days from now they can reach the field and join the battle.
+
+@47.53.8
+They are due on the field in {01d7:00000000} days.
+
+@47.53.10
+{01d7:00000000} days from now they will be able to reach the field and join the battle.
+
+@47.53.12
+What is more, {0148:"N"}'s wandering army is also set to come as reinforcements.
+
+@47.53.13
+What is more, we have managed to win {0148:"N"}'s wandering army to our side as well.
+
+@47.53.14
+{0148:"N"}'s wandering army has also promised to join the battle as our comrades.
+
+@47.53.18
+{0148:"N"}'s army should reach the field in {01d7:02000000} days.
+
+@47.53.19
+{01d7:02000000} days from now {0148:"N"}'s army too will arrive on the field and join the battle.
+
+@47.53.20
+{0148:"N"}'s army is also due here in {01d7:02000000} days.
+
+@47.53.22
+{01d7:02000000} days from now {0148:"N"}'s army too will reach the field and join the battle.
+
+@47.53.23
+{0148:"N"}'s army too is due here in {01d7:02000000} days.
+
+@47.53.25
+We have reinforcements now. They have already left {0126:"N"} and are on the march.
+
+@47.53.26
+Take heart, everyone. Reinforcements have left {0126:"N"} and are marching here.
+
+@47.53.44
+{0148:"N"}'s army is also due to arrive here in {01d7:02000000} days.
+
+@47.53.47
+{0148:"N"}'s army is also expected here in {01d7:02000000} days.
+
+@47.54.0
+Reinforcements are now on their way here from {0128:"N"}, in the lands of our ally {0148:"N"}.
+
+@47.54.1
+{0148:"N"}'s army, sent from {0128:"N"}, is also on the march here now as reinforcements.
+
+@47.54.2
+Happily, {0148:"N"}'s army has left {0128:"N"} and is on the march as reinforcements.
+
+@47.54.3
+Reinforcements are now marching here from {0128:"N"}, in the lands of our ally {0148:"N"}.
+
+@47.54.7
+{01d7:01000000} days from now they can reach the field and join the battle.
+
+@47.54.10
+{01d7:01000000} days from now they will be able to reach the field and join the battle.
+
+@47.54.12
+What is more, {0146:"N"}'s wandering army is also set to come as reinforcements.
+
+@47.54.13
+What is more, we have managed to win {0146:"N"}'s wandering army to our side.
+
+@47.54.14
+{0146:"N"}'s wandering army has also promised to join the battle as our comrades.
+
+@47.54.15
+What is more, {0146:"N"}'s wandering army is also set to come as reinforcements.
+
+@47.54.18
+{0146:"N"}'s army should reach the field in {01d7:02000000} days.
+
+@47.54.19
+{01d7:02000000} days from now {0146:"N"}'s army too will reach the field and join the battle.
+
+@47.54.20
+{0146:"N"}'s army is also due here in {01d7:02000000} days.
+
+@47.54.24
+Reinforcements have now left {0128:"N"}, in {0148:"N"}'s lands, and are marching here.
+
+@47.54.25
+{0148:"N"}'s army has been sent from {0128:"N"} and is now marching here as reinforcements.
+
+@47.54.26
+Happily, {0148:"N"}'s army has left {0128:"N"} and is on the march as reinforcements.
+
+@47.54.27
+Reinforcements are now setting out from {0128:"N"}, in {0148:"N"}'s lands, and marching here.
+
+@47.54.28
+{0148:"N"}'s army has been sent from {0128:"N"} and is now on the march here as reinforcements.
+
+@47.54.31
+{01d7:01000000} days from now they can reach the field and join the battle.
+
+@47.54.34
+{01d7:01000000} days from now they will reach the field and join the battle.
+
+@47.54.37
+What is more, we have managed to win {0146:"N"}'s wandering army to our side.
+
+@47.54.44
+{0146:"N"}'s army is also due here in {01d7:02000000} days.
+
+@47.55.0
+This is a battle of the coalition that has made {014f:"N"} its enemy.
+
+@47.55.1
+In this battle, the lords who oppose {014f:"N"} will fight as a coalition army.
+
+@47.55.2
+Other lords of the Coalition against {014f:"N"} are due to join this battle one after another.
+
+@47.55.3
+This is a battle of the coalition army that has made {014f:"N"} its enemy.
+
+@47.55.4
+In this battle, the lords who oppose {014f:"N"} will take part as a coalition army.
+
+@47.55.5
+Other lords of the Coalition against {014f:"N"} are due to join the fighting one after another.
+
+@47.55.6
+First to arrive will be {00e8:"N"}'s unit of {0148:"N"}'s army, which should be here in {01d7:00000000} days.
+
+@47.55.7
+{00e8:"N"}'s unit of {0148:"N"}'s army should arrive first, in {01d7:00000000} days.
+
+@47.55.8
+First on the field will be {00e8:"N"}'s unit of {0148:"N"}'s army, in {01d7:00000000} days.
+
+@47.55.10
+{00e8:"N"}'s unit of {0148:"N"}'s army should be the first to arrive, in {01d7:00000000} days.
+
+@47.55.11
+First on the field will be {00e8:"N"}'s unit of {0148:"N"}'s army, which should be here in {01d7:00000000} days.
+
+@47.55.12
+This is a battle of the coalition that stands against {014f:"N"}.
+
+@47.55.13
+In this battle, the lords who oppose {014f:"N"} will fight as a coalition army.
+
+@47.55.14
+Other lords of the Coalition against {014f:"N"} are also due to join this battle in turn.
+
+@47.55.17
+Other lords of the Coalition against {014f:"N"} are also due to join this battle in turn.
+
+@47.55.18
+First to arrive will be {00e8:"N"}'s unit of {0148:"N"}'s army, which should come in {01d7:00000000} days.
+
+@47.55.20
+First on the field will be {00e8:"N"}'s unit of {0148:"N"}'s army, which should come in {01d7:00000000} days.
+
+@47.56.0
+We have no reinforcements. We must think of a plan to hold this place with the strength we have.
+
+@47.56.1
+We are surrounded by the enemy, and I fear no reinforcements will come. Our army must fight on its own.
+
+@47.56.2
+No reinforcements are planned. We must hold out with only the troops we have.
+
+@47.56.4
+The enemy has us surrounded, and I fear no reinforcements will come. Our army must fight on its own.
+
+@47.56.5
+No reinforcements are planned. We must hold out with only the troops at hand.
+
+@47.57.0
+Our reinforcements have left {0127:"N"} and are marching here.
+
+@47.57.1
+We have reinforcements now. They have left {0127:"N"} and begun their march.
+
+@47.57.2
+Take heart! Reinforcements have left {0127:"N"} and are marching here.
+
+@47.57.3
+Our reinforcements have already left {0127:"N"} and are marching here.
+
+@47.57.4
+We have reinforcements now. They have already left {0127:"N"} and begun their march.
+
+@47.57.5
+Take heart. Reinforcements have left {0127:"N"} and are marching here.
+
+@47.57.7
+{01d7:00000000} days from now they will reach the field and join the battle.
+
+@47.57.9
+It seems they need {01d7:00000000} days before they can reach the field.
+
+@47.57.10
+In {01d7:00000000} days they will reach the field and join the battle.
+
+@47.57.13
+We have reinforcements. They have left {0127:"N"} and begun their march.
+
+@47.57.16
+We have reinforcements. They have already left {0127:"N"} and begun their march.
+
+@47.58.0
+Happily, reinforcements have left {0127:"N"} and {0129:"N"} and are marching here.
+
+@47.58.1
+We have reinforcements. They have already left {0127:"N"} and {0129:"N"} and begun their march.
+
+@47.58.2
+Reinforcements have left {0127:"N"} and {0129:"N"} and are marching here at speed.
+
+@47.58.6
+It seems the first reinforcements need {01d7:00000000} more days to get here.
+
+@47.58.7
+In {01d7:00000000} days they will begin reaching the field and join the battle.
+
+@47.58.8
+The first reinforcements are due here in {01d7:00000000} days.
+
+@47.58.20
+The first reinforcements are due here in {01d7:00000000} days.
+
+@47.58.23
+The first reinforcements are due to arrive here in {01d7:00000000} days.
+
+@47.59.0
+Reinforcements have now left {0129:"N"}, in the lands of our ally {0149:"N"}, and are marching here.
+
+@47.59.1
+{0149:"N"}'s army, sent from {0129:"N"}, is now marching here as reinforcements.
+
+@47.59.2
+Fortunately, {0149:"N"}'s army has left {0129:"N"} and is on the march as reinforcements.
+
+@47.59.4
+{0149:"N"}'s army has been sent from {0129:"N"} and is now marching here as reinforcements.
+
+@47.59.6
+According to the Messenger, they should reach the field in {01d7:00000000} days.
+
+@47.59.10
+In {01d7:01000000} days they will reach the field and join the battle.
+
+@47.59.12
+Reinforcements are now marching here from {0129:"N"}, in the lands of our ally {0149:"N"}.
+
+@47.59.14
+Fortunately, {0149:"N"}'s army has left {0129:"N"} and is marching here as reinforcements.
+
+@47.59.15
+Reinforcements are now setting out from {0129:"N"}, in the lands of our ally {0149:"N"}, and marching here.
+
+@47.60.0
+This time we have arranged for {0147:"N"}'s wandering army to come as reinforcements.
+
+@47.60.1
+We have managed to win {0147:"N"}'s wandering army over to our side.
+
+@47.60.2
+{0147:"N"}'s wandering army has promised to join the battle as our partners.
+
+@47.60.3
+This time we have arranged for {0147:"N"}'s wandering army to join the battle as reinforcements.
+
+@47.60.7
+In {01d7:02000000} days they will reach the field and join the battle.
+
+@47.60.13
+We have now managed to win {0147:"N"}'s wandering army over to our side.
+
+@47.60.14
+{0147:"N"}'s wandering army has promised to join the battle as our comrades.
+
+@47.61.0
+This time we have arranged for the wandering armies of {0147:"N"} and {0149:"N"} to join the battle as reinforcements.
+
+@47.61.1
+In this battle the wandering armies of {0147:"N"} and {0149:"N"} will fight on our side.
+
+@47.61.2
+The wandering armies of {0147:"N"} and {0149:"N"} have promised to join the battle as our comrades.
+
+@47.62.12
+What is more, reinforcements have now left {0129:"N"}, in the lands of our ally {0149:"N"}, and are marching here.
+
+@47.62.14
+Fortunately, {0149:"N"}'s army has left {0129:"N"} and is marching here as reinforcements.
+
+@47.62.18
+According to the Messenger, {0149:"N"}'s army should reach the field in {01d7:01000000} days.
+
+@47.62.19
+In {01d7:01000000} days {0149:"N"}'s army too will reach the field and join the battle.
+
+@47.62.20
+{0149:"N"}'s army is due here in {01d7:01000000} days.
+
+@47.62.26
+Have faith. Reinforcements have left {0127:"N"} and are marching here.
+
+@47.62.37
+{0149:"N"}'s army has set out from {0129:"N"} and is now marching here as reinforcements.
+
+@47.62.44
+{0149:"N"}'s army is also due here in {01d7:01000000} days.
+
+@47.62.47
+{0149:"N"}'s army is also due to arrive here in {01d7:01000000} days.
+
+@47.63.0
+Our reinforcements have left {0127:"N"} and are now marching here.
+
+@47.63.12
+What is more, {0149:"N"}'s wandering army is set to join the battle as reinforcements.
+
+@47.63.13
+We have managed to bring {0149:"N"}'s wandering army over to our side.
+
+@47.63.14
+{0149:"N"}'s wandering army has also promised to join the battle as our comrades.
+
+@47.63.16
+We have now managed to bring {0149:"N"}'s wandering army over to our side.
+
+@47.63.18
+{0149:"N"}'s army should reach the field in {01d7:02000000} days.
+
+@47.63.19
+In {01d7:02000000} days {0149:"N"}'s army too will reach the field and join the battle.
+
+@47.63.20
+{0149:"N"}'s army is also due here in {01d7:02000000} days.
+
+@47.63.26
+Take heart. Reinforcements have left {0127:"N"} and are now marching here.
+
+@47.63.38
+{0149:"N"}'s wandering army has also promised to join the battle as one of our own.
+
+@47.63.47
+{0149:"N"}'s army is also due on the field in {01d7:02000000} days.
+
+@47.64.0
+Reinforcements have now left {0129:"N"}, in the lands of our ally {0149:"N"}, and are marching this way.
+
+@47.64.12
+Also, we have arranged for {0147:"N"}'s wandering army to join the battle as reinforcements.
+
+@47.64.13
+We have now won {0147:"N"}'s wandering army over to our side.
+
+@47.64.14
+{0147:"N"}'s wandering army has also promised to join the battle as our comrades.
+
+@47.64.18
+{0147:"N"}'s army should reach the field in {01d7:02000000} days.
+
+@47.64.19
+In {01d7:02000000} days {0147:"N"}'s army too will reach the field and join the battle.
+
+@47.64.20
+{0147:"N"}'s army too is due here in {01d7:02000000} days.
+
+@47.64.22
+In {01d7:02000000} days {0147:"N"}'s army too reaches the field and joins the battle.
+
+@47.64.24
+Reinforcements have now left {0129:"N"}, in the lands of our ally {0149:"N"}, and are on the march to us.
+
+@47.64.38
+{0147:"N"}'s wandering army has also promised to join the battle as one of our own.
+
+@47.64.44
+{0147:"N"}'s army too is due to arrive here in {01d7:02000000} days.
+
+@47.64.45
+{0147:"N"}'s army should arrive here in {01d7:02000000} days.
+
+@47.66.0
+A pity! We lack reports. Whether the enemy has reinforcements at all is unknown.
+
+@47.66.1
+For lack of reports, we do not know now whether the enemy has reinforcements.
+
+@47.66.2
+Whether the enemy has reinforcements is unknown. So we cannot yet estimate the enemy's total strength.
+
+@47.66.3
+A pity! We lack reports. Whether the enemy has reinforcements is truly unknown.
+
+@47.66.4
+For lack of reports, we do not yet know whether the enemy has reinforcements.
+
+@47.66.5
+Whether the enemy has reinforcements at all is unknown. So we cannot yet estimate the enemy's total strength.
+
+@47.66.6
+A pity! We truly lack reports. Whether the enemy has reinforcements at all is unknown.
+
+@47.66.8
+Whether the enemy has reinforcements at all is unknown for now. So we cannot yet estimate the enemy's total strength.
+
+@47.66.9
+A pity! We lack reports. Whether the enemy has reinforcements is unknown.
+
+@47.66.10
+For lack of reports, we do not know now if the enemy has reinforcements.
+
+@47.66.11
+Whether the enemy has reinforcements is truly unknown. So we cannot yet estimate the enemy's total strength.
+
+@47.67.0
+It seems the enemy has no reinforcements. We can fight to our hearts' content with no fear for our rear.
+
+@47.67.1
+The enemy has no reinforcements. If we only break the enemy before us, victory is ours.
+
+@47.67.2
+According to our scouts, the enemy seems to have no reinforcements. So the course of the battle should be easy to judge.
+
+@47.67.3
+The enemy seems to have no reinforcements. We can fight with no fear for our rear.
+
+@47.67.4
+The enemy has no reinforcements. If we only break the enemy before us, our victory is assured.
+
+@47.67.5
+According to our scouts, the enemy seems to have no reinforcements. The course of the battle is easy to judge.
+
+@47.67.6
+The enemy side seems to have no reinforcements. Now we can fight with no fear for our rear.
+
+@47.67.7
+The enemy side has no reinforcements. If we only break the enemy before us, our victory is secure.
+
+@47.67.8
+According to our scouts, the enemy seems to have no reinforcements. The course of the battle should be easy to judge.
+
+@47.67.9
+It seems the enemy side has no reinforcements at all. Now we can fight with no fear for our rear.
+
+@47.67.11
+According to our scouts, the enemy seems to have no reinforcements. So the course of the battle is easy to judge.
+
+@47.68.0
+It seems enemy reinforcements are on the move. Do not be careless!
+
+@47.68.1
+We have word of enemy reinforcements. The enemy seems to have support: do not relax your guard against their reinforcements.
+
+@47.68.2
+If we fight with eyes only for the enemy before us, we will suffer heavy losses. Take great care.
+
+@47.68.3
+It seems enemy reinforcements are on the move. Do not be careless!
+
+@47.68.4
+We have a report of enemy reinforcements. The enemy seems to be getting support: do not relax your guard against their reinforcements.
+
+@47.68.5
+If we fight with eyes only for the enemy before us, we will suffer needless losses. We must be careful.
+
+@47.68.6
+It seems enemy reinforcements have set out. We cannot be careless!
+
+@47.68.7
+We have an urgent report of enemy reinforcements. The enemy seems to be getting support: do not relax your guard against their reinforcements.
+
+@47.68.8
+If we see only the enemy before us, we will suffer heavy losses. That is very dangerous.
+
+@47.68.9
+It seems enemy reinforcements are now on the move. We cannot be careless!
+
+@47.68.10
+We have a report of enemy reinforcements. The enemy seems to be getting aid: do not relax your guard against their reinforcements.
+
+@47.68.11
+If we mind only the enemy before us, the loss will outweigh the gain. Do not be negligent.
+
+@47.69.0
+It seems enemy reinforcements have set out. We cannot be careless!
+
+@47.69.1
+We have word of enemy reinforcements. It seems they are on the move: do not relax your guard against the enemy's support.
+
+@47.69.2
+If we see only the enemy before us, our losses will be grievous. Take great care.
+
+@47.69.3
+It seems enemy reinforcements are now on the move. We cannot be careless!
+
+@47.69.4
+We have a report of enemy reinforcements. It seems they are on the move: do not relax your guard against the enemy's backing.
+
+@47.69.5
+If we see only the enemy in front, we will be badly hurt. We must be careful.
+
+@47.69.6
+It seems enemy reinforcements have set out. We cannot be careless!
+
+@47.69.7
+We have word of enemy reinforcements. The enemy seems to have support: do not relax your guard against their relief force.
+
+@47.69.8
+If we mind only the enemy in front, we will suffer heavy losses. Take great care.
+
+@47.69.9
+It seems enemy reinforcements have set out. Do not be careless!
+
+@47.69.10
+We have a report of enemy reinforcements. The enemy seems to have support: do not relax your guard against their reinforcements.
+
+@47.69.11
+If we mind only the present enemy, we will suffer heavy losses. That is very dangerous.
+
+@47.70.0
+It looks as if {0147:"N"}'s army will reach the field at last in {01d7:00000000} days.
+
+@47.70.1
+It looks as if {0147:"N"}'s army will hasten to the field in {01d7:00000000} days.
+
+@47.70.2
+It looks as if {0147:"N"}'s army will arrive on the field in {01d7:00000000} days.
+
+@47.70.3
+It looks as if {0147:"N"}'s army will reach the field in {01d7:00000000} days.
+
+@47.71.0
+It looks as if {0147:"N"}'s army will hasten to the field in {01d7:01000000} days.
+
+@47.71.1
+It looks as if {0147:"N"}'s army will arrive on the field in {01d7:01000000} days.
+
+@47.71.2
+It looks as if {0147:"N"}'s army will reach the field in {01d7:01000000} days.
+
+@47.72.0
+It looks as if {0147:"N"}'s army will reach the field in {01d7:02000000} days.
+
+@47.72.1
+It looks as if {0147:"N"}'s army will arrive on the field in {01d7:02000000} days.
+
+@47.72.3
+It looks as if {0147:"N"}'s army will hasten to the field in {01d7:02000000} days.
+
+@47.73.0
+It looks as if {0147:"N"}'s army will reach the field in {01d7:00000000} days, and {0149:"N"}'s army in {01d7:01000000} days.
+
+@47.74.0
+It looks as if {0147:"N"}'s army will reach the field in {01d7:00000000} days, and {0149:"N"}'s army in {01d7:02000000} days.
+
+@47.75.0
+It looks as if {0147:"N"}'s army will reach the field in {01d7:01000000} days, and {0147:"N"}'s army in {01d7:02000000} days.
+
+@47.76.0
+The enemy is an allied army. It looks as if it is centred on {0149:"N"} and will arrive in {01d7:00000000} days or more.
+
+@47.76.1
+The enemy: an allied army. It looks to be centred on {0149:"N"} and will get here in {01d7:00000000} days or more.
+
+@47.76.2
+The enemy is an allied army. It looks to be centred on {0149:"N"} and will get here in {01d7:00000000} days or more.
+
+@47.76.3
+The enemy is an allied army. It looks to be centred on {0149:"N"} and will arrive in {01d7:00000000} days or more.
+
+@47.77.0
+A pity! We lack reports. We do not know whether the enemy has reinforcements.
+
+@47.77.2
+We do not know whether the enemy has reinforcements. So we cannot estimate the enemy's total strength now.
+
+@47.77.3
+A pity! We lack reports. We don't know whether the enemy has reinforcements.
+
+@47.77.5
+We do not know whether the enemy has reinforcements. So we cannot yet estimate the enemy's total strength.
+
+@47.77.9
+A pity! We lack reports. It is quite unclear whether the enemy has reinforcements.
+
+@47.77.11
+It is quite unclear whether the enemy has reinforcements. So we cannot yet estimate the enemy's total strength.
+
+@47.78.0
+The enemy side seems to have no reinforcements. We can fight with no fear for our rear.
+
+@47.78.2
+According to our scouts, the enemy seems to have no reinforcements. The course of the battle should be easy to judge, no?
+
+@47.78.4
+The enemy has no reinforcements. If we only break the enemy before us, our victory is as good as assured.
+
+@47.78.7
+The enemy has no reinforcements. If we only break the enemy before us, the victory is ours.
+
+@47.78.10
+The enemy has no reinforcements. If we only break the enemy before us, our victory is secured.
+
+@47.79.0
+It seems enemy reinforcements have marched. Do not be careless!
+
+@47.79.1
+We have word of enemy reinforcements. Do not relax your guard against them.
+
+@47.79.2
+The enemy seems to have reinforcements. To fight with thought only for the present enemy would cost us dearly. That is very dangerous.
+
+@47.79.3
+It seems enemy reinforcements are on the move. You must not be careless!
+
+@47.79.4
+We have received a report of enemy reinforcements. Do not relax your guard against them.
+
+@47.79.5
+The enemy seems to have reinforcements. If we mind only the present enemy, we will suffer losses we did not expect. Take great care.
+
+@47.79.6
+The enemy seems to have reinforcements. Do not be careless!
+
+@47.79.8
+The enemy seems to have reinforcements. If we mind only the fight with the present enemy, we will take harm we cannot foresee. That is very dangerous.
+
+@47.79.11
+The enemy seems to have reinforcements. If we mind only the enemy before us, our losses will be excessive. Danger!
+
+@47.80.0
+It seems enemy reinforcements are now on the move. Do not be careless!
+
+@47.80.1
+We have a report of enemy reinforcements. Never relax your guard against them.
+
+@47.80.2
+The enemy seems to have reinforcements. To fight with eyes only for the enemy before us would bring great losses we cannot foresee. Danger!
+
+@47.80.3
+It seems enemy reinforcements are on the move. On no account be careless!
+
+@47.80.5
+The enemy seems to have reinforcements. If we fight with eyes only for the enemy before us, we will take an unexpected blow. Be on your guard.
+
+@47.80.6
+It seems enemy reinforcements have set out. On no account be careless!
+
+@47.80.7
+We have a report of enemy reinforcements. Do not relax your guard against them.
+
+@47.80.8
+The enemy seems to have reinforcements. If we fight with thought only for the present enemy, we will suffer heavy losses. That is dangerous.
+
+@47.80.9
+It seems enemy reinforcements are now on the move. You must never be careless!
+
+@47.80.11
+The enemy seems to have reinforcements coming to its aid. If we mind only the enemy before us, we will be badly hurt. We must be careful!
+
+@47.81.0
+It looks as if {0146:"N"}'s army will reach the field in {01d7:00000000} days.
+
+@47.81.2
+It looks as if {0146:"N"}'s army will hasten to the field in {01d7:00000000} days.
+
+@47.82.0
+It looks as if {0148:"N"}'s army will arrive on the field in {01d7:01000000} days.
+
+@47.82.1
+It looks as if {0148:"N"}'s army will reach the field in {01d7:01000000} days.
+
+@47.82.2
+It looks as if {0148:"N"}'s army will arrive at the field in {01d7:01000000} days.
+
+@47.82.3
+It looks as if {0148:"N"}'s army will hasten to the field in {01d7:01000000} days.
+
+@47.83.0
+It looks as if {0148:"N"}'s army will reach the field in {01d7:02000000} days.
+
+@47.83.1
+It looks as if {0148:"N"}'s army will arrive on the field in {01d7:02000000} days.
+
+@47.84.0
+It looks as if {0146:"N"}'s army will reach the field in {01d7:00000000} days, and {0148:"N"}'s army in {01d7:01000000} days.
+
+@47.84.2
+It looks as if {0146:"N"}'s army will reach the field in {01d7:00000000} days, and {0148:"N"}'s army in {01d7:01000000} days.
+
+@47.85.0
+It looks as if {0146:"N"}'s army will reach the field in {01d7:00000000} days, and {0148:"N"}'s army in {01d7:02000000} days.
+
+@47.86.0
+It looks as if {0148:"N"}'s army will reach the field in {01d7:01000000} days, and {0146:"N"}'s army in {01d7:02000000} days.
+
+@47.87.0
+The enemy seems to be an allied army. It looks to be centred on {0148:"N"} and will arrive in {01d7:00000000} days or more.
+
+@47.88.0
+Now, the terrain... {01d7:00000000}% of the field is {01d7:01000000}.
+
+@47.88.1
+Of this field, {01d7:00000000}% is {01d7:01000000}.
+
+@47.88.2
+This field has much {01d7:01000000}: in fact {01d7:00000000}% of the whole.
+
+@47.88.4
+{01d7:00000000}% of this field is {01d7:01000000}.
+
+@47.88.7
+This field is {01d7:00000000}% {01d7:01000000}.
+
+@47.89.0
+Mobility comes into its own here. We had best devise fine tactics.
+
+@47.89.1
+Mobility comes into its own here. We had best devise good tactics.
+
+@47.89.2
+And as for attack and defense, the present formation has no problems.
+
+@47.89.4
+Mobility comes into its own here. We had best devise our tactics.
+
+@47.90.0
+In forest and mountain country, mobility drops somewhat.
+
+@47.90.2
+But such terrain suits a defensive fight. Make good use of it.
+
+@47.90.6
+But such terrain suits defense. Make good use of it.
+
+@47.91.0
+In marsh and shallows, mobility drops sharply.
+
+@47.91.2
+It is also poor ground for defense. If we force the enemy into it, the fight will be easy.
+
+@47.91.3
+It is also poor for defense. If we drive the enemy onto it, the fighting will be easy.
+
+@47.91.6
+It is also poor ground for defense. If we drive the enemy onto it, the fighting will be easy.
+
+@47.91.7
+It is also poor for defense. If we drive the enemy onto it, the fighting will be very easy.
+
+@47.92.0
+The cliffs of the high mountains are a natural fortress, so there is no passing through them.
+
+@47.92.1
+The cliffs of the high mountains are a fortress of nature, so they cannot be crossed.
+
+@47.92.2
+The enemy holds the key ground and guards it. We should turn the tables and seize it.
+
+@47.92.3
+The enemy commands the key ground and guards it. We should turn the tables and seize it.
+
+@47.92.5
+The sheer cliffs of the high mountains are a fortress of nature, so they cannot be crossed.
+
+@47.92.7
+The enemy blocks the key ground and guards it. We should turn the tables and seize it.
+
+@47.93.0
+Moving about this field looks like hard work!
+
+@47.93.1
+Moving about this field seems to be hard work.
+
+@47.93.2
+So the choice of our line of march matters.
+
+@47.93.4
+Moving about this field looks like hard work.
+
+@47.93.5
+Moving about this field seems hard work.
+
+@47.94.0
+Last, the city. The castle's Defense is {01d7:02000000}.
+
+@47.94.1
+Last, about the city. The castle's Defense is {01d7:02000000}.
+
+@47.95.1
+This field is {01d7:00000000}% {01d7:01000000},
+
+@47.95.4
+Of this field, {01d7:00000000}% is {01d7:01000000},
+
+@47.95.7
+Of this field, {01d7:00000000}% is {01d7:01000000}.
+
+@47.96.0
+Going by the terrain alone, the enemy can advance without trouble.
+
+@47.96.1
+Going by the terrain alone, the enemy can advance without the least effort.
+
+@47.96.2
+It affects attack and defense little, so it cannot be called good for the Defender.
+
+@47.96.4
+Going by the terrain alone, the enemy can advance with no trouble at all.
+
+@47.97.0
+Going by the terrain alone, the enemy will find every advance hard.
+
+@47.97.1
+Going by the terrain alone, the enemy should find it hard to advance.
+
+@47.97.2
+It is ground suited to defense, and we are able to use it.
+
+@47.97.3
+It is ground suited to defense, so we are able to make good use of it.
+
+@47.97.4
+Going by the terrain alone, the enemy will find it hard to advance.
+
+@47.97.6
+It is ground suited to defense. We are able to make good use of it.
+
+@47.97.7
+It is ground suited to defense, so we ought to make good use of it.
+
+@47.98.0
+It seems the marsh and shallows hold the enemy back and make the advance hard.
+
+@47.98.1
+It seems the marsh and shallows hold the enemy back, so the advance is hard.
+
+@47.98.2
+Marsh and shallows also lower defense a good deal. It is ground made for striking the enemy.
+
+@47.98.3
+Marsh and shallows also lower defense a good deal. It is the best place to press the enemy.
+
+@47.98.4
+The enemy seems to be held back by marsh and shallows, so pushing forward is very hard.
+
+@47.98.5
+The enemy seems to be held back by marsh and shallows, so the advance is very hard.
+
+@47.98.6
+And marsh and shallows lower defense a good deal. It is ground made for striking the enemy.
+
+@47.98.7
+And marsh and shallows lower defense a good deal. It is the best place to press the enemy.
+
+@47.99.0
+High mountains and cliffs cannot be entered. So the enemy's lines of march are limited and easy to guess.
+
+@47.99.1
+There is no entering high mountains and cliffs. So the enemy's lines of march are limited and fairly easy to guess.
+
+@47.99.2
+If we post units on the key ground and bar the enemy's advance, we can hold easily even with few men.
+
+@47.99.3
+If we post units on the key ground to bar the enemy's advance, we can hold easily even with few men.
+
+@47.99.4
+High mountains and cliffs cannot be entered. So the enemy's lines of march are restricted, and easy to guess.
+
+@47.99.5
+High mountains and cliffs cannot be entered. So the enemy's lines of march are restricted, and fairly easy to guess.
+
+@47.99.6
+If we place units on the key ground and bar the enemy's advance, it is easy to hold even with few men.
+
+@47.99.7
+If we place units on the key ground and bar the enemy's attack, it is easy to hold even with few men.
+
+@47.100.0
+On this field the enemy will find it hard to advance.
+
+@47.100.2
+Shall we surround the enemy on the water? Secure the ground around the castle and respond as the battle requires.
+
+@47.100.3
+Shall we surround the enemy on the water? We must secure the ground around the castle and respond as the battle requires.
+
+@47.101.0
+Last, the city. The castle Defense is {01d7:02000000}.
+
+@47.101.1
+Last, about the city. The castle Defense is {01d7:02000000}.
+
+@47.102.0
+We know nothing at all of the enemy's tactic, so we must be cautious.
+
+@47.102.1
+We do not know the enemy's tactic now. Watch how the enemy moves on the field. We must take care.
+
+@47.102.2
+We have no idea which tactic the enemy has chosen. Reading the battle becomes very important.
+
+@47.102.3
+We know nothing at all of the enemy's tactic. We must take full care.
+
+@47.102.4
+We do not know the enemy's tactic now. We must watch all the more how the enemy moves on the field.
+
+@47.102.5
+We have no idea which tactic the enemy is using. Reading the battle becomes very important.
+
+@47.102.7
+We do not know the enemy's tactic now. Watch the enemy's movements with all your attention. We must take care.
+
+@47.102.9
+We know nothing at all of the enemy's tactic. We must take full care, with all our attention.
+
+@47.103.0
+Judging from our reports, the enemy is using {01d7:00000000}.
+
+@47.103.1
+The enemy is probably using the {01d7:00000000} tactic.
+
+@47.103.2
+I estimate the enemy has chosen the {01d7:00000000} tactic.
+
+@47.104.0
+The enemy has deployed before the castle, ready for our advance.
+
+@47.104.1
+They mean to meet our attack before the castle.
+
+@47.104.2
+The enemy has taken up positions around the castle, resupplies at ease, and means to intercept us.
+
+@47.104.11
+The enemy has formed up around the castle, resupplies at ease, and means to intercept us.
+
+@47.105.0
+We may run into the enemy's intercepting units at a fort or on the front line.
+
+@47.105.1
+As one can imagine, we will soon meet the enemy forces that appear on the front line.
+
+@47.105.2
+Our army and the enemy's units are each advancing, and will meet near a fort.
+
+@47.105.4
+One can imagine we will soon run into the enemy forces that appear on the front line.
+
+@47.105.7
+One can imagine we will very soon meet the enemy forces that appear on the front line.
+
+@47.105.10
+One can well imagine we will soon meet the enemy units that appear on the front line.
+
+@47.106.0
+Judging from our reports, the enemy may hold the castle.
+
+@47.106.1
+Comparing our strength with theirs, the enemy will probably choose to hold the castle!
+
+@47.106.2
+The enemy may hold the castle, so if we resort to a siege, we will suffer enormous losses...
+
+@47.106.3
+Judging from our reports, the enemy may hold the castle to the death.
+
+@47.106.5
+The enemy may hold the castle. So if we resort to a siege, we will suffer heavy losses...
+
+@47.106.6
+Judging from our reports, the enemy may stand fast in the castle.
+
+@47.106.8
+The enemy may choose to hold the castle, so if we resort to a siege, we will incur heavy losses...
+
+@47.106.11
+The enemy may hold the castle to the death, so if we resort to a siege, we will suffer heavy losses...
+
+@47.107.0
+The formation will be something like this...
+
+@47.107.1
+The enemy army may form up like this.
+
+@47.107.2
+The enemy's expected formation is as follows...
+
+@47.107.4
+The enemy army is expected to form up like this.
+
+@47.107.5
+The enemy's expected formation is as shown below...
+
+@47.107.6
+They will probably form up something like this...
+
+@47.107.7
+I expect the enemy's formation to be like this.
+
+@47.107.10
+I expect the enemy's formation will be like this.
+
+@47.108.0
+No one bars our advance. We must storm the castle in one rush.
+
+@47.108.1
+Every moment counts: storm the castle in one rush.
+
+@47.108.2
+We will burst into the enemy castle as we are and leave the enemy no time to respond.
+
+@47.108.4
+Every moment counts: we must storm the castle in one rush.
+
+@47.108.6
+No one bars our advance. We must drive into the enemy castle in one rush.
+
+@47.108.7
+We must drive on to the enemy castle in one rush. Give the enemy no chance to catch his breath.
+
+@47.108.8
+We will fight our way to the enemy castle as we are and leave the enemy no time to respond.
+
+@47.108.9
+No one bars our advance. We must drive on to the enemy castle in one rush.
+
+@47.108.10
+We must drive on to the enemy castle in one go. Give the enemy no chance to catch his breath.
+
+@47.109.0
+We know nothing of the enemy's tactic. We must take full care.
+
+@47.109.1
+We do not yet know the enemy's tactic. We must watch how the enemy moves on the field.
+
+@47.109.2
+We have no idea which tactic the enemy has adopted. Reading the battle is very important.
+
+@47.110.0
+The enemy seeks an early decision and has chosen the Blitz tactic.
+
+@47.110.1
+They want it settled at one stroke. I estimate the enemy has chosen the Blitz tactic.
+
+@47.110.2
+This time the enemy is probably using the Blitz tactic.
+
+@47.110.6
+The enemy seeks a decision early on and has chosen the Blitz tactic.
+
+@47.110.7
+They seek to settle it at one stroke. I estimate the enemy has chosen the Blitz tactic.
+
+@47.111.0
+The enemy advances with caution, using the Evasion tactic.
+
+@47.111.1
+The enemy fears our traps and has chosen the Evasion tactic.
+
+@47.111.2
+The enemy general takes a cautious line and uses the Evasion tactic.
+
+@47.111.5
+The enemy general is taking a cautious line and uses the Evasion tactic.
+
+@47.111.11
+The enemy general means to be cautious and uses the Evasion tactic.
+
+@47.112.0
+The enemy advances with the Normal tactic. There is nothing unusual in their movements.
+
+@47.112.1
+I estimate the enemy has most likely chosen the Normal tactic.
+
+@47.112.2
+Given the state of both sides, I expect the enemy to advance with the Normal tactic.
+
+@47.112.3
+The enemy advances with the Normal tactic.
+
+@47.112.4
+There is nothing unusual in the enemy's movements. I estimate they have most likely chosen the Normal tactic.
+
+@47.113.0
+They will form up something like this, I think...
+
+@47.113.1
+I estimate the enemy's formation is like this.
+
+@47.113.2
+The enemy's expected formation is as shown below.
+
+@47.113.9
+They should form up like this, I think...
+
+@47.114.0
+The traps are placed as shown on the map.
+
+@47.114.1
+This time the traps are placed as the map shows.
+
+@47.114.2
+This time traps are placed at the following spots.
+
+@47.115.0
+The stratagems chosen are as you see.
+
+@47.115.1
+The stratagems chosen are as follows.
+
+@47.115.2
+These are the stratagems I mean to prepare this time.
+
+@47.116.0
+{055b}, what do you think about the tactic?
+
+@47.116.1
+{055b}, please tell us your thoughts.
+
+@47.116.2
+{055b}, how do you see this battle?
+
+@47.117.0
+{055b}, tell us your thoughts once more.
+
+@47.117.1
+{055b}, what do you think of the tactic?
+
+@47.117.2
+{055b}, do tell us your thoughts once more!
+
+@47.118.0
+Going by the state of the battle...
+
+@47.118.1
+Going by the state of both sides...
+
+@47.118.2
+Judging from the reports that have come in...
+
+@47.118.3
+I think we should use {01d7:00000000}.
+
+@47.118.4
+I believe we should advance here with the {01d7:00000000} tactic...
+
+@47.118.5
+I wonder if {01d7:00000000} is not the best fit here.
+
+@47.119.0
+It would be better to aim for a short, decisive battle with Blitz...
+
+@47.119.1
+Take the Blitz tactic here and force a quick decision. That is the best plan.
+
+@47.119.2
+There is no need at all to fear traps. Take Blitz and wear the enemy down fast.
+
+@47.120.0
+No need to fear traps. We must use Blitz.
+
+@47.120.1
+With our army's strength we should use Blitz and crush the enemy in one rush...
+
+@47.120.2
+Speed is the soul of war. We should not fear traps: use Blitz.
+
+@47.121.0
+The traps worry me. Even so, Blitz.
+
+@47.121.1
+The enemy is sure to have set traps. Here we must use Blitz all the same.
+
+@47.121.2
+Even if traps cost us some losses, lost time cannot be made good. So we should use Blitz.
+
+@47.122.0
+I would like to use Blitz, but the traps worry me...
+
+@47.122.1
+If there were no traps, Blitz would be better... What should we do?
+
+@47.122.2
+Best to ignore the traps and strike straight at the enemy castle with Blitz.
+
+@47.123.0
+Keep to a normal advance and adapt as the battle unfolds.
+
+@47.123.1
+No one knows what will happen in battle. Advance normally until we have the measure of the enemy's movements.
+
+@47.123.2
+Here we can advance in the normal way and answer whatever the enemy does...
+
+@47.124.0
+We should probe for traps and advance with caution.
+
+@47.124.1
+Should we not avoid losses from traps? Choose Evasion.
+
+@47.124.2
+We do not know where the traps lie. Use Evasion to make sure of a cautious advance.
+
+@47.125.0
+Going by the situation...
+
+@47.125.1
+Looking at the state of both sides...
+
+@47.125.2
+Judging from the reports that have reached us...
+
+@47.125.3
+I believe we should use {01d7:00000000}.
+
+@47.125.4
+We should defend here with the {01d7:00000000} tactic...
+
+@47.125.5
+I believe {01d7:00000000} fits best here.
+
+@47.126.0
+I believe we should use {01d7:00000000} here.
+
+@47.126.1
+Do you not think we should defend with the {01d7:00000000} tactic?
+
+@47.126.2
+Might {01d7:00000000} not fit best here...
+
+@47.127.0
+We can use {01d7:00000000}... It is the only move: there is no other choice.
+
+@47.127.1
+This time we may have to use {01d7:00000000}.
+
+@47.127.2
+The situation suits {01d7:00000000} best.
+
+@47.128.0
+Trample the enemy! Attack in one rush and strive to wipe them out.
+
+@47.128.1
+Let the enemy taste our onslaught as if they had fallen into hell!
+
+@47.128.2
+Sweep through the enemy lines like a gale through fallen leaves and seize victory!
+
+@47.129.0
+With a tactic that favors defense, fight a defensive battle before the gate and destroy the enemy.
+
+@47.129.1
+Post our best units before the gate and strike the enemy as they come out.
+
+@47.129.2
+A fierce fight will unfold before the gate. To hold there is the best plan.
+
+@47.130.0
+Shoot arrows from afar and blunt the enemy's edge.
+
+@47.130.1
+Let our arrows fall like rain where the enemy is off guard, and turn the battle our way.
+
+@47.130.2
+We can make fine use of our archer units, shooting at the enemy's direct attacks as we fight.
+
+@47.131.0
+Widening our sight helps us carry the battle forward.
+
+@47.131.1
+Finding the enemy early is essential to the operations of our units.
+
+@47.131.2
+If we can widen our sight, our units will be freer in their movements.
+
+@47.132.0
+Guarding against the enemy's plots helps us carry the battle forward.
+
+@47.132.1
+Merely evading the enemy's plots will change the battle not a little.
+
+@47.132.2
+The enemy uses plots of every kind. But as long as we are prepared, there is nothing to fear.
+
+@47.133.0
+Raising the success rate of our plots helps us carry the battle forward.
+
+@47.133.1
+Raising the success rate of our units' plots is a help on the way to victory.
+
+@47.133.2
+Soldier striking soldier is not the whole of battle. We should take this tactic.
+
+@47.134.0
+Secure our mobility with dragon boats and strike the enemy with swift movement.
+
+@47.134.1
+Normally any movement on water takes time. With this tactic, though...
+
+@47.134.2
+We march as if gliding over the water.
+
+@47.135.0
+If we need not fear traps, the battle tilts our way as well.
+
+@47.135.1
+If we destroy the traps as we wish, it is as good as gaining the chance of victory.
+
+@47.135.2
+Considering the harm traps can do, we should now use the tactic that destroys them all.
+
+@47.136.0
+This is the Hold castle tactic. Raise the city's defenses and hold the city.
+
+@47.136.1
+Not moving is a tactic too. The chance of victory will surely come.
+
+@47.136.2
+This is not running away: we attack with a tactic that makes the fullest use of defense.
+
+@47.137.0
+This time we use {01d7:00000000}. Take care, all of you!
+
+@47.137.1
+This time we go with {01d7:00000000}! Ho! The battle begins!
+
+@47.137.2
+In this battle we use {01d7:00000000}. The whole army must obey.
+
+@47.138.0
+I too agree with the Adviser. This time we use {01d7:00000000}. Now, go!
+
+@47.138.1
+The Adviser's view is the better one. With the {01d7:00000000} tactic, I am certain of victory!
+
+@47.138.2
+This time we follow the Adviser's view and use the {01d7:00000000} tactic. The whole army shall obey!
+
+@47.138.3
+I agree with the Adviser. This time we use {01d7:00000000}. Now, go!
+
+@47.138.4
+The Adviser's view is the better one. With the {01d7:00000000} tactic, I am sure of victory!
+
+@47.138.5
+This time we follow the Adviser's view and use the {01d7:00000000} tactic. The whole army must obey!
+
+@47.139.0
+...I cannot quite agree with the Adviser.
+
+@47.139.1
+Hmm... My view differs somewhat from the Adviser's...
+
+@47.139.2
+The Adviser says so, but I do not agree.
+
+@47.139.4
+My view differs somewhat from the Adviser's...
+
+@47.139.6
+This time I overrule the Adviser: we use {01d7:00000000}.
+
+@47.139.7
+This time we advance with the {01d7:00000000} tactic. Inform the whole army!
+
+@47.139.8
+There is certainly some sense in what the Adviser says... This time we advance with {01d7:00000000}.
+
+@47.140.0
+The Adviser and {00e0:"N"} are of one mind? Good! This time we use {01d7:00000000}.
+
+@47.140.1
+If the Adviser and {00e0:"N"} both agree, {01d7:00000000} is best.
+
+@47.140.2
+This time I accept the view of the Adviser and {00e0:"N"}: we use the {01d7:00000000} tactic.
+
+@47.140.4
+If the Adviser and {00e0:"N"} are both agreed, {01d7:00000000} is best here.
+
+@47.140.5
+This time I accept the view of the Adviser and of {00e0:"N"}: we use the {01d7:00000000} tactic.
+
+@47.141.0
+I agree with you, {055b}. This time I accept your view: we advance with {01d7:00000000}.
+
+@47.141.1
+That is a good idea. This time let us use {01d7:00000000}!
+
+@47.141.2
+Your view is convincing, {055b}. We will use {01d7:00000000}.
+
+@47.141.4
+That is a good idea. This time we advance with {01d7:00000000}.
+
+@47.141.5
+Your view is convincing, {055b}. Let us use {01d7:00000000}!
+
+@47.142.0
+What! You trust {00e0:"N"} even more than me, your Adviser!
+
+@47.142.1
+What is this? Then what on earth is an Adviser for?
+
+@47.142.2
+Hm, so {00e0:"N"}'s view is valued above mine...
+
+@47.142.3
+What! You trust {00e0:"N"} even more than me, the Adviser!
+
+@47.142.5
+Hm! So {00e0:"N"}'s view is valued above mine...
+
+@47.143.0
+What! My view is not even to be discussed, I hear!
+
+@47.143.1
+Hmm... Is my view not worth adopting?
+
+@47.143.2
+I went to the trouble of offering my view, and it was not even looked at. A pity...
+
+@47.143.3
+What! I hear my view is not even to be discussed!
+
+@47.143.4
+Hm... Is my view truly not worth adopting?
+
+@47.143.5
+I went to the trouble of offering my view, and it was not even looked at. A great pity...
+
+@47.144.0
+So my advice was taken? Then I must do my best on the field as well.
+
+@47.144.1
+So my advice has been adopted? If we win, my Deeds will be all the greater.
+
+@47.144.2
+So my proposal has been accepted? Good, it was worth speaking up.
+
+@47.144.3
+Now that my advice is taken, the next goal is to seize victory and earn greater Deeds.
+
+@47.144.4
+So my advice has been adopted? If we win, my Deeds will be greater still.
+
+@47.144.5
+It was my proposal. Good, it was worth speaking up.
+
+@47.145.0
+{00e0:"N"} and {0162:"N"} became somewhat better friends.
+
+@47.146.0
+The Morale of {00e0:"N"}'s unit rose by {01d7:00000000}.
+

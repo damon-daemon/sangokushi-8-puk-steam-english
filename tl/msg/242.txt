@@ -1,0 +1,69 @@
+@242.0.0
+Tactician {00ce:"N"}, afterwards
+
+@242.0.1
+{055b}, why would you leave me?
+
+@242.0.2
+My dream of uniting China has come true. I have no other wish left.
+
+@242.0.3
+I want to seek a new purpose in life and strive toward it.
+
+@242.0.4
+Please forgive me for deciding this on my own.
+
+@242.0.5
+Hm, if you truly mean it... Very well.
+
+@242.0.6
+You have always served our state well. You have my thanks!
+
+@242.0.7
+If ever you need anything,
+
+@242.0.8
+come to me freely. I will do all I can.
+
+@242.0.9
+do come to me. I will surely be of help.
+
+@242.0.10
+And so {00ce:"N"} decided to resign.
+
+@242.0.11
+The moment to set out has come at last.
+
+@242.0.12
+You have helped me all this time.
+
+@242.0.13
+{00ce:"N"}, it is hard to part with you.
+
+@242.0.14
+Do not worry. I only wish to watch quietly over what is to come.
+
+@242.0.15
+{00ce:"N"}, take care of yourself...
+
+@242.0.16
+I am sorry to make you worry to the very end.
+
+@242.0.17
+You too...
+
+@242.0.18
+Take care!
+
+@242.0.19
+Take good care!
+
+@242.0.20
+Even if the land fell into turmoil again, {00ce:"N"} had no mind to concern himself with it.
+
+@242.0.21
+Cut off from the world, {00ce:"N"} traveled on through perilous country and after many hardships reached Mount Emei, deep in the mountains of Sichuan.
+
+@242.0.22
+{00ce:"N"} resolved to live out his days there and began his training. Perhaps he may attain enlightenment and become an immortal...
+

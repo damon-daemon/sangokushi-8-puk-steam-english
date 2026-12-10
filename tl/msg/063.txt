@@ -1,0 +1,132 @@
+@63.0.0
+Assigning Work
+
+@63.1.0
+Decide the work of your retainers. Efficiency matters, but please consider what everyone wants.
+
+@63.2.0
+　　　　　　　◆Assigning work{R}　　　　　　　◆About Zeal{R}　　　　　　　◆What work to give{R}　　　　　　　　●Safety{R}　　　　　　　　●Fortify{R}　　　　　　　　●Cultivate, Commerce{R}　　　　　　　　●Tech{R}{R}　　　　　　　◇Officers with great results
+
+@63.3.0
+ａ◆Assigning work{R}　The list shows who proposed what, so decide while looking at it.{R}　Click "Cultivate" and the others above to decide who takes each job.{R}　If everyone's proposals suit you, click ｃ"All Proposals" belowｃ to ｃassign the work as proposedｄ. You can still change it afterwards with "Cultivate" and the others.{R}{R}ａ◆About Zeal{R}　When you assign work other than what was proposed, watch the "Zeal". With too little Zeal, officers will not work, so decide whether to assign the proposed work or none at all.
+
+@63.4.0
+ａ◆What work to give{R}　The jobs are "Cultivate", "Commerce", "Tech", "Fortify" and "Safety": you must decide which to focus on. Each job is explained below.{R}{R}{R}　ｂ●Safety (ability used: WAR){R}　　Do this first.{R}　　With low Safety the Population falls, bandits appear and enemy plots succeed more easily: very dangerous.
+
+@63.5.0
+　　High Safety raises taxes and helps the Population grow.{R}　ｂ●Fortify (ability used: INT){R}　　Raises the city's Defense.{R}　　Low Defense on the front line is dangerous: fortify early.{R}　　The rest can wait.{R}{R}　ｂ●Cultivate, Commerce (CHA for Cultivate, POL for Commerce){R}　　Cultivate raises Land: more Food at the autumn harvest.{R}　　Commerce raises the taxes received each season.{R}　　Cultivate in spring/summer, Commerce in autumn/winter?{R}　　It depends on the situation.
+
+@63.6.0
+　ｂ●Tech (ability used: INT){R}　　Raising Tech adds unit types and weapons for battle.{R}　　Also, a high-Tech city needs less gold to form units.{R}　　So front-line cities should have the highest Tech.{R}　　But do not neglect the other domestic work either.{R}　　Weigh all of this.{R}{R}ｂ◇Officers with great results{R}　At the next Council, the results of the work are reported.{R}　Those with especially great results can be rewarded.{R}　A reward is always welcome, and spurs them on next time.
+
+@63.7.0
+Unit Info
+
+@63.8.0
+The officer leading a unit and the state of the unit's soldiers. Watch the Morale above all.
+
+@63.9.0
+　　　　　　　◆Most important info
+
+@63.10.0
+ａ◆Most important info{R}　Here are the most important items.{R}{R}　ｂ●Health, Stamina{R}　　The officer's condition. Officers can also be wounded in duels.{R}　ｂ●Morale{R}　　The unit's Morale. Low Morale weakens the unit.{R}　ｂ●Wounded{R}　　The number of wounded. They recover through healing plots.{R}　ｂ●Tactic P{R}　　The points needed to use Tactics. They recover over time.
+
+@63.11.0
+Choosing a Tactic
+
+@63.12.0
+Come on, beat them with a Tactic! Which Tactic will work?
+
+@63.13.0
+　　　　　　　◆Choosing a Tactic{R}　　　　　　　◆Using and recovering Tactic points{R}　　　　　　　◆About the predicted effect{R}　　　　　　　◆About the success rate
+
+@63.14.0
+ａ◆Choosing a Tactic{R}　Now you choose which Tactic to use.{R}　The left shows the success rate, the right the predicted effect.{R}　Some Tactics, such as Disrupt, have ｃextra effects, so do not judge byｃ the damage ｃaloneｄ.{R}{R}ａ◆Using and recovering Tactic points{R}　Using a Tactic costs Tactic points.{R}　Costly Tactics are strong, but if you use them you will soon be unable to use any Tactic, so think ahead when you decide.{R}{R}　Tactic points recover slowly over time.
+
+@63.15.0
+ａ◆About the predicted effect{R}　On the right, the light/dark boundary is a normal attack.{R}　Blue line: effect on success; pink line: effect on failure.{R}　A failure can do even less than a normal attack.{R}{R}{R}ａ◆About the success rate{R}　The success rate depends on your Mastery of the Tactic.{R}　Practise it with "Drill" at the "Barracks".{R}　Using it in real battle also raises Mastery.{R}　Surely you have a Tactic you have mastered well.
+
+@63.16.0
+Choosing the Era
+
+@63.17.0
+Choose the era in which to start the game. Use the map and description on the left for reference.
+
+@63.18.0
+　　　　　　　◆Choosing a period{R}　　　　　　　◆Choosing a scenario{R}{R}　　　　　　　◇If you cannot decide
+
+@63.19.0
+ａ◆Choosing a period{R}　First choose the era you want to play under "Period".{R}　Each is titled after a great event, so choosing is easy.{R}　Click a period to show its years; if the one you want is not there, choose another period.{R}　By the way, cities with a white frame along the border hold wandering armies.{R}　Daring to survive a harsh age in such a plight is fun too.
+
+@63.20.0
+ａ◆Choosing a scenario{R}　Next comes "Scenario".{R}　Choose a year and a map and description appear on the left.{R}　Unsure who appears? Go on, and come back if you dislike it.{R}　The "Chronicle of the Late Han" lists when famous people appear.{R}{R}{R}ｂ◇If you cannot decide{R}　Press "Cancel" to return to the title screen and start from "Recommended scenarios": an easy way to pick a key figure.
+
+@63.21.0
+Choosing an Officer
+
+@63.22.0
+Now, decide who you will be! Who will it be? A skilled hero is fine, but struggling on with a weak one is fun too!
+
+@63.23.0
+　　　　　　　◆Finding an officer to play{R}　　　　　　　◆Unselecting an officer{R}　　　　　　　◆Multiplayer{R}　　　　　　　◆Founding a new force{R}　　　　　　　◆Placing new officers
+
+@63.24.0
+ａ◆Finding an officer to play{R}　At first so many people are shown that choosing is hard.{R}　Then click "Name" or "Status" in the list to sort it.{R}{R}{R}　Or click the "Force" button above: the list shows only the officers of the force you pick on the map.{R}{R}　To play ｃnew officers you created, click "All Registered"ｄ.{R}{R}　Click a name to see that officer's details.
+
+@63.25.0
+ａ◆Unselecting an officer{R}　Once chosen from the list, the officer's face appears below.{R}　To undo the choice, click the list once more.{R}{R}ａ◆Multiplayer{R}　Up to 8 people can play together.{R}　The player changes every turn and whenever a yes/no question comes up, so please take turns.
+
+@63.26.0
+ａ◆Founding a new force{R}　With your new officers you can found a new, fictional force.{R}　One new officer is the Ruler, and up to 9 other new officers can serve as retainers from the start.{R}　A new force is founded in an empty city.{R}{R}　First click the "New Force" button below the list. Then choose the new officer to be Ruler, the empty city for the force, and the new officers to serve as retainers.
+
+@63.27.0
+ａ◆Placing new officers{R}　If you have many new officers who neither play nor join a new force, click "Place" below the list to decide where they start. If you do not decide, they are placed automatically.{R}{R}{R}　Hmm, there are still too many people. If they confuse you, why not take this chance to read "Romance of the Three Kingdoms"? It is great fun!
+
+@63.28.0
+Settings
+
+@63.29.0
+Phew, when and with whom to start? Decided! Then please set up the game, for it is about to begin!
+
+@63.30.0
+　　　　　　　◆Settings you cannot change later (left){R}　　　　　　　◆Settings you can change later
+
+@63.31.0
+ａ◆Settings you cannot change later{R}　The left side holds the starting conditions.{R}　They are fixed once the game begins, so think carefully.{R}{R}　ｂ●Registered officers{R}　　Whether new officers appear. With "Some appear", unplaced ones do not.{R}　ｂ●Difficulty{R}　　How hard the game is. Starting at Beginner may be best...{R}　ｂ●Mode{R}　　Personalities and relations historical or invented. You might meet a Lu Bu full of Honor.
+
+@63.32.0
+ａ◆Settings you can change later{R}　Next, the right side. These can be changed after the game begins.{R}　ｂ●Message time{R}　　How long messages stay on screen.{R}　　With "Infinite" nothing goes on until you click.{R}　ｂ●BGM{R}　　Whether music plays. Do listen to it.{R}　ｂ●Sound{R}　　Whether sound effects play. They make you feel you are there.
+
+@63.33.0
+Scenarios
+
+@63.34.0
+These are especially exciting eras. Even if you do not know the story, choose a title you like.
+
+@63.35.0
+　　　　　　　◆"Cao Wei", "Shu Han", "Sun Wu"{R}　　　　　　　◆Scenarios besides Wei, Shu and Wu
+
+@63.36.0
+ａ◆"Cao Wei", "Shu Han", "Sun Wu"{R}　Each title holds scenarios from times of great change for Wei, Shu or Wu; choose one, then a scenario in it.{R}{R}　Wei is the largest force: recommended for beginners.{R}　Shu has Liu Bei, Guan Yu and Zhang Fei of the "Oath of the Peach Garden", and the famed Tactician Zhuge Liang.{R}　Wu has many reliable generals and Zhou Yu, "the handsome Zhou", who crushed Cao Cao at the famous "Battle of Chibi".
+
+@63.37.0
+ａ◆Scenarios besides Wei, Shu and Wu{R}　These scenarios draw on various great events.{R}　Click one, then choose among the key figures of that time.{R}　If you do not know whom to choose, you may also click a face.{R}{R}　If you know the story of "Romance of the Three Kingdoms", you can follow it, or help those who fell into sorrow.{R}{R}　If you do not know the story at all, it is fun to play freely first and then see what really happened.
+
+@63.38.0
+Choosing an Officer
+
+@63.39.0
+Hmm, all famous people. I really cannot tell whom to start with.
+
+@63.40.0
+　◆"Cao Wei", "Shu Han", "Sun Wu"{R}　◆Scenarios besides Wei, Shu and Wu
+
+@63.41.0
+ａ◆"Cao Wei", "Shu Han", "Sun Wu"{R}　Click the buttons with triangle arrows above to show the scenarios.{R}　Once you have chosen a scenario and officer, click "Select".{R}{R}　Several people can play together too.{R}{R}　Some scenarios and officers face very hard situations, but overcoming them by any means is what makes the game fun!{R}　If you do not know the scenario, you may not know whom to choose, but all of them are great people, so none is too weak to manage.
+
+@63.42.0
+ａ◆Scenarios besides Wei, Shu and Wu{R}　Once you have chosen your officer, click "Select".{R}　The map and description on the left give a rough idea of the scenario and its people.{R}　Can't you tell how strong someone is from the face?{R}{R}　Everyone here is first-rate, so any choice is fine. But some face harsh situations.{R}{R}　After a game, why not play the same scenario as someone else?
+
+@63.43.0
+　　　　　Settings{R}(Being changed. Click "Next".){R}　　　　　■Details
+

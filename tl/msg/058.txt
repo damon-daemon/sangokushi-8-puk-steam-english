@@ -1,0 +1,204 @@
+@58.0.0
+March
+
+@58.1.0
+War has begun. Before you march, there are many things to check.
+
+@58.2.0
+　　　　　　　◆Attacking{R}　　　　　　　◆Under attack{R}　　　　　　　◆Reinforcements{R}　　　　　　　◆Forming the army{R}{R}　　　　　　　◇Unit types and weapons{R}{R}　　　　　　　■Details
+
+@58.3.0
+ａ◆Attacking{R}　ｃAny Status may marchｄ; Tacticians and officers need consent.{R}　Rulers and corps commanders can also attack via "From".{R}　Allies and coalition members cannot be attacked.{R}　Own or allied cities next to the target can send reinforcements.{R}　Against ｃthe coalition's targetｃ, coalition armies can help even if not adjacent.{R}{R}ａ◆Under attack{R}　Form an army from the officers in the city.{R}　You can also ask neighbouring cities for reinforcements.
+
+@58.4.0
+ａ◆Reinforcements{R}　Both attacker and defender can ask for reinforcements.{R}　Choose "Reinforcements" and click the cities to ask on the map.{R}　Up to 2 cities can be asked. A wandering army can ask too.{R}　ｂ●When attacking{R}　　‧Your own or allied cities next to the target city.{R}　　‧When attacking a coalition's target, cities of coalition members.{R}　ｂ●When under attack{R}　　‧Your own cities next to the city under attack.
+
+@58.5.0
+ａ◆Forming the army{R}ｂ1) Press "Agent" and choose the officers who march.{R}　　Do not pick by martial prowess alone. Choose resourceful, gifted officers who ｃknow tacticsｃ, the kind fit to be Adviser.{R}ｂ2) Choose the commander and the Adviser{R}　　The commander leads the army; the Adviser is its strategist.{R}　　When a ruler, corps commander or Prefect marches, that officer is the commander.{R}　　Without an Adviser nobody can devise plans, so always take one along, and choose a resourceful officer.
+
+@58.6.0
+ｂ3) Choose troops, unit types and weapons{R}　　Before forming the units, press "Battlefield" to check the terrain.{R}　　Use cavalry on open plains; where the ground is rough and horses struggle, infantry is better.{R}{R}　　Then the weapons. A force with high Tech and enough Tech points can build them. They are a great help in sieges: if you plan to take a castle, you need them.{R}　　If unsure, press "Unit List" or "Max Troops" below: they decide automatically. Very handy.
+
+@58.7.0
+ｂ◇Unit types and weapons{R}　There are many unit types, such as heavy infantry and light cavalry, but not all are available at first, and at the start there may be no weapons to choose.{R}　ｃThe unit types and weapons you can use depend on your force's Techｃ, so do not forget to raise the Tech of your cities steadily.{R}{R}　The cost of forming an army also differs by unit type and weapon. The higher the city's Tech, the cheaper it is.
+
+@58.8.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Friendship between agent's force and other forces{R}　‧Gold, Food and Troops of the city marching out{R}　‧Gold, Food and Troops of the city attacked{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Issuer's (proposer's) privilege (if one is used){R}　↓Agent's AP: 50
+
+@58.9.0
+Buy Food
+
+@58.10.0
+This buys Food. If the city has no merchant, there can be no trade.
+
+@58.11.0
+　　　　　　　◆Buying Food{R}{R}　　　　　　　■Details
+
+@58.12.0
+ａ◆Buying Food{R}　Food is bought from merchants and stored in the city's granary.{R}　A city without a merchant cannot trade.{R}　The map shows where merchants come from.{R}　Large cities always have one.{R}{R}　Tacticians and officers need their superior's consent.
+
+@58.13.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's skill "Trade"{R}{R}ｂ[Effects]{R}　↑City Food{R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↓City gold
+
+@58.14.0
+ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Issuer's (proposer's) privilege (if one is used){R}　↓Agent's AP: 50
+
+@58.15.0
+Sell Food
+
+@58.16.0
+This sells Food to merchants. Without a merchant in the city you cannot sell. And do not sell it all!
+
+@58.17.0
+　　　　　　　◆Selling Food{R}{R}　　　　　　　■Details
+
+@58.18.0
+ａ◆Selling Food{R}　　Food is sold to merchants, and the gold goes into the city's treasury.{R}　　A city without a merchant cannot trade.{R}　　The map shows where merchants come from.{R}　　Large cities always have one.{R}{R}　　Tacticians and officers need their superior's consent.
+
+@58.19.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑City gold{R}　↑Agent's Deeds and Fame{R}　↑Agent's POL XP{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↓City Food
+
+@58.20.0
+ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Issuer's (proposer's) privilege (if one is used){R}　↓Agent's AP: 50
+
+@58.21.0
+Conscript
+
+@58.22.0
+This raises soldiers from the people of the city. You need not wait for the council: it begins at once.
+
+@58.23.0
+　　　　　　　◆About Conscript{R}　　　　　　　◆Whom to send{R}　　　　　　　◆The new soldiers{R}{R}　　　　　　　★Note{R}{R}　　　　　　　■Details
+
+@58.24.0
+ａ◆About Conscript{R}　Any Status may conscript; Tacticians and officers need consent.{R}　Conscription costs gold.{R}{R}ａ◆Whom to send{R}　An officer does it in person, so there is nothing to decide.{R}　When sending someone else, choose a charismatic officer.{R}{R}　Why?{R}　Because a charismatic officer raises more soldiers than others. The fall in the city's Safety is the same, though.
+
+@58.25.0
+ａ◆The new soldiers{R}　New soldiers join the city's Troops and are assigned to officers when the army marches. They have no special drill.{R}{R}ａ★Note{R}　Soldiers come from the city's people, so ｃconscription lowers the populationｃ.{R}　ｄThat means less income in gold and Food.{R}　Soldiers also eat Food: raise too many and the city may run a deficit.{R}　A poorly developed city needs supplies from the rear; once it has enough defenders, develop it.
+
+@58.26.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Agent's Deeds and Fame{R}　↑Agent's CHA XP{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↓City gold, Food and Population{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Issuer's (proposer's) privilege (if one is used){R}　↓Agent's AP: 50
+
+@58.27.0
+Rebel
+
+@58.28.0
+Hmm... Why? You do not want to take the honest path...?
+
+@58.29.0
+　　　　　　　◆What is rebellion?{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　■Details
+
+@58.30.0
+ａ◆What is rebellion?{R}　If a rebellion succeeds, you become a ruler.{R}　But is there no better way to become a ruler?{R}　Not that it is my place to say so.{R}{R}　Oh! So that is how it is!{R}　A rebel becomes an independent force in their own city, whatever their Status. A corps commander also gains the cities of Prefects in the corps who back the revolt.{R}{R}　Oh... You will still do it?
+
+@58.31.0
+ａ◆How to succeed{R}　Success depends on many conditions, such as ｃhow many support youｃｄ.{R}　It also matters to be on good terms with those of low Loyalty.{R}　If you fail... well, I am sorry.{R}{R}　If the rebellion is for everyone's good, no one can blame you...{R}　Please do not become someone later ages despise.
+
+@58.32.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Loyalty of the force's officers in the agent's city{R}　‧Kinship or sworn brotherhood between agent and the city's officers{R}　‧Bond between agent and the city's officers{R}　‧Agent's CHA{R}{R}ｂ[Effects]{R}　↓Bond of the agent with the target Prefect and ruler{R}　↓Bond of supporters with the target Prefect and ruler
+
+@58.33.0
+ｂ[On success]{R}　‧A new force is founded{R}{R}ｂ[On failure]{R}　↓Loyalty of the officers who backed the rebellion{R}{R}ｂ[Cost]{R}　↓Agent's strategy points{R}　↓Agent's AP: 50
+
+@58.34.0
+Found State
+
+@58.35.0
+Oh, you have finally made up your mind!! Do your best. I will help with all my strength!
+
+@58.36.0
+　　　　　　　◆What is founding a state?{R}　　　　　　　◆Before founding{R}{R}　　　　　　　◇After founding{R}{R}　　　　　　　■Details
+
+@58.37.0
+ａ◆What is founding a state?{R}　A wandering army claims an empty city as a new force.{R}　Followers may also propose it to the Leader.{R}　One word from the Leader, and the state is founded!{R}{R}ａ◆Before founding{R}　Will you be attacked right after founding?{R}　Is the city so sparsely peopled that no amount of domestic work will pay off?{R}　Do you have enough retainers?{R}　Please be sure to consider these points.
+
+@58.38.0
+ｂ◇After founding{R}　Once you are a new force...{R}　You start a step or two behind the other forces, so plodding along may not be enough.{R}　Recruit widely, keep on good terms with strong forces, hold cities that are hard to attack, and so on.{R}　While your force is weak, diplomacy matters.{R}　Look for talent with charisma and political vision.
+
+@58.39.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Cities of the agent's force{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↑Agent's Fame (the agent is always the Leader){R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Agent's AP: 50
+
+@58.40.0
+Wander
+
+@58.41.0
+Oh, what a pity... If you think that is best, then so be it...
+
+@58.42.0
+　　　　　　　◆If you wander{R}　　　　　　　◆Leader and Followers{R}　　　　　　　◆Council and cities{R}{R}　　　　　　　■Details
+
+@58.43.0
+ａ◆If you wander{R}　You give up all the cities you hold and become a wandering army.{R}　ｃYour trusted companions will surely follow youｄ.{R}　Some may disagree and become an independent force in your current city.{R}{R}ａ◆Leader and Followers{R}　From tomorrow you are the "Leader".{R}　Your retainers are called "Followers". Please stand by them in hardship.
+
+@58.44.0
+ａ◆Council and cities{R}　A wandering army still holds a council every season.{R}　You can do less, but you can befriend other forces or ｃmarch to seize another cityｄ. When you find a good empty city, press "Found State" under "Military" in the council to become an independent force.{R}　Soldiers can be recruited at the city's "Tavern".{R}　In a city you can also work on domestic affairs and drill. Doing so prepares well for founding a state.{R}{R}　In short, you must found a state somewhere one day. Until then, look for a suitable city, gather troops and strive for conquest.
+
+@58.45.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Officers of the agent's force{R}{R}ｂ[Effects]{R}　‧Leaves the coalition (if a member){R}　‧Alliances with other forces end (if any){R}　↓Gold, Food and Troops of the agent's force
+
+@58.46.0
+ｂ[On success]{R}　‧Agent's Status: Leader{R}　‧Supporters' Status: Follower{R}　↑Supporters' Loyalty{R}{R}ｂ[On failure]{R}　‧Agent's Status: Ronin{R}{R}ｂ[Cost]{R}　↓Agent's AP: 50{R}　↓Agent's strategy points
+
+@58.47.0
+Relocate
+
+@58.48.0
+Found a better city? Travelling light is the time to look around. Work hard toward founding a state!
+
+@58.49.0
+　　　　　　　◆What is relocating?{R}　　　　　　　◆If you are refused{R}{R}　　　　　　　■Details
+
+@58.50.0
+ａ◆What is relocating?{R}　The whole wandering army moves to another city.{R}　Before moving, it is safer to gather information with "Spy" in the council.{R}　You cannot burst into another force's territory: you must stop at the border.{R}{R}ａ◆If you are refused{R}　When moving into another city, you may be refused entry with your troops.{R}　Dismiss half the soldiers and you will be let in. But founding a state again then becomes harder, so think it over well.
+
+@58.51.0
+ａ■Details{R}{R}ｂ[Effects]{R}　‧Agent's city changes{R}　‧Friendship between agent's force and host force (when entering another force's city){R}　↑Agent's Deeds and Fame{R}{R}ｂ[If admitted freely]{R}　↑Friendship between agent's force and host force
+
+@58.52.0
+ｂ[If admitted after giving up troops]{R}　↑Host force's Troops{R}　↓Agent's force's Troops{R}　↓Friendship between agent's force and host force{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Agent's AP: 50
+
+@58.53.0
+Gift
+
+@58.54.0
+To get on good terms with other forces, you must send some gold. A small price before great deeds!
+
+@58.55.0
+　　　　　　　◆Effects of a gift{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　■Details
+
+@58.56.0
+ａ◆Effects of a gift{R}　Sending gold, Food, Troops and so on to another force raises Friendship.{R}　With high Friendship you are less likely to be attacked, and an alliance is easier to win.{R}{R}　Gifts can only go to a ruler or the ruler's Tactician. Gifts to a Tactician need the ruler's consent.
+
+@58.57.0
+ａ◆How to succeed{R}　Send a charismatic envoy. Someone with the skill "Eloquence" succeeds more easily.{R}　It is even better if the envoy is personally close to the other ruler or Tactician.
+
+@58.58.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's CHA and skill "Eloquence"{R}　‧Friendship between agent's force and target force{R}　‧Sworn foes: agent's ruler and target ruler{R}　‧Sworn foes: agent and target ruler{R}　‧Kinship or sworn brotherhood: both rulers{R}　‧Kinship or sworn brotherhood: agent and target ruler{R}　‧Bond between agent and target ruler
+
+@58.59.0
+ｂ[Effects]{R}　↑Agent's CHA XP{R}{R}ｂ[On success]{R}　↑Friendship between agent's force and target force{R}　↑Target city's Food (Food gift){R}　↑Target city's Troops (Troops gift){R}　↑Target city's gold (gold gift){R}　↑Agent's Deeds and Fame{R}　↓City gold (gold gift){R}　↓City Food (Food gift){R}　↓City Troops (Troops gift)
+
+@58.60.0
+ｂ[On success]{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↑Target ruler's items (item gift){R}　↓Issuer's (proposer's) items (item gift){R}{R}ｂ[On failure]{R}　↓Friendship between agent's force and target force{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Agent's AP: 50
+
+@58.61.0
+Demand
+
+@58.62.0
+This threatens another force. I do not like it, but it cannot be helped...
+
+@58.63.0
+　　　　　　　◆Making a demand{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　■Details
+
+@58.64.0
+ａ◆Making a demand{R}　You threaten another force and demand gold or Food.{R}　If they give in, they send the goods; if they refuse, Friendship falls.{R}{R}　Rulers, corps commanders and their Tacticians can do this, but a Tactician needs the superior's consent.{R}{R}　Threatening a weak force weakens it further, or gives you a pretext to feign anger and attack it.
+
+@58.65.0
+ａ◆How to succeed{R}　When sending someone else, choose an officer with political vision.{R}　An officer with the skill "Eloquence" will succeed with ease.
+
+@58.66.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Coalition or alliance between agent's force and target force{R}　‧Gold, Food and Troops of the target city{R}　‧Agent's POL and skill "Eloquence"{R}　‧Sworn foes: agent and target Prefect{R}　‧Sworn foes: issuer (ruler, corps commander) and target Prefect{R}{R}ｂ[Effects]{R}　↑Agent's POL XP
+
+@58.67.0
+ｂ[On success]{R}　‧Agent's force halts marches on the target force for that month{R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}ｂ[On failure]{R}　↓Friendship between agent's force and target force{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Agent's AP: 50
+

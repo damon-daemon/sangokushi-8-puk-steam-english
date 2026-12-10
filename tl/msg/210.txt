@@ -1,0 +1,72 @@
+@210.0.0
+Having learned where the "Sleeping Dragon", Zhuge Kongming, was to be found, Liu Bei one day took Guan Yu and Zhang Fei to Zhuge Liang's thatched cottage in Longzhong.
+
+@210.0.1
+Pardon me, is this the home of "Master Sleeping Dragon"?
+
+@210.0.2
+This is indeed the home of Master Zhuge Kongming. Who are you?
+
+@210.0.3
+I am Liu Bei, Liu Xuande. I have heard the master's great name and come to call on him.
+
+@210.0.4
+I am sorry to trouble you, but please announce me to the master.
+
+@210.0.5
+Unluckily, the master left on a journey ten days ago and has not returned.
+
+@210.0.6
+Not at home... When will he be back?
+
+@210.0.7
+I am sorry, I do not know either.
+
+@210.0.8
+When he travels, he is gone half a month at the least, a month at the most.
+
+@210.0.9
+If no one knows when he returns, waiting here is useless. Let us go back for today!
+
+@210.0.10
+A wasted trip. Next time let us find out that he is home before we come.
+
+@210.0.11
+...A pity. I will call again next month.
+
+@210.0.12
+Forgive me, but when the master returns, please tell him that Liu Bei called.
+
+@210.0.13
+I understand. I will be sure to tell him.
+
+@210.0.14
+Half a month after Liu Bei's visit, Zhuge Liang returned to the cottage.
+
+@210.0.15
+Xiaoyu, did anyone come while I was away?
+
+@210.0.16
+Master Cui Zhouping came. Hm, and then...
+
+@210.0.17
+Oh yes, Liu Bei Xuande came to call.
+
+@210.0.18
+Lord Liu Bei Xuande? Hm...
+
+@210.0.19
+He said he would call again once you were back. Why not go and visit him?
+
+@210.0.20
+Xiaoyu, I have plans of my own.
+
+@210.0.21
+...You mean going fishing with Master Huang Chengyan, do you not?
+
+@210.0.22
+...
+
+@210.0.23
+Do as you please, so long as you say where you are going when you leave.
+

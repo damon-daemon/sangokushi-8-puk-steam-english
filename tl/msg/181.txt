@@ -1,0 +1,60 @@
+@181.0.0
+One night, a civil official serving {00ce:"N"} called at {00ce:"N"}'s residence.
+
+@181.0.1
+{00ce:"N"}, we are surrounded by enemies on every side and stand alone.
+
+@181.0.2
+For the time being, how about a levy on the people's gold?
+
+@181.0.3
+A levy on gold?
+
+@181.0.4
+I mean the private funds of the people in the city.
+
+@181.0.5
+As far as I know, there are about 5000.
+
+@181.0.6
+We would use it for the war chest.
+
+@181.0.7
+What? That would stir the people's resentment.
+
+@181.0.8
+And yet our army is in dire straits.
+
+@181.0.9
+As long as it does not come to light, there will be no trouble. Please decide.
+
+@181.0.10
+{00ce:"N"},{R}accept the official's proposal?{R}Accept{R}Refuse
+
+@181.0.11
+True, this is no time to be choosy about means.
+
+@181.0.12
+Very well, set about it at once. Take care that no one notices.
+
+@181.0.14
+Under cover of night, {00ce:"N"} carried off the people's savings of 5000 gold.
+
+@181.0.15
+{008e:"N"}'s Gold rose by 5000.
+
+@181.0.16
+No. It will not do after all.
+
+@181.0.17
+It would be trouble if someone else got the same idea.
+
+@181.0.18
+Lock every storehouse at once. No one is to carry anything off.
+
+@181.0.19
+...Yes, understood.
+
+@181.0.20
+{00ce:"N"} had the storehouses locked so that no one could take the savings.
+

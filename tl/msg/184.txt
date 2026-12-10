@@ -1,0 +1,63 @@
+@184.0.0
+One day, Guan Yu was inspecting his territory and asked for a night's lodging at a local home.
+
+@184.0.1
+The master of the house was Guan Ding, a notable of the district. Sharing a surname, the two took to each other at once and talked freely.
+
+@184.0.2
+General Guan Yu's great name is known even to us country folk.
+
+@184.0.3
+To host a man as fine as you, General, will raise the name of my house as well.
+
+@184.0.4
+No, no, you honor me too much.
+
+@184.0.5
+Lord Guan Ding, is this young man your son?
+
+@184.0.6
+He is. My second son, Guan Ping.
+
+@184.0.7
+My name is Guan Ping. I have long heard of your great name, General.
+
+@184.0.8
+Like you, General, I am training in arms to save the world and its people.
+
+@184.0.9
+Good! No small ambition.
+
+@184.0.10
+Lord Guan Ding, I wish to take Guan Ping as my adopted son. What do you say?
+
+@184.0.11
+What? Do you mean it?
+
+@184.0.12
+I have always thought that if I had a son, I would raise him to be a mighty young warrior.
+
+@184.0.13
+I beg you.
+
+@184.0.14
+Father, I too wish to follow the General into battle.
+
+@184.0.15
+I understand. Your brother Guan Ning is at home, so do not worry about the family.
+
+@184.0.16
+I entrust Guan Ping to you.
+
+@184.0.17
+Good. Guan Ping, from now on let us fight side by side!
+
+@184.0.18
+Yes. I am young and untried; please teach me well.
+
+@184.0.19
+Guan Ping became Guan Yu's adopted son.
+
+@184.0.20
+The Fame of Guan Yu and Guan Ping rose by 100.
+

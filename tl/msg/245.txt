@@ -1,0 +1,108 @@
+@245.0.0
+The wandering army of {00ce:"N"}, afterwards
+
+@245.0.1
+{055b}, the fate of the realm is settled.
+
+@245.0.2
+The moment has passed. How useless I have been...
+
+@245.0.3
+No, the fault is not yours, {055b}.
+
+@245.0.4
+It is our strength that fell short. As your men, we are deeply ashamed.
+
+@245.0.5
+{055b}, you have done more than enough for me.
+
+@245.0.6
+{055b}, surely you do not mean...
+
+@245.0.7
+{055b}, as of today our army is disbanded.
+
+@245.0.8
+What are you saying!
+
+@245.0.9
+Under your command, {055b}, we will one day take the realm!
+
+@245.0.10
+{055b}, your feelings gladden me, but...
+
+@245.0.11
+Do you think there is any hope of winning against {00cf:"N"}, whose might is beyond compare?
+
+@245.0.12
+As I am now, I have no such power.
+
+@245.0.13
+It would be better for you to leave me and begin a new life.
+
+@245.0.14
+I serve no one but you, {055b}.
+
+@245.0.15
+To begin with, who can say that the age of {00cf:"N"} will last forever?
+
+@245.0.16
+Now is the time to build our strength and be ready to rise again when the chance comes.
+
+@245.0.18
+Will you truly not regret it? It is a hard road.
+
+@245.0.19
+Of course not. As long as I live, I will follow you always.
+
+@245.0.20
+To have a loyal retainer like you, I am fortunate indeed.
+
+@245.0.21
+I understand. I will keep your resolve in my heart and never forget it.
+
+@245.0.22
+{055b}, do you know that east of China there are islands beyond the reach of {00cf:"N"}?
+
+@245.0.23
+Hm, I have heard something of them.
+
+@245.0.24
+Why not build a great ship and sail there?
+
+@245.0.25
+Hm, that sounds interesting.
+
+@245.0.26
+Shall we seek our comeback there first?
+
+@245.0.27
+Yes! Then I will begin the preparations at once!
+
+@245.0.28
+{055b}, the day to put to sea has come at last.
+
+@245.0.29
+I have long awaited this day.
+
+@245.0.30
+Yes, I feel the same.
+
+@245.0.31
+Beyond the sea, my army, the army of {00ce:"N"}, will begin a new history.
+
+@245.0.32
+{055b}, first we must take that land!
+
+@245.0.33
+Yes!
+
+@245.0.34
+Good. Set sail!
+
+@245.0.35
+And so {00ce:"N"} and his men sailed for the far side of the sea to seek their comeback.
+
+@245.0.36
+Dreaming of the vast lands that lay beyond the boundless ocean...
+

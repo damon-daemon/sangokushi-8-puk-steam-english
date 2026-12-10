@@ -1,0 +1,675 @@
+@11.0.0
+{055b}, would you take me as your retainer?
+
+@11.0.1
+{055b}, would you let me work under your banner?
+
+@11.0.2
+I beg you, let me serve under your banner, {055b}!
+
+@11.0.3
+{055b}, please allow me to enter your service!
+
+@11.1.0
+I am resolved to serve you with my life, {055b}. I am in your hands!
+
+@11.1.1
+For you, {055b}, I would spare no toil. Let me fight at your side.
+
+@11.1.2
+See for yourself: I alone am a match for ten thousand. Allow me to serve you!
+
+@11.1.3
+I am quite confident in strategy. Do let me serve under {0110:"N"}.
+
+@11.1.4
+I am confident in my skill at arms. Do let me serve under {0110:"N"}!
+
+@11.1.5
+I have some confidence in strategy. Please let me serve!
+
+@11.1.6
+For you, {055b}, I would give my all. Please give me the chance to prove it.
+
+@11.1.7
+Will you not let me serve under {0110:"N"}?
+
+@11.2.0
+Lord {0110:"N"}, will you accept me into your service?
+
+@11.3.0
+{055b}, I never thought you would come to serve me.
+
+@11.3.1
+{055b}, I never thought you would agree to serve me.
+
+@11.3.2
+{055b}, I never thought you would consent to serve me.
+
+@11.3.3
+{055b}, I never thought you would be willing to serve me.
+
+@11.3.4
+{055b}, I did not expect you to agree to serve me.
+
+@11.3.5
+{055b}, I did not expect you to enter my service.
+
+@11.3.6
+{055b}, I did not expect you to consent to serve me.
+
+@11.3.7
+{055b}, I did not expect you to be willing to serve me.
+
+@11.3.8
+I am grateful for your wish to serve. I hope you will work hard from now on.
+
+@11.3.9
+I am glad to have you in my service, {055b}.
+
+@11.3.10
+I am touched by your wish to serve. Happily, I have gained one more I can rely on.
+
+@11.4.0
+Let the past be gone with the wind! I mean to win merit for you, {055b}. Watch and see!
+
+@11.4.1
+Let the past be gone with the wind! I mean to fight hard for you, {055b}. Pray watch and see.
+
+@11.4.2
+I apologize here for my past wrongs. Judge me by what I do from now on!
+
+@11.4.3
+I will do my utmost not to betray your hopes, {055b}.
+
+@11.4.4
+I will give what little strength I have, with all my heart.
+
+@11.4.5
+Thank you! I will strive not to betray your hopes.
+
+@11.4.6
+Yes! Then look forward to what I can do!
+
+@11.4.7
+Yes! I will give what little strength I have.
+
+@11.5.0
+Who would hire a sworn foe!? Go back quietly!
+
+@11.5.1
+I simply cannot trust you. Please leave!
+
+@11.5.2
+Sadly, {055b}, there is no place for your talents here. Please look for somewhere more fitting!
+
+@11.5.3
+As it happens, we have people enough. I cannot hire you.
+
+@11.5.4
+{055b}, there is truly no place for your talents here. Please look for somewhere more fitting! I am sorry.
+
+@11.6.0
+Lord {0110:"N"},{R}how shall we welcome {00df:"N"}?{R}Hold a banquet{R}Test martial skill{R}Test knowledge
+
+@11.7.0
+We shall hold a banquet to welcome you, {055b}.
+
+@11.7.1
+We shall hold a banquet to celebrate your joining us, {055b}.
+
+@11.8.0
+Ah! Such a welcome for me... I will serve you loyally.
+
+@11.8.1
+Such a welcome for me... I am deeply grateful.
+
+@11.8.2
+Ah! Such a welcome for me... I swear to be loyal to you forever, {055b}!
+
+@11.8.3
+Ah, such a welcome for me... I am humbled, and ill at ease.
+
+@11.9.0
+{00df:"N"}'s Deeds rose by {01d7:00000000}.
+
+@11.9.1
+{00df:"N"}'s Loyalty to {0110:"N"} rose by {01d7:01000000}.
+
+@11.10.0
+{055b}, will you answer the following question?
+
+@11.11.0
+I have seen how broad your knowledge is, {055b}.
+
+@11.11.1
+Do not neglect your daily studies from now on either.
+
+@11.12.0
+Yes, as you command!
+
+@11.12.1
+I will strive not to betray your hopes.
+
+@11.12.2
+Thank you!
+
+@11.12.3
+I will work hard not to betray your hopes.
+
+@11.12.4
+I will study hard, as you say.
+
+@11.13.0
+{00df:"N"}'s knowledge was recognized, and Deeds rose by {01d7:00000000}.
+
+@11.13.1
+{00df:"N"}'s Loyalty to {0110:"N"} rose by {01d7:01000000}.
+
+@11.14.0
+Hm, the question seems to have been a little too hard.
+
+@11.14.1
+Then I shall look to your studies in the days ahead!
+
+@11.15.0
+Yes, I understand.
+
+@11.15.1
+I will strive not to betray your hopes.
+
+@11.15.2
+Yes, I will give it all I have!
+
+@11.15.3
+Yes, I will work harder still!
+
+@11.16.0
+{055b}, let me test your skill at arms a little.
+
+@11.17.0
+{055b}, I do not mind another bout!?
+
+@11.17.1
+{055b}, I have not yet shown you all my skill.
+
+@11.17.2
+{055b}, if you wish, we can have another bout.
+
+@11.17.3
+{055b}, I have not yet shown all my skill.
+
+@11.17.4
+{055b}, are you satisfied with that!?
+
+@11.18.0
+Hm, {055b}, your skill at arms is fine indeed. I expect much of you.
+
+@11.19.0
+{00df:"N"}'s skill at arms was recognized, and Deeds rose by {01d7:00000000}.
+
+@11.19.1
+{00df:"N"}'s Loyalty to {0110:"N"} rose by {01d7:01000000}.
+
+@11.20.0
+I never thought I would lose... Truly, there is always someone stronger.
+
+@11.20.1
+I lost. If I trained harder...
+
+@11.20.2
+I lost... Truly, this place is full of strong officers!
+
+@11.20.3
+I was too careless. If I trained hard...
+
+@11.21.0
+{055b}, you have shown your strength. I hope you will work hard from now on!
+
+@11.22.0
+In which city should we found our state?
+
+@11.23.0
+Lord {00df:"N"}, please choose the city to found the state in.{R}{01d7:00000000}{R}{01d7:01000000}{R}{01d7:02000000}
+
+@11.24.0
+{01d7:00000000} has many people and grows fast, so it is the best place to found a state.
+
+@11.25.0
+{01d7:00000000} has much farmland and will not lack Food, so it is the best place to found a state.
+
+@11.26.0
+{01d7:00000000} is safe and easy to govern, so it is the best place to found a state.
+
+@11.27.0
+You are quite right. A city with many people is where soldiers can be raised.
+
+@11.28.0
+You are quite right. Good land and rich fields will keep us well fed.
+
+@11.29.0
+You are quite right. It is best to found a state in a city that is safe.
+
+@11.30.0
+Which has the upper hand, my force or {01d7:00000000}'s?
+
+@11.31.0
+Lord {00df:"N"},{R}please choose which force has the upper hand.{R}{0110:"N"}'s force{R}{01d7:00000000}'s force{R}Evenly matched
+
+@11.32.0
+As things stand, your force has the upper hand, {055b}.
+
+@11.33.0
+As things stand, {01d7:00000000}'s force has the upper hand.
+
+@11.34.0
+As things stand, it is truly hard to say which is stronger. One may call them evenly matched!
+
+@11.35.0
+Hm, it is probably as you say.
+
+@11.35.1
+Your view seems to agree with mine.
+
+@11.36.0
+Hm, it is probably as you say.
+
+@11.36.1
+We must work hard so that we do not fail.
+
+@11.37.0
+Hm, it is probably as you say.
+
+@11.37.1
+I too think the two sides are evenly matched now.
+
+@11.38.0
+Hm, you seem to rate our force too highly.
+
+@11.39.0
+Hm, it seems you rate our force too low.
+
+@11.40.0
+Hm, is that so? I see.
+
+@11.41.0
+Which has the upper hand, {01d7:00000000} or {01d7:01000000}?
+
+@11.42.0
+Lord {00df:"N"},{R}please choose which force has the upper hand.{R}{01d7:00000000}'s force{R}{01d7:01000000}'s force{R}Too close to call
+
+@11.43.0
+As things stand, {01d7:00000000}'s force has rather the upper hand.
+
+@11.44.0
+As things stand, {01d7:00000000}'s force has rather the upper hand.
+
+@11.45.0
+As things stand, it is hard to judge which is stronger. One may call them evenly matched.
+
+@11.46.0
+Hm, it is probably as you say.
+
+@11.46.1
+We must think of measures against {01d7:00000000}.
+
+@11.47.0
+Hm, it is probably as you say.
+
+@11.47.1
+We must think of measures against {01d7:00000000}.
+
+@11.48.0
+Hm, it is probably as you say.
+
+@11.49.0
+Hm, is that so? I see.
+
+@11.50.0
+Hm, is that so? I see.
+
+@11.51.0
+Hm, is that so? I see.
+
+@11.52.0
+As things stand, which force stands out more?
+
+@11.53.0
+Lord {00df:"N"},{R}please choose which force stands out more.{R}{01d7:00000000}'s force{R}{01d7:01000000}'s force{R}One the people trust
+
+@11.54.0
+As things stand, {01d7:00000000}'s force has the upper hand.
+
+@11.55.0
+As things stand, your force has the upper hand, {055b}.
+
+@11.56.0
+The force that has the people's trust stands out more.
+
+@11.57.0
+Hm, it is probably as you say.
+
+@11.58.0
+Hm, it is probably as you say.
+
+@11.59.0
+Hm, it is probably as you say.
+
+@11.60.0
+Hm, is that so? I see.
+
+@11.61.0
+Hm, is that so? I see.
+
+@11.62.0
+Hm, is that so? I see.
+
+@11.63.0
+{00df:"N"} could not enter {0110:"N"}'s service.
+
+@11.64.0
+{00df:"N"} entered {0110:"N"}'s service.
+
+@11.65.0
+All the officers of {011f:"N"} entered {0110:"N"}'s service too.
+
+@11.66.0
+{00df:"N"} entered {0110:"N"}'s service.
+
+@11.67.0
+{00df:"N"} became {0110:"N"}'s subordinate.
+
+@11.68.0
+Handed {01d7:00000000} gold over to {011f:"N"}.
+
+@11.69.0
+Withdrew {01d7:00000000} gold from {011f:"N"}.
+
+@11.70.0
+{055b}, our long-term goal now is to unite the land.
+
+@11.70.1
+From now on the realm is ours. Should we not think about what to do next?
+
+@11.71.0
+Lord {00df:"N"},{R}please choose the policy from here on.{R}Expand to the west{R}Build a land at peace{R}Build a Great Wall
+
+@11.72.0
+We should begin at once to expand our lands to the west.
+
+@11.73.0
+First secure our base at home: building a land at peace is the foremost task.
+
+@11.74.0
+The foreign tribes of the north trouble me greatly. We should think of a way to guard against them.
+
+@11.75.0
+Hm, it is as you say, {055b}.
+
+@11.75.1
+We shall begin the advance west as soon as preparations are complete.{05c4}
+
+@11.76.0
+Hm, it is as you say, {055b}.
+
+@11.76.1
+We must lose no time in setting up new institutions and new laws.
+
+@11.77.0
+Hm, it is as you say, {055b}.
+
+@11.77.1
+We must lose no time in drawing up plans and begin building the Great Wall.
+
+@11.78.0
+{055b}, the land has been united by {01d7:00000000}'s force.
+
+@11.78.1
+What should we do?
+
+@11.79.0
+Lord {00df:"N"},{R}please choose the policy from here on.{R}Hold out in the east{R}Submit to {01d7:00000000}{R}Resist to the last man
+
+@11.80.0
+For now it is best to flee east, secure a base there and wait for our chance.
+
+@11.81.0
+In the end, it is best to submit to {01d7:00000000}'s banner!
+
+@11.82.0
+Whatever comes, should we not try to resist to the very end?
+
+@11.83.0
+Hm, it is as you say, {055b}.
+
+@11.83.1
+Far to the east lies an island country where foreign tribes dwell. Should we make for that island?
+
+@11.84.0
+Hm, it is as you say, {055b}.
+
+@11.84.1
+It seems there is no other way. Shall we surrender next month?
+
+@11.85.0
+Hm, it is as you say, {055b}.
+
+@11.85.1
+Then shall we march as soon as preparations are complete?
+
+@11.86.0
+{055b}, two forces remain in the land: ours and {01d7:00000000}'s.
+
+@11.86.1
+What should we do to conquer the realm?
+
+@11.87.0
+Lord {00df:"N"},{R}please choose the plan to win the realm.{R}All-out war with {01d7:00000000}{R}Split the realm with {01d7:00000000}{R}Cease war, build strength
+
+@11.88.0
+Beating {01d7:00000000} and pressing the attack without pause is the shortest road to supremacy!
+
+@11.89.0
+The best plan is first to split the land in two with {01d7:00000000} and keep our strengths in balance.
+
+@11.90.0
+We should stop fighting for now. Only by building up our strength is there hope!
+
+@11.91.0
+Indeed, perhaps now is the time to settle it once and for all.
+
+@11.92.0
+Indeed, perhaps starting a war lightly is not the best plan.
+
+@11.93.0
+Indeed, perhaps we should put our fighting strength in order first, and then go to war.
+
+@11.94.0
+Hm, I am wondering whether there is another way...
+
+@11.95.0
+Hm, I am wondering whether there is another way...
+
+@11.96.0
+Hm, I am wondering whether there is another way...
+
+@11.97.0
+{055b}, {01d7:00000000} and {01d7:01000000} both have powerful forces.
+
+@11.97.1
+What should we do to win supremacy over the realm?
+
+@11.98.0
+Lord {00df:"N"},{R}please choose the plan to win the realm.{R}Decisive war on {01d7:00000000}{R}Decisive war on {01d7:01000000}{R}Split the realm in three
+
+@11.99.0
+We should defeat {01d7:00000000} first: that will open a broad road to your future.
+
+@11.100.0
+What matters most is to destroy {01d7:00000000} first. Only then is there hope.
+
+@11.101.0
+We should first build up strength enough to stand against {01d7:00000000} and {01d7:01000000}. Then our army has a future.
+
+@11.102.0
+Indeed, perhaps we should make {01d7:00000000} our enemy.
+
+@11.103.0
+Indeed, perhaps we should make {01d7:00000000} our enemy.
+
+@11.104.0
+Hm, that is the only way.
+
+@11.104.1
+In any case, we must first build up the strength of the state.
+
+@11.105.0
+Is that so? Perhaps that way is better.
+
+@11.106.0
+Is that so? Perhaps that way is better.
+
+@11.107.0
+Is that so? Perhaps that way is better.
+
+@11.108.0
+{055b}, what should we do to win supremacy over the realm?
+
+@11.109.0
+Lord {00df:"N"},{R}please choose the plan to win the realm.{R}Ease tension with {01d7:00000000}{R}All-out to defeat {01d7:01000000}{R}No war; build strength
+
+@11.110.0
+For now it would be fitting to form an alliance with {01d7:00000000}.
+
+@11.111.0
+First we should resolve to defeat {01d7:00000000}.
+
+@11.112.0
+For the time being we should seek to build up our strength.
+
+@11.113.0
+Hm, that is the only way.
+
+@11.113.1
+We must make an opening; I hope to ease the conflict with {01d7:00000000}.
+
+@11.114.0
+Hm, there is nothing else for it.
+
+@11.114.1
+If you have a good plan, bring it to me at once.
+
+@11.115.0
+Hm, there is nothing else for it.
+
+@11.115.1
+Hm, for now let us put the weight on strengthening domestic affairs!
+
+@11.116.0
+Is that so? Perhaps that way is better...
+
+@11.117.0
+Is that so? Perhaps that way is better...
+
+@11.118.0
+Is that so? Perhaps that way is better...
+
+@11.119.0
+{055b}, have you a plan for destroying {01d7:00000000}?
+
+@11.120.0
+Lord {00df:"N"},{R}please choose the strategy against {01d7:00000000}.{R}Build up our strength{R}Attack in waves by corps{R}Mass forces on one point
+
+@11.121.0
+As things stand, is it not more important to build up our strength first?
+
+@11.122.0
+As things stand, would attacking in waves with several corps not succeed more easily?
+
+@11.123.0
+As things stand, would it not be best of all to mass our troops and strike in one push?
+
+@11.124.0
+Hm, for now let it be as you say, {055b}.
+
+@11.125.0
+Hm, for now let it be as you say, {055b}.
+
+@11.126.0
+Hm, for now let it be as you say, {055b}.
+
+@11.127.0
+Is that so? Indeed, it may be as you see it!
+
+@11.128.0
+Is that so? Indeed, it may be as you see it!
+
+@11.129.0
+Is that so? Indeed, it may be as you see it!
+
+@11.130.0
+{055b}, which must we defeat first, {01d7:00000000} or {01d7:01000000}?
+
+@11.131.0
+Lord {00df:"N"},{R}please choose which force to oppose.{R}{01d7:00000000}'s force{R}{01d7:01000000}'s force{R}Not the time to attack
+
+@11.132.0
+As things stand, I think we should oppose {01d7:00000000}!
+
+@11.133.0
+As things stand, I think we should oppose {01d7:00000000}!
+
+@11.134.0
+As things stand, now is not the time to attack.
+
+@11.135.0
+Hm, it is probably as you say, {055b}.
+
+@11.136.0
+Hm, it is probably as you say, {055b}.
+
+@11.137.0
+Hm, it is probably as you say, {055b}.
+
+@11.138.0
+Is that so? Indeed, it may be as you see it!
+
+@11.139.0
+Is that so? Indeed, it may be as you see it!
+
+@11.140.0
+Is that so? Indeed, it may be as you see it!
+
+@11.141.0
+{055b}, whom should we oppose in the land as it is today?
+
+@11.142.0
+Lord {00df:"N"},{R}please choose which force to oppose.{R}{01d7:00000000}'s force{R}{01d7:01000000}'s force{R}{01d7:02000000}'s force
+
+@11.143.0
+As things stand, should we not perhaps oppose {01d7:00000000}?
+
+@11.144.0
+As things stand, should we not perhaps oppose {01d7:00000000}?
+
+@11.145.0
+As things stand, should we not perhaps oppose {01d7:00000000}?
+
+@11.146.0
+Hm, it is probably as you say, {055b}.
+
+@11.147.0
+Hm, it is probably as you say, {055b}.
+
+@11.148.0
+Hm, it is probably as you say, {055b}.
+
+@11.149.0
+Is that so? Hm, is it truly so?
+
+@11.150.0
+Is that so? Hm, is it truly so?
+
+@11.151.0
+Is that so? Hm, is it truly so?
+

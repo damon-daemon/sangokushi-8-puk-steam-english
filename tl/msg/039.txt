@@ -1,0 +1,171 @@
+@39.0.0
+Select and use a stratagem.
+
+@39.1.0
+Select and carry out a plot.
+
+@39.2.0
+Delegate the set units' actions.
+
+@39.3.0
+Delegate each unit's actions.
+
+@39.4.0
+Delegate actions with a set target.
+
+@39.5.0
+Cancel delegation and orders.
+
+@39.6.0
+The unit stands by.
+
+@39.7.0
+Withdraw the unit from battle.
+
+@39.8.0
+Cancel the selection.
+
+@39.9.0
+The unit enters the castle.
+
+@39.10.0
+The unit sorties from the castle.
+
+@39.11.0
+Put on equipment.
+
+@39.12.0
+Remove equipment: basic unit type.
+
+@39.13.0
+Normal melee attack.
+
+@39.14.0
+Normal ranged attack.
+
+@39.15.0
+Select and use a Tactic.
+
+@39.16.0
+Select and use a plot Tactic.
+
+@39.17.0
+Make a turncoat officer defect.
+
+@39.18.0
+Heal the wounded of 1 allied unit.
+
+@39.19.0
+Restore an allied unit with a status ailment.
+
+@39.20.0
+Put out fires next to the unit.
+
+@39.21.0
+Provoke 1 enemy unit into attacking the agent unit.
+
+@39.22.0
+Throw 1 enemy unit into confusion.
+
+@39.23.0
+Throw the enemy force into panic.
+
+@39.24.0
+Lowers the castle's Defense.
+
+@39.25.0
+Raises attack against castles, passes and guards.
+
+@39.26.0
+Lowers the guards' Morale.
+
+@39.27.0
+Damages the guards, or opens the gate.
+
+@39.28.0
+Makes all the Attacker's units fall back.
+
+@39.29.0
+Raises the Defense of castles and passes.
+
+@39.30.0
+Attackers in sight of the castle fight each other.
+
+@39.31.0
+Defenders in sight of the fort return to the castle.
+
+@39.32.0
+Halts enemy units on water.
+
+@39.33.0
+Raises the Morale of all allied units.
+
+@39.34.0
+Changes the wind direction.
+
+@39.35.0
+Changes the weather.
+
+@39.36.0
+Throws all enemy units into confusion or panic.
+
+@39.37.0
+Strikes units on the field with lightning.
+
+@39.38.0
+Conscripts guards on the spot.
+
+@39.39.0
+A powerful attack on 1 enemy unit.
+
+@39.40.0
+Attacks several units around the target.
+
+@39.41.0
+Disrupts the target and confuses it.
+
+@39.42.0
+A surprise attack that confuses the target.
+
+@39.43.0
+Strongest infantry Tactic. Panics the target.
+
+@39.44.0
+Strongest cavalry Tactic. Confuses the target.
+
+@39.45.0
+Fire arrows that damage and set fires.
+
+@39.46.0
+A powerful shot at the target.
+
+@39.47.0
+Shoots at several units around the target.
+
+@39.48.0
+Strongest archer Tactic. Confuses the target.
+
+@39.49.0
+Strikes enemy units with fire.
+
+@39.50.0
+Floods enemy units on water: damage and confusion.
+
+@39.51.0
+Drops rocks on enemy units on hills: damage and confusion.
+
+@39.52.0
+Strikes the enemy units around: damage and confusion.
+
+@39.53.0
+Strikes the city's weak points to wear down its defenses.
+
+@39.54.0
+Not enough Tactic points.
+
+@39.55.0
+Fire Arrow cannot be used in a storm.
+
+@39.56.0
+Fire has no effect on water: Fire Arrow cannot be used.
+

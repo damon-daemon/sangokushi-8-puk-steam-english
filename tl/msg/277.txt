@@ -1,0 +1,1269 @@
+@277.0.0
+Yangping Pass lies before Cao Cao...
+
+@277.0.1
+Hanzhong, the base of the Five Pecks of Rice sect, is a natural fortress. It will not fall easily.
+
+@277.0.2
+But until now they have never fought a real battle.
+
+@277.0.3
+With the Chancellor's great army before their eyes, they are certain to waver.
+
+@277.0.4
+If we strike at the enemy's weak points, victory will surely be ours.
+
+@277.0.5
+Well said. That Zhang Lu has no wish to fight either, I think.
+
+@277.0.6
+If we can bring him to submit without trouble, so much the better...
+
+@277.0.7
+Special victory conditions{R}- None
+
+@277.0.8
+Special defeat conditions{R}- The player's officer is captured or retreats
+
+@277.0.9
+Branch condition{R}- Zhang Lu submits
+
+@277.1.0
+Late that night the soldiers of Wei, worn out by the long march, all fell fast asleep.
+
+@277.2.0
+The enemy may be poor fighters, but ordinary means will not bring us victory.
+
+@277.3.0
+Indeed. Their defenses are tight; we cannot move the troops lightly.
+
+@277.3.1
+Let the soldiers rest well today.
+
+@277.4.0
+You are right... I shall rest. All of you, rest as well.
+
+@277.5.0
+And when the whole army was asleep...
+
+@277.6.0
+The enemy!! The enemy is upon us!! Aaah...!
+
+@277.7.0
+The units of Xiahou Yuan and Zhang He were wholly unprepared for the night raid, and the soldiers thought only of fleeing.
+
+@277.8.0
+You there, general! I am Zhang He.
+
+@277.8.1
+You shamed me last time, and today I will wipe that out! Come, let us fight!
+
+@277.9.0
+I will not lose to you so easily. Come!!
+
+@277.10.0
+Hmph, now you know my strength!!
+
+@277.11.0
+Wait!! Was it you who raided our camp in the night?
+
+@277.12.0
+And if it was, what can you do about it?
+
+@277.13.0
+I will not forgive you!! I will have your head!
+
+@277.14.0
+We have our revenge. Men, do not let your guard down!
+
+@277.15.0
+I am Pang De. I have come to fight in return for Lord Zhang Lu's kindness.
+
+@277.15.1
+Traitor Cao, taste my blade!
+
+@277.16.0
+Pang De, retainer of Ma Chao, Prefect of Xiliang, was famed for his valor; there was no one in Wei who did not know of him.
+
+@277.17.0
+Pang De...! I have never forgotten how gallantly he fought in the war against Ma Chao.
+
+@277.17.1
+Is there no way to make him my retainer?
+
+@277.18.0
+Then I have an idea.
+
+@277.18.1
+Zhang Lu has a retainer called Yang Song.
+
+@277.18.2
+The man is known for his greed. Why not send him treasure and have him slander Pang De before Zhang Lu?
+
+@277.19.0
+Good... I leave the matter to you!
+
+@277.20.0
+Cao Cao said more than once that he wished to make Pang De his retainer...
+
+@277.20.1
+So Jia Xu devised a plan: to use Yang Song, Zhang Lu's confidant, to bring Pang De under suspicion of treason.
+
+@277.20.2
+Jia Xu sent a secret envoy, who went to Yang Song with a golden breastplate.
+
+@277.21.0
+I come as envoy of Cao Cao, Duke of Wei. First, please read this letter.
+
+@277.21.1
+And this breastplate of gold is a small token of our lord's regard.
+
+@277.22.0
+At the sight of the gleaming gold, Yang Song's heart was greatly shaken.
+
+@277.22.1
+And when he had read the letter, nothing was left of his loyalty.
+
+@277.23.0
+I understand the Duke of Wei's wishes. Tell him to await my good news.
+
+@277.24.0
+Pang De's position grew ever harder. Suspected of disloyalty by Zhang Lu, he had no one to stand up for him.
+
+@277.24.1
+So he made up his mind to charge the army of Wei and die on the battlefield.
+
+@277.25.0
+Brothers who have followed me, Pang De: forgive me. Our lives end here.
+
+@277.25.1
+Men, fight with all you have and leave no regrets behind. Forward!
+
+@277.26.0
+Meanwhile Cao Cao's side had been watching Pang De's camp all along, meaning to lure him into a trap.
+
+@277.27.0
+Pang De's unit seems to have moved out. Everyone, act according to the plan!
+
+@277.28.0
+Pang De had sallied out sworn to die, but he fell into the trap and was easily captured.
+
+@277.29.0
+Pang De, why throw your life away for the likes of Zhang Lu? Why not serve me instead?
+
+@277.30.0
+I have nowhere left to return to. If you will have me, I, Pang De, will serve you.
+
+@277.31.0
+Oh, will you! A famed general like you is more than I could have hoped for!
+
+@277.32.0
+And so Pang De went over to Cao Cao.
+
+@277.33.0
+You there, name yourself! Come and fight me, Xu Chu!
+
+@277.34.0
+I am Zhang Wei! We will never yield this ground to you!!
+
+@277.35.0
+A fellow like that is no match for me. Hahahaha.
+
+@277.36.0
+Disaster... foes on every side, hemmed in by the enemy. Is this the end of me, Zhang Lu...?
+
+@277.37.0
+Zhang Lu has no strength left to fight. These are his death throes.
+
+@277.37.1
+Urge him to surrender... To win his heart is the shortest road.
+
+@277.38.0
+Urge Zhang Lu to surrender?
+
+@277.39.0
+Zhang Lu, you can fight no longer. Surrender, and I will treat you well.
+
+@277.40.0
+...Very well. I surrender.
+
+@277.41.0
+No, he must be subdued by force. He must learn how strong we are...
+
+@277.42.0
+After his victory at Yangping Pass, Cao Cao wiped out the last resistance left in Hanzhong.
+
+@277.42.1
+But Hanzhong had only just been taken, and while the people were still unsettled, another power was seeking to invade...
+
+@277.43.0
+Having won the hearts of the people of Hanzhong, Cao Cao set his sights next on Shu.
+
+@277.43.1
+Liu Bei had only just taken Shu and was still unprepared. To seize it now would be no hard task.
+
+@277.43.2
+Cao Cao decided to attack first Baxi, which Zhang Fei defended.
+
+@277.44.0
+Yangping Pass held far more stubbornly than expected, and Cao Cao also had to guard against an invasion by Wu, so he pressed no further and withdrew.
+
+@277.44.1
+But that did not mean he had given up Hanzhong: it was a key place he could not ignore if he was to unify the land.
+
+@277.44.2
+Cao Cao watched like a tiger for his next chance.
+
+@277.45.0
+Cao Cao, victor at Yangping Pass, bent all his strength to crushing the remnants, and Hanzhong was now largely his.
+
+@277.45.1
+But Cao Cao had no time to rest,
+
+@277.45.2
+for the army of Shu, led by the old Shu general Huang Zhong as commander, was closing in on Mount Dingjun.
+
+@277.45.3
+Cao Cao sent Xiahou Yuan, one of Wei's veteran generals, with a force to hold Mount Dingjun.
+
+@277.45.4
+Xiahou Yuan, Mount Dingjun is the key to the defense of Hanzhong.
+
+@277.45.5
+Be on your guard against the enemy's plots. Remember: make them impatient, and do not give battle lightly yourself.
+
+@277.45.6
+Your style name is Miaocai, "wondrous talent". This time let me, Cao Cao, see that wondrous talent of yours.
+
+@277.45.7
+Yes! I, Miaocai, will not fail the King of Wei's hopes!
+
+@277.45.8
+Special victory conditions{R}- Destroy all enemies within 30 turns
+
+@277.45.9
+Special defeat conditions{R}- Xiahou Yuan is captured{R}- Xiahou Yuan retreats
+
+@277.45.10
+Special defeat conditions{R}- The player's officer is captured or retreats
+
+@277.45.11
+Branch condition{R}- None
+
+@277.46.0
+You look like a general of some name. Come, let us see who is the better!!
+
+@277.47.0
+Very well, I accept your challenge! I am Chen Shi. Strike!
+
+@277.48.0
+The enemy general Chen Shi is caught! Lock him up!!
+
+@277.49.0
+Is that general in the distance Xiahou Shang?
+
+@277.49.1
+That fellow has caught Chen Shi.
+
+@277.49.2
+Lord Fa Zheng, is there no good way?
+
+@277.50.0
+As I see it... why not advance camp by camp and draw slowly nearer to the enemy's lines?
+
+@277.50.1
+The enemy is bent on defense, but if we close in step by step like that, they are sure to grow restless.
+
+@277.50.2
+Then they will come out to meet us of their own accord.
+
+@277.51.0
+The guest turned host... A splendid plan. Carry it out at once!
+
+@277.52.0
+The army of Shu adopted Fa Zheng's plan and moved its camp little by little toward Xiahou Shang's.
+
+@277.52.1
+Xiahou Shang began to fret. Just as Fa Zheng had foreseen, he could hardly wait to settle things with the army of Shu.
+
+@277.53.0
+The plan seems to have worked... Xiahou Shang has already lost his head.
+
+@277.54.0
+Xiahou Shang's army is provoked.
+
+@277.55.0
+Ha, he comes to us of his own accord. Men, take him alive!
+
+@277.56.0
+We must not miss this moment.
+
+@277.57.0
+Yes, sir!!
+
+@277.58.0
+By Fa Zheng's plan, Xiahou Shang was caught with ease.
+
+@277.58.1
+With his nephew taken, Xiahou Yuan too could not hide his unease.
+
+@277.59.0
+Xiahou Shang was captured.
+
+@277.60.0
+Good, the enemy fort is ours! Well done, all of you.
+
+@277.60.1
+After this, taking Mount Dingjun will be as easy as reaching into a bag.
+
+@277.61.0
+General Huang Zhong, we found fine horses and well-made rams in this fort.
+
+@277.62.0
+That is splendid... General Huang Zhong, by rights these should go to your unit.
+
+@277.62.1
+Then our army's fighting strength has grown again.
+
+@277.63.0
+In that case, I will not stand on ceremony: from now on, let my men be a heavy cavalry unit.
+
+@277.63.1
+I expect even greater efforts from you all!
+
+@277.64.0
+Huang Zhong's unit became heavy cavalry.{R}Huang Zhong's unit was equipped with rams.
+
+@277.64.1
+Meanwhile, in Cao Cao's camp...
+
+@277.65.0
+The enemy general Fa Zheng is formidable. Xiahou Yuan, find a way to get rid of Fa Zheng first.
+
+@277.65.1
+Without Fa Zheng, Huang Zhong is sure to grow anxious...
+
+@277.66.0
+Ha, I have found you at last, Xiahou Yuan! Beat you and the victory is ours! Charge!!
+
+@277.67.0
+Enough of your insolence! I will make you bring about your own ruin!!
+
+@277.68.0
+I will not lose to the young! Soldiers of Wei, charge!!
+
+@277.69.0
+Xiahou Yuan was captured.{R}Cao Cao's army was defeated.
+
+@277.70.0
+A report! Lord Fa Zheng has been captured.
+
+@277.71.0
+What! Hmph, that accursed traitor Cao... But we must not retreat!
+
+@277.71.1
+Men, follow me!! General Fa Zheng has left the field: all the more must we fight bravely!
+
+@277.72.0
+Fa Zheng is gone? Hmph! Huang Zhong's end is near. Men, let us settle it with the army of Shu!
+
+@277.73.0
+Aah, we cannot hold any longer... Retreat, quickly!!
+
+@277.74.0
+Cao Cao's army was defeated.
+
+@277.75.0
+You old wretch, do not think you can go on strutting about the battlefield.
+
+@277.75.1
+Now I will settle it with you. Come!!
+
+@277.76.0
+My blade has not grown old. I, Huang Zhong, accept your challenge!!
+
+@277.77.0
+That I... should be beaten...
+
+@277.78.0
+Now our army's morale is soaring. Victory is before our eyes!!
+
+@277.79.0
+Thanks to Xiahou Yuan's efforts, Cao Cao held Mount Dingjun.
+
+@277.79.1
+And so Wei took another step forward in its plan to conquer Hanzhong.
+
+@277.80.0
+Before the host led by the enemy general Huang Zhong, the army of Wei fought in vain and was defeated.
+
+@277.80.1
+The defeat was a heavy blow to Wei, which had no choice but to give up Hanzhong.
+
+@277.81.0
+Having won Hanzhong, Cao Cao made it his base of attack and marched on Jiameng Pass.
+
+@277.81.1
+But Jiameng Pass was held by Zhang Fei and many other generals; it was no place to be taken easily.
+
+@277.81.2
+The task of attacking the pass went to Zhang He, whose ability Cao Cao rated very highly.
+
+@277.81.3
+The enemy has placed his main force at Jiameng Pass.
+
+@277.81.4
+Zhang He, I give this task to you. Show me the bearing of a great general.
+
+@277.81.5
+But the enemy general is that Zhang Fei. Is Zhang He equal to fighting him?
+
+@277.81.6
+Of course. Lord Zhang He has won merit time and again; he is one of Wei's great generals.
+
+@277.81.7
+No one but General Zhang He can stand against Zhang Fei.
+
+@277.81.8
+Just so! Zhang He, I am counting on you. I await your good news.
+
+@277.81.9
+Yes, set your mind at ease! I will not fail the Chancellor's hopes.
+
+@277.82.0
+These reinforcements were somewhat out of the ordinary: all over the camp hung banners reading "Wine granted at the front".
+
+@277.82.1
+It looked like a festival. The Shu units led by Zhang Fei gave themselves up wholly to a feast such as they had never known.
+
+@277.82.2
+The Morale of all Shu units fell by 10.
+
+@277.83.0
+When those fools of Wei hear that more wine has come to our camp, they will surely think we have lost all will to fight.
+
+@277.83.1
+Good, the drinking and revelry end here. Men, now make ready to destroy the enemy!!
+
+@277.84.0
+The Morale of all Shu units rose by 20.
+
+@277.85.0
+Crush them in one rush and take the victory. Let those fellows learn how strong our army is!
+
+@277.86.0
+After several heavy blows from the army of Shu, the fighting spirit of Zhang He's army was no longer what it had been.
+
+@277.87.0
+Aah, they are strong. Nothing for it: retreat!
+
+@277.88.0
+{00e0:"N"}'s army was routed.
+
+@277.89.0
+Zhang He could not fail to know of Huang Zhong, famed for his valor and many feats of arms.
+
+@277.90.0
+So you are Huang Zhong? Mark this: today is the last time you swing a blade!
+
+@277.91.0
+Big words from a green boy who knows nothing. Be a good lad and fall back!
+
+@277.92.0
+Lord Zhang He,{R}how will you answer?{R}No match for me, dotard!{R}Young, yet your equal!
+
+@277.93.0
+An old relic like you is no match for me. I will strike you dead in one blow!
+
+@277.94.0
+What!! Watch me knock that arrogance out of you!
+
+@277.94.1
+Men, beat this whelp still wet behind the ears, and let him learn how strong our army is!
+
+@277.95.0
+Aah... this is alarming. The enemy's morale is soaring...
+
+@277.96.0
+Huang Zhong's Morale rose by 10.
+
+@277.97.0
+If we lose now, all is over. Old he may be, but he is still a famed general of Shu. Do not take him lightly: attack with all your might!
+
+@277.98.0
+Curse it, the enemy's spirit is extraordinary. No, I must not panic...
+
+@277.99.0
+Huang Zhong's unit fell into confusion.
+
+@277.100.0
+Watching the enemy camp from afar, Zhang He saw Zhang Fei alone, gulping down wine at his ease.
+
+@277.100.1
+That Zhang Fei should lose himself in wine with a great enemy before him filled Zhang He with rage; he longed to smash him at one blow.
+
+@277.101.0
+Lord Zhang He,{R}charge Zhang Fei's camp?
+
+@277.102.0
+I will not suffer such behavior from anyone on a battlefield! Kill them! Bring me Zhang Fei's head.
+
+@277.103.0
+Zhang He fell for Zhang Fei's trick.
+
+@277.103.1
+Zhang He's unit is provoked by Zhang Fei.
+
+@277.104.0
+...That must be a trap. Let none of you fall for his provocation!
+
+@277.105.0
+Are those fellows afraid of us! Hmph, cowards, the lot of them.
+
+@277.105.1
+Well then, let us drink! Bring wine!!
+
+@277.106.0
+Zhang Fei's unit fell into confusion.
+
+@277.107.0
+I am Zhang He. Enemy general, have at you!
+
+@277.108.0
+I accept your challenge. I, Lei Tong, will not lose, for the sake of Shu!
+
+@277.109.0
+Hmph, not worth a blow. Is there no one with more skill!
+
+@277.110.0
+So you are Zhang Fei of Yan? A fine chance to test my skill. Come on!
+
+@277.111.0
+The coward who fled from me at Changban still talks big. This time I will teach you a lesson!
+
+@277.112.0
+Ah, you are a hard one. I took you too lightly. Next time it will not be so easy!
+
+@277.113.0
+The duel ended with no victor, but Zhang He, who had fought Zhang Fei to a draw, was praised without end.
+
+@277.113.1
+The Morale of all Wei units rose by 5.
+
+@277.114.0
+Thanks to Zhang He's valor, the army of Wei took Jiameng Pass.
+
+@277.114.1
+For Cao Cao to make his dream of conquering Shu come true, the great barrier before him was Jiange...
+
+@277.115.0
+Before the soldiers of Shu led by the enemy general Zhang Fei and others, Cao Cao's army was soon defeated.
+
+@277.115.1
+Cao Cao felt keenly that attacking the army of Shu was no easy thing...
+
+@277.116.0
+The army of Wei held Mount Dingjun against the onslaught of the army of Shu under Huang Zhong. Yet Shu, its edge undulled, pressed on step by step to the Han River.
+
+@277.116.1
+The two armies faced each other across the river. Should Wei be badly beaten here, Hanzhong might be lost.
+
+@277.116.2
+The army of Shu had to be driven back now. Cao Cao gave this vital battle to the valiant Xu Huang.
+
+@277.116.3
+What trick is Kongming up to this time? I cannot guess it.
+
+@277.116.4
+Zhuge Liang is in the enemy camp. We must not be careless!
+
+@277.116.5
+On no account act rashly.
+
+@277.116.6
+Hm. In any case Kongming is your opponent. Xu Huang, be sure to act with caution.
+
+@277.116.7
+I await your good news.
+
+@277.116.11
+Branch condition{R}- Xu Huang retreats or is captured{R}- While the fort has fallen
+
+@277.117.0
+You are Liu Bei's adopted son, are you? Showing off again.
+
+@277.118.0
+Silence! Slight me, and you will pay for it!
+
+@277.119.0
+Hmph, that has taught you! I will let you go for today!
+
+@277.120.0
+What? The enemy's army has already crossed the river.
+
+@277.121.0
+Kongming's idea, no doubt! With the river at their backs the enemy has no retreat.
+
+@277.121.1
+But we must not take it for a mere stand with their backs to the water. It may be a trap.
+
+@277.122.0
+Xu Huang must be told to be on his guard.
+
+@277.122.1
+Watch the enemy's movements closely, and we will not be taken in.
+
+@277.123.0
+Terrible news! An enemy force has been sighted behind us.
+
+@277.123.1
+It seems they went around to our rear while we were not looking.
+
+@277.124.0
+What! Then we will be attacked from front and rear.
+
+@277.124.1
+Men, we must cut our way out at any cost!!
+
+@277.125.0
+A report! We have beaten the units of Zhao Yun and the others!
+
+@277.126.0
+Have we! Well fought, all of you! Now destroy every enemy that is left!
+
+@277.127.0
+Meanwhile the news reached the Shu side as well, and the morale of the whole army of Shu was badly shaken.
+
+@277.130.0
+So you are Zhao Yun, the hero of Changban at Dangyang. Let me see how great your skill is!
+
+@277.131.0
+Xu Huang! Very well, as you wish. Come at me with all you have!
+
+@277.132.0
+No, I cannot waste time here... Retreat!
+
+@277.133.0
+Curse it... there is nothing for it but to retreat...
+
+@277.134.0
+The fort was taken.
+
+@277.135.0
+Thanks to Xu Huang's valor, Wei had Hanzhong all but in its hands.
+
+@277.135.1
+Cao Cao meant to strengthen his rule over Hanzhong still further.
+
+@277.136.0
+The battle was won, but for Wei it was hard to keep its hold on Hanzhong.
+
+@277.136.1
+Before long Cao Cao decided to withdraw the whole army from Hanzhong, and moved all his men away.
+
+@277.136.2
+The army of Shu seized its chance and came surging on, meaning to take Chang'an in one rush.
+
+@277.137.0
+At the Battle of the Han River, Cao Cao suffered a great defeat.
+
+@277.137.1
+Cao Cao felt keenly that his dream of uniting the land had moved one step further away...
+
+@277.138.0
+Having brought Hanzhong under his rule, Cao Cao began his attack on Shu.
+
+@277.138.1
+But Jiange awaited him, the hardest pass under heaven. Steep mountain paths hindered the supplies, and the soldiers were worn out by the long march.
+
+@277.138.2
+Jiange is all that they say of it. It will not fall easily. What is to be done...?
+
+@277.138.3
+The first need is to keep the soldiers' morale from sinking any further.
+
+@277.138.4
+For that we must keep at least a minimum of food...
+
+@277.138.5
+But bringing up food is hard. We cannot replenish it...
+
+@277.138.6
+For Cao Cao's army there was not only the enemy before it, but also the shortage of food.
+
+@277.138.7
+Special victory conditions{R}- 30 turns pass{R}while the fort has fallen
+
+@277.138.9
+Branch condition{R}- Destroy the enemy or take{R}the castle within 30 turns
+
+@277.139.0
+A report! Our army's food will soon run out.
+
+@277.140.0
+This is awkward. Where on earth can we get food from?
+
+@277.141.0
+I have an idea, my lord. Suppose we change the measure now in use (the sheng, for measuring out rice) for a smaller one.
+
+@277.141.1
+That way the food will last twice as long as it does now.
+
+@277.142.0
+Hm... if only the soldiers' discontent does not grow...
+
+@277.143.0
+Duke Cao,{R}change the food measure?
+
+@277.144.0
+There is no help for it. Try changing the measure for a smaller one.
+
+@277.145.0
+The Food of Cao Cao's army was doubled.
+
+@277.146.0
+That will not do. Better to beat the enemy before the food runs out.
+
+@277.147.0
+The smaller rations have made the soldiers discontented.
+
+@277.147.1
+If this goes on, the soldiers may riot. Can nothing be done?
+
+@277.148.0
+Now that it has come to this...
+
+@277.148.1
+There is only one way to calm their discontent...
+
+@277.148.2
+But for that, someone must take the blame.
+
+@277.148.3
+What do you mean...?
+
+@277.149.0
+Duke Cao,{R}put the blame on the food officer?
+
+@277.150.0
+Oh, there you are!
+
+@277.150.1
+You are the food officer? I have something to ask of you... I need your life.
+
+@277.150.2
+You stole from the army's food, and that has made everyone discontented.
+
+@277.151.0
+Ah! What are you saying? I never stole anything...!
+
+@277.152.0
+I know. I will look after your family, so set your mind at rest!
+
+@277.152.1
+This too is for the sake of victory. Try to accept it.
+
+@277.152.3
+Why are you still standing here? You are already a dead man; it will be awkward if you stay.
+
+@277.152.4
+Leave the camp under cover of night, and take care that no one sees you...
+
+@277.153.0
+...Y-yes, my lord.
+
+@277.154.0
+And so the food officer fled into the dark of night, no one knows where.
+
+@277.154.1
+Next morning a notice board stood in the camp: the food officer had been sentenced to death for stealing the army's food.
+
+@277.154.2
+The soldiers' anger all turned on the food officer, and the scheme to divert their discontent succeeded.
+
+@277.154.3
+The Morale of Cao Cao's units rose by 10.
+
+@277.155.0
+Failing to secure the food supply is my responsibility. The food officer is not guilty.
+
+@277.156.0
+Cao Cao did not falsely accuse the food officer of theft. He took no measures at all, and the soldiers' food kept dwindling.
+
+@277.156.1
+The Morale of Cao Cao's units fell by 10.
+
+@277.157.0
+So thirsty... Is the water gone already...? I am dying of thirst...
+
+@277.158.0
+Men, there is a grove of plum trees ahead! There you can pick plums and quench your thirst!
+
+@277.159.0
+At Cao Cao's words the soldiers at once pictured the sour plums; their mouths watered, and for a while they forgot their thirst.
+
+@277.159.1
+The Morale of Cao Cao's units rose by 10.
+
+@277.160.0
+Huang Zhong, have you still not retired to rest in your old age? Do you mean to use a spear for a walking stick?
+
+@277.161.0
+In my eyes you are all green boys! Come at me!
+
+@277.162.0
+I am done for...! Curse it...
+
+@277.163.0
+Ma Chao, I have never forgotten the humiliation I suffered at Tong Pass.
+
+@277.163.1
+That you and I should meet here is the will of Heaven. Let us settle which of us is the better.
+
+@277.164.0
+It was you who stood in my way and kept me from cutting down the villain Cao with my own hands.
+
+@277.164.1
+Even your life will not atone for what he has done, but it will ease my heart. Come!
+
+@277.165.0
+Insolent words... I will never forgive you!
+
+@277.166.0
+Heh, you are harder to deal with than I thought.
+
+@277.166.1
+I cannot waste time on a pointless contest. We will meet again!
+
+@277.167.0
+Jiange has fallen? Then Chengdu lies before us!
+
+@277.167.1
+Cruel battles are still to come. Officers and men, fight on!
+
+@277.168.0
+Jiange was taken.
+
+@277.169.0
+Having taken Jiange, Cao Cao set Chengdu as his next goal.
+
+@277.169.1
+Not Hanzhong alone: his dream of swallowing up Shu was about to come true.
+
+@277.170.0
+Even the picked troops of Wei could not break through the stronghold of Jiange.
+
+@277.170.1
+Cao Cao gave up the attack on Shu and chose to make his rule over Hanzhong secure.
+
+@277.170.2
+And so, to strike at the Shu forces remaining on Mount Tiandang in Hanzhong, he turned his army to a new target.
+
+@277.171.0
+In the end the army of Wei was beaten and fled before the army of Shu, which had Jiange as its natural shield.
+
+@277.171.1
+Cao Cao felt keenly that marching into Shu was harder than climbing to the blue sky...
+
+@277.172.0
+Soon after the last battle came word that the army of Shu would cross Ziwu Valley and strike straight at Chang'an.
+
+@277.172.1
+The generals fighting in Hanzhong hurried back to Chang'an to gain time to prepare its defense.
+
+@277.172.2
+To strike straight at Chang'an through Ziwu Valley is truly reckless...
+
+@277.172.3
+To cross those steep mountain paths, the enemy can hardly be well supplied.
+
+@277.172.4
+If we draw the fight out, the enemy will have no way but to retreat...
+
+@277.172.5
+But what worries me most is that Kongming is in the enemy camp.
+
+@277.172.6
+He never fights a battle he is not sure of.
+
+@277.172.7
+Kongming is a man who acts with caution.
+
+@277.172.8
+We should be fully prepared for the enemy's moves.
+
+@277.172.9
+If we seize the food in the enemy's main camp, hunger will surely drive them back.
+
+@277.172.10
+Chang'an must never be given up. Men, fight with all your might!!
+
+@277.173.0
+Guan Yu... is that not Guan Yu!
+
+@277.173.1
+It has been a long time. I never thought to see you here...
+
+@277.174.0
+We have not met since the Battle of Chibi. But this time there is no room for sentiment.
+
+@277.174.1
+I will do my utmost to punish the traitor. Villain Cao, prepare yourself!
+
+@277.175.0
+Hahaha, plainly spoken! That is Guan Yunchang!
+
+@277.175.1
+We owe each other nothing. Let old favors and grudges be forgotten!
+
+@277.175.2
+Fight me with all your strength! Should I be beaten by Yunchang, it is no shame to a plain warrior like me.
+
+@277.176.0
+...I thank you for the honor. A man on the battlefield must give his all!
+
+@277.177.0
+Yet because of the goodwill Cao Cao had shown him until now, Guan Yu could not raise his blade without mercy.
+
+@277.177.1
+The Morale of Guan Yu's army fell by 10.
+
+@277.178.0
+General Guan Yu...! I am truly glad to see you well.
+
+@277.179.0
+General Zhang Liao... I never thought to meet you here... To be frank, I do not know what to...
+
+@277.179.1
+I had made up my mind, but now that the moment has come... I still waver a little...
+
+@277.180.0
+Guan Yu, say no more! Twice you saved my life.
+
+@277.180.1
+Even so, I will not hold back. Fight with all your might!
+
+@277.180.2
+Guan Yu, do not forget: loyalty and honor cannot both be kept whole...
+
+@277.182.0
+The Morale of Guan Yu's army fell by 5.
+
+@277.183.0
+{055b}, I never thought we would meet here...
+
+@277.183.1
+But I will show no mercy, even to you. Let us settle this!!
+
+@277.184.0
+...I will give it all I have. Come, Pang De!!
+
+@277.185.0
+As expected of Ma Chao the Splendid...
+
+@277.185.1
+You seem even stronger than before! ...
+
+@277.185.2
+...Lord Ma Chao, I am truly glad to have matched myself against you...
+
+@277.186.0
+The last time we met, {055b}, was when you came as an envoy, was it not?
+
+@277.186.1
+I never thought we would end as enemies like this...
+
+@277.186.2
+Still, since you serve Lord Liu Bei, I have nothing left to worry about.
+
+@277.186.3
+Now each of us only does his duty...
+
+@277.187.0
+I once hoped that you and I would serve the same lord...
+
+@277.187.1
+But perhaps it is fate that it has come to this.
+
+@277.187.2
+All I wish to do now is to counsel Lord Liu Bei, nothing more...
+
+@277.188.0
+What? The raid on Shu's main camp succeeded? Well done!
+
+@277.188.1
+Without food they can only retreat. Burn it all!
+
+@277.189.0
+The raid on the enemy's main camp succeeded.
+
+@277.189.1
+The Morale of all Shu units fell by 20.
+
+@277.190.0
+After taking Hanzhong the army of Shu grew bolder by the day, and nothing could stop it.
+
+@277.190.1
+Cao Cao lost not only Hanzhong but the old capital Chang'an as well.
+
+@277.191.0
+While Wei spent its time securing Hanzhong, Mount Tiandang in the south was occupied by Shu.
+
+@277.191.1
+For Cao Cao, who wanted Hanzhong firmly in his grasp, Mount Tiandang, held by Zhao Yun, was a thorn in his eye and a strategic point he could never give up.
+
+@277.191.2
+That Shu has occupied Mount Tiandang was a great oversight.
+
+@277.191.3
+Unless our commander has the nerve of the enemy general Zhao Yun, we may well fail to beat them.
+
+@277.191.4
+Besides, the transport of our army's food is a worry.
+
+@277.191.5
+A strong man should be sent to escort the transport unit.
+
+@277.191.6
+Indeed... Xu Chu, I put all of our army's food in your charge.
+
+@277.191.7
+If you fail, our whole army will starve.
+
+@277.191.8
+Remember that, and act with care!
+
+@277.191.9
+Yes, understood!
+
+@277.192.0
+With Lord Xu Chu as our escort, we can carry the food without a care.
+
+@277.192.1
+We are holding a feast today. Lord Xu Chu, you must join us.
+
+@277.192.2
+We wish to show our gratitude to you, Lord Xu Chu.
+
+@277.193.0
+Come to think of it, I have not touched a drop of wine of late.
+
+@277.194.0
+Lord Xu Chu,{R}join the feast?
+
+@277.195.0
+Oh! Will you really? You do us the greatest honor!
+
+@277.195.1
+We have laid in plenty of fine wine today. Please drink to your heart's content, my lord.
+
+@277.196.0
+It has been long since I drank. Today I will drink the whole night through.
+
+@277.197.0
+Xu Chu, who had long gone without the smell of wine, drank his fill and ended up dead drunk.
+
+@277.197.1
+The Morale of Xu Chu's unit rose by 10.
+
+@277.198.0
+No. I bear the heavy duty of guarding the army's food. I cannot drink.
+
+@277.198.1
+I am grateful for the thought, but forgive me: I must decline today's invitation.
+
+@277.199.0
+A drunkard in charge of the food: there could be no better spoils than this.
+
+@277.199.1
+Never mind the enemy soldiers. Take every bit of their food!!
+
+@277.200.0
+Aah... I am drunk. My body will not obey me...
+
+@277.200.1
+This is what comes of a moment's carelessness...
+
+@277.201.0
+Zhang Fei took all of Xu Chu's Food.
+
+@277.202.0
+So you are Zhang Fei of Yan? My name is Xu Chu! Let us see who is the stronger!!
+
+@277.203.0
+Oh, so you are the Mad Tiger! I have long wanted to cross arms with you. Come on!
+
+@277.204.0
+Huff, huff... Curse it, I never thought he would be so strong...
+
+@277.204.1
+I should have struck before he sobered up!
+
+@277.205.0
+Zhang Fei's army fell into confusion.
+
+@277.206.0
+Our score from the Wei River is not yet settled! Today I will have it out with you.
+
+@277.207.0
+I have been waiting for this day! I have long been itching to give you a sound thrashing.
+
+@277.207.1
+Heh, come at me with all you have!
+
+@277.208.0
+Ah, this is bad. To think he has grown so strong...!
+
+@277.208.1
+I thought today's victory was certain, and now... I misjudged it. We must think again. Fall back at once, quickly!
+
+@277.209.0
+Ma Chao's unit fell into confusion.
+
+@277.210.0
+Ah, I never thought... Duke Cao, I deserve to die ten thousand deaths!
+
+@277.211.0
+Xu Chu's unit retreated, and all of Cao Cao's Food was taken.
+
+@277.212.0
+Hm, I seem to have been dead drunk just now, but I am sober again.
+
+@277.213.0
+Xu Chu seems to have sobered up.
+
+@277.214.0
+The army of Shu under the enemy general Zhao Yun was not easily beaten.
+
+@277.214.1
+The vital base of Mount Tiandang was not retaken, and in the struggle for Hanzhong the unrest between Shu and Wei went on...
+
+@277.215.0
+At last Chengdu, the capital of Shu, lay before Cao Cao's eyes.
+
+@277.215.1
+The day I have longed for is here at last. Soon Shu will be mine, and Liu Bei's life is like a candle in the wind.
+
+@277.215.2
+But the enemy is defending Chengdu with all its strength, and I hear there are Nanman reinforcements as well...
+
+@277.215.3
+We must on no account take them lightly.
+
+@277.215.4
+Yes, I know. That said, our army too has strong reinforcements standing by.
+
+@277.215.5
+We too can count on the valor of the officers and men of our reinforcements.
+
+@277.215.6
+I will catch Liu Bei!
+
+@277.216.0
+Do my eyes deceive me? What is a dancing girl doing on a battlefield!
+
+@277.217.0
+I wish for a world at peace, and for that I will do anything, as I did once with the chain plot!
+
+@277.218.0
+How laughable. Understand that this is no game!
+
+@277.219.0
+The two women warriors fell fiercely to blows. Diao Chan slipped like flowing water past Zhurong's fiery attacks, and in the end there was no victor.
+
+@277.220.0
+Oh, that was too close. Dong Zhuo and Lu Bu were easier to handle...!
+
+@277.221.0
+My name is Diao Chan. For the peace of our land, I wish to do what little I can.
+
+@277.221.1
+For Wei, I will lend my small strength!
+
+@277.222.0
+I am Meng Huo! Now that we are here, those fellows of Wei will be easy to deal with!
+
+@277.223.0
+Zhurong is here, wife of Meng Huo and descendant of the ancient gods! There is still time to run for your lives!
+
+@277.224.0
+I am Meng You, brother of Meng Huo! I will make the army of Wei suffer. Just you wait!
+
+@277.225.0
+Come, Zhurong, Meng You: let all under heaven see our strength!
+
+@277.226.0
+It has been a long time, brother. Now that I am here, you need worry no more.
+
+@277.227.0
+Oh, it is you, Yunchang! That gives me heart indeed. But why are you here?
+
+@277.228.0
+I heard that the villain Cao had invaded Chengdu. I could not sit by and watch.
+
+@277.228.1
+I will hold this ground without fail, and not shame the name of Guan Yu. Watch and see, brother!
+
+@277.229.0
+General Guan, it has been a long time. How many years is it since we last met?
+
+@277.230.0
+Do not jest. I have not the least wish to trade courtesies with the enemy's commander.
+
+@277.231.0
+Hm, as expected of Guan Yunchang. No talk of feelings in war: that is the courtesy of the battlefield!
+
+@277.232.0
+Oh, so it is!
+
+@277.233.0
+Brother, is that not Liu Chan, Liu Bei's eldest son!
+
+@277.234.0
+Hm, so it is. Is this not his first campaign?
+
+@277.235.0
+Pardon me, but is the lord over there Lord Liu Chan?
+
+@277.235.1
+If you will, I should like to try a few passes with you. What do you say?
+
+@277.236.0
+I do not know who you are, sir, but I do not care for such savage behavior.
+
+@277.236.1
+If only you withdraw your troops, I will pay tribute, or you may name any other terms!
+
+@277.237.0
+What a disgrace...! With a wastrel like this for a son, Liu Bei is to be pitied.
+
+@277.238.0
+To say such a thing when his state's very life hangs in the balance: he will surely end as the lord who loses his realm.
+
+@277.238.1
+His childhood name is Adou. The world will come to use that name to mock fools.
+
+@277.239.0
+C-could you be Cao Cao's sons...? Let me go, quickly!
+
+@277.240.0
+The dream of conquering Shu was about to come true, yet Cao Cao could not win the victory.
+
+@277.240.1
+For Cao Cao, this was one more battle that taught him how hard it is to unite the land.
+
+@277.241.0
+So that is Zhang Wei, known to everyone in Hanzhong. Hm, he is worth fighting.
+
+@277.242.0
+Hm, that fellow is Lei Tong of Shu... They say he is quite skilled. A duel with him would be no bad thing.
+
+@277.243.0
+Liu Bei's adopted son, running wild here. I will fight him and teach him a good lesson...
+
+@277.244.0
+So it is that old fellow Huang Zhong. Let me duel him for a few bouts and beat him!
+
+@277.245.0
+(Oh, is that not General Ma Chao... He looks well. How good it would be to cross arms with him here...)
+

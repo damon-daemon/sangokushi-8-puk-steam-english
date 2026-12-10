@@ -1,0 +1,54 @@
+@125.0.0
+In Month {01dd} of {01dc}, {00ce:"N"} completed the conquest of {01d7:01000000} and went to court for an audience with Emperor Ling.
+
+@125.0.1
+I bow before Your Majesty. Ten thousand years, ten thousand times ten thousand years!
+
+@125.0.2
+Oh, so you are {00ce:"N"}? I hear you govern {01d7:01000000} very well!
+
+@125.0.3
+Then I appoint you Governor. {01d7:01000000} is in your care.
+
+@125.0.4
+Yes. I thank Your Majesty.
+
+@125.0.5
+In Month {01dd} of {01dc}, {00ce:"N"} completed the conquest of {01d7:01000000} and went to court for an audience with Emperor Shao.
+
+@125.0.6
+I bow before Your Majesty. Ten thousand years, ten thousand times ten thousand years!
+
+@125.0.7
+So you are {00ce:"N"}? I hear you govern the land of {01d7:01000000} very well.
+
+@125.0.8
+Therefore His Majesty wishes to appoint you Governor.
+
+@125.0.9
+{00ce:"N"}, I count on you.
+
+@125.0.10
+Yes. I thank Your Majesty.
+
+@125.0.11
+In Month {01dd} of {01dc}, {00ce:"N"} completed the conquest of {01d7:01000000} and went to court for an audience with Emperor Xian.
+
+@125.0.12
+I bow before Your Majesty. Ten thousand years, ten thousand times ten thousand years!
+
+@125.0.13
+Oh? So you are {00ce:"N"}? I hear you govern the land of {01d7:01000000} very well!
+
+@125.0.14
+Then I appoint you Governor. I leave {01d7:01000000} to you.
+
+@125.0.15
+Yes. I thank Your Majesty.
+
+@125.0.16
+{00ce:"N"} was appointed Governor.
+
+@125.0.17
+{00ce:"N"}'s Fame rose by 1000.
+

@@ -1,0 +1,198 @@
+@83.0.0
+View the situation in 194?
+
+@83.0.1
+It was the time of Emperor Xian, fourteenth of the Later Han. The Han dynasty, 160 years after Emperor Guangwu restored it, lived on in name only. Without strong lords behind him, the Emperor could barely hold the capital. As the dynasty fell apart, the lords carved up the land, and history entered an age of war and slaughter.
+
+@83.0.2
+In the 4th month of the 3rd year of Chuping (192), Dong Zhuo, at the height of his power in Chang'an, was killed by his adopted son Lu Bu and Wang Yun, Minister of the Masses.
+
+@83.0.3
+Lu Bu held the capital Chang'an for a time, but lost to Li Jue and the remnants of Dong Zhuo's army and fled the city.
+
+@83.0.4
+Li Jue entered the capital, killed Wang Yun, held the Emperor captive and ruled as cruelly as Dong Zhuo. The capital fell to waste and the Court lost all standing.
+
+@83.0.5
+Lu Bu, driven from the capital, wandered from place to place in search of a base from which to rise again.
+
+@83.0.6
+What caught his eye was Yanzhou, left empty while Cao Cao attacked Xuzhou.
+
+@83.0.7
+Backed by Chen Gong, Zhang Miao and others, Lu Bu quickly took the castles of Yanzhou and moved to strike Cao Cao's rear.
+
+@83.0.8
+Cao Cao had to give up Xuzhou. He turned his army to face Lu Bu, broke camp and withdrew in haste.
+
+@83.0.9
+The armies of the fierce Lu Bu and the shrewd Cao Cao clashed near Dingtao, and a long campaign for Yanzhou began.
+
+@83.0.10
+Meanwhile, a young hero stepped onto the war-torn stage of Jiangdong: Sun Ce, son of the Sun Jian who had fallen to Liu Biao in the battle for Jingzhou.
+
+@83.0.11
+Sun Ce had long lived under the protection of Yuan Shu of Huainan. He gave Yuan Shu his father's legacy, the Imperial Seal, borrowed troops and won his independence.
+
+@83.0.12
+With them he laid the foundation of what would become Wu. So began Sun Ce's war to conquer Jiangdong.
+
+@83.0.13
+General Lu Bu, congratulations on taking Chenliu.
+
+@83.0.14
+A small matter like this is nothing to me.
+
+@83.0.15
+That wretch Cao Cao has lost his base. He must be white with rage!
+
+@83.0.16
+Lord Lu Bu, the scouts report that Cao Cao has made a truce with Tao Qian and is coming to retake Yanzhou.
+
+@83.0.17
+We too should strengthen our defenses to meet Cao Cao's army.
+
+@83.0.18
+Cao Cao, Cao Cao. Are you all so afraid of him?
+
+@83.0.19
+If Cao Cao dares to come, I will ride out first and take his head with one stroke.
+
+@83.0.20
+Who then will dare stand in my way?
+
+@83.0.21
+Cao Cao's troops are strong and he has many able men. Do not take him lightly, General.
+
+@83.0.22
+You talk too much, Chen Gong! I have my own ideas.
+
+@83.0.23
+First I defeat Cao Cao and secure the Central Plains. Then I can take the capital back from Li Jue.
+
+@83.0.24
+Zhang Liao, Gao Shun, ready your men at once and bring me Cao Cao's head!
+
+@83.0.25
+At your command.
+
+@83.0.27
+What a blunder. To think Yanzhou would fall into another's hands like this.
+
+@83.0.28
+What is done cannot be undone. Now we must fight Lu Bu and retake Yanzhou.
+
+@83.0.29
+We have many troops and many officers. We are in no way inferior to Lu Bu.
+
+@83.0.30
+You are all right, but Tao Qian and Liu Bei are still behind us.
+
+@83.0.31
+And Liu Bei, who urged me to make peace, has stationed his own troops at Xiaopei.
+
+@83.0.32
+If Liu Bei strikes from behind while we fight Lu Bu, we will be caught between two enemies.
+
+@83.0.33
+Be at ease, my lord. Liu Bei has only just entered Xiaopei, and his army is not yet ready.
+
+@83.0.34
+He asked for a truce the other day because he did not wish to fight us. That proves he is not yet full-fledged.
+
+@83.0.35
+As things stand, we should think first of how to retake Yanzhou.
+
+@83.0.36
+Lord Guo Jia is quite right. Lu Bu is a brute who knows only how to advance. He may well come and attack us instead.
+
+@83.0.37
+For now we need only give our minds to the war with Lu Bu.
+
+@83.0.38
+Good. Then we fight Lu Bu first!
+
+@83.0.39
+Lu Bu is a hero without equal in the realm, and now he has Chen Gong and others to aid him. On no account take him lightly.
+
+@83.0.40
+{055b}, it is thanks to you that Xuzhou was saved.
+
+@83.0.41
+Not at all. Cao Cao's army withdrew because Yanzhou was taken.
+
+@83.0.42
+That Xuzhou is safe is owed entirely to your virtue, {055b}.
+
+@83.0.43
+No, no, no. If Cao Cao's army comes against Xuzhou again, we have no means to hold it.
+
+@83.0.44
+So I would ask you to take the place of an old man like me and protect the people of Xuzhou.
+
+@83.0.45
+That... That is out of the question.
+
+@83.0.46
+We came here to rescue you, {055b}. If I took your lands, how could I explain it to the realm?
+
+@83.0.47
+{055b}, this is Lord Tao Qian's own request. Why must you refuse, Brother?
+
+@83.0.48
+Guan Yu is quite right. It is offered in good will, so there is no need to refuse.
+
+@83.0.49
+What nonsense! Would you have me act without honor?
+
+@83.0.50
+{055b}, it seems Lord Liu Bei will never accept.
+
+@83.0.51
+Then how about this? There is a small castle nearby called Xiaopei. Why not ask Lord Liu Bei to station himself there?
+
+@83.0.52
+Hm, a good idea.
+
+@83.0.53
+{055b}, for the sake of the people of Xuzhou, will you stay at Xiaopei?
+
+@83.0.54
+...Very well! Since Lord Tao insists, we will go to Xiaopei!
+
+@83.0.55
+Oh! You agree? Then my mind is at ease. I am in your debt.
+
+@83.0.56
+Having given up the Imperial Seal for borrowed troops, Sun Ce camped at Lujiang and waited for his chance to attack Jiangdong.
+
+@83.0.57
+Just then his sworn brother Zhou Yu came to see him.
+
+@83.0.58
+{055b}, you come at the perfect time! With you here, it is as if I had gained a million men.
+
+@83.0.59
+No need for such courtesy, {055b}. When you raise an army, it is only right that I back you with all I have.
+
+@83.0.60
+For your great cause, {055b}, I, Zhou Yu, will serve you with all my strength.
+
+@83.0.61
+Excellent. Then I am counting on you.
+
+@83.0.63
+{055b}, now that we have Lord Zhou Yu's help, we should march on Jiangdong at once.
+
+@83.0.64
+Give the order to march!
+
+@83.0.65
+Yes, good!
+
+@83.0.66
+To carry on my father's will, and to restore the name of the house of Sun, I need the help of you all.
+
+@83.0.67
+I know this will be a hard fight. Even so, let us be of one heart and win victory for our army together!
+

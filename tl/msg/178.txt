@@ -1,0 +1,54 @@
+@178.0.0
+One night, a strange merchant came to {00ce:"N"}'s house.
+
+@178.0.1
+{00ce:"N"}, I have a matter to discuss with you.
+
+@178.0.2
+Speak. What is it?
+
+@178.0.3
+Lately my rival in trade, a man named Liu, has been getting fine goods from who knows where and selling them cheap.
+
+@178.0.4
+He has taken all my customers, and I am in a hard spot.
+
+@178.0.5
+Please help me, {00ce:"N"}, and drive this Liu away.
+
+@178.0.6
+If you will help, I will give you 2000 gold in thanks.
+
+@178.0.7
+{00ce:"N"},{R}accept the bribe?{R}Accept the bribe{R}Drive him away
+
+@178.0.8
+Very well. Leave a matter like this to me.
+
+@178.0.9
+I will find a fitting reason and drive this Liu out of the city.
+
+@178.0.10
+As expected of {00ce:"N"}: a hint is enough. I judged you rightly.
+
+@178.0.11
+Please accept this.
+
+@178.0.12
+{00ce:"N"} took 2000 gold and drove an innocent merchant out of the city.
+
+@178.0.13
+You jest! Did you think I would allow such a thing?
+
+@178.0.14
+A merchant should win by honest trade!
+
+@178.0.15
+Eek! Let me off, please!
+
+@178.0.16
+{00ce:"N"} drove the merchant away.
+
+@178.0.17
+{00ce:"N"}'s Fame rose by 50.
+

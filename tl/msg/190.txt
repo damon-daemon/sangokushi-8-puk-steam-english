@@ -1,0 +1,138 @@
+@190.0.0
+One day Cai Yan came to the house of {00ce:"N"}.
+
+@190.0.1
+As they chatted pleasantly, Cai Yan suddenly noticed the qin in the house of {00ce:"N"}.
+
+@190.0.2
+{00ce:"N"}, where did you get this qin?
+
+@190.0.3
+I bought it at the market in Luoyang a few days ago. What about it?
+
+@190.0.4
+This qin belongs to the daughter of a friend of mine.
+
+@190.0.5
+It was stolen by a thief, and she has been looking for it.
+
+@190.0.6
+{00ce:"N"}, could you let me have this qin?
+
+@190.0.7
+{00ce:"N"},{R}will you let her have the qin?{R}Give it{R}Keep it
+
+@190.0.8
+I am sorry, I have a use for it too. I cannot part with it.
+
+@190.0.9
+...I see. A pity, but it cannot be helped.
+
+@190.0.10
+Cai Yan left the house of {00ce:"N"} deeply disappointed.
+
+@190.0.11
+Then it is yours.
+
+@190.0.12
+Truly? Thank you so much. The girl will be glad too.
+
+@190.0.13
+I must thank you properly, {00ce:"N"}. Do come to my house.
+
+@190.0.14
+At Cai Yan's invitation, {00ce:"N"} visited her house.
+
+@190.0.15
+{00ce:"N"}, this is the girl who was looking for the qin.
+
+@190.0.16
+{00ce:"N"}, I am honored to meet you. My name is {00d0:"N"}.
+
+@190.0.17
+You have returned my mother's keepsake. I have no words to thank you.
+
+@190.0.18
+Keepsake? Then your mother...
+
+@190.0.19
+She died giving birth to me.
+
+@190.0.20
+My father also passed away some years ago, and now I live all alone.
+
+@190.0.21
+She lived near my house, so afterwards I took her in.
+
+@190.0.22
+By the way, {00ce:"N"}, you have not yet taken a wife?
+
+@190.0.23
+This too must be fate. What would you say to taking this girl as your wife?
+
+@190.0.24
+Lady Wenji!? I am not worthy. Please take back those words.
+
+@190.0.25
+At your side I would only be a burden.
+
+@190.0.26
+I can vouch for it: you would make a fine wife for any man.
+
+@190.0.27
+{00ce:"N"}, will you agree to this match?
+
+@190.0.28
+{00ce:"N"},{R}will you marry {00d0:"N"}?{R}Marry her{R}Decline
+
+@190.0.29
+In times like these a woman on her own is in danger.
+
+@190.0.30
+If you stay at my side, I will protect you all my life.
+
+@190.0.31
+You... you would truly marry me?
+
+@190.0.32
+{00d0:"N"}, from your father and from me you have learned how to aid the world and save the state.
+
+@190.0.33
+Believe in yourself. You will surely be of help to Lord {00ce:"N"}.
+
+@190.0.34
+Yes... I am of little worth, but I wish to stay at your side, my lord.
+
+@190.0.35
+{00ce:"N"}, please take good care of her.
+
+@190.0.37
+{00ce:"N"} took {00d0:"N"} as wife.
+
+@190.0.38
+{00ce:"N"}'s Fame rose by 100.
+
+@190.0.39
+I cannot accept your kindness. I have no wish to take a wife for now.
+
+@190.0.40
+Please find a finer husband than me!
+
+@190.0.41
+Is that so? I thought it would be a happy match. It cannot be helped.
+
+@190.0.42
+...I am relieved. And since it is we who imposed on you...
+
+@190.0.43
+{00ce:"N"}, it is only a token, but this is our thanks for returning the qin. Please take it.
+
+@190.0.44
+{00ce:"N"} received 2000 gold.
+
+@190.0.45
+{00ce:"N"}'s Fame rose by 100.
+
+@190.0.46
+{00ce:"N"} declined the marriage with {00d0:"N"} and left Cai Yan's house.
+

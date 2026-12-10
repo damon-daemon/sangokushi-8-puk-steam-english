@@ -1,0 +1,291 @@
+@89.0.0
+View the situation in 200?
+
+@89.0.1
+Emperor Xian, fourteenth of the Later Han, sat on the throne. With the new century, the dynasty that ruled the land sank further into decline amid revolt after revolt and the rise of the warlords. The Court was a hollow shell with no authority left, and the warlords fought one another to become the new master.
+
+@89.0.2
+In Month 12 of the 3rd year of Jian'an (198), Cao Cao, protector of the Court, attacked Lu Bu, who stood alone in Xuzhou.
+
+@89.0.3
+Lu Bu held out stubbornly in Xiapi castle, but in the end his retainers betrayed him. He was captured and died on the execution ground.
+
+@89.0.4
+With this victory Cao Cao controlled most of the "Central Plains", the heart of the land.
+
+@89.0.5
+In Month 1 of the 4th year of Jian'an (199), the war in the north between Yuan Shao of Jizhou and Gongsun Zan of Beiping also neared its end.
+
+@89.0.6
+Gongsun Zan, who had built a fortress at Yijing to bar Yuan Shao's way north, was defeated at last and took his own life. From then on Yuan Shao held the north.
+
+@89.0.7
+Yuan Shu, who had founded the state of "Cheng" in Huainan only to be beaten and put to flight by Cao Cao, meant to take refuge with his brother Yuan Shao,
+
+@89.0.8
+but Cao Cao sent Liu Bei to bar his way north, and he died in the fighting.
+
+@89.0.9
+Then Liu Bei's part in a plot to assassinate Cao Cao came to light, and Cao Cao attacked him.
+
+@89.0.10
+Liu Bei's routed army scattered and fled. Guan Yu, his sworn brother, who was guarding Xuzhou, soon surrendered to Cao Cao.
+
+@89.0.11
+So the north was split in two between Cao Cao and Yuan Shao, and a decisive battle between them could not be avoided.
+
+@89.0.12
+To prepare for Yuan Shao's march south, Cao Cao subdued Zhang Xiu of Wan, the threat at his back, and at once pushed his army north.
+
+@89.0.13
+But in the south was Sun Ce, the "Little Conqueror of Jiangdong", and he too eyed the Central Plains hungrily.
+
+@89.0.14
+The war in which Cao Cao, Yuan Shao and Sun Ce would carve up the realm was about to begin.
+
+@89.0.15
+Beaten by Cao Cao's army in Xuzhou, Liu Bei fled to Yuan Shao.
+
+@89.0.16
+Ah, {055b}, you come at a good time!
+
+@89.0.17
+I am sorry I did not come to your aid when Cao Cao attacked Xuzhou.
+
+@89.0.18
+Not at all. That you take in a fugitive like me is more than enough.
+
+@89.0.19
+Nonsense. You came all this way to me. How could I turn you away?
+
+@89.0.20
+Let your men and horses rest here for a while. When my army goes to war with Cao Cao, lend us your support!
+
+@89.0.21
+I will.
+
+@89.0.22
+By the way, Shen Pei, what word from the envoys we sent to the lords of the south?
+
+@89.0.23
+Sun Ce of Jiangdong has agreed to help and will strike Cao Cao from the rear.
+
+@89.0.24
+Zhang Xiu of Wan has submitted to Cao Cao, and from Liu Biao of Jingzhou there is no word at all.
+
+@89.0.25
+That wretch Liu Biao means only to stand by and watch. Sooner or later I will teach him a lesson.
+
+@89.0.26
+{055b}, we have only just beaten Gongsun Zan, and many battles still lie ahead.
+
+@89.0.27
+I think we should first send an envoy to Jingzhou with words of friendship for Liu Biao, and fight Cao Cao after that.
+
+@89.0.28
+I feel the same. Cao Cao's strength is far beyond Gongsun Zan's.
+
+@89.0.29
+Since this war cannot be avoided, we should prepare so that nothing can go wrong.
+
+@89.0.30
+No. At this point our host is stronger than Cao Cao's army.
+
+@89.0.31
+Give them time, and Cao Cao will surely raise men and horses and close the gap.
+
+@89.0.32
+{055b}, why hesitate? Cao Cao's weaklings are no match for me and {0561}.
+
+@89.0.33
+Give us a force, and we will cut down Cao Cao's army to the last man!
+
+@89.0.34
+Oh! Well said! Our army's morale is high. We can begin preparing for war at once.
+
+@89.0.35
+Further talk is needless. First beat Cao Cao, then take the Central Plains, and the realm is ours!
+
+@89.0.36
+Ah, Zhang Xiu. It is good that you have come over to me, very good.
+
+@89.0.37
+I am a man who has opposed you many times, Lord Cao Cao.
+
+@89.0.38
+I never thought you would still welcome me like this.
+
+@89.0.39
+No, no. Let us forget the past! I hope you will serve me well from now on.
+
+@89.0.41
+By the way, Guo Jia, besides Zhang Xiu, what are the other lords of the south doing?
+
+@89.0.42
+Sun Ce of Jiangdong seems to have promised to help Yuan Shao, but no alliance has been made yet.
+
+@89.0.43
+Liu Biao of Jingzhou, for his part, ignores Yuan Shao's request and only stands by.
+
+@89.0.44
+Liu Biao aside, Sun Ce will attack the moment he finds a chance!
+
+@89.0.45
+Our army must leave at least a minimum of troops behind to guard against Sun Ce.
+
+@89.0.46
+Mm. Xun Yu stays in Xuchang. The rest of you muster all other troops and set out north.
+
+@89.0.47
+{055b}, may I come along as well?
+
+@89.0.48
+Until I have word of my brother, I wish to repay your kindness as best I can.
+
+@89.0.49
+Mm. I will call you if there is need. For now, General, please stay in the capital.
+
+@89.0.50
+...Yes.
+
+@89.0.51
+All of you, the war with Yuan Shao will decide the realm. If we lose, our future is dark.
+
+@89.0.52
+Yuan Shao's host is large, but we are rich in talent. If we all strive together, we cannot fail.
+
+@89.0.53
+Before Sun Ce attacks, we will fight Yuan Shao to the finish and take the north!
+
+@89.0.54
+{055b}, what did Yuan Shao's envoy say?
+
+@89.0.55
+That Yuan Shao wants us to strike Cao Cao's rear. Once Cao Cao is beaten, the south of the land is to be mine.
+
+@89.0.56
+And how did you answer, my lord?
+
+@89.0.57
+I agreed to help.
+
+@89.0.58
+If Yuan Shao means to use me, we will use him in return!
+
+@89.0.59
+Once Cao Cao and Yuan Shao go to war, both sides will take some losses.
+
+@89.0.60
+And then we reap the gain while they fight. Is that it?
+
+@89.0.61
+Yes, for I do not mean to stay only the "Little Conqueror of Jiangdong".
+
+@89.0.62
+But Liu Biao is still in Jingzhou. We cannot be careless there.
+
+@89.0.63
+Mm. Of course we leave troops to guard against Jingzhou.
+
+@89.0.64
+This is a perfect chance to take the Central Plains. How could we let it pass?
+
+@89.0.65
+Give the order: regroup the troops at once. The moment Cao Cao's army shows a gap, we strike at Xuchang in one stroke!
+
+@89.0.66
+Guan Yu had surrendered to Cao Cao against his will. With no word of his sworn brother Liu Bei, he was gloomy day after day.
+
+@89.0.67
+One day a secret messenger slipped into Guan Yu's quarters.
+
+@89.0.68
+Who are you? What do you want? Answer, or I cut you down where you stand!
+
+@89.0.69
+Lord Guan Yu, please keep your voice down and look at this first.
+
+@89.0.70
+Hm? A letter from my brother!? So he is safe...
+
+@89.0.71
+After Lord Liu Bei was driven from Xuzhou, he fled to Yuan Shao in Jizhou and plans to rise again.
+
+@89.0.72
+Lord Guan Yu, please hurry to Lord Liu Bei's side!
+
+@89.0.73
+Lord Guan Yu,{R}hurry to Liu Bei's side?{R}Go{R}Stay
+
+@89.0.74
+Of course. As long as my brother lives, I will go to him, come what may.
+
+@89.0.75
+You have done well! Go back and tell my brother what I intend.
+
+@89.0.76
+As you command. But will Cao Cao let you go so easily, my lord?
+
+@89.0.77
+When I surrendered to Cao Cao, we agreed that I would leave at once if I had word of my brother.
+
+@89.0.78
+If Cao Cao breaks his word, I will cut my way out. Do not worry.
+
+@89.0.79
+I understand. I will report it just so. Take care, General.
+
+@89.0.80
+Guan Yu packed at once, left behind every treasure Cao Cao had given him, and departed.
+
+@89.0.81
+Riding Red Hare, Guan Yu hurried on his way and at last reached the gate of a pass.
+
+@89.0.82
+Where are you bound, General? Where to?
+
+@89.0.83
+I have taken my leave of Lord Cao Cao and am hurrying to Jizhou to find my brother.
+
+@89.0.84
+Jizhou is the land of Yuan Shao, Lord Cao Cao's enemy.
+
+@89.0.85
+Do you carry a pass in Lord Cao Cao's hand for this journey, General?
+
+@89.0.86
+I left in haste and could not obtain one.
+
+@89.0.87
+But Lord Cao Cao and I agreed long ago: if I had word of my brother and could go to him, I would go at once.
+
+@89.0.88
+I know you are doing your duty, but let me through the pass this once!
+
+@89.0.89
+Rubbish! I have never heard of any such agreement!
+
+@89.0.90
+Forcing a pass without leave is a grave crime. Guards! Seize him!
+
+@89.0.91
+...So be it. If you insist on barring my way, I must force the pass.
+
+@89.0.92
+So Guan Yu struck down the officers who barred the passes one by one and rode a thousand li in search of Liu Bei.
+
+@89.0.93
+I long to go at once. But short as my time with Lord Cao Cao has been, I owe him countless kindnesses.
+
+@89.0.94
+To walk away before repaying them would be dishonorable.
+
+@89.0.95
+Go back and tell my brother: once I have repaid my debt, I will come to him at once.
+
+@89.0.96
+...As you command. Then take care, General.
+
+@89.0.97
+So Guan Yu, though he now had word of Liu Bei, chose to stay with Cao Cao for a time to repay his kindness.
+

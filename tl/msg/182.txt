@@ -1,0 +1,93 @@
+@182.0.0
+{00ce:"N"}, officials from the county have come with a complaint.
+
+@182.0.1
+A complaint? What has happened?
+
+@182.0.2
+The magistrate who took office last month drinks all day and does no work.
+
+@182.0.3
+The people's petitions have piled up thick.
+
+@182.0.4
+That will not do. Bring that magistrate to me at once.
+
+@182.0.5
+Before long the magistrate was brought to {00ce:"N"}'s house, filthy from head to foot and red in the face.
+
+@182.0.6
+Are you the magistrate they accuse? Why do you not do your duties?
+
+@182.0.7
+No need to worry. Those cases can be dealt with in a single day.
+
+@182.0.8
+They have finally piled up a little, and I was just about to see to them.
+
+@182.0.9
+One day? You can judge a month's worth of lawsuits in a single day?
+
+@182.0.10
+It is only the business of a small county a mere hundred li across. What is there to fear?
+
+@182.0.11
+I must go back and see to my duties. May I take my leave?
+
+@182.0.12
+{00ce:"N"},{R}what to do with the magistrate?{R}Have him work at once{R}Dismiss him
+
+@182.0.13
+Since you say so, go and do as you have said!
+
+@182.0.14
+But if you fail to finish, you lose your post. Understood?
+
+@182.0.15
+No matter. I take my leave.
+
+@182.0.16
+The next day the magistrate began hearing the cases. Not one was judged wrongly, and every party went home content.
+
+@182.0.17
+The magistrate did indeed finish the lawsuits within one day. {00ce:"N"}, greatly astonished, called him to the residence once more.
+
+@182.0.18
+I greatly admire your skill in judging cases. May I ask your name?
+
+@182.0.19
+I am Pang Tong, styled Shiyuan, a friend of Master Sima Hui.
+
+@182.0.20
+Then you are the famous "Young Phoenix"...
+
+@182.0.21
+It seems I am called that too.
+
+@182.0.22
+Forgive my rudeness. Will you lend me your strength?
+
+@182.0.23
+Master Sima Hui has told me about {00ce:"N"}. I will gladly serve you.
+
+@182.0.24
+The Ronin Pang Tong became a retainer of {00ce:"N"}.
+
+@182.0.25
+Did you think I would believe such talk? You are dismissed.
+
+@182.0.26
+Now be off with you!
+
+@182.0.27
+Just as well. Being magistrate of a small county is truly a bore.
+
+@182.0.28
+I take my leave.
+
+@182.0.29
+The dismissed magistrate left.
+
+@182.0.30
+That magistrate's name was Pang Tong...
+

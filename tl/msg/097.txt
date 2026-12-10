@@ -1,0 +1,210 @@
+@97.0.0
+View the situation in 208?
+
+@97.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty had ruled the land for two centuries, but constant revolts and the rise of the warlords wore it down day by day.{R}The Court held power in name only, and the strong fought one another for supremacy.
+
+@97.0.2
+In the 8th month of the 12th year of Jian'an (207), Cao Cao's army beat the allied forces of Yuan Shang, Yuan Xi and the Wuhuan in the Battle of White Wolf Mountain.
+
+@97.0.3
+The Yuan brothers fled to Gongsun Kang of Liaodong. But Gongsun Kang, fearing Cao Cao, killed them instead and sent their heads to him.
+
+@97.0.4
+So the house of Yuan Shao, once lords of Hebei, vanished from history.
+
+@97.0.5
+Master of the north, Cao Cao quickly turned south to fulfil his ambition of ruling the land, and attacked Jingzhou, held by Liu Biao.
+
+@97.0.6
+Against this Liu Biao stationed Liu Bei at Xinye to meet the advance of Cao Cao's great army.
+
+@97.0.7
+Before this, Liu Bei had won Zhuge Liang as his Tactician with his "three visits to the thatched cottage".
+
+@97.0.8
+Thanks to Zhuge Liang's cunning, Liu Bei's army drove back Cao Cao's again and again. But...
+
+@97.0.9
+In the 8th month of the 13th year of Jian'an (208), Liu Biao died of illness and his second son Liu Cong succeeded him. Everything changed at a stroke.
+
+@97.0.10
+Urged on by his retainers, Liu Cong surrendered to Cao Cao and handed over Jingzhou without a word to Liu Bei.
+
+@97.0.11
+With Jingzhou suddenly lost, Liu Bei had nowhere to go. He fled to Jiangxia, held by Liu Biao's eldest son Liu Qi, and sought to join forces with Sun Quan of Jiangdong.
+
+@97.0.12
+In Sun Quan's camp, those who would surrender to Cao Cao and those who would fight were then locked in dispute.
+
+@97.0.13
+Through the efforts of Zhuge Liang, who came to Wu as Liu Bei's envoy, and the resolve of Zhou Yu, commander of Sun Quan's army, Sun Quan made up his mind to resist Cao Cao to the end.
+
+@97.0.14
+Learning that Sun Quan refused to surrender, Cao Cao at once made him his next target and led his great army down the Yangtze himself.
+
+@97.0.15
+Cao Cao's 200,000 against the 50,000 of Sun Quan and Liu Bei's allied army. Both hosts began to move on Chibi.
+
+@97.0.16
+Zhou Yu, Cao Cao's army has reached Jiangling.
+
+@97.0.17
+Needless to say, the enemy is many. Liu Bei's army is in Jiangxia, but the gap in numbers is far too great.
+
+@97.0.18
+So, are we to fall back?
+
+@97.0.19
+Cao Cao's army is indeed vast and rich in officers, but it has several weaknesses.
+
+@97.0.20
+Weaknesses? What weaknesses?
+
+@97.0.21
+First, Cao Cao has destroyed the Yuan, but Ma Teng is in the north.
+
+@97.0.22
+If Ma Teng and his like rise, Cao Cao must split his forces between north and south.
+
+@97.0.23
+Next, apart from Liu Biao's old troops, his men are land troops for field and siege. They are not good at fighting on water.
+
+@97.0.24
+And the soldiers who surrendered in Jingzhou have not been his for long. Their hearts are not with him, so they will not stand as one.
+
+@97.0.25
+Our army is loyal to a man. We have many skilled in water battle, and our equipment is of the finest.
+
+@97.0.26
+Having come this far, we must make up our minds and face Cao Cao's army in the firm belief that we cannot lose.
+
+@97.0.27
+I understand. While I live, I will never let Cao Cao do as he pleases.
+
+@97.0.28
+Zhou Yu shall command the army on the Jingzhou front, with Cheng Pu as his deputy.
+
+@97.0.29
+As you command!
+
+@97.0.30
+We will drive Cao Cao's army back!
+
+@97.0.31
+I will lead the remaining troops and stop Cao Cao's army from breaking in through Huainan.
+
+@97.0.32
+The safety of Jiangdong rests wholly on you all. Entrust your lives to me!
+
+@97.0.33
+As you command!
+
+@97.0.34
+Gongjin, will you truly meet Cao Cao's army head-on?
+
+@97.0.35
+Oh, news reaches you quickly. Yes, it is so.
+
+@97.0.36
+They say Cao Cao's army is over a million strong. Can we... can we win?
+
+@97.0.37
+Do not worry. An army of a million? Hmph, that is only talk to frighten people.
+
+@97.0.38
+Be at ease. To protect you, I will win even at the cost of my life.
+
+@97.0.39
+Rumor has it Cao Cao said that if my sister and I both married him, there need be no war.
+
+@97.0.40
+If that would spare the dead and wounded of a war, then... please send us to him!
+
+@97.0.41
+Ah... so you know already? But that must never be!
+
+@97.0.42
+Pray with all your heart that I may win!
+
+@97.0.43
+I will never hand the one I love to that old villain Cao Cao.
+
+@97.0.44
+(Cao Cao, you old villain... come if you will! Would I hand you this land that Bofu left us?!)
+
+@97.0.45
+{055b}, Lord Sun Quan has agreed to ally with us.
+
+@97.0.46
+He has already named Lord Zhou Yu chief commander to make ready against Cao Cao's army.
+
+@97.0.47
+Well done, {055b}. With Lord Sun Quan's full support, we can make a real fight of it!
+
+@97.0.48
+It has been run, run and run again. Now at last we get a proper fight!
+
+@97.0.49
+{055b}, Lord Liu Qi's troops have joined us, but our strength is still far from enough.
+
+@97.0.50
+So we must make ready for battle with all speed before Sun Quan's army comes to our aid.
+
+@97.0.51
+Yes. Muster the troops and guard against Cao Cao's attack!
+
+@97.0.52
+Muster the troops, of course, but we must avoid meeting Cao Cao's army head-on.
+
+@97.0.53
+Cao Cao's men are not used to water battle, but neither are we as skilled as Sun Quan's navy.
+
+@97.0.54
+If Cao Cao's army attacks, we drive it back together with Sun Quan's forces and watch for a chance to strike back.
+
+@97.0.55
+Yes, I understand. We judge the hour and act as the moment demands.
+
+@97.0.56
+{055b}, Sun Quan has refused the call to surrender.
+
+@97.0.57
+Oh, has he? Sun Quan... ha, so he means to be destroyed by us?
+
+@97.0.58
+In that case there is no need to hold back. Send the army against Jiangdong at once!
+
+@97.0.59
+{055b}, our army is brave on land but not used to water battle.
+
+@97.0.60
+Jiangdong is rich in talent, with their chief commander Zhou Yu at the head. We must not take them lightly.
+
+@97.0.61
+And Liu Bei in Jiangxia has the finest mind under heaven with him, Zhuge Kongming.
+
+@97.0.62
+So we must be cautious at every step.
+
+@97.0.63
+There is reason in what you say. But water battle is just what the men of Jingzhou do best.
+
+@97.0.64
+However clever and troublesome Zhou Yu and Zhuge Kongming may be, they are no match for our army, which has Heaven's favor!
+
+@97.0.65
+Guo Jia's death grieves me, but with you here I am content.
+
+@97.0.66
+My lords, to bring peace to the realm I have fought many a strong enemy.
+
+@97.0.67
+The brothers Yuan Shao and Yuan Shu are dead, Dong Zhuo, Lu Bu and their like are destroyed, and now Jingzhou is taken.
+
+@97.0.68
+Once Sun Quan and Liu Bei are destroyed, no one will be left who can stand against me.
+
+@97.0.69
+So, is there any man here who does not wish to subdue Jiangdong quickly and enjoy an age of peace?
+

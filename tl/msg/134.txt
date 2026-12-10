@@ -1,0 +1,66 @@
+@134.0.0
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned by Emperor Ling and went to the palace.
+
+@134.0.1
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned by Emperor Shao and went to the palace.
+
+@134.0.2
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned by Emperor Xian and went to the palace.
+
+@134.0.3
+Your humble servant {01d7:01000000} {00ce:"N"} bows before Your Majesty.
+
+@134.0.4
+{01d7:01000000}, you come at a good time. I called you today because I have, in truth, a last request.
+
+@134.0.5
+A last request? Why does Your Majesty speak so?
+
+@134.0.6
+You have conquered almost all the land. The whole people has witnessed this great achievement.
+
+@134.0.7
+The endless wars in every region are ending one after another, and all of it is your doing.
+
+@134.0.8
+You alone are fit to rule the land and receive the supreme crown.
+
+@134.0.9
+The Han has now fallen into decay. I wish to yield the throne to you. Will you accept it?
+
+@134.0.10
+Your Majesty, the state and the throne are no light matter. I beg you to think again.
+
+@134.0.11
+No, this is the tide of the times. The land is seeking a new master.
+
+@134.0.12
+To follow Heaven's mandate and answer the call of the age is a hero's task.
+
+@134.0.13
+Take the place of the Han and found a new dynasty!
+
+@134.0.14
+...Your servant obeys. I will succeed to the throne and strive to build a new state.
+
+@134.0.15
+Do not be troubled, Your Majesty. I will make the people's welfare my own charge.
+
+@134.0.16
+{01d7:01000000} {00ce:"N"} received the abdication of Emperor Ling and took the throne as the new Emperor.
+
+@134.0.17
+{01d7:01000000} {00ce:"N"} received the abdication of Emperor Shao and took the throne as the new Emperor.
+
+@134.0.18
+{01d7:01000000} {00ce:"N"} received the abdication of Emperor Xian and took the throne as the new Emperor.
+
+@134.0.19
+{00ce:"N"} named the dynasty "{01d7:02000000}".
+
+@134.0.20
+{00ce:"N"} obtained the Imperial Seal.
+
+@134.0.21
+{00ce:"N"}'s Fame rose by 2000.
+

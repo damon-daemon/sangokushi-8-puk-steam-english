@@ -1,0 +1,51 @@
+@263.0.0
+Ronin {00ce:"N"}, afterwards
+
+@263.0.1
+Peace returned to the land. Yet {00ce:"N"} could take no joy in it.
+
+@263.0.2
+So many precious lives were taken by the war...
+
+@263.0.3
+What would my dear friend think of a peace bought with such lives?
+
+@263.0.4
+Brooding alone does no good. I will go and talk with my friend.
+
+@263.0.5
+You took up arms and went to battle...
+
+@263.0.6
+and never came back.
+
+@263.0.7
+and it cost you your life.
+
+@263.0.8
+The age of chaos is over at last,
+
+@263.0.9
+but you are gone, never to return.
+
+@263.0.10
+but you have taken the road to the Yellow Springs.
+
+@263.0.11
+How I wish I could, together with you...
+
+@263.0.12
+celebrate the peace.
+
+@263.0.13
+sing of a land at peace and a people at ease.
+
+@263.0.14
+May the fires of war never be lit again. No one must be hurt anymore.
+
+@263.0.15
+We dearly hope that Emperor {00cf:"N"} will build a peaceful world without war.
+
+@263.0.16
+Praying in silence for lasting peace, {00ce:"N"} left the grave where a dear friend lies in eternal sleep...
+

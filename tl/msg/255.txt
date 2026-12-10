@@ -1,0 +1,105 @@
+@255.0.0
+Ruler {00ce:"N"}, afterwards
+
+@255.0.1
+Your Majesty,{s}
+
+@255.0.2
+Emperor {00ce:"N"},{s}
+
+@255.0.3
+you have returned.
+
+@255.0.4
+Yes. There are far too many things to vex me...
+
+@255.0.5
+I shall be away for a while. You will stay and keep watch here.
+
+@255.0.6
+As you command. Leave everything to me and do not trouble yourself.
+
+@255.0.7
+Can it be that Your Majesty is going to war yet again?
+
+@255.0.8
+Yes. Those who will not bow to me must be removed!
+
+@255.0.9
+As long as any force remains that threatens me, there can be no true peace!
+
+@255.0.10
+China may be united, but the problems are piled as high as a mountain.
+
+@255.0.11
+I know little of the great affairs of state, but the groans of the people pain my heart.
+
+@255.0.12
+If the fighting goes on like this, the people will be forced to give gold and labor, and their lives will grow ever harder.
+
+@255.0.13
+You dare speak to me like that?
+
+@255.0.14
+For the nation to prosper forever, the people must give their all to the state. That they should complain is an outrage.
+
+@255.0.15
+Those who defy me shall perish!
+
+@255.0.16
+You are stripped of your post. Never set foot in this place again!
+
+@255.0.17
+Your Majesty...
+
+@255.0.18
+Emperor {00ce:"N"}...
+
+@255.0.19
+Until I have beaten the foreign peoples of the west and taken their lands, I will not return...
+
+@255.0.20
+Next we strike the north. I will build a mighty empire!
+
+@255.0.21
+All of you, we march!
+
+@255.0.22
+Driven by boundless ambition, {00ce:"N"} neglected the affairs of court and went on one expedition after another.
+
+@255.0.23
+China is united, so why do the fires of war never end!
+
+@255.0.24
+Every campaign they collect our money and take our young men for soldiers. Life grows harder and harder!
+
+@255.0.25
+I understand very well how you all feel.
+
+@255.0.26
+As a minister who assisted {00ce:"N"}, I saw this all too clearly, and so I made bold to speak out to {00ce:"N"}.
+
+@255.0.27
+But I offended Emperor {00ce:"N"} and was dismissed.
+
+@255.0.28
+You did that... for our sake...
+
+@255.0.29
+You were our only hope. And now even that hope has been taken from us...?
+
+@255.0.30
+If we go on obeying every word of {00ce:"N"}, we will never see good days!
+
+@255.0.31
+We can bear the rule of {00ce:"N"} no longer! Now is the time to rise!
+
+@255.0.32
+Yes. To keep our livelihoods, let us all stand as one and overthrow the rule of {00ce:"N"}!
+
+@255.0.33
+The subjects could no longer bear the tyranny of {00ce:"N"}. Their anger burst out at last, and uprisings swept across the whole of China.
+
+@255.0.34
+{00ce:"N"} failed to put down the unrest, foreign enemies seized the chance to invade, and China sank once more into an age of war...
+

@@ -1,0 +1,45 @@
+@138.0.0
+{00ce:"N"}, our force grows ever larger, and we have more and more able men.
+
+@138.0.1
+{055b}, our force grows ever larger, and we have more and more able men.
+
+@138.0.2
+Mm. With our ability, that is only natural.
+
+@138.0.4
+Mm. That is all thanks to everyone's efforts.
+
+@138.0.5
+{00ce:"N"}, your achievements are second to no subject's since the Han began.
+
+@138.0.6
+Should you not take the title of {01d7:01000000} at once?
+
+@138.0.7
+{055b}, your achievements are second to no subject's since the Han began.
+
+@138.0.9
+What? {01d7:01000000}?
+
+@138.0.10
+If you take the title, my lord, your retainers will surely be more united and work all the harder.
+
+@138.0.11
+Please grant our request, so as not to disappoint your ministers and generals!
+
+@138.0.12
+If you take the title, my lord, your retainers will surely grow more united and work all the harder.
+
+@138.0.16
+Very well! If that is so, from now on I shall bear the title of {01d7:01000000}.
+
+@138.0.19
+All of you, I count on your efforts from now on as well.
+
+@138.0.20
+{00ce:"N"} assumed the title of {01d7:01000000}.
+
+@138.0.21
+{00ce:"N"}'s Fame rose by 1000.
+

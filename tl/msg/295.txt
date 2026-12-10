@@ -1,0 +1,66 @@
+@295.0.0
+{00d0:"N"}, child of {00ce:"N"}, is about to turn {01d7:00000000}.
+
+@295.0.1
+One day...
+
+@295.0.2
+Oh, {055b}, so this is where you were.
+
+@295.0.5
+Yes! A little bird is hurt, and I was just about to tend to it...
+
+@295.0.7
+Is that so?
+
+@295.0.8
+What a kind-hearted child you are, {055b}.
+
+@295.0.13
+Yes,
+
+@295.0.14
+Mother always tells me that in times like these, life must be treasured all the more.
+
+@295.0.15
+Father always tells me that in times like these, life must be treasured all the more.
+
+@295.0.16
+Mm, well done. What a good child.
+
+@295.0.17
+Then today...
+
+@295.0.21
+Then today...
+
+@295.0.22
+Today...{R}Bamboo sword practice{R}Cultivate your character{R}Study medicine{R}Take a walk together
+
+@295.0.23
+Today...{R}Play kickball together{R}Cultivate your character{R}Study medicine{R}Buy you a hair ornament
+
+@295.0.24
+Since you are a boy, {055b}, let us practice with bamboo swords.
+
+@295.0.25
+Since you are a girl, {055b}, let us play kickball together.
+
+@295.0.30
+Let us cultivate your character, you and your father.
+
+@295.0.32
+Let us cultivate your character, you and your mother.
+
+@295.0.33
+Let us study medicine, you and your father.
+
+@295.0.35
+Let us study medicine, you and your mother.
+
+@295.0.40
+Since you are a boy, {055b}, let us go and buy you a handsome outfit.
+
+@295.0.41
+Since you are a girl, {055b}, let us go and buy a mirror together.
+

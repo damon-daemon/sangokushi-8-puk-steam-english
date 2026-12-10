@@ -1,0 +1,234 @@
+@6.0.0
+{00e0:"N"} has fully recovered.
+
+@6.1.0
+{010f:"N"} went back at the last moment on the promise to join {00e0:"N"}.
+
+@6.2.0
+The alliance between {0140:"N"} and {013f:"N"} has expired.
+
+@6.3.0
+The Coalition against {0140:"N"} led by {013f:"N"} has run its term and is dissolved.
+
+@6.4.0
+Lord {00de:"N"}, a person named {00df:"N"} has come to see you.
+
+@6.5.0
+I am {00df:"N"}. Please pardon the rudeness of this sudden visit.
+
+@6.5.1
+I am {00df:"N"}. Sorry to drop in unannounced.
+
+@6.5.2
+We meet for the first time. I am {00df:"N"}.
+
+@6.5.3
+My name is {00df:"N"}. This is our first meeting, is it not!
+
+@6.6.0
+I often hear how you have been faring of late, so I came to pay my respects.
+
+@6.6.1
+There is much talk of you lately, so I came to pay my respects.
+
+@6.6.2
+I hear a great deal of talk about you lately, so I came to see you.
+
+@6.7.0
+May you and I vie in winning merit in battle and so add to our army's might.
+
+@6.7.1
+I hope we can spur each other on and help {0561}.
+
+@6.7.2
+Let us learn from each other's strengths and improve together.
+
+@6.7.3
+Let us compete and settle which of us is the better.
+
+@6.8.0
+I take my leave. Look after yourself from now on.
+
+@6.8.1
+I take my leave.
+
+@6.8.2
+I look forward to a close look at your skill at arms.
+
+@6.9.0
+{00df:"N"} has come to visit {00de:"N"}.
+
+@6.10.0
+I had business nearby, so I stopped to see you.
+
+@6.11.0
+I often hear how you have been faring, so today I came to pay my respects.
+
+@6.11.1
+There is much talk of you lately, so I came to pay my respects.
+
+@6.11.2
+I hear a great deal of talk about you lately, so I came to see you.
+
+@6.12.0
+May you and I vie in winning merit in battle and so add to our army's might.
+
+@6.12.3
+Let us compete and settle which of us two is the better.
+
+@6.13.0
+I take my leave. Let us both keep striving.
+
+@6.13.1
+I will take my leave now.
+
+@6.14.0
+{00df:"N"} seems to have recognized {00de:"N"} as a worthy rival.
+
+@6.15.0
+In Month {01dd} of {01dc}, {00e0:"N"} completed the unification of the land.
+
+@6.16.0
+In {01d7:00000000},{s}
+
+@6.17.0
+locusts have swarmed far and wide.
+
+@6.18.0
+a fierce typhoon has struck.
+
+@6.19.0
+A disaster has struck {01d7:00000000}.
+
+@6.20.0
+The river at {01d7:00000000} has flooded.
+
+@6.21.0
+Disaster has struck.
+
+@6.23.0
+plague is spreading.
+
+@6.24.0
+{00e0:"N"} seems to have caught the plague.
+
+@6.26.0
+a blizzard has struck.
+
+@6.27.0
+Lord {00e0:"N"}, the people of {01d7:00000000} are rioting.
+
+@6.27.1
+We lack the Food to win them over.
+
+@6.28.0
+Lord {00e0:"N"}, the people of {01d7:00000000} are in uproar. What shall we do?{R}Talk them round{R}Put them down by force
+
+@6.29.0
+Soldiers and people clashed in {01d7:00000000}; there seem to be casualties.
+
+@6.30.0
+The unrest in {01d7:00000000} seems to have died down.
+
+@6.31.0
+People everywhere{s}
+
+@6.32.0
+are rioting.
+
+@6.33.0
+Bandits appear everywhere,{s}
+
+@6.34.0
+and the cities are in unrest.
+
+@6.34.1
+Locusts
+
+@6.35.0
+Locusts are spreading.
+
+@6.37.0
+Plague is raging and spreading.
+
+@6.38.0
+This year {01d7:00000000}{s}
+
+@6.39.0
+reaps a bountiful harvest.
+
+@6.40.0
+Like you, {055c}, I have reached an age when I can be of use.
+
+@6.40.1
+I will work hard to learn my duties, so as not to fall short of you, {055c}.
+
+@6.40.2
+I too have come of age at last and can work alongside you, {055c}.
+
+@6.40.3
+I will strive day and night to make my own way soon.
+
+@6.41.0
+{00df:"N"} has come of age and joined {0110:"N"}.
+
+@6.42.0
+Like you, {055c}, I have reached an age when I can work.
+
+@6.42.1
+I too will help you, {055c}, so that we win a base a day sooner.
+
+@6.42.2
+I too have come of age at last and can work with you, {055c}.
+
+@6.42.3
+I too will help you, {055c}, so that we gain a base a day sooner.
+
+@6.43.0
+{055c}, I too have reached an age when I can play my part.
+
+@6.43.1
+Let us begin our struggle with the strength of the whole family!
+
+@6.43.2
+{055c}, I too have reached an age when I can help you.
+
+@6.43.3
+Let us strive together to raise our family's name!
+
+@6.44.0
+Quite right. Let the two of us form a field army and take the field again.
+
+@6.44.1
+Well said. Strive together with me to raise the name of our family!
+
+@6.45.0
+{00df:"N"} has come of age and seems to have formed a field army with {00e0:"N"}.
+
+@6.46.0
+{055b}, I too have reached an age when I can serve under you.
+
+@6.46.1
+I will strive to become your right hand soon, {055b}.
+
+@6.46.2
+{055b}, the day has come for me too to serve under you.
+
+@6.46.3
+I will strive hard to raise our family's name still higher.
+
+@6.47.0
+The Population of {011f:"N"} has passed 200000!
+
+@6.48.0
+{011f:"N"} became a medium city: its maximum Land, Commerce, Tech and Defense rose.
+
+@6.49.0
+The Population of {011f:"N"} has passed 400000!
+
+@6.50.0
+{011f:"N"} became a Metropolis: its maximum Land, Commerce, Tech and Defense rose.
+
+@6.51.0
+The age of the heroes is over,{R}and people go on telling of their lives.
+

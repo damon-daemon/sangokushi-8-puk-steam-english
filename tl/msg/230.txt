@@ -1,0 +1,129 @@
+@230.0.0
+Corps Commander {00ce:"N"}, afterwards
+
+@230.0.1
+At last I hold all the land in my hands.
+
+@230.0.2
+And the greatest merit in this is yours.
+
+@230.0.3
+Without you, I could hardly have kept my life, let alone unified the land.
+
+@230.0.4
+I dare not claim the credit. It is the fruit of everyone's efforts.
+
+@230.0.5
+Come, no need for modesty.
+
+@230.0.6
+For your deeds I shall give you the greatest reward.
+
+@230.0.7
+I name you King.
+
+@230.0.8
+This is an honor beyond compare. I am deeply grateful.
+
+@230.0.9
+Now I have a task for you.
+
+@230.0.10
+Whoever controls the trade roads to the Western Regions controls the flow of goods.
+
+@230.0.11
+Therefore I want you to go and guard the Western Regions.
+
+@230.0.12
+This heavy burden I can give to no one but you. I am counting on you!
+
+@230.0.13
+Leave it to me. I will fulfill this duty, so as not to shame the title of "King".
+
+@230.0.14
+On the night before {00ce:"N"} set out, Emperor {00cf:"N"} came to see {00ce:"N"}.
+
+@230.0.15
+{055b}! What brings you here so late at night?
+
+@230.0.16
+I could not settle down in the palace.
+
+@230.0.17
+I wished to talk with you, so I slipped out.
+
+@230.0.18
+The land may be at peace, {055b}, but many still bear you a grudge.
+
+@230.0.19
+I urge Your Majesty not to go about alone.
+
+@230.0.20
+I know.
+
+@230.0.21
+I should not speak of such grave matters.
+
+@230.0.22
+Let us not speak of such grave matters.
+
+@230.0.23
+{055b}, what do you think will become of our state?
+
+@230.0.24
+Will the peace last, and the people live and work in contentment?
+
+@230.0.25
+Or will it, like Qin, last only my own lifetime and then fall?
+
+@230.0.26
+That is a hard question for one of my poor learning...
+
+@230.0.27
+I believe you should bring the people peace, heed loyal counsel and root out treacherous ministers.
+
+@230.0.28
+Then, surely, the state will prosper forever.
+
+@230.0.29
+Indeed. Loyal ministers should be given high office, and treacherous ones rooted out.
+
+@230.0.30
+{055b}, I have one thing to ask of you.
+
+@230.0.31
+If the state falls into turmoil after my death, I ask you to take the throne.
+
+@230.0.32
+What... I am only a subject who serves the state.
+
+@230.0.33
+You are the one I trust most.
+
+@230.0.34
+That is why I entrust the future of the state to you.
+
+@230.0.35
+Will you grant my request and give me your word?
+
+@230.0.36
+Your regard for me fills me with awe, {055b}.
+
+@230.0.37
+I will follow you with all my heart, {055b}, to the end of my life.
+
+@230.0.38
+Hearing your answer, I am at ease. Now I can sleep without care.
+
+@230.0.39
+Take good care of yourself, and fulfill your task.
+
+@230.0.40
+To repay {0561}'s kindness, I will bring the Western Regions into our hands. We march!
+
+@230.0.41
+So {00ce:"N"} went to the Western Regions, and won merit time and again.
+
+@230.0.42
+And so the fame and deeds of {00ce:"N"}, the foremost servant of {00cf:"N"}, spread far beyond the borders.
+

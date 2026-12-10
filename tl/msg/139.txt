@@ -1,0 +1,54 @@
+@139.0.0
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned to the palace by Emperor Ling.
+
+@139.0.1
+Your subject {00ce:"N"} greets Your Majesty.
+
+@139.0.2
+Mm, you have come at a good time. Your recent deeds have astonished all.
+
+@139.0.3
+To reward these achievements, I name you {01d7:01000000}.
+
+@139.0.4
+I thank Your Majesty.
+
+@139.0.5
+Mm. From now on, I hope you will go on serving the Han.
+
+@139.0.6
+Your subject obeys.
+
+@139.0.7
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned to the palace by Emperor Shao.
+
+@139.0.9
+You have come at a good time. Your recent deeds well deserve reward.
+
+@139.0.10
+To reward these achievements, His Majesty will grant you the rank of {01d7:01000000}.
+
+@139.0.12
+From now on, we hope you will go on serving our House of Han.
+
+@139.0.13
+{00ce:"N"}, I am counting on you.
+
+@139.0.15
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned to the palace by Emperor Xian.
+
+@139.0.17
+Mm, you have come at a good time. I too have heard of your recent exploits.
+
+@139.0.18
+To reward these achievements, I wish to name you {01d7:01000000}.
+
+@139.0.20
+Mm. From now on, I hope you will go on bringing order to the realm and serving me.
+
+@139.0.22
+{00ce:"N"} was granted the rank of {01d7:01000000}.
+
+@139.0.23
+{00ce:"N"}'s Fame rose by 1000.
+

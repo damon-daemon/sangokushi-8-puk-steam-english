@@ -1,0 +1,51 @@
+@176.0.0
+One day, Lu Meng and Jiang Qin were summoned before Sun Quan.
+
+@176.0.1
+{055b}, what is it?
+
+@176.0.2
+Lu Meng, Jiang Qin, what do you study each day?
+
+@176.0.3
+{055b}, we are warriors. We serve our lord with our skill at arms.
+
+@176.0.4
+We train day and night and have no time for learning.
+
+@176.0.5
+You are mistaken. In war, one true commander is worth more than a hundred fighters.
+
+@176.0.6
+I want you to become men fit to command.
+
+@176.0.7
+To read histories and war manuals and learn strategy and tactics is a commander's duty.
+
+@176.0.8
+The strategy a commander needs is bred not by learning but by experience on the battlefield.
+
+@176.0.9
+Just as you say. And by reading you take in the lessons of those before you, and your ability grows quickly.
+
+@176.0.10
+You are quick of mind. If only you study, you will go far.
+
+@176.0.11
+I myself have learned much of the art of war from books while handling affairs of state.
+
+@176.0.12
+Can you still say you have no time for learning?
+
+@176.0.13
+We are ashamed. We will mend our thinking and devote ourselves to study.
+
+@176.0.14
+Lu Meng and Jiang Qin learned the skills "Counselor" and "Statecraft".
+
+@176.0.15
+Lu Meng and Jiang Qin's INT and plot ability rose by 5.
+
+@176.0.16
+The Fame of Lu Meng and Jiang Qin rose by 100.
+

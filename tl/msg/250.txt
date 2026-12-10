@@ -1,0 +1,96 @@
+@250.0.2
+A new religion has come to China.
+
+@250.0.3
+Did you know, {00ce:"N"}?
+
+@250.0.4
+A new religion has come to China.
+
+@250.0.5
+Did you know, {055b}?
+
+@250.0.6
+Buddhism, is it not?
+
+@250.0.7
+Yes. You are well informed.
+
+@250.0.8
+Yes. You are well informed.
+
+@250.0.9
+I have only heard that there is such a religion.
+
+@250.0.10
+They say its believers are few, but all of them devout.
+
+@250.0.11
+They say its believers are few, but all of them devout.
+
+@250.0.12
+What Buddhism really is interests me greatly.
+
+@250.0.13
+I would love to hear about it in detail.
+
+@250.0.14
+One of my friends knows Buddhism well. You could ask him.
+
+@250.0.15
+One of my friends knows Buddhism well. You could ask him.
+
+@250.0.16
+That would be wonderful.
+
+@250.0.17
+I will call on him at once and ask him about Buddhism.
+
+@250.0.18
+{00ce:"N"}, after what I have explained, do you understand what Buddhism is?
+
+@250.0.19
+Yes, I think I see why Buddhism is so well received.
+
+@250.0.20
+In the West there are even states governed by the teachings of Buddhism.
+
+@250.0.21
+That sounds fascinating. I would like to see it with my own eyes.
+
+@250.0.22
+{00ce:"N"}, do you perhaps mean to study the Buddhist law?
+
+@250.0.23
+Buddhism does interest me...
+
+@250.0.24
+But above all I want to see a state governed by teachings other than Confucianism.
+
+@250.0.25
+I see...
+
+@250.0.26
+The road to the West is full of dangers and hardships.
+
+@250.0.27
+That does not matter.
+
+@250.0.28
+Perhaps those teachings will bring peace to China.
+
+@250.0.29
+Your explanation has taught me a great deal. Thank you.
+
+@250.0.30
+I am honored to have been of help to you, {00ce:"N"}.
+
+@250.0.31
+I wish you a safe journey.
+
+@250.0.32
+Deeply interested in states governed by Buddhism, {00ce:"N"} resolved to go to the West.
+
+@250.0.33
+And so {00ce:"N"} set out on a long, long journey...
+

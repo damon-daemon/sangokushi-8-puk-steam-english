@@ -1,0 +1,6 @@
+@144.0.0
+In Month {01dd} of {01dc}, {01d7:01000000} became {01d7:02000000}.
+
+@144.0.1
+In Month {01dd} of {01dc}, {01d7:01000000} took the title of {01d7:02000000}.
+

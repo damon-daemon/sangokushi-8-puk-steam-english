@@ -1,0 +1,109 @@
+# Places by table index in D_SCE.S8 (tools/s8scen.py): region (16), loc = map location (192), city (50);
+# modern pinyin. Only the first index of each name is listed (the key is the Chinese name).
+region	0	Youzhou
+region	1	Jizhou
+region	2	Qingzhou
+region	3	Bingzhou
+region	4	Xuzhou
+region	5	Yanzhou
+region	6	Yuzhou
+region	7	Sili
+region	8	Yongzhou
+region	9	Liangzhou
+region	10	Yizhou
+region	11	Nanzhong
+region	12	Jingbei
+region	13	Jingnan
+region	14	Huainan
+region	15	Yangzhou
+loc	0	Lelang
+loc	3	Xiangping
+loc	4	Mount Bailang
+loc	5	Beiping
+loc	6	Yijing
+loc	8	Ji
+loc	11	Nanpi
+loc	16	Jieqiao
+loc	18	Ye
+loc	21	Pingyuan
+loc	24	Beihai
+loc	28	Chengyang
+loc	32	Jinyang
+loc	35	Shangdang
+loc	36	Hu Pass
+loc	37	Xiapi
+loc	40	Huaiyin
+loc	41	Xiaopei
+loc	45	Baima
+loc	46	Puyang
+loc	47	Dingtao
+loc	49	Guandu
+loc	50	Chenliu
+loc	54	Xuchang
+loc	59	Qiao
+loc	63	Runan
+loc	67	Henei
+loc	69	Hulao Pass
+loc	72	Hangu Pass
+loc	74	Hongnong
+loc	76	Tong Pass
+loc	77	Chang'an
+loc	78	Wuzhang Plains
+loc	79	Wu Pass
+loc	80	Tianshui
+loc	82	Mount Qi
+loc	83	Anding
+loc	84	Jieting
+loc	86	Wuwei
+loc	88	Didao
+loc	89	Xiping
+loc	90	Wudu
+loc	93	Xiegu Pass
+loc	94	Yangping Pass
+loc	96	Hanzhong
+loc	97	Jiange
+loc	99	Mianzhu Pass
+loc	100	Zitong
+loc	101	Chengdu
+loc	104	Jiangzhou
+loc	108	Yong'an
+loc	111	Jianning
+loc	113	Yunnan
+loc	117	Yongchang
+loc	118	Wan
+loc	122	Bowang
+loc	124	Xinye
+loc	126	Xiangyang
+loc	130	Jiangxia
+loc	133	Mount Xisai
+loc	135	Shangyong
+loc	137	Yiling
+loc	138	Changban
+loc	139	Jiangling
+loc	143	Changsha
+loc	147	Lingling
+loc	149	Wuling
+loc	153	Guiyang
+loc	156	Shouchun
+loc	159	Hefei
+loc	161	Lujiang
+loc	165	Jianye
+loc	166	Ruxu
+loc	170	Wu
+loc	174	Kuaiji
+loc	177	Chibi
+loc	179	Chaisang
+loc	183	Jian'an
+loc	186	Nanhai
+loc	190	Jiaozhi
+city	0	Liaodong
+city	3	Bohai
+city	8	Jinan
+city	17	Luoyang
+city	22	Xiliang
+city	23	Guangling
+city	26	Moling
+city	29	Poyang
+city	44	Fu
+city	45	Ba
+city	49	Sanjiang

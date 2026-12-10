@@ -1,0 +1,111 @@
+@167.0.0
+In Month {01dd} of {01dc}, an envoy from the Court appeared at Dong Zhuo's mansion.
+
+@167.0.1
+An envoy from the Court? What is this about?
+
+@167.0.2
+The Son of Heaven has conferred with all his ministers and resolved to yield the throne to you, {055b}. The matter is settled.
+
+@167.0.3
+What!? Yield the throne to me! Is this true?
+
+@167.0.4
+Lord Wang Yun has made everything ready and awaits you at the abdication altar, {055b}. Please go to Weiyang Palace at once!
+
+@167.0.5
+Ah! Last night I dreamed a golden dragon coiled about my body. Was it a good omen?
+
+@167.0.6
+Very well, to the palace at once! Once I am on the throne, I will raise you high.
+
+@167.0.7
+I am most grateful. Then let me take charge of your guard!
+
+@167.0.8
+Dong Zhuo set out for the palace at the head of a splendid retinue.
+
+@167.0.9
+But waiting at Weiyang Palace were Wang Yun and Lu Bu, with soldiers armed and in strict array.
+
+@167.0.10
+Wang Yun, why such a heavy guard? What is the meaning of this?
+
+@167.0.11
+Where is the abdication altar? Lead me there, quickly!
+
+@167.0.12
+Dong Zhuo, have you still not seen it? There is no altar here. Only the gate to the underworld!!
+
+@167.0.13
+What!? ...Wang Yun, you! You have deceived me!
+
+@167.0.14
+Lu Bu, what are you doing? Cut these wretches down at once!
+
+@167.0.15
+Dong Zhuo, before I was ever your man, I was a loyal subject of the Court.
+
+@167.0.16
+By imperial decree, I now strike down the traitor Dong Zhuo!
+
+@167.0.17
+F-fool...! Ungrateful cur! Curse you!
+
+@167.0.18
+You tore Diao Chan from my side, and still you are this shameless!!
+
+@167.0.19
+You took everything from me! Now taste the grief of common men!
+
+@167.0.20
+Aaagh!
+
+@167.0.21
+The traitor Dong Zhuo is dead!! From this moment his army is under my command.
+
+@167.0.22
+Any of Dong Zhuo's faction in {0091:"N"} who resist me will be cut down without mercy!
+
+@167.0.23
+So Dong Zhuo lost his life in the palace, and his kin in {0091:"N"} were purged one by one by Wang Yun and Lu Bu.
+
+@167.0.24
+Dong Zhuo's officers and warriors, stunned by the sudden turn, had no time to think and all submitted to Lu Bu.
+
+@167.0.25
+Lu Bu joined hands with Wang Yun and slew his former lord, Dong Zhuo.
+
+@167.0.26
+He then purged Dong Zhuo's kin in {0091:"N"}, took control of Dong Zhuo's army and hurried to Dong Zhuo's mansion.
+
+@167.0.27
+Fengxian, why are you here? If Dong Zhuo finds us again, what shall we do?
+
+@167.0.28
+There is nothing to fear any more, ha ha! Rejoice, Diao Chan: Dong Zhuo is dead by my hand.
+
+@167.0.29
+Ah!? Then...
+
+@167.0.30
+No one can part you and me now. You are mine!
+
+@167.0.32
+The long, bitter yearning is over at last. From now on I will protect you well.
+
+@167.0.33
+Will you come with me, Diao Chan?
+
+@167.0.34
+Yes. I always believed in you, Fengxian, and longed every hour for this day.
+
+@167.0.35
+Lu Bu at last took Diao Chan as his wife.
+
+@167.0.36
+Lu Bu's Fame rose by 3000.
+
+@167.0.37
+The following officers became Ronin:{R}{01d7:00000000}{R}{01d7:01000000}
+

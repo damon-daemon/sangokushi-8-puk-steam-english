@@ -1,0 +1,90 @@
+@291.0.0
+{00d0:"N"}, child of {00ce:"N"}, will soon turn one.
+
+@291.0.1
+One day...
+
+@291.0.2
+How is {0561} lately? In good health?
+
+@291.0.3
+I worry the child may have forgotten what Father looks like.
+
+@291.0.5
+I worry the child may have forgotten what Father looks like...
+
+@291.0.7
+I worry the child may have forgotten what Mother looks like...
+
+@291.0.8
+Yes, very well.
+
+@291.0.9
+Always crying and laughing at the top of those little lungs...
+
+@291.0.10
+Sure to grow up a strong and sturdy child.
+
+@291.0.11
+When I play the zither, our little one is so delighted,
+
+@291.0.12
+there must be a fine sensitivity in that child.
+
+@291.0.13
+Yes, in the very best of health!
+
+@291.0.15
+Sure to grow up strong and sturdy.
+
+@291.0.16
+When I play the zither, our little one is so delighted.
+
+@291.0.17
+A child of rich feeling, surely.
+
+@291.0.18
+I leave everything to you. I am truly sorry.
+
+@291.0.19
+I cannot spare more time for the child. I am not fit to be a father.
+
+@291.0.20
+I always leave everything to you. I am truly sorry.
+
+@291.0.23
+I cannot spare more time for the child. I am not fit to be a mother.
+
+@291.0.24
+Do not say so, {055b}. You bear a duty on which the fate of the state hangs.
+
+@291.0.25
+Please put your duty first.
+
+@291.0.26
+That is surely better for the child as well.
+
+@291.0.28
+Mm, you are right.
+
+@291.0.29
+Then, if there is a chance next time...
+
+@291.0.30
+You are right.
+
+@291.0.34
+If there is a chance next time...{R}Go on a family outing{R}Read {00d0:"N"} a bedtime story
+
+@291.0.35
+Let us all go out together as a family for a change of air.
+
+@291.0.38
+Let me read {00d0:"N"} a book before bedtime.
+
+@291.0.40
+Let me read the child a book before bedtime.
+
+@291.0.41
+Yes! The child will surely be delighted too.
+

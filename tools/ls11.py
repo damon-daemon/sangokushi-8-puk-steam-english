@@ -80,7 +80,7 @@ def pack(entries, dic=None, compress=True, orig=None):
     """entries -> LS11 file. dic = 256-byte dictionary (default: by byte frequency).
     An entry is stored raw (csize == usize) when compressing doesn't shrink it.
     orig = the original LS11 file: its dictionary is used and entries equal to the original's keep
-    their original compressed bytes (the data-file diff, tools/s7pak.py, then just copies them)."""
+    their original compressed bytes (the data-file diff, tools/s8pak.py, then just copies them)."""
     same = {}
     if orig is not None:
         dic = orig[16:272]

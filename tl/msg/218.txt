@@ -1,0 +1,27 @@
+@218.0.0
+One day an envoy from {00d0:"N"} called on {00ce:"N"}, who was resting at home.
+
+@218.0.1
+You have had a long road. What does {0561} say?
+
+@218.0.2
+Oh, Master {00d0:"N"} told me to give you this.
+
+@218.0.3
+Please accept it.
+
+@218.0.4
+To send me medicine all this way... I am most grateful.
+
+@218.0.5
+Please tell {0561} that I am thankful.
+
+@218.0.6
+I will.
+
+@218.0.7
+After taking the medicine from {00d0:"N"}, {00ce:"N"} recovered.
+
+@218.0.8
+The Fame of {00ce:"N"} and {00d0:"N"} rose by 100.
+

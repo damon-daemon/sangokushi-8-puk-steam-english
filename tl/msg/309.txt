@@ -1,0 +1,102 @@
+@309.0.0
+{00ce:"N"}'s child {00d0:"N"} will soon turn twelve.
+
+@309.0.3
+The cold season is here, but today's chill is out of the ordinary.
+
+@309.0.6
+Oh, {00d0:"N"}, here you are.
+
+@309.0.8
+Yes, {055b}.
+
+@309.0.9
+I am looking at the stars.
+
+@309.0.10
+In the heavens there is a power beyond our reach.
+
+@309.0.11
+Oh, looking at the stars? The sky is vast indeed.
+
+@309.0.12
+To the heavens, the strife here on earth may be of no account at all.
+
+@309.0.15
+Oh, the stars? The sky is vast indeed, is it not?
+
+@309.0.17
+Yes...
+
+@309.0.18
+To the starry sky, a human life may be no more than a white colt flashing past a crack.
+
+@309.0.21
+Only an instant...
+
+@309.0.22
+Perhaps so...
+
+@309.0.27
+Ah, we have sat here a long time without noticing.
+
+@309.0.28
+Let us go inside.
+
+@309.0.29
+{00ce:"N"}, go back inside?
+
+@309.0.30
+{00ce:"N"}, what will you do inside?{R}Practice the sword to warm up{R}Tell Mother about today
+
+@309.0.32
+{00ce:"N"}, what will you do here?{R}Study weather and timing in war{R}Study the stars and the Yijing
+
+@309.0.33
+True, we have grown cold.
+
+@309.0.34
+Let us hurry inside and practice the sword.
+
+@309.0.39
+{00ce:"N"} and {00d0:"N"} went back to the house to practice the sword.
+
+@309.0.40
+True. What you thought about today...
+
+@309.0.41
+...you should tell your mother, too.
+
+@309.0.42
+True. What you thought about this day...
+
+@309.0.45
+...you should tell your father, too.
+
+@309.0.48
+Full of thoughts, {00ce:"N"} and {00d0:"N"}{s}
+
+@309.0.49
+returned to the house where Mother was waiting.
+
+@309.0.50
+returned to the house where Father was waiting.
+
+@309.0.51
+This is a rare chance.
+
+@309.0.52
+While we watch the stars, it would be good to learn a little about the weather...
+
+@309.0.53
+...and the right moment for battle.
+
+@309.0.62
+Gazing at the star-filled night sky, {00ce:"N"} and {00d0:"N"} talked about the weather and the right moment for battle.
+
+@309.0.64
+It would be good to learn how the stars relate to the Yijing.
+
+@309.0.71
+Gazing at the star-filled night sky, {00ce:"N"} and {00d0:"N"} talked about the stars and the Yijing.
+

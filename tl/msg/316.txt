@@ -1,0 +1,51 @@
+@316.0.0
+{00d0:"N"}, child of {00ce:"N"}, was playing by the river as usual.
+
+@316.0.1
+Suddenly a strange sight: an old man rose out of the river...
+
+@316.0.2
+Who is that?
+
+@316.0.3
+Throwing stones into the river just when I was dozing off.
+
+@316.0.4
+Hm? What a sweet child.
+
+@316.0.5
+Was it you who threw the stones?
+
+@316.0.7
+Ho ho ho.
+
+@316.0.8
+No wonder you are afraid.
+
+@316.0.9
+But you are a lucky one, you know.
+
+@316.0.10
+After all, you have met a great immortal like me.
+
+@316.0.12
+So, you do not believe I am an immortal?
+
+@316.0.14
+Hm. If you do not believe me, I will show you proof.
+
+@316.0.15
+Ha!
+
+@316.0.16
+{00d0:"N"} learned {01d7:00000000} from the immortal's mysterious power.
+
+@316.0.17
+Ho ho ho, you should thank me.
+
+@316.0.18
+This power will surely serve you well one day.
+
+@316.0.19
+Well then, we shall meet again someday. Ho ho ho.
+

@@ -1,0 +1,270 @@
+@26.0.0
+Proposer: {00de:"N"}{R}Target force: {014e:"N"}{R}Forces to invite: {01d7:00000000}{R}Agent: {00df:"N"}{R}Duration: 24 months
+
+@26.1.0
+Lord {00ee:"N"}, call on the forces to form a Coalition against {014e:"N"}?
+
+@26.2.0
+I have nothing to say.
+
+@26.2.1
+I have no comment.
+
+@26.2.2
+Diplomacy hangs on the talks. It is truly hard to predict.
+
+@26.2.5
+Diplomacy hangs on the talks. It is hard to foresee.
+
+@26.3.0
+Now is the perfect time. The lords are sure to answer.
+
+@26.3.1
+The lords are all waiting for our call.
+
+@26.4.0
+The lords will hardly want this coalition...
+
+@26.4.1
+Most regrettably, the lords will not answer the call.
+
+@26.5.0
+{055b}, I would call on the lords, with {0565} as the target.
+
+@26.5.1
+I would like to hear your frank opinion.
+
+@26.6.0
+(...The lords should answer us too.)
+
+@26.6.1
+(...As things stand, the lords will answer us.)
+
+@26.7.0
+(...The lords do not want this coalition.)
+
+@26.7.1
+(...As things stand, the lords will not answer us.)
+
+@26.8.0
+(...Hard to say whether the lords will answer.)
+
+@26.9.0
+Lord {0152:"N"},{R}what do you advise on calling{R}the lords to a coalition?{R}Approve{R}Oppose
+
+@26.10.0
+You approve, {055b}? Splendid. I will send the call to arms to the lords everywhere at once.
+
+@26.11.0
+If you are against it, {055b}, it cannot be helped. Let us stop, then!
+
+@26.11.1
+Very well. As you say, {055b}, we will drop it this time.
+
+@26.12.0
+Is that so? In that case, leave it to me.
+
+@26.13.0
+{055b}, against a mighty enemy we must match him with numbers.
+
+@26.13.1
+{055b}, if we let {0565} go on growing, it will be too late.
+
+@26.13.2
+{055b}, the ill fame of {0565} has spread far and wide.
+
+@26.13.3
+What if we call on the lords everywhere, with {0565} as the target?
+
+@26.14.0
+A fine idea. Send the call to arms to the lords everywhere at once!
+
+@26.14.1
+A fine idea. Begin the preparations at once.
+
+@26.15.0
+There must be other ways. I do not agree to this proposal.
+
+@26.15.1
+It does not interest me much. Another time.
+
+@26.15.2
+This is no time to be making more enemies.
+
+@26.15.3
+I have other ideas. I do not agree to this plan.
+
+@26.16.0
+I am honored by this audience and offer my deepest respects.
+
+@26.16.1
+I present a secret letter in the own hand of my lord {010e:"N"}.
+
+@26.16.2
+Here is a secret letter in the own hand of my lord {010e:"N"}.
+
+@26.17.0
+A secret letter? What secret letter? Let me see it.
+
+@26.17.1
+A secret letter for me? What can it be about?
+
+@26.17.2
+You have come a long way. Quick, let me see it.
+
+@26.18.0
+A Call to Arms{R}For the great cause, I declare to all the realm:{R}the outrages of {014e:"N"} are beyond counting.
+
+@26.18.1
+Now is the time for us to form a Coalition against {014e:"N"}. Let all who grieve for the land and its people answer my call and strike down the villain together.
+
+@26.19.0
+(...This is no bad offer.)
+
+@26.19.1
+(...If the coalition works, our strategy gains far more room.)
+
+@26.19.2
+(...The coalition is to our advantage.)
+
+@26.20.0
+(...We must not make ourselves a mighty enemy.)
+
+@26.20.1
+(...The coalition may well achieve nothing.)
+
+@26.20.2
+(...This coalition is no use to me.)
+
+@26.21.0
+Lord {0110:"N"},{R}what do you advise on the coalition{R}invitation from {010e:"N"}?{R}Join{R}Do not join{R}No advice
+
+@26.22.0
+This is the will of Heaven. We should join.
+
+@26.22.1
+This coalition is to our advantage. There is no reason at all to refuse.
+
+@26.23.0
+Our target is {0565}. There is no need to join.
+
+@26.24.0
+{0561} is already our ally. We should not join.
+
+@26.24.1
+To attack {0561}, our own ally -- would that not be breaking faith?
+
+@26.25.0
+The aim of {0565} is to bring us down. There is no need to agree!
+
+@26.25.1
+This coalition is no use to us. Refuse it flatly.
+
+@26.26.0
+I have nothing to say. I leave it to you, {055b}.
+
+@26.26.1
+I wish you good fortune.
+
+@26.27.0
+Lord {0110:"N"}, accept the coalition request from {010e:"N"}?
+
+@26.28.0
+If we join, we break our alliance with {014e:"N"}. Is that acceptable?
+
+@26.29.0
+Good, we join. Please tell Lord {010e:"N"} so.
+
+@26.29.1
+I have been waiting for this day. We will join.
+
+@26.29.2
+I cannot refuse the invitation of Lord {010e:"N"}. We will join.
+
+@26.30.0
+Ally with the foe who killed my {019a} {0199}? You must be joking!
+
+@26.30.1
+Tell {0565} that I will come for that head before long.
+
+@26.31.0
+Most regrettably, we cannot join. Please leave!
+
+@26.31.1
+We have no wish to join. Please go back! Guards, see the guest out!
+
+@26.31.2
+There is no just cause in this coalition. Leave at once! See the guest out.
+
+@26.32.0
+A precious promise. I take my leave.
+
+@26.32.1
+Thank you. Victory will come soon.
+
+@26.33.0
+I will be sure to pass on your words. I take my leave, then.
+
+@26.34.0
+Is that so? In that case, I take my leave.
+
+@26.34.1
+Most regrettable, but it cannot be helped. I can find my own way out. Farewell.
+
+@26.35.0
+{010e:"N"}'s call to arms for a Coalition against {014e:"N"} went out to every land.
+
+@26.36.0
+An envoy arrived from {010e:"N"}.
+
+@26.37.0
+{0110:"N"} answered {010e:"N"}'s call.
+
+@26.38.0
+{0110:"N"} did not answer {010e:"N"}'s call.
+
+@26.39.0
+{010e:"N"} became coalition leader.
+
+@26.40.0
+The Coalition against {014e:"N"} was formed.
+
+@26.41.0
+{0110:"N"} announced the end of the alliance with {014e:"N"}.
+
+@26.42.0
+{0110:"N"}'s retainers began to lose trust in their lord.
+
+@26.43.0
+Not one force answered {010e:"N"}'s call.
+
+@26.43.1
+No coalition was formed.
+
+@26.44.0
+Hm. Can it be that I misread the situation...?
+
+@26.44.1
+Hm. It seems my judgment was too rash...
+
+@26.44.2
+{055b}, tell me: how do you mean to answer for this?
+
+@26.44.3
+{055b}, you bear the full blame for this blunder. Understood?
+
+@26.44.6
+{055b}, your judgment seems rather poor, does it not?
+
+@26.44.7
+{055b}, sooner or later you will make up for this blunder. Understood?
+
+@26.44.8
+Hm. Can it be that I misread the situation...?
+
+@26.44.10
+{055b}, from now on think it through before you propose.
+
+@26.44.11
+{055b}, you bear the full blame for this blunder.
+

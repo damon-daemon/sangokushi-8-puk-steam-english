@@ -1,0 +1,198 @@
+@104.0.0
+View the situation in 215?
+
+@104.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty that had ruled the land for two centuries was failing, worn down by endless revolts and the rise of the warlords.{R}The Court kept only an empty name, and the strong warred on and on for supremacy and the Central Plains.
+
+@104.0.2
+In the 19th year of Jian'an (214), Liu Bei, at war with Liu Zhang of Yizhou, reached Liu Zhang's seat of Chengdu. Unable to resist, Liu Zhang surrendered.
+
+@104.0.3
+Liu Bei's power now reached from Jingzhou across Shu, a match for Cao Cao in the north and Sun Quan in Wu.
+
+@104.0.4
+Cao Cao, alarmed at Liu Bei's growth, gathered an army to march west and attack Shu before Liu Bei, new to Yizhou, was ready.
+
+@104.0.5
+To invade Yizhou, Cao Cao first had to take Hanzhong, the gateway to Shu.
+
+@104.0.6
+Learning that Cao Cao's army was coming, Zhang Lu of Hanzhong sent troops to Yangping Pass to bar his way.
+
+@104.0.7
+Zhang Lu's army used Yangping Pass well and held Cao Cao's army back, but in the end could not withstand its mighty assault.
+
+@104.0.8
+With Hanzhong fallen, Liu Bei faced a direct attack by Cao Cao's army. To turn its spearhead east, he asked Sun Quan of Wu to march.
+
+@104.0.9
+In return for the three eastern commanderies of Jingzhou, Jiangxia, Changsha and Guiyang, Sun Quan agreed and prepared to attack Shouchun, Cao Cao's eastern base.
+
+@104.0.10
+Cao Cao saw this, halted the attack on Yizhou and ordered Zhang Liao, who held Shouchun, to strengthen its defenses.
+
+@104.0.11
+So, after Liu Bei's entry into Shu and Cao Cao's capture of Hanzhong, the clouds of war that hung over the west drifted east once more.
+
+@104.0.12
+Pang De, I am glad you chose to submit! We were enemies then, but you fought superbly at Yangping Pass.
+
+@104.0.13
+Not at all. I achieved nothing, and nearly lost my life as well.
+
+@104.0.14
+At Tong Pass and at Hanzhong I was twice your enemy, yet you take me in. I will never forget this kindness!
+
+@104.0.15
+From this day I will serve you with my life, {055b}.
+
+@104.0.16
+Words from the heart. So our army has gained another fierce general.
+
+@104.0.17
+Let me ride this momentum, break into Shu and defeat Liu Bei!
+
+@104.0.18
+{055b}, wait a moment.
+
+@104.0.19
+They say Liu Bei has returned the three eastern commanderies of Jingzhou to Sun Quan, and in exchange asks him to attack Shouchun.
+
+@104.0.20
+What!? Then we cannot think only of attacking Shu.
+
+@104.0.21
+Zhang Liao, Shouchun, which you hold, is our vital base for the advance east.
+
+@104.0.22
+Strengthen your forces at once against Sun Quan's march north.
+
+@104.0.23
+Yes, my lord. I will hold Shouchun with all my strength!
+
+@104.0.24
+Xiahou Yuan and Zhang He will guard against Shu.
+
+@104.0.26
+The rest of you, do not relax your guard on any front. Act with care.
+
+@104.0.28
+As you have heard, generals, Sun Quan is massing his forces to take Shouchun.
+
+@104.0.29
+I will defend to the death this castle that our lord entrusted to me.
+
+@104.0.30
+I am counting on you all!
+
+@104.0.31
+So you mean, General Zhang Liao, that we must drive Sun Quan's army back by any means?
+
+@104.0.32
+Our main force is in the west, and Sun Quan is sure he can take this castle.
+
+@104.0.33
+So we must give our all in the first battle! Blunt the enemy's edge,
+
+@104.0.34
+raise our own men's morale, and then strengthen the defense.
+
+@104.0.35
+Sun Quan's army has many men and officers. Would it not be better to stay on the defense from the start?
+
+@104.0.36
+Well, if General Zhang Liao, lord of this castle, thinks so, we can only obey.
+
+@104.0.37
+General Zhang Liao, give your orders!
+
+@104.0.38
+Indeed, General Li Dian is right. I too will follow Lord Zhang Liao and defeat Sun Quan's army.
+
+@104.0.39
+Thank you! With the full support of you two generals, Sun Quan's army is nothing to fear.
+
+@104.0.40
+Now then, let us all stand as one, defeat Sun Quan's army and make our names ring!
+
+@104.0.41
+Brother, Jingzhou is already ours.
+
+@104.0.42
+Why return the three eastern commanderies to Sun Quan?
+
+@104.0.43
+Guan Yu, after the Battle of Chibi it was Lord Sun Quan who first held Jingzhou.
+
+@104.0.44
+He ceded Jingzhou to us because we had no base. We owe him a debt as heavy as a mountain.
+
+@104.0.45
+We owe Lord Sun Quan a great debt, and this is how we should repay it.
+
+@104.0.46
+General Guan Yu, we return that part of Jingzhou so that Lord Sun Quan will attack Shouchun.
+
+@104.0.47
+If Lord Sun Quan sends out his army, Cao Cao too must send forces east.
+
+@104.0.48
+Only if we grow stronger while Cao Cao and Sun Quan fight can Shu be kept safe.
+
+@104.0.49
+But will Sun Quan really attack Shouchun as we ask?
+
+@104.0.50
+In truth, even if Lord Sun Quan sends no army, once word reaches Cao Cao's ears, he will have to guard against it.
+
+@104.0.51
+For Lord Sun Quan has been raising troops to attack Shouchun all along.
+
+@104.0.52
+In any case, the day Cao Cao attacks Shu is not far off.
+
+@104.0.53
+While Cao Cao is looking east, why don't we attack Hanzhong?
+
+@104.0.54
+Hanzhong is the vital road between the Central Plains and Shu. Unless we take it, Shu will never know peace.
+
+@104.0.55
+Yes, that is sound. For that too we must raise more troops.
+
+@104.0.56
+I ask you all to make every preparation for the coming war with Cao Cao.
+
+@104.0.58
+Liu Bei talks sweetly. He returns half of Jingzhou to us and in exchange has us attack Shouchun.
+
+@104.0.59
+Jingzhou was our land to begin with. We need not accept such a demand at all.
+
+@104.0.60
+Wait. If we ignore this demand, it is the same as giving up Jingzhou.
+
+@104.0.61
+So since Liu Bei offers to return it, we may as well take it.
+
+@104.0.62
+My lord, it is a fact that Cao Cao has sent his main force west. Is this not a fine chance to attack?
+
+@104.0.63
+No, Cao Cao must know that too.
+
+@104.0.64
+Shouchun's defenses will soon be back to what they were.
+
+@104.0.65
+Lord Liu Bei's aim is to use us to turn Cao Cao's attention east.
+
+@104.0.66
+So we need only make a show of attacking Shouchun to satisfy Liu Bei's request.
+
+@104.0.67
+Yes, that is sound. We will prepare the attack on Shouchun on that footing.
+
+@104.0.68
+If Cao Cao's army gives us an opening, we attack. And if we can take all of Huainan in one stroke, so much the better!
+

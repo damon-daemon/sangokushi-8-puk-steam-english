@@ -1,0 +1,246 @@
+@52.0.0
+A horse red as flame from head to tail, said to run a thousand li (400 km) in a day.
+
+@52.1.0
+"Dilu" names a marking on a horse's face; such a horse was said to bring ruin to its master.
+
+@52.2.0
+Cao Cao's favorite horse, ridden at the Xutian hunt with Emperor Xian.
+
+@52.3.0
+Cao Cao's favorite horse. "Jueying" means "no shadow", so fast it ran. A Dayuan breed.
+
+@52.4.0
+A famed horse of Central Asia, also called "blood-sweating" (its sweat ran red like blood).
+
+@52.5.0
+A precious sword inlaid with the seven treasures.
+
+@52.6.0
+Paired with the Qinggang sword and owned by Cao Cao. "Yitian" means "piercing the heavens".
+
+@52.7.0
+Paired with the Yitian sword; said to cut iron like mud. Zhao Yun took it at Changban.
+
+@52.8.0
+A halberd with three crescent blades at its tip, Lu Bu's weapon of choice.
+
+@52.9.0
+Guan Yu's great blade, forged by a smith when he first took up arms. It weighed 82 jin.
+
+@52.10.0
+Zhang Fei's steel spear, forged by a smith when he first took up arms. It was 18 chi long.
+
+@52.11.0
+Cheng Pu's spear, its head curved like a snake. He wielded it against Cai Mao.
+
+@52.12.0
+Liu Bei's pair of male and female swords, made by a village smith when he first took up arms.
+
+@52.13.0
+Sun Jian's sword. He led his men with it against Dong Zhuo and never let it leave his hand.
+
+@52.14.0
+Ji Ling's great three-pointed blade, weighing fully 50 jin.
+
+@52.15.0
+Dian Wei's twin halberds, 80 jin each. Hu Che-Er stole them in the fight with Zhang Xiu.
+
+@52.16.0
+A long-handled great axe, Xu Huang's favorite weapon.
+
+@52.17.0
+Less a whip than a long iron rod used as a weapon.
+
+@52.18.0
+A hidden weapon: a tube hidden in the sleeve that shoots short darts by spring power.
+
+@52.19.0
+A spear with countless iron spikes on its head, used by Sha Moke, king of the Wuling tribes.
+
+@52.20.0
+A thrown weapon: a rope with iron weights at both ends. Wang Shuang's favorite.
+
+@52.21.0
+Short thrown halberds, hurled like daggers. Dian Wei often used them as hidden weapons.
+
+@52.22.0
+Hidden throwing knives, used by Lady Zhurong, wife of Meng Huo.
+
+@52.23.0
+A short hidden halberd. In the novel Taishi Ci used it in his fight with Sun Ce.
+
+@52.24.0
+A long-handled weapon with a blade curved like a human eyebrow.
+
+@52.25.0
+A long-handled hammer with a bronze cylinder at its head.
+
+@52.26.0
+A chain with an iron ball. Gan Ning's favorite.
+
+@52.27.0
+Zhang Song's secret map of the 5 commanderies and 41 counties of Shu, given to Liu Bei.
+
+@52.28.0
+Lu Kai's map of the southern lands, given to Zhuge Liang for his southern campaign.
+
+@52.29.0
+A book of the immortals with a hundred cures, found by Yu Ji at a spring in Quyang.
+
+@52.30.0
+Hua Tuo's own complete book of medicine, named for the blue bag in which it was kept.
+
+@52.31.0
+A medical book on treating fevers, a classic of Chinese medicine. Ten volumes.
+
+@52.32.0
+A book of the immortals found by Zuo Ci in a cliff on Mount Emei. Three volumes: Heaven, Earth, Man.
+
+@52.33.0
+A book of the immortals given to Zhang Jiao by the Old Sage of Nanhua. It teaches how to call wind and rain.
+
+@52.34.0
+The essence of the war art of Sun Wu of Wu. A version annotated by Cao Cao survives.
+
+@52.35.0
+The war manual Zhuge Liang passed to Jiang Wei before his death, on orders and formations.
+
+@52.36.0
+A war manual by Taigong Wang. Legend says Zhang Liang received it from an immortal.
+
+@52.37.0
+A war manual by Cao Cao, who burned it himself after Zhang Song mocked it.
+
+@52.38.0
+The sayings of Mozi, founder of the Mohists. It explains building walls and repelling foes.
+
+@52.39.0
+A Classic: the words and deeds of Confucius. One of the Four Books.
+
+@52.40.0
+The Taoist classic, said to be the work of Laozi, founder of Taoism.
+
+@52.41.0
+The teachings and deeds of the Taoist Zhuangzi, also called the "True Classic of Nanhua".
+
+@52.42.0
+A Classic: a collection of ancient songs and poems, editor unknown. One of the Five Classics.
+
+@52.43.0
+A Classic of legend and history, mainly records of the Zhou. One of the Five Classics.
+
+@52.44.0
+A Classic: records of rites from the Qin and Han. One of the Five Classics.
+
+@52.45.0
+A Classic on the divination of the Zhou. One of the Five Classics.
+
+@52.46.0
+A Classic: Zuo Qiuming's commentary on the "Spring and Autumn Annals".
+
+@52.47.0
+A History by Sima Qian of the Western Han, from legendary times to Emperor Wu.
+
+@52.48.0
+A History by Ban Gu of the Eastern Han: the official history of the Western Han. 100 volumes.
+
+@52.49.0
+A History: the schemes the strategists of the Warring States put to the lords. Edited by Liu Xiang.
+
+@52.50.0
+A Treatise by He Yan of Wei, a commentary on the Analects; the oldest that survives complete.
+
+@52.51.0
+A Treatise by Cao Pi, Emperor Wen of Wei, judging people and government old and new.
+
+@52.52.0
+A Treatise by Wei Zhao, written at Sun He's order: board games are useless to body and mind.
+
+@52.53.0
+A Treatise by Wang Ji attacking the morals of the age while Cao Shuang held power.
+
+@52.54.0
+A Treatise by Wang Chang arguing that the harsh laws of Wei had to be reformed.
+
+@52.55.0
+Writings of Cao Zhi on the magicians.
+
+@52.56.0
+A Treatise by Kan Ze on the calendar and the seasons. Sun Quan adopted it as Wu's calendar.
+
+@52.57.0
+A Treatise by Yan Jun analyzing the Odes, the Documents and the Three Rites.
+
+@52.58.0
+A Treatise by Qiao Zhou in Liu Chan's time on the gains and losses of war.
+
+@52.59.0
+The seal made by the First Emperor of Qin from jade of Lantian, proof of the imperial throne.
+
+@52.60.0
+Nine gifts bestowed by the emperor on those of outstanding merit.
+
+@52.61.0
+Dug up by Cao Cao after he took Jizhou. Xun You cited a legend of Shun: a good omen.
+
+@52.62.0
+Zhuge Liang's everyday feather fan.
+
+@52.63.0
+A gilt bronze lamp shaped like a kneeling palace maid.
+
+@52.64.0
+A gilt bronze censer shaped like Mount Bo, home of the immortals.
+
+@52.65.0
+A square jar decorated with dragons.
+
+@52.66.0
+A lacquered wooden cauldron, with clouds in red and silver on black.
+
+@52.67.0
+A gold-inlaid bronze jar with a bird design, a sign of good fortune.
+
+@52.68.0
+The jade disc of the tale "the jade returned intact to Zhao".
+
+@52.69.0
+A bronze lamp shaped like an ox.
+
+@52.70.0
+A gilt bronze inkstone set with gems.
+
+@52.71.0
+A white jade disc carved with two dragons.
+
+@52.72.0
+A bronze mirror engraved with nobles and sacred beasts.
+
+@52.73.0
+Celadon fired on the shores of Hangzhou Bay, with carved decoration.
+
+@52.74.0
+A bronze wine vessel shaped like a sparrow, called a jue.
+
+@52.75.0
+An ancient counting tool. Some legends say Guan Yu invented it.
+
+@52.76.0
+From southern China and costly in its day; powdered leaves were drunk mixed with water.
+
+@52.77.0
+A stringed instrument whose lovely tone has charmed many since ancient times.
+
+@52.78.0
+Gilt earrings, treasured as jewelry by noblewomen.
+
+@52.79.0
+A scent pouch worn at the waist.
+
+@52.80.0
+Retreat always succeeds in battle.
+
+@52.81.0
+CHA becomes 100.
+

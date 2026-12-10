@@ -1,0 +1,201 @@
+@18.0.0
+Proposer: {00de:"N"}{R}Target force: {0110:"N"}{R}Agent: {00df:"N"}{R}Alliance term: {01d7:00000000} months
+
+@18.1.0
+Lord {00ee:"N"}, will you break the alliance with {0110:"N"}?
+
+@18.1.1
+Lord {00ee:"N"}, do you agree to send {00df:"N"} as envoy to break the alliance with {0110:"N"}?
+
+@18.1.2
+Lord {00ee:"N"}, will you send {00df:"N"} to break the alliance with {0110:"N"}?
+
+@18.2.0
+{055b}, the alliance with {0569} has become a useless thing.
+
+@18.2.1
+{055b}, we no longer have any need of our alliance with {0569}.
+
+@18.2.2
+Order me to break the alliance with {0569}!
+
+@18.2.3
+Could you send me as the envoy to break the alliance?
+
+@18.2.4
+{055b}, how about going yourself to break the alliance?
+
+@18.2.5
+How about ordering {0561} to break the alliance with {0569}?
+
+@18.2.6
+How about sending {0561} as the envoy to break the alliance?
+
+@18.2.7
+Please order me to break the alliance with {0569}.
+
+@18.2.8
+Please send me as envoy to break the alliance.
+
+@18.2.9
+{055b}, how about going yourself to renounce the alliance?
+
+@18.2.10
+How about having {0561} break the alliance with {0569}?
+
+@18.2.11
+How about sending {0561} as the envoy to renounce the alliance?
+
+@18.3.0
+Quite so! Leave the talks to me!
+
+@18.3.1
+Understood. I will inform {0569} at once that the alliance is broken.
+
+@18.3.2
+Quite so! Go at once and inform {0569} that the alliance is broken.
+
+@18.3.3
+Quite so! I entrust the envoy's task to you.
+
+@18.3.4
+Quite so! Have {0561} go at once and give notice that the alliance is broken.
+
+@18.3.5
+Quite so! Appoint {0561} as the envoy to break the alliance.
+
+@18.4.0
+We still have need of the alliance. It cannot be broken.
+
+@18.4.1
+I have my own thoughts on this. I do not approve that proposal!
+
+@18.5.0
+{055b}, I wish to break the alliance with {0568}.
+
+@18.5.1
+Could you go as envoy and tell them that things between us return to what they were?
+
+@18.5.2
+{055b}, we no longer have any need of the alliance with {0568}.
+
+@18.5.3
+Could you go as envoy and tell them that the alliance is broken?
+
+@18.6.0
+Lord {00df:"N"}, will you go as envoy to break the alliance with {0110:"N"}?
+
+@18.7.0
+I accept. I will go and inform them at once.
+
+@18.7.1
+Understood. I will set out at once.
+
+@18.8.0
+There are those better suited as envoy than I. Find someone abler!
+
+@18.8.1
+Forgive me! I will not accept this time.
+
+@18.8.2
+I have my own thoughts on this. I will not accept this time.
+
+@18.8.3
+There are those better suited as envoy than I. Please find someone abler!
+
+@18.9.1
+It cannot be helped. Let us think of another plan!
+
+@18.9.2
+Is that so? Then it cannot be helped!
+
+@18.10.0
+{055b}, I have come today with a matter to discuss.
+
+@18.10.2
+I have come today with a matter I wish to discuss in person.
+
+@18.10.3
+{055b}, I have come today because I have a matter to discuss.
+
+@18.10.13
+{055f}, I come today in the name of our lord {010e:"N"}{s}
+
+@18.11.0
+Such courtesy. What is the occasion?
+
+@18.11.1
+You have had a long road. What brings you here this time?
+
+@18.11.2
+{055b}, what brings you here?
+
+@18.11.3
+Let me hear what your business is!
+
+@18.12.0
+The alliance between our force and yours, {055b}, no longer serves any purpose.
+
+@18.12.1
+Forgive me, but from now on I cannot regard you as an ally, {055b}.
+
+@18.12.2
+The alliance between us is dissolved as of today, {055b}.
+
+@18.12.3
+The alliance between us is dissolved from this day, {055b}.
+
+@18.12.4
+The alliance between our force and yours, {055b}, is no longer needed.
+
+@18.12.5
+Forgive me, but from now on our lord will no longer regard you as an ally, {055b}.
+
+@18.12.6
+Very well! The alliance with you is dissolved as of today, {055b}.
+
+@18.12.7
+The alliance between our force and yours, {055b}, serves no purpose any more.
+
+@18.13.0
+What? What do you mean by that! Do you understand what you are saying?
+
+@18.13.2
+What? What do you mean by that! Do you know what you are saying?
+
+@18.13.3
+How can you speak so suddenly and so lightly! Do you not care if you come to regret it?!
+
+@18.13.4
+What? Do you understand what {0561} means by this?
+
+@18.13.6
+What? Do you know what {0561} means by this?
+
+@18.13.7
+How can you speak so suddenly and so lightly! Tell {0561} that I will make sure it is regretted.
+
+@18.14.0
+I am sorry. The matter is already decided.
+
+@18.14.1
+{055b}, from now on let us each go our own way!
+
+@18.14.2
+Of course. From now on let us each go our own way!
+
+@18.14.3
+{055f}, I only convey the will of our lord...
+
+@18.14.4
+{055f}, I do no more than convey the will of our lord.
+
+@18.15.0
+I have come only to convey that the alliance is broken.
+
+@18.16.0
+{010e:"N"} and {0110:"N"} dissolved their alliance.
+
+@18.17.0
+Distrust of {010e:"N"} grows by the day among the retainers.
+

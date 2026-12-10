@@ -1,0 +1,147 @@
+@122.0.0
+View the situation in 233?
+
+@122.0.1
+It was the age of the Three Kingdoms at the end of the Later Han, and three great powers had carved up China.{P}"Wei" ruled the north of China.{R}"Shu" ruled the southwest, the land of Shu.{R}"Wu" ruled the southeast, the land of Jiangdong.{P}The history of war, blood washed away with blood, showed no sign of pausing.{P}China lay in chaos, with no dynasty to unite it.
+
+@122.0.2
+In the 5th year of Shu's Jianxing (227), Zhuge Liang presented his memorial "On Sending Out the Army" to Liu Chan and attacked Wei to take Chang'an: the "Northern Campaign" began.
+
+@122.0.3
+After that, Zhuge Liang went north four times, trying to master the Central Plains.
+
+@122.0.4
+The first Northern Campaign, from the 5th year of Jianxing (227) to the 6th (228), advanced by Mount Qi to Jieting.
+
+@122.0.5
+The second, in the 6th year of Jianxing (228), advanced through Xie Valley to Chencang.
+
+@122.0.6
+The third, in the 7th year of Jianxing (229), advanced into Wudu and Yinping commanderies and occupied them.
+
+@122.0.7
+The fourth, in the 9th year of Jianxing (231), marched on Mount Qi once again.
+
+@122.0.8
+But each one failed, for want of food and against the resistance of the Wei generals Cao Zhen and Sima Yi, and Chang'an was not taken.
+
+@122.0.9
+With the fourth Northern Campaign over, Zhuge Liang decided to halt the yearly expeditions and devote himself to domestic affairs.
+
+@122.0.10
+From the 10th year of Jianxing (232) to the 11th (233), no great battle was fought west of the passes.
+
+@122.0.11
+Yet for Shu and Wei it was only the brief calm before the storm.
+
+@122.0.12
+Chancellor, two years have passed since the last Northern Campaign. Domestic affairs are going well, I trust!
+
+@122.0.13
+The land has been much developed, and the food stores are growing well.
+
+@122.0.14
+The drill in formations is advancing too. Our army is truly recovering.
+
+@122.0.15
+Ah, is that so? Then the day we march on Chang'an cannot be far off!
+
+@122.0.16
+Your Majesty, with our present strength we could take Chang'an.
+
+@122.0.17
+But our goal is not only to occupy Chang'an: it is to restore the Central Plains.
+
+@122.0.18
+For that we must enrich the realm further and strengthen the army.
+
+@122.0.19
+Hm. I know well your zeal for the next Northern Campaign, Chancellor.
+
+@122.0.20
+Let it be as you say: we will aim to build up the state's strength further!
+
+@122.0.22
+Sima Yi, is Shu's army still quiet?
+
+@122.0.23
+Troops are gathering in Hanzhong, but there is no sign of an advance yet.
+
+@122.0.24
+Zhuge Liang has always been a calm and careful man.
+
+@122.0.25
+He will surely begin his next attack only when everything is ready.
+
+@122.0.26
+Well said. Keep strengthening the defenses west of the passes.
+
+@122.0.27
+Your Majesty, I have a request.
+
+@122.0.28
+Please assign the four brothers Xiahou Ba, Xiahou Wei, Xiahou Hui and Xiahou He to my army.
+
+@122.0.29
+Ah, the four sons of Xiahou Yuan.
+
+@122.0.30
+The eldest, Xiahou Ba, and the second, Xiahou Wei, are mighty fighters,
+
+@122.0.31
+and the third, Xiahou Hui, and the fourth, Xiahou He, are versed in the art of war.
+
+@122.0.32
+Your Majesty, our father was slain in Hanzhong by the Shu general Huang Zhong, and we have yet to avenge him.
+
+@122.0.33
+Huang Zhong is gone, but if we win back Hanzhong, which our father guarded, his spirit will be at rest.
+
+@122.0.34
+Good. Sima Yi's recommendation cannot be wrong.
+
+@122.0.35
+Go with Sima Yi and guard against Shu's attack.
+
+@122.0.37
+It is two years now since Zhuge Liang halted his Northern Campaign.
+
+@122.0.38
+Wei has strengthened its defenses west of the passes in answer, but neither army has stirred.
+
+@122.0.39
+We have kept a quiet watch on the west all this time, and nothing has changed at all.
+
+@122.0.40
+Shall we go on waiting for Wei and Shu to fight, or strike first? I wish to hear your views.
+
+@122.0.41
+While Shu built up its armament, Wei too tended its domestic affairs and strengthened its army.
+
+@122.0.42
+Wei's strength now exceeds ours. We cannot win a head-on clash.
+
+@122.0.43
+Better to move once Shu begins its Northern Campaign and Wei is looking west.
+
+@122.0.44
+Lord Zhang Zhao speaks sense.
+
+@122.0.45
+If we move first, the force Wei keeps west of the passes will turn on us, and its guard against Shu will weaken.
+
+@122.0.46
+Shu would take the Central Plains while we fight Wei. We would lose more than we gain.
+
+@122.0.47
+Hm. Is Lu Xun of the same mind?
+
+@122.0.48
+I agree entirely.
+
+@122.0.49
+Hm, very well. We will wait for Shu to move.
+
+@122.0.50
+Make ready, all of you. Once Zhuge Liang goes north, we send out our troops at once.
+

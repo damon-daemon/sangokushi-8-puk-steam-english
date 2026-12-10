@@ -1,0 +1,123 @@
+@69.0.0
+Guide to the Council
+
+@69.1.0
+Oh, may I come in?{R}I will keep my voice down...
+
+@69.2.0
+　　　　　　　◆About the Council{R}　　　　　　　◆About domestic duties{R}　　　　　　　◆City policy and corps{R}　　　　　　　◆Personnel matters{R}　　　　　　　◆How to build up the army{R}　　　　　　　◆Tips on diplomacy{R}　　　　　　　◆About plots{R}　　　　　　　◆Advice for the Ruler{R}　　　　　　　◆Advice for corps commanders and Prefects{R}　　　　　　　◆Advice for the Tactician
+
+@69.3.0
+About the Council
+
+@69.4.0
+So many things, and no idea where to start? Think them over carefully: once decided, they cannot be changed.
+
+@69.5.0
+ａ◆Each status has its own duties{R}　Your position decides what you can do and what you cannot.{R}　ｂ●Rulerｄ: decides diplomacy, the policy of each city, corps matters and how the territory is governed.{R}　ｂ●Corps commander, Prefectｄ: governs the cities in their charge and the people there.{R}　ｂ●Tacticianｄ: takes care of what superiors have no time for, as an adviser and aide.{R}　ｂ●Officerｄ: does their own work well and strives for results.
+
+@69.6.0
+ａ◆Council commands (as Ruler){R}　●Policy: set city policies, form and change corps{R}　●Personnel: manage retainers and hire Ronin{R}　●Military: conscript, march, buy and sell food{R}　●Diplomacy: alliances, coalitions, Annex and more{R}　●Plot: carry out plots against other forces{R}　●Spy: gather information on other forces' cities{R}{R}　　Other posts can do less than the Ruler.{R}　　A retainer cannot act without the superior's permission.{R}　　After the Council, domestic duties are assigned.
+
+@69.7.0
+ａ◆How many commands you can carry out{R}　Oh yes, one more important thing.{R}　Next to your portrait there is a number marked "Strategy". These are your ｃstrategy pointsｄ: the number of commands you can carry out. You cannot do everything, so start with what matters most.{R}{R}　When you are done with the Council, press "Proceed" to end it.{R}　Then the domestic duties for the season are decided.
+
+@69.8.0
+About Domestic Duties
+
+@69.9.0
+After the Council, the domestic duties of the city are assigned. Best do what you know well. If there is something else you want to do, you may skip domestic work.
+
+@69.10.0
+ａ◆How domestic duties are assigned{R}　After the Council, the duties for the season (3 months) are decided.{R}　Retainers state the duty they wish for, and the Prefect decides.{R}　Even the Ruler only decides the duties in the city where he is; in other cities the corps commander or Prefect in charge decides.{R}{R}　Officers usually take work that suits their abilities, but as the city needs, they may also take unfamiliar work.{R}{R}　The work is done in the city after the Council; its results count as Deeds.
+
+@69.11.0
+City Policy and Corps
+
+@69.12.0
+Set the policy of cities, and form and change corps. Prefects and corps commanders follow the set policy.
+
+@69.13.0
+ａ◆"Policy" governs cities and corps{R}　It holds "Corps", "City" and "Organize". A Ruler can use all{R}　of them; a corps commander can only order "City".{R}{R}　●Corps: give a corps its policy{R}　●City: give a city its policy{R}　●Organize: form corps{R}{R}　ｃEven a Ruler cannot give detailed orders to cities other than his baseｄ, so giving sensible policies matters greatly. So does choosing corps commanders and Prefects: they are appointed with "Appoint" under "Personnel".
+
+@69.14.0
+Personnel Matters
+
+@69.15.0
+For the Ruler and corps commanders this is the most important work! Put people where they fit, and think it over well.
+
+@69.16.0
+ａ◆What "Personnel" decides{R}　What you can do depends on your status.{R}　●Transfer: move officers. An Officer can only move himself.{R}　●Hire: hire officers of other forces and Ronin.{R}　●Grant: grant items. Ruler, corps commander, Prefect only.{R}　●Confiscate: take items. Ruler, corps commander, Prefect only.{R}　●Appoint: appoint and dismiss corps commanders, Prefects{R}　　　　　and Tacticians. Ruler, corps commander, Prefect only.{R}　●Dismiss: dismiss officers. Ruler only.{R}{R}　Generals are the foundation of the state. Whether retainers or yourself, putting everyone in the best place is vital.
+
+@69.17.0
+Building Up the Army
+
+@69.18.0
+Conscripting, ordering marches... Food is also handled under "Military". "Soldiers are the foundation of the state": plan far ahead and do nothing you will regret.
+
+@69.19.0
+ａ◆What "Military" decides{R}　Officers may propose too, but a Tactician or Officer needs the{R}　superior's permission. Even a Ruler or corps commander can{R}　conscript, buy and sell only in the cities he controls himself.{R}{R}　●Transport: send gold, food and troops to another city{R}　●March: march on an enemy city{R}　●Buy Food: buy food{R}　●Sell Food: sell food{R}　●Conscript: raise soldiers. The city's Population falls.{R}　●Rebel: rise in revolt and rule on your own. All but the Ruler.{R}　●Wander: become a wandering army. Ruler only.
+
+@69.20.0
+ｂ◇About wandering armies{R}　"Wander" turns you into a wandering army, made up of the retainers with high Loyalty and Bond. The cities you controlled become empty cities or are held on their own by retainers.{R}{R}　A wandering army is a force without cities, but it can still fight, and with "Relocate" under "Military" it can move to a distant city. When strong enemies surround you, judge carefully.{R}{R}　If there is an empty city, "Found State" under "Military" makes you an independent force.
+
+@69.21.0
+Tips on Diplomacy
+
+@69.22.0
+Dealing skilfully with the forces around you is vital. Making enemies on all sides is putting a noose around your own neck.
+
+@69.23.0
+ａ◆What is "Diplomacy"?{R}　Ally with other forces, stand against strong forces in great coalitions, bring the weak to submit. There is much you can do.{R}{R}　This is the work of the Ruler and corps commanders.{R}　For a Tactician it is delicate: he can only propose within the reach of his superior (Ruler or corps commander). So a Tactician under a Prefect or lower cannot take part in diplomacy.
+
+@69.24.0
+ａ◆What "Diplomacy" can do{R}　The diplomacy commands are listed below. A Tactician{R}　can propose to the one he serves whatever that one can do.{R}{R}　●Gift: send gold, food and more. Raises Friendship. Ruler.{R}　●Demand: ask for gold and food. Ruler, corps commander.{R}　●Alliance: propose an alliance. Ruler only.{R}　●Break treaty: break off an alliance. Ruler only.{R}　●Annex: urge a force to submit. Ruler, corps commander.{R}　●Coalition: call for a coalition. Ruler only.{R}　●Join: join a coalition. Ruler only. "Leave" to quit it.
+
+@69.25.0
+About Plots
+
+@69.26.0
+Besides fair attacks, plots matter a great deal. Cowardly? Not at all: they are essential to reduce losses and sacrifice.
+
+@69.27.0
+ａ◆What "Plot" can do{R}　Plots can be carried out whatever your status.{R}　A Tactician or Officer needs the superior's permission.{R}　●Sow Discord: lower an enemy officer's Loyalty by rumors{R}　●Destroy: damage the defenses of an enemy city{R}　●Stir Up: stir up an enemy city's people and upset Safety{R}　●Turncoat: get an enemy officer to agree to betray{R}　●Ambush: plant a spy to cause confusion in battle{R}{R}　An enemy city in disorder is open to attack. The basics: gather information with "Spy", then upset its Safety.
+
+@69.28.0
+Advice for the Ruler
+
+@69.29.0
+Choosing people you trust to guard cities and regions is vital. So is negotiating with other forces.
+
+@69.30.0
+ａ◆Securing talent{R}　A Ruler cannot manage every city beyond his own.{R}　He must let able retainers govern cities and regions.{R}{R}　So, first of all, ｃsecuring able generals is vitalｄ.{R}{R}　Not only with "Hire" under "Personnel": if there is a Ronin at a city's "Inn", choose "Talk".{R}{R}　Stay in touch with officers of other forces whose Loyalty is low; plots can lower it further.
+
+@69.31.0
+ａ◆Using talent{R}　Gathering able people and not using them is pointless. With "Transfer" or "Appoint" under "Personnel", ｃput the right people in placeｄ, and treat the able well, for example by giving them good items with "Grant".{R}{R}ａ◆Diplomatic strategy{R}　Think hard about diplomacy with other forces.{R}　Attacking out of likes and dislikes will backfire.{R}　ｃOther forces are there to be usedｄ: set pride aside and, if need be, bow to survive. Forget your rank as Ruler: accepting surrender to another is also a way to live.
+
+@69.32.0
+ａ◆Keep the whole in view{R}　Above all, the Ruler's decisions come first. Beyond that, ｃmake good use of your retainersｄ.{R}　You lead many people: how well you use them is the key.{R}　Do not think that you alone can solve every problem.
+
+@69.33.0
+For Commanders and Prefects
+
+@69.34.0
+Work hard and do not let down your Ruler's hopes. Follow the set policy and you will be well regarded.
+
+@69.35.0
+ａ◆Serving the force{R}　Do not think it is enough to govern your own region well: that only puts shackles on yourself.{R}{R}　ｃThink carefully about what your city should doｄ. The front line and the rear are worlds apart.{R}　A city bordering other forces must urgently build its economy, prepare its army and expand. A city far from the enemy should focus on domestic affairs, produce supplies, find talent and supply the front.{R}　A corps commander must carry the policy through in every city of the corps.
+
+@69.36.0
+ａ◆Following the policy{R}　Every corps and city receives a policy, sometimes "Delegate". Governing by that policy earns your superior's high regard. Of course, if you have a better plan, not following it may be better in the long run.{R}{R}　Remember: since you were in fact entrusted with the rule, you are responsible for everything around you.
+
+@69.37.0
+Advice for the Tactician
+
+@69.38.0
+It is a hard post, but worth doing. Your duty is to assist your superior. Work together and keep on good terms.
+
+@69.39.0
+ａ◆A Tactician's authority{R}　There are many kinds of Tactician: at the Ruler's side he assists the Ruler, at a corps commander's side the corps commander. ｃWhat he can do depends on whom he servesｄ.{R}{R}　Concretely: at the Ruler's side, he can propose anything the Ruler can decide. So a Tactician serving the Ruler can propose diplomatic commands, but one serving a Prefect cannot.
+
+@69.40.0
+ａ◆A Tactician's duty{R}　A Tactician need not lead the charge himself: what matters is assisting his superior well.{R}　For example, when the superior plans to attack a city, devising how to take it is the Tactician's duty.{R}{R}　Besides making proposals, keep good personal relations with your superior: after the Council, it is best to visit often.
+

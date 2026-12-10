@@ -1,0 +1,45 @@
+@172.0.0
+{055b}, we now hold Shu and Hanzhong and have built a firm base.
+
+@172.0.1
+Your name resounds across the realm, {055b}. Now is the time to answer the people's wishes.
+
+@172.0.2
+Answer the people's wishes?
+
+@172.0.3
+Take the imperial throne, and swiftly raise a punitive army against the traitors to the state.
+
+@172.0.4
+That cannot be. I am a minister of the Han: to take the throne would be disloyal and unjust.
+
+@172.0.5
+The Han has declined, the realm is in chaos and the people long for a new master.
+
+@172.0.6
+If taking the throne is disloyal and unjust, then for now call yourself King of Hanzhong!
+
+@172.0.7
+If my lord wavers any longer, your retainers will lose heart, and worse, our unity will suffer!
+
+@172.0.8
+Hm... I understand. Then I shall style myself King of Hanzhong!
+
+@172.0.9
+Prepare at once to petition the Emperor on this matter.
+
+@172.0.11
+In Month {01dd} of {01dc}, {00ce:"N"} petitioned Emperor Xian to take the throne as King of Hanzhong, and Emperor Xian gave his assent.
+
+@172.0.12
+{00ce:"N"} became King of Hanzhong.
+
+@172.0.13
+The Fame of {00ce:"N"} and retainers rose.
+
+@172.0.14
+The Loyalty of {00ce:"N"}'s retainers rose.
+
+@172.0.15
+The Fame of {00ce:"N"} and retainers rose.
+

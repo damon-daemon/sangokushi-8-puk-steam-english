@@ -1,0 +1,111 @@
+@307.0.0
+{00ce:"N"}'s child {00d0:"N"} will soon turn ten.
+
+@307.0.1
+One day, a merchant of a rather shady look came to {00ce:"N"}'s house...
+
+@307.0.2
+{00ce:"N"}, there is a matter I wish to discuss with you.
+
+@307.0.3
+What is it? Speak.
+
+@307.0.4
+What is it? Do speak.
+
+@307.0.5
+To be frank, a rival of mine has lately bought fine goods from who knows where and is selling them cheap.
+
+@307.0.6
+He has taken all my customers, and I am at my wits' end.
+
+@307.0.7
+Could I borrow your power, {00ce:"N"}, to drive that fellow out?
+
+@307.0.8
+If you agree, I will gladly offer 200 gold in thanks.
+
+@307.0.9
+{00ce:"N"}, what will you do?{R}Punish him by the sword{R}I will not allow such a crime{R}Leave it to me{R}Let us talk inside
+
+@307.0.10
+Very well, leave such a small matter to me.
+
+@307.0.11
+I will find a fitting pretext and drive your rival out of here.
+
+@307.0.12
+As expected of you, {00ce:"N"}. Just as I thought, you are a reasonable person.
+
+@307.0.13
+Then please accept this. Heh heh heh...
+
+@307.0.14
+{00ce:"N"} took the 200 gold and drove the innocent merchant out of the city.
+
+@307.0.15
+{00ce:"N"} received 200 gold.
+
+@307.0.16
+{00d0:"N"} saw Father's authority with their own eyes.
+
+@307.0.17
+{00d0:"N"} saw Mother's authority with their own eyes.
+
+@307.0.18
+Nonsense! As a merchant, you should win by competing in trade.
+
+@307.0.19
+A villain like you deserves to die by my sword.
+
+@307.0.20
+You jest! As a merchant, you ought to win by competing in trade.
+
+@307.0.22
+M-my lord! Forgive me!
+
+@307.0.23
+{00ce:"N"} arrested the crooked merchant.
+
+@307.0.25
+{00d0:"N"} saw Father's sternness with their own eyes.
+
+@307.0.26
+{00d0:"N"} saw Mother's sternness with their own eyes.
+
+@307.0.27
+Very well. This is no place to stand and talk.
+
+@307.0.28
+Come inside and tell me the details.
+
+@307.0.32
+Then let us talk it over inside.
+
+@307.0.33
+{00ce:"N"} got 200 gold and drove the innocent merchant out of town.
+
+@307.0.35
+{00d0:"N"} saw Father's cunning with their own eyes.
+
+@307.0.36
+{00d0:"N"} saw Mother's cunning with their own eyes.
+
+@307.0.37
+You jest! Did you think I would pardon such a crime?
+
+@307.0.38
+A merchant should win by honest means.
+
+@307.0.40
+If you are a merchant, win by honest means!
+
+@307.0.42
+{00ce:"N"} arrested the crooked merchant.
+
+@307.0.44
+{00d0:"N"} saw Father's sense of justice with their own eyes.
+
+@307.0.45
+{00d0:"N"} saw Mother's sense of justice with their own eyes.
+

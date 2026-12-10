@@ -1,0 +1,66 @@
+@155.0.0
+{055b}, the dream of uniting the realm has come true at last.
+
+@155.0.1
+Congratulations, {055b}. The great work of uniting the realm is complete at last.
+
+@155.0.2
+Mm. That the Han could be restored is thanks to all of you.
+
+@155.0.5
+No, we all merely carried out our duty.
+
+@155.0.6
+Your Majesty is too kind. We only followed Your Majesty's will.
+
+@155.0.7
+If only the wars are ended, our wish is fulfilled.
+
+@155.0.9
+No, ending the age of chaos was only one part of our mission.
+
+@155.0.10
+From now on we must bring the Han back to the prosperity it knew after Emperor Guangwu's restoration.
+
+@155.0.11
+No, ending the age of chaos was only one part of my mission.
+
+@155.0.15
+The Han Court fell into disorder because eunuchs, imperial in-laws and regional warlords held too much power.
+
+@155.0.16
+To cut out the root of corruption and build a new order is the first task before us.
+
+@155.0.19
+{055b}, a corrupt Court is not the only thing that brings a state to ruin.
+
+@155.0.20
+We must also prepare against enemies from outside.
+
+@155.0.23
+There is reason in that. But if we do nothing but march to war, I fear the state's strength will wither.
+
+@155.0.24
+What can be settled by talks, let us settle by talks. If need be, there is still time to use force.
+
+@155.0.27
+Mm. What you all say is much the same as what I think.
+
+@155.0.29
+I swear here that I and my descendants, so as not to betray your efforts,
+
+@155.0.30
+will from now on heed good counsel and uphold the law, and lay the foundation of the Han's prosperity.
+
+@155.0.31
+To that end, I ask all of you to work together more closely still.
+
+@155.0.32
+Mm. What you all have said is much the same as what I think.
+
+@155.0.33
+Mm, what you all have said is much the same as what I think.
+
+@155.0.37
+From this day on, I ask each of you to give your all for me, for the state and for the people!
+

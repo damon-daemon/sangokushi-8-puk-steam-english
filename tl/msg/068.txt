@@ -1,0 +1,228 @@
+@68.0.0
+Welcome to "Sangokushi VIII"
+
+@68.1.0
+Before you start the game, here are a few things to know.
+
+@68.2.0
+　　　　　　　◆How to start a game{R}　　　　　　　◆Starting with "Recommended scenarios"{R}　　　　　　　◆How to use Help{R}　　　　　　　◆How to begin playing{R}　　　　　　　◆About the Council{R}　　　　　　　◆About personal actions{R}　　　　　　　◆About battle{R}　　　　　　　◆Why relationships matter{R}　　　　　　　◆How to raise your abilities{R}　　　　　　　◆About new officers{R}　　　　　　　◆About the Power Up Kit menu
+
+@68.3.0
+How to Start a Game
+
+@68.4.0
+Understood. Now I will explain how to start a game.
+
+@68.5.0
+ａ1) Chooseｄ "New Game". You set the conditions and start the game.{R}　　If you choose "Recommended scenarios" instead of "New Game", you can easily find the key officers of a special era.{R}{R}ａ2) Choose a period and scenarioｄ. Pick the year of the "Three Kingdoms era" you like.{R}　　The map on the left shows the forces' territories; read the description of the scenario you like.{R}{R}{R}Now please press "Next".
+
+@68.6.0
+ａ3) Choose an officerｄ. Choose the officer who will be you.{R}　　Click the keys for force, location, Status and abilities to sort the list.{R}{R}ａ4) Settingsｄ. Next you decide the settings: difficulty, sound on or off, and how long messages show.{R}　　Best leave them at first; sound can be changed later.{R}{R}Now, let the game begin.
+
+@68.7.0
+Recommended Scenarios
+
+@68.8.0
+If you cannot choose whom to play, "Recommended scenarios" makes it easy. Start there first.
+
+@68.9.0
+Choose "Recommended scenarios" and the names of famous battles between Wei, Shu and Wu appear.{R}For example, choose "Cao Cao and Wei" to pick a time from Cao Cao's rise through Guandu and Chibi to the Three Kingdoms, then choose the officer to play among those who played key roles for Wei at that time.{R}If you choose a battle, you choose among the key figures of that time.{R}For details, click "?" on the recommended scenario screen. It explains everything.
+
+@68.10.0
+How to Use Help
+
+@68.11.0
+You can call me after the game starts too. I only tell you what I read in books, but it is surely quicker than looking it up yourself.
+
+@68.12.0
+When something in the game is unclear, use these ways and I will tell you at once.{R}ｂ●Press "?" in a windowｄ.{R}　It tells you what you can do there or what you want to know.{R}ｂ●Choose "Game Guide" from the "Help" menuｄ at the top right of the screen.{R}　Choose "Game Guide" there and I will tell you in detail.{R}Now please press "Next" below.
+
+@68.13.0
+"Next" continues the topic. "Prev" shows the page before.{R}"Back" is a little different from "Prev":{R}it returns to the topic you came from.{R}For example, click the blue text below to jump, then "Back".{R}A jump takes you to another topic.{R}Got it? Then please press "Next".{R}{R}{R}　Click here to try a jump.
+
+@68.14.0
+One last thing: the "popup".{R}Click a word and its explanation appears.{R}Point at the text below and click it.{R}Give it a try.{R}{R}Hard? Not so bad, is it? I am always here when you need help. As long as I can be of use, my visit is worthwhile.
+
+@68.15.0
+How to Begin Playing
+
+@68.16.0
+The first time is a little nerve-racking. You will surely meet some troubles, but if you never give up, you will succeed.
+
+@68.17.0
+First you must decide who you will be.{R}If you do not know whom to choose, look in the "Recommended scenarios" menu and you will decide quickly.{R}So let me ｃexplain with an exampleｄ.{R}Suppose you start with the Status "Officer". Choose "Recommended scenarios", pick a story you like, then the officer you will play. How about Zhang Liao in the "Battle for Yanzhou"?{R}If that is fine, please press "Next".
+
+@68.18.0
+When the game starts, the first ｃCouncilｄ is held.{R}A Council is held each season (Months 1, 4, 7, 10): the city's officers gather as if for a meeting. Here ｃthe city's strategy, such as Personnel, Military and Plot, is decidedｄ.{R}{R}The Ruler or Prefect asks for proposals.{R}If there is something you want to do, speak up: choose from "Personnel", "Military" and "Plot". As Tactician or Prefect you have even more to do.{R}If this is clear, please press "Next".
+
+@68.19.0
+ｃAfter the strategy, the season's domestic work is assignedｄ.{R}Here too, propose the work you want to do.{R}Work you are good at brings good results: "Safety" if you are a mighty warrior, "Cultivate" if you have charisma, "Commerce" if you know politics. The clever can choose "Tech" or "Fortify". Depending on the city, you may not always get the work you proposed.{R}{R}After the Council assigns the work, the city appears. Then press "Next".
+
+@68.20.0
+Hard work is important, but so are dealings with others and training yourself.{R}Deepen ties with friends in your city by "Talk" at the "Palace" and "Banquet" at "Home"; train yourself with "Train" at "Home" and "Drill" at the "Barracks".{R}The more friends the better. Keep training, and in the end you may well rise above the rest and become a great figure.{R}When this is clear, please press "Next".
+
+@68.21.0
+Once the city's army is ready, the chance comes to expand the force and win glory.{R}You can choose this ｃfrom "Military" at the Council, then "March"ｄ.{R}Deeds matter, but remember that charging into battle yourself is not a commander's way.{R}At the war council, gather full intelligence on both sides and judge the outcome from your strength, troop numbers and terrain.{R}At the war council or in battle, choose "Game Guide" under "Help" at the top right and I am always at your service.{R}When this is clear, please press "Next".
+
+@68.22.0
+Finally, ｃthere is no single "best" way to liveｄ: it all depends on your ambition.{R}"Win the name of the greatest warrior", "Serve a true king as Tactician", "Befriend every noted man in the land", "Become Emperor and found a new dynasty", "Collect every famous steed", "Sell yourself to survive"... none is wrong, as long as you do not give up. The game ends when the land is united; the aim is how you survive this game.{R}Only you know the answer.{R}Find the way of life that suits you best.
+
+@68.23.0
+About the Council
+
+@68.24.0
+At the turn of each season there is "Policy", "Personnel", "Military", "Diplomacy", "Plot" and more; afterwards the season's domestic work is assigned.
+
+@68.25.0
+At each turn of the season (Months 1, 4, 7, 10), the Prefect or Ruler holds a Council. It covers "Policy" (Ruler only) for each city's policy, "Personnel" for placing and dealing with officers, "Military" for the city's army, "Diplomacy" with other forces, "Spy" to gather intelligence on enemy cities, and "Plot" to stir up and sway.{R}ｃTroops cannot be gathered after the Councilｄ, so be sure to finish everything.{R}As Prefect or Ruler you give orders to the retainers in your city; a Tactician usually makes proposals and carries them out once approved.
+
+@68.26.0
+Whether preparing to fight or to defend, building up results little by little at the Council is very important. If something unexpected happens, do not panic: turn from open to covert action.{R}ｃAfter the strategy, the season's domestic work is assigned. The officers propose the work they want, and the Prefect or Ruler decides. Even once it is decided, ｃwhat you actually do is up to youｄ.{R}{R}For example, if you asked for "Commerce" but bandits lower the city's Safety, you may hunt them. Results from such hunts do not count as Deeds.
+
+@68.27.0
+Even with low Status you may propose work at the Council, but not everything.{R}"Diplomacy", for example, affects not only the city but the whole force, so an ordinary officer cannot propose it. "Personnel" too: only those of high Status may propose how to deal with other officers.{R}{R}To rise in Status you must rack your brains to win merit later; ｃthe long way round is often the shortcutｄ.{R}After the Council, do domestic work in the city and deal with others until the next season.
+
+@68.28.0
+About Personal Actions
+
+@68.29.0
+In the city you must both work and socialize: a busy life. But do not drift along; make a plan.
+
+@68.30.0
+After the Council, the city streets appear.{R}This is the city you live in; your work and other business all take place here.{R}There is much you can do; here is a brief outline. First, information.
+
+@68.31.0
+Press the "Force", "Corps", "Officer", "City" and other keys at the top left of the screen to show different information.{R}Press "Map" at the top right to show the whole land, then "Info" to see all kinds of information, other forces included.{R}There is too much to take in at once, but information is the key: read it carefully.{R}Next, the city's facilities.
+
+@68.32.0
+The facilities are as follows; ask me for details whenever you need them.{R}ｂ●Palaceｄ: talk with others, donate gold to the city.{R}ｂ●Farmｄ: cultivate the city, meet the people there.{R}ｂ●Marketｄ: develop the city's commerce, buy and sell items.{R}ｂ●Guard Postｄ: keep the city's Safety, fight bandits.{R}ｂ●Gateｄ: repair the city walls, travel to other cities.{R}ｂ●Workshopｄ: raise the city's Tech, talk with people.{R}ｂ●Homeｄ: train your abilities, invite others to banquets.{R}ｂ●Restｄ: end this month's actions.{R}There is more: please press "Next".
+
+@68.33.0
+ｂ●Barracksｄ: drill Tactics, talk with people.{R}ｂ●Tavernｄ: talk with wandering army members and others there.{R}ｂ●Innｄ: talk with ronin and others there.{R}There is a mountain to do, but what you can do in a month depends on ｃ"AP" and "Money"ｄ.{R}Think ahead, and work, train and socialize efficiently.{R}Consider what you want to do at the next Council and prepare well.
+
+@68.34.0
+About Battle
+
+@68.35.0
+Keep losses down, gather plenty of intelligence, and set up a sure win.
+
+@68.36.0
+To take a city, go ｃfrom "Military" at the Council to "March"ｄ.{R}{R}Even an ordinary officer can propose it.{R}A Prefect can attack a neighbouring enemy city from his own.{R}A Ruler can order every city he rules to march.{R}{R}When you form an army and march, ｃa war council is held first and battle begins after the planｄ.{R}First, forming the army.
+
+@68.37.0
+When you march, you decide the officers, troops, unit types and so on.{R}Consider many things: the terrain, the abilities of both sides, the enemy's strength.{R}If you are attacked instead, you form an intercepting army.{R}Do not panic then: "Spy" at past Councils tells you about nearby cities.{R}Once the army is formed, a war council is held to check both sides and decide how to advance. Plan the deployment carefully.
+
+@68.38.0
+After the war council, battle begins.{R}{R}ｃThe battlefield has fortsｄ. The defender sets them as defense lines; without breaking them, the attacker can hardly take the castle,{R}nor widen the area where Food can be supplied.{R}Breaking and holding forts is the crux for both sides.{R}More troops alone do not win.{R}Form units and tactics to suit the terrain, follow the Adviser's plans and use good Tactics; above all, prepare diplomacy and stratagems beforehand.
+
+@68.39.0
+Why Relationships Matter
+
+@68.40.0
+No one can unite the realm alone. Make many friends you can trust.
+
+@68.41.0
+Ruler, general or ronin, if you only toil quietly at your duties, you will not get the results you hope for.{R}When trouble comes, friends make it easy.{R}{R}Use your social life to make worthy friends who respect each other.
+
+@68.42.0
+Making close friends takes time and effort; you need not go that far. ｃJust be acquaintedｄ with the Ruler, the Tactician, Prefects of key cities and other powerful people. Knowing them or not makes a big difference.{R}There are many ways. With people in your city, start by talking at the "Palace", then hold a "Banquet" at "Home"; they will invite you too.{R}Now and then, skip work and have fun. Relax!
+
+@68.43.0
+To meet people in other cities, start with "Visit" at the "Gate".{R}Choose where to go and whom to visit.{R}Travel is inconvenient, and making friends in other cities takes time.{R}If you grow close, you may ｃform a bond sealed in bloodｄ!
+
+@68.44.0
+How to Raise Your Abilities
+
+@68.45.0
+How strong and clever are you? Work alone raises them, but never forget to train.
+
+@68.46.0
+Work raises abilities only slowly:{R}they build up bit by bit through hard work.{R}"Train" at "Home" raises them in a focused way.{R}Make up for weaknesses and build on strengths, and your work gets more efficient.{R}Oh yes, there is more than abilities: ｃTactics and skillsｄ.{R}Tactics improve with "Drill" at the "Barracks", but learning new skills and Tactics is quite hard...
+
+@68.47.0
+About New Officers
+
+@68.48.0
+You can create your own officers to appear and play in the game, from any era, or as newcomers.
+
+@68.49.0
+Choose "Register Officers" from the menu when starting the game.{R}"New" creates a new officer; "Change" alters a registered officer's data. "Kinship" sets new officers' family ties.{R}New officers cannot start with abilities of 100.{R}But you can choose from many faces and set each one's aims and personality, and like-minded officers. You can create women officers too. Write your own story.
+
+@68.50.0
+This is a jump.
+
+@68.51.0
+As you just did, click blue text to go to another topic.
+
+@68.52.0
+Press "Back" below to return to the topic before.{R}To find an earlier topic, press "Back" again until you reach it.{R}Topics are joined front and back only when you press "Prev" or "Next".{R}Now press "Back" below to return to where you started.
+
+@68.53.0
+About the Power Up Kit Menu
+
+@68.54.0
+New in this kit: three new scenarios, the Tactical Campaign that tells stories through battles, and an officer editor.
+
+@68.55.0
+ａ1) New scenarios{R}　Three scenarios after Zhuge Liang's death.{R}　Here Lord Jiang Wei, Lord Sima Zhao and others shine.{R}ａ2) Tactical Campaign{R}　A mode that tells a story through battles. Fight differently from history and a fictional story unfolds!{R}ａ3) Edit Officers{R}　Change the data of every officer, new officers included. Not only abilities and skills: even personality can be changed as you like.
+
+@68.56.0
+Choosing a Stage
+
+@68.57.0
+The Tactical Campaign tells a story through battles. Besides stories true to history, some unfold quite differently.
+
+@68.58.0
+　　　　　　　◆Choosing scenario and stage{R}　　　　　　　◆Choosing your officer{R}{R}　　　　　　　◇About stage branches
+
+@68.59.0
+ａ◆Choosing scenario and stage{R}　First choose a scenario. The first time, the game starts from its first stage automatically.{R}　From the second time on, you can choose any stage you have cleared. For a different story, choose a stage where events branch and fight differently from last time!{R}{R}ａ◆Choosing your officer{R}　After clearing every stage, you can change officers.{R}　Choose whoever you like.{R}{R}When all is chosen, press "Decide" to start the game.
+
+@68.60.0
+ｂ◇About stage branches{R}　In battle, the course changes with whom you capture or the answers you choose at events.{R}　What changes the course is hinted at the start of the battle, so think it over while fighting.{R}{R}　Of course, if you lose, it ends there.
+
+@68.61.0
+Officer List
+
+@68.62.0
+Every officer in the game is here, new officers included. Choose the one to edit.
+
+@68.63.0
+　　　　　　　◆Editing officers
+
+@68.64.0
+ａ◆Editing officers{R}　Choose the officer to edit, then press "Change".{R}{R}　New officers can only be edited where they were registered, but here you can freely change abilities, skills, Tactics and even personality.{R}{R}　Historical officers' birth year and face cannot be changed, but abilities and personality can be changed as you like. Of course, saved games are not affected.
+
+@68.65.0
+Editing New Officers
+
+@68.66.0
+To change only a new officer's name, use "Register Officers". But here you can change abilities, personality, skills and more as you like.
+
+@68.67.0
+　　　　　　　◆What you can edit{R}　　　　　　　　●Name, face, birth year{R}　　　　　　　　●Biography, abilities, personality, growth{R}　　　　　　　　●Skills, Tactics
+
+@68.68.0
+ａ◆What you can edit{R}　Name and face chosen at registration, of course, and even abilities, personality, skills, Tactics, Lifespan and more can be changed as you like. You can add a biography too. But remember: saved games are not affected; changes apply to games started anew.{R}{R}　ｂ●Name, face, birth year{R}　　You can change them as you like, but if kinship is set, the birth year alone cannot be changed.
+
+@68.69.0
+　ｂ●Biography{R}　　Birthplace, parents, talents and anything else: write whatever you like.{R}　ｂ●Abilities, personality{R}　　Besides WAR and INT, you can change hidden traits never seen so far. Raise "Calm", for example, and the officer is harder to provoke.{R}　ｂ●Growth{R}　　"Abilities" and "Tactics" set the growth tendency.{R}　　Choose "WAR" and WAR rises easily; choose "Direct" and direct-attack Tactics such as Charge improve easily.
+
+@68.70.0
+　ｂ●Skills{R}　　Press in the buttons of the skills you want to have.{R}　　Want every skill? Of course you can.{R}{R}　ｂ●Tactics{R}　　Press a Tactic's button to change its Mastery as you like.{R}　　With everything at the limit... perhaps no one could beat you...{R}{R}When everything is set, press "Decide".
+
+@68.71.0
+Editing Historical Officers
+
+@68.72.0
+Name and face cannot be changed, but abilities, skills, Tactics and more can be changed as you like.
+
+@68.73.0
+　　　　　　　◆What you can edit{R}　　　　　　　　●Abilities, personality{R}　　　　　　　　●Growth, skills, Tactics
+
+@68.74.0
+ａ◆What you can edit{R}　Name and face cannot be changed, but abilities, personality, skills, Tactics, Lifespan and more can be changed as you like.{R}　But saved games are not affected: please note this. Changes apply to games started anew.{R}{R}　ｂ●Abilities, personality{R}　　Besides WAR and INT, you can change hidden traits never seen so far. Raise "Honor", for example, and the officer is less likely to betray.
+
+@68.75.0
+　ｂ●Growth{R}　　"Abilities" and "Tactics" set the growth tendency.{R}　　Choose "WAR" and WAR rises easily; choose "Direct" and direct-attack Tactics such as Charge improve easily.{R}　ｂ●Skills{R}　　Press in the buttons of the skills you want to have.{R}　　Want every skill? Of course you can.{R}　ｂ●Tactics{R}　　Press a Tactic's button to change its Mastery as you like.{R}{R}When everything is set, press "Decide".
+

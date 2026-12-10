@@ -1,0 +1,111 @@
+@191.0.0
+One day a man she did not know collapsed before the gate of {00ce:"N"}.
+
+@191.0.1
+His clothes were in rags, but there was something noble in his face.
+
+@191.0.2
+You there, what happened to you?
+
+@191.0.3
+Ugh... I ran into bandits...
+
+@191.0.4
+!? This will not do. He must be tended at once.
+
+@191.0.5
+{00ce:"N"} carried the man into the house. Under the devoted care of {00ce:"N"}, his life was saved.
+
+@191.0.6
+The man gave his name as {00cf:"N"}. Once he was well, he stayed to work in the house of {00ce:"N"}.
+
+@191.0.7
+A few days later Guan Lu suddenly came to the residence of {00ce:"N"}.
+
+@191.0.8
+Eh? Is that not {00cf:"N"}?
+
+@191.0.9
+Why, Master Guan Lu! It has been a long time.
+
+@191.0.10
+Oh, so you two know each other.
+
+@191.0.11
+Yes. He was once the heir of a rich merchant.
+
+@191.0.12
+Then he gave up the family business and left home. The two of us once studied the Book of Changes together.
+
+@191.0.13
+After that he no longer wished to be a fortune-teller who foretells life and death, and became a poet who roams the land.
+
+@191.0.14
+Ha ha, {00cf:"N"} is a man of real spirit!
+
+@191.0.15
+Master Guan Lu, do not tell {00ce:"N"} such things.
+
+@191.0.16
+All right, all right. But {00ce:"N"} and {00cf:"N"}, the pairing of you two means a great deal.
+
+@191.0.17
+As I see it, you two are a match made by heaven and earth.
+
+@191.0.18
+Why not become husband and wife?
+
+@191.0.19
+{00ce:"N"},{R}will you take {00cf:"N"} as your husband?{R}Yes{R}No
+
+@191.0.20
+No. I do not want {00cf:"N"} to lose his freedom.
+
+@191.0.21
+I know that you are getting ready to set out, Master {00cf:"N"}. Is that not so?
+
+@191.0.22
+{00ce:"N"}...
+
+@191.0.23
+You have thanked me enough for the nursing.
+
+@191.0.24
+Is this not the very chance for it?
+
+@191.0.25
+I hope you will travel with Master Guan Lu and come back one day. I will see you both off.
+
+@191.0.26
+I am deeply grateful. I will not forget this kindness as long as I live.
+
+@191.0.27
+So {00cf:"N"} left the residence of {00ce:"N"} together with Master Guan Lu.
+
+@191.0.28
+I too have thought of growing old together with him.
+
+@191.0.29
+But Master {00cf:"N"} is a free and unbridled man. To hold him back would be forcing him.
+
+@191.0.30
+{00ce:"N"}...
+
+@191.0.31
+So says {00ce:"N"}. What do you say, {00cf:"N"}?
+
+@191.0.32
+I meant to set out at once, afraid of being a burden to {00ce:"N"}. But...
+
+@191.0.33
+Since {00ce:"N"} feels this way, let us be married!
+
+@191.0.34
+A happy day indeed. Let me be your matchmaker!
+
+@191.0.35
+{00ce:"N"} and {00cf:"N"} became husband and wife.
+
+@191.0.36
+{00ce:"N"}'s Fame rose by 100.
+

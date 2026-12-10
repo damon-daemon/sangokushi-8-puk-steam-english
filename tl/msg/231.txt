@@ -1,0 +1,90 @@
+@231.0.0
+Corps Commander {00ce:"N"}, afterwards
+
+@231.0.1
+{00ce:"N"}, the land is unified. My congratulations.
+
+@231.0.2
+Yes. To have risen to corps commander under {0561} is gratifying indeed.
+
+@231.0.3
+{00ce:"N"}... my lord, are you truly content?
+
+@231.0.4
+Hm. Now is the time to carry out our first plan.
+
+@231.0.5
+Will it not weigh on your heart to do that to {00cf:"N"}, who gave you high office?
+
+@231.0.6
+If you waver, this plan cannot succeed.
+
+@231.0.7
+Our aim is to save the people from the tyranny of {00cf:"N"}.
+
+@231.0.8
+Granting command to me, {00ce:"N"}, was as good as the end of {00cf:"N"}.
+
+@231.0.9
+...Say no more.
+
+@231.0.10
+I serve you, {00ce:"N"}, and my loyalty will never change.
+
+@231.0.11
+Very well. The time to decide has come.
+
+@231.0.12
+Secret letters have gone to the generals who are willing to act with us.
+
+@231.0.13
+You are to act as we arranged.
+
+@231.0.14
+Understood. Leave everything to me.
+
+@231.0.15
+I, {00ce:"N"}, shall rule justly in place of the tyrant {00cf:"N"}!
+
+@231.0.16
+We shall save the many cities and the many people!
+
+@231.0.17
+All of you, we march!
+
+@231.0.18
+In the just cause of freeing the people, {00ce:"N"} raised an army in {011e:"N"}.
+
+@231.0.19
+The secret letters of {00ce:"N"} did their work. Generals who agreed with the call to arms rose in rebellion all over the land.
+
+@231.0.20
+But at the last moment a general who had sided with him betrayed him, and {00ce:"N"} was miserably taken prisoner.
+
+@231.0.21
+{055b}, why did you rebel?
+
+@231.0.22
+...{055b}, do you truly think I am the ringleader?
+
+@231.0.23
+I was only following orders.
+
+@231.0.24
+What? Whose orders?
+
+@231.0.25
+That I cannot say.
+
+@231.0.26
+Very well! Into the dungeon with you, until you speak the truth!
+
+@231.0.27
+{00ce:"N"} caught the guards unawares, broke out of prison, shook off the pursuers and somehow made good his escape.
+
+@231.0.28
+What a fool. I never thought such a lie would be believed.
+
+@231.0.29
+Looking up at the night sky, {00ce:"N"} swore to rise again and found a state of his own.
+

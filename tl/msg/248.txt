@@ -1,0 +1,111 @@
+@248.0.0
+{00ce:"MIBUN"} {00ce:"N"}, afterwards
+
+@248.0.1
+{00ce:"MIBUN"} {00ce:"N"}, afterwards
+
+@248.0.2
+{00ce:"N"}, I hear you have been studying Confucian learning of late.
+
+@248.0.3
+But this is no longer the age of Confucianism.
+
+@248.0.4
+Why do you study it so earnestly?
+
+@248.0.5
+{055b}, I hear you have been studying Confucian learning of late.
+
+@248.0.6
+But this is no longer the age of Confucianism.
+
+@248.0.7
+Why do you pursue it so earnestly?
+
+@248.0.8
+Indeed, I too think that a state cannot be governed by Confucianism alone.
+
+@248.0.9
+Even so, that is no reason to reject it altogether.
+
+@248.0.10
+Though this age has no need of it, I believe Confucianism holds ideas that will serve the government of the future.
+
+@248.0.11
+Hm, is that so?
+
+@248.0.12
+Hm, is that so?
+
+@248.0.13
+I am in no hurry.
+
+@248.0.14
+Even if it is not understood now, the time will surely come when it is of use.
+
+@248.0.15
+You certainly take the long view.
+
+@248.0.16
+If that contents you, {00ce:"N"}, then it is not a bad way to live.
+
+@248.0.17
+You certainly aim high.
+
+@248.0.18
+If it contents you, {055b}, that is not a bad way to live.
+
+@248.0.19
+You came all this way to see me.
+
+@248.0.20
+Shall we drink a cup to your future and mine?
+
+@248.0.21
+{055b}, you came all this way to see me.
+
+@248.0.22
+Shall we drink a cup to your future and mine?
+
+@248.0.24
+{00ce:"N"}, is your work finished?
+
+@248.0.25
+Yes, I was just coming out for a short rest.
+
+@248.0.26
+A walk in the garden and a breath of fresh air make the mind work better.
+
+@248.0.27
+Why do you forget food and sleep to write the classics, {00ce:"N"}?
+
+@248.0.28
+Because it is my duty to pass the teachings of Confucianism on to later ages.
+
+@248.0.29
+At present Confucianism is slowly being pushed aside in political thought.
+
+@248.0.30
+But the time when it is needed may well come again.
+
+@248.0.31
+I want to leave our descendants a few more paths to choose from.
+
+@248.0.32
+{00ce:"N"}... please take care of your health.
+
+@248.0.33
+However important the work, if you fall ill midway, it will all come to nothing.
+
+@248.0.34
+You are right.
+
+@248.0.35
+Well, it is time I went back to my room and resumed my work.
+
+@248.0.36
+{00ce:"N"} wrote Confucian classics day and night.
+
+@248.0.37
+In time the tireless efforts of {00ce:"N"} bore fruit and became a precious legacy for later ages.
+

@@ -1,0 +1,789 @@
+@12.0.0
+{055b}, the truth is, if I ruin my health I will not be able to work properly at all.
+
+@12.0.1
+I know I gave my word. I am truly sorry.
+
+@12.1.0
+{055b}, I came to help as promised, but the funds seem to be short.
+
+@12.1.1
+Once the funds are ready, tell me again!
+
+@12.2.0
+{055b}, I have come to help as promised.
+
+@12.2.1
+{055b}, now it is my turn to do my part.
+
+@12.2.2
+{055b}, I have come to help. Let us do our best together!
+
+@12.3.0
+{055b}, good of you to come. Many thanks.
+
+@12.3.1
+{055b}, good of you to come. I am counting on you.
+
+@12.3.2
+Sorry for the trouble. I am counting on you.
+
+@12.4.0
+Lord {00df:"N"}, the flood has washed away the village bridge, and we are in dire straits.
+
+@12.4.1
+Could you lend us a hand?
+
+@12.5.0
+Lord {00df:"N"}, lately there has been unrest among the folk, we know not why, and it bodes ill.
+
+@12.5.1
+Could you lend us a hand?
+
+@12.6.0
+Lord {00df:"N"},{R}will you help the people?{R}{01d7:00000000} cannot then be carried out.
+
+@12.7.0
+Very well, leave it all to me!
+
+@12.7.1
+Understood. I will lend you my help.
+
+@12.8.0
+{00df:"N"} took thought for the people and won their Trust.
+
+@12.9.0
+I have so much work today that I cannot get away. Another time!
+
+@12.9.1
+I have many duties and no time to help.
+
+@12.9.2
+I have too much work today to get away. Another time!
+
+@12.9.3
+I am busy and have no time to help. Forgive me.
+
+@12.9.4
+I am sorry. I have so much work today that I cannot get away just now. Another time!
+
+@12.9.5
+I have too many duties today to get away. This time you will have to manage by yourselves.
+
+@12.10.0
+Well then, let us brace up and work hard!
+
+@12.10.1
+Well then, let us brace up and work hard!
+
+@12.10.2
+Right, let us get to work now!
+
+@12.11.0
+For Lord {00df:"N"}, everyone, work for all you are worth!
+
+@12.11.1
+Lord {00df:"N"} always looks after us. To repay that kindness, everyone, work for all you are worth!
+
+@12.12.0
+Wah, whoa! Aah!{05b2}
+
+@12.13.0
+{00e0:"N"} fell and was injured while cultivating.
+
+@12.14.0
+Hm, I am not much good at cultivating yet.
+
+@12.14.1
+Hm, there seem to be no results yet.
+
+@12.15.0
+The cultivation has made little headway so far.
+
+@12.15.1
+Hm, we must try harder!
+
+@12.16.0
+The farmland has grown a little.
+
+@12.16.1
+There are some results. But it is far from enough.
+
+@12.17.0
+The farmland has grown.
+
+@12.18.0
+The farmland has grown a great deal. The harvest looks promising.
+
+@12.18.1
+We got a great deal done this time. The harvest should be promising.
+
+@12.19.0
+The farmland has grown a lot. The harvest should be a good one.
+
+@12.19.1
+That will do nicely. It was truly worth the labor.
+
+@12.20.0
+Good work puts one in good spirits. I will come and help again when there is a chance.
+
+@12.21.0
+Hm, next month I must govern, so I will not be able to help with the work.
+
+@12.22.0
+I am worn out. Forgive me, but do not count on my help next time.
+
+@12.23.0
+For Lord {00df:"N"}, we merchants shall all lend a hand.
+
+@12.23.1
+We are always in your debt. For Lord {00df:"N"}, let us do our best!
+
+@12.24.0
+Ah, whoa! Aah!
+
+@12.25.0
+{00e0:"N"} fell and was injured while promoting commerce.
+
+@12.26.0
+Hm, not enough growth.
+
+@12.26.1
+Hm, there seem to be no results to speak of.
+
+@12.27.0
+Not enough growth.
+
+@12.27.1
+Hm, not much headway.
+
+@12.28.0
+The market is a little busier.
+
+@12.28.1
+Results like that are far from enough.
+
+@12.29.0
+The market is a little busier.
+
+@12.30.0
+The market is full of life.
+
+@12.30.1
+We achieved a great deal this time. The market is thriving too.
+
+@12.31.0
+The market is thriving now.
+
+@12.31.1
+Now there is life in it. Commerce was worth the effort after all.
+
+@12.32.0
+Welcome! Whatever is to be had these days, I have it here.
+
+@12.33.0
+Hm, could you make it a little cheaper?
+
+@12.33.1
+That price is a little high.
+
+@12.34.0
+Oh? Then how about {01d7:00000000}?
+
+@12.35.0
+Hm, that will do.
+
+@12.35.1
+Good, I will buy at that price.
+
+@12.35.2
+Hm, that is acceptable.
+
+@12.35.3
+Very good, I will buy at that price.
+
+@12.36.0
+Thank you for your custom.
+
+@12.36.1
+Much obliged for your custom. Thank you!
+
+@12.37.0
+Welcome! Something to sell? Let me see the goods.
+
+@12.38.0
+Sold {01d7:00000000} to the merchant.
+
+@12.39.0
+Rumor has it that bandits are gathering in the hills outside the city.
+
+@12.40.0
+Is that true? Then let us go and put them down!
+
+@12.40.1
+I cannot let that pass. They must be put down at once.
+
+@12.41.0
+For Lord {00df:"N"}, everyone, give it your best!
+
+@12.41.1
+Do not shame yourselves before Lord {00df:"N"}. Everyone, do it well!
+
+@12.42.0
+Lord {00df:"N"}, rumor has it that officials are selling the army's grain on the black market.
+
+@12.42.1
+If this goes on, nothing we bring in will ever be enough. Please do something!
+
+@12.43.0
+Lord {00df:"N"},{R}the officials are up to something crooked.{R}Investigate?
+
+@12.44.0
+A baseless rumor. You are to store up the set amount, and properly.
+
+@12.44.1
+Such a thing could never be. If you do not store it up properly, it will go ill with you.
+
+@12.45.0
+Alas! The hard days will go on...
+
+@12.45.1
+Alas! Will no one hear our cry for help...
+
+@12.46.0
+Well then, let us brace up and work hard!!
+
+@12.46.1
+Well then, let us brace up and work hard!!
+
+@12.46.2
+Well then, let us get to work!
+
+@12.47.0
+I cannot ignore wrongdoing by officials. I will begin an inquiry at once.
+
+@12.47.1
+Wrongdoing by officials cannot be ignored. I will open an inquiry at once.
+
+@12.47.2
+This is a grave matter. I will open an inquiry at once.
+
+@12.47.3
+This is a grave matter. You did well to report it. I will look into it with all speed.
+
+@12.48.0
+{00df:"N"} uncovered the officials' wrongdoing, and exposed the black-market sale of army grain that was rife in their ring.
+
+@12.49.0
+{00df:"N"} uncovered the officials' wrongdoing.
+
+@12.50.0
+{00df:"N"} uncovered the officials' wrongdoing.
+
+@12.51.0
+Lord {00df:"N"}, we are on our way to the market to arrest a wanted man.
+
+@12.51.1
+So that we do not fail, would you lend us a hand?
+
+@12.52.0
+Lord {00df:"N"},{R}go to the market with the guards?
+
+@12.53.0
+That is work for you guards. I shall go on with my patrol.
+
+@12.53.1
+I am busy and have no time to help.
+
+@12.53.2
+That is work for you guards. I shall go on with my patrol.
+
+@12.53.3
+I am busy and have no time to help.
+
+@12.53.4
+I am sorry. I am busy now and truly cannot spare the time.
+
+@12.53.5
+I am busy now. This time you will have to manage by yourselves.
+
+@12.54.0
+Then we shall go by ourselves!
+
+@12.55.0
+The guards' arrest succeeded.
+
+@12.56.0
+The guards' arrest failed.
+
+@12.57.0
+Good, I will take him with my own skill!
+
+@12.57.1
+Hm, I will help.
+
+@12.57.2
+Oh? Then let me help!
+
+@12.58.0
+With {00df:"N"}'s help, the wanted man was caught.
+
+@12.59.0
+Even with {00df:"N"} taking part, the villain got away.
+
+@12.60.0
+Whoa, whoa! Aah!
+
+@12.61.0
+{00e0:"N"} was injured during the patrol.
+
+@12.62.0
+This town is quite safe too.
+
+@12.62.1
+There seems to be no trouble. This much patrolling is enough.
+
+@12.63.0
+Nothing out of the ordinary.
+
+@12.63.1
+There seems to be no trouble.
+
+@12.64.0
+A fruitful day. This town is very safe too.
+
+@12.64.1
+There seems to be no trouble. The people live and work in peace.
+
+@12.65.0
+Nothing out of the ordinary. With Lord {00df:"N"} here, the rogues must all have fled at the mere sight!
+
+@12.65.1
+There seems to be no trouble. Before {00df:"N"}, surely no one would dare do wrong!
+
+@12.66.0
+Hm, it does not seem very safe here!
+
+@12.66.1
+Hm, there seem to be no results to speak of!
+
+@12.67.0
+It is not very safe!
+
+@12.67.1
+Hm, we must try harder still!
+
+@12.68.0
+It seems to have become a little safer.
+
+@12.68.1
+There are some results, but not enough yet.
+
+@12.69.0
+It seems to have become somewhat safer.
+
+@12.70.0
+No small results today.
+
+@12.70.1
+It seems to be safe now.
+
+@12.71.0
+With Lord {00df:"N"} here, the rogues will not dare come!
+
+@12.71.1
+Before {00df:"N"}, surely no one would dare do wrong!
+
+@12.72.0
+{055b}, I hear you are going to put down the bandits. Let me come with you!
+
+@12.72.1
+{055b}, if you are going to put down the bandits, I will come and help too.
+
+@12.73.0
+With you along, {055b}, my mind is at ease.
+
+@12.73.1
+That sets my mind at ease. I trust we can catch the bandits to the last man.
+
+@12.74.0
+The bandit-hunting unit led by {00df:"N"} met the bandit gang outside {01d7:00000000}! The bandits number about {01d7:01000000}.
+
+@12.75.0
+{00e1:"N"}, I will show you what I am made of. Give yourself up, and quickly!
+
+@12.75.1
+{00e1:"N"}, there is no escape for you today. Prepare yourself!
+
+@12.76.0
+Bandits, have a taste of my might and let yourselves be bound quietly!
+
+@12.76.1
+You dare rob and plunder while I am here? Unforgivable! Prepare yourselves!
+
+@12.76.2
+Bandits! Have a taste of my might and give yourselves up, quickly!
+
+@12.76.3
+You dare rob and plunder while I am here? Unforgivable! Today you had best prepare yourselves!
+
+@12.76.4
+Bandits! Have a taste of my might and prepare to die!
+
+@12.76.5
+You wretches who menace the people's lives! I, {00df:"N"}, will never forgive you!
+
+@12.77.0
+Thanks to the hard fighting of {00df:"N"} and {00e0:"N"}, the bandits were wiped out.
+
+@12.78.0
+Thanks to the hard fighting of {00df:"N"}, the bandits were wiped out.
+
+@12.79.0
+Thanks to the hard fighting of {00df:"N"} and {00e0:"N"}, {01d7:00000000} bandits were caught.
+
+@12.80.0
+Thanks to the hard fighting of {00df:"N"}, {01d7:00000000} bandits were caught.
+
+@12.81.0
+But {00df:"N"} was injured in the fighting.
+
+@12.82.0
+I, {00e0:"N"}, will be your opponent!
+
+@12.83.0
+My name is {00e1:"N"}. Let us settle this!
+
+@12.83.1
+You know I am {00e1:"N"} and still stand against me? Enough of your petty tricks.
+
+@12.84.0
+Back again, the one who never learns. Come as often as you like, the end will be the same!
+
+@12.84.1
+You dare come again? Very well! Let us settle this!
+
+@12.85.0
+Come at me together!
+
+@12.85.1
+It makes no difference how many you are!
+
+@12.86.0
+Whatever you try, it will be the same!
+
+@12.87.0
+Ugh, there is always someone stronger... What a pity!
+
+@12.87.1
+Ah, that I, {00e1:"N"}, should be captured...
+
+@12.88.0
+Lord {00df:"N"},{R}hire {00e1:"N"}?
+
+@12.88.1
+Lord {00df:"N"},{R}recommend {00e1:"N"}?
+
+@12.89.0
+{00e1:"N"}, buried in a place like this, are your talents not going to waste?
+
+@12.89.1
+Would you be willing to help us?
+
+@12.90.0
+You would hire me? ...I cannot thank you enough! I am at your command at any time.
+
+@12.90.1
+Had you put me to death, I would have had no complaint. I am overjoyed to serve you.
+
+@12.91.0
+{00e1:"N"}, think well on your deeds in prison!
+
+@12.92.0
+But {00e1:"N"} found a chance and escaped.
+
+@12.93.0
+That one runs fast. Hmph, never mind. The bandits are done for anyway.
+
+@12.93.1
+That one runs fast. Hmph, never mind. The bandits are done for anyway.
+
+@12.93.2
+Blast! Before I knew it, he had slipped away.
+
+@12.93.3
+...Never mind. Wiping out the bandits is good enough.
+
+@12.94.0
+Most of the bandits have been caught. So {01d7:00000000} is a little more peaceful now.
+
+@12.94.1
+It seems there are no bandits left. So {01d7:00000000} is a little more peaceful now.
+
+@12.95.0
+The punitive unit found {01d7:00000000} gold and {01d7:01000000} Food hoarded by the bandits.
+
+@12.96.0
+I barely got away. Now I must think of something...
+
+@12.96.1
+That was a close call. Still, those rogues cannot be left to do as they please forever.
+
+@12.97.0
+We caught a number of bandits, but some of the gang remain. Let us pull back for now!
+
+@12.98.0
+The punitive unit found {01d7:00000000} gold and {01d7:01000000} Food hoarded by the bandits!
+
+@12.99.0
+But to think I would take a wound like this... I must train harder.
+
+@12.100.0
+{055b}, thank you for wiping out the bandits for me.
+
+@12.100.1
+The wealth those bandits hoarded is yours! The bandits too I leave for you to deal with.
+
+@12.101.0
+{010f:"N"}'s wandering army received the gold and Food won in the hunt.
+
+@12.102.0
+{01d7:00000000} bandit soldiers also joined {010f:"N"}'s banner.
+
+@12.103.0
+{00df:"N"} wiped out the bandits.
+
+@12.104.0
+{00df:"N"} wiped out the bandits that haunted {011f:"N"}.
+
+@12.105.0
+{00df:"N"} failed to wipe out the bandits.
+
+@12.106.0
+{01d7:00000000} bandits were enrolled among the soldiers of {011f:"N"}.
+
+@12.107.0
+{055b}, this one is called {01d7:00000000}, a bandit chief caught outside {01d7:01000000}.
+
+@12.107.1
+A fairly brave fighter, so I brought him along.
+
+@12.108.0
+For Lord {00df:"N"}, everyone, do good work!
+
+@12.108.1
+Lord {00df:"N"} looks after us day by day. To repay that kindness, everyone, do good work!
+
+@12.109.0
+Whoa, whoa! Aah!
+
+@12.110.0
+{00e0:"N"} fell and was injured while developing Tech.
+
+@12.111.0
+A new technique has been invented.
+
+@12.112.0
+{01d7:00000000} was invented in {011f:"N"}. It can be fielded when marching from any city of the force.
+
+@12.113.0
+Hm, the results seem to fall short of what was expected.
+
+@12.113.1
+Hm. There seem to be no results to speak of.
+
+@12.114.0
+The Tech work has made little headway.
+
+@12.114.1
+Hm. We must try harder still!
+
+@12.115.0
+The Tech work has advanced a little.
+
+@12.115.1
+There are results, but it will not do yet.
+
+@12.116.0
+I feel the Tech work has advanced a little.
+
+@12.117.0
+The Tech work is advancing fast.
+
+@12.117.1
+We got a good deal done this time.
+
+@12.118.0
+The Tech work is advancing rapidly.
+
+@12.118.1
+If it goes on like this, the work is well worth doing.
+
+@12.119.0
+For Lord {00df:"N"}, put your backs into it!
+
+@12.119.1
+Lord {00df:"N"}, who always looks after us, is watching! Everyone, put your backs into it!
+
+@12.120.0
+Yikes! Waah! Aah!
+
+@12.121.0
+{00e0:"N"} fell and was injured while fortifying the walls.
+
+@12.122.0
+We have built strong walls. No small attack will shake them.
+
+@12.122.1
+There is nothing left to mend. They have become splendid walls indeed.
+
+@12.123.0
+By and large the walls are strong now!
+
+@12.123.1
+With walls as strong as these, we too can rest easy.
+
+@12.124.0
+Hm. There are still many places to mend.
+
+@12.124.1
+Hm. There seem to be no results to speak of.
+
+@12.125.0
+The mending did not succeed.
+
+@12.125.1
+Hm, still a long way to go.
+
+@12.126.0
+They are stronger, but these walls ought to be stronger still.
+
+@12.126.1
+They are a little stronger, but there is still room for mending.
+
+@12.127.0
+A little stronger, yet they must be strengthened further.
+
+@12.127.1
+Has it gone up at all?
+
+@12.128.0
+Good results indeed. But these walls had better be stronger still.
+
+@12.128.1
+They are mostly restored. But there is still some room for repair.
+
+@12.129.0
+Is it not much better than before?
+
+@12.129.1
+A good deal has been mended. But some of it is still left undone.
+
+@12.130.0
+We now go to the outskirts of {01d7:00000000} to carry out a plunder raid.
+
+@12.130.1
+Very well, we shall plunder supplies in the outskirts of {01d7:00000000}.
+
+@12.131.0
+The plunder raid was a great success.
+
+@12.132.0
+The plunder raid succeeded.
+
+@12.133.0
+{01d7:01000000} was plundered in {01d7:00000000}. The townsfolk of {01d7:00000000} are in turmoil.
+
+@12.134.0
+Some men were plundering in the outskirts of {01d7:00000000}.
+
+@12.135.0
+{01d7:01000000} was plundered. The townsfolk are in turmoil.
+
+@12.136.0
+The plunder raid failed.
+
+@12.137.0
+It seems {01d7:00000000} knows they were our soldiers.
+
+@12.138.0
+{00df:"N"} tried to plunder {01d7:00000000}, but failed.
+
+@12.138.1
+It seems {01d7:01000000} knows it was the work of our soldiers.
+
+@12.139.0
+Some men tried to plunder in the outskirts of {01d7:00000000}, but were stopped.
+
+@12.139.1
+The leader of the raiding party seems to be a subordinate of {010f:"N"}.
+
+@12.140.0
+On the road...
+
+@12.141.0
+May I ask the way? Is this the right road to {011f:"N"}?
+
+@12.141.1
+Pardon me for troubling you! Will this road take me to {011f:"N"}?
+
+@12.142.0
+It is. I have come from {011f:"N"} myself.
+
+@12.143.0
+Could you be Lord {00df:"N"}?
+
+@12.144.0
+Lord {00df:"N"},{R}who this is, we do not know.{R}Reveal who you are?
+
+@12.145.0
+That is right. I am indeed {00df:"N"}.
+
+@12.146.0
+My name is {01d7:00000000}. I am glad to know you.
+
+@12.146.1
+I must hurry on my way, so I will take my leave for today!
+
+@12.147.0
+No, you have the wrong person.
+
+@12.148.0
+Is that so? ...Forgive my rudeness. Farewell, then!
+
+@12.149.0
+Oh? I thought I had lost my way, but I was on the right road after all.
+
+@12.150.0
+My name is {01d7:00000000}. I am glad to know you. Farewell.
+
+@12.151.0
+{00df:"N"} and {01d7:00000000} became acquainted.
+
+@12.152.0
+On the road...{R}A traveler lies collapsed by the wayside.
+
+@12.153.0
+Water... water...
+
+@12.154.0
+{00df:"N"} shared some water with the traveler.
+
+@12.155.0
+Ah! You have saved me. Thank you so much.
+
+@12.155.1
+I kept thinking of plums to quench my thirst, but in the end I collapsed all the same.
+
+@12.156.0
+I see, not a bad trick at that... But do not push yourself too hard.
+
+@12.157.0
+{00df:"N"} arrived in {01d7:00000000}.
+
+@12.158.0
+{00df:"N"} visited {00e0:"N"}.
+
+@12.159.0
+{00df:"N"} moved to {01d7:00000000}.
+

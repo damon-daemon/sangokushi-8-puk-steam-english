@@ -1,0 +1,114 @@
+@233.0.0
+Corps Commander {00ce:"N"}, afterwards
+
+@233.0.1
+The unification of China is, for me, only one stop on life's road.
+
+@233.0.2
+For China to prosper forever, it is vital to lay the foundations now.
+
+@233.0.3
+I expect even greater service from you, {055b}.
+
+@233.0.4
+Yes! I will serve the state though it grind my bones to dust.
+
+@233.0.5
+{055b}, what do you think China needs in order to prosper?
+
+@233.0.6
+First of all, should we not strengthen our military power?
+
+@233.0.7
+To develop industry, surely we should strengthen domestic affairs.
+
+@233.0.8
+China is unified. Military power is no longer needed.
+
+@233.0.9
+Only with the military power to beat back foreign foes can the people live at ease.
+
+@233.0.10
+Without it, the people must live in fear of invasion by outside tribes.
+
+@233.0.11
+I see...
+
+@233.0.12
+Then I order you, {055b}, to reform the army.
+
+@233.0.13
+Build an army that can defeat any force.
+
+@233.0.14
+Yes! I will build the strongest army in the world.
+
+@233.0.15
+Good. That puts my mind at ease.
+
+@233.0.16
+{055b}, as a guide for the army reform, I wish to see the neighboring states with my own eyes.
+
+@233.0.17
+May I have some time?
+
+@233.0.18
+Very well. Take care that the enemy does not find you out.
+
+@233.0.20
+{00ce:"N"}, what did you learn from scouting the other states?
+
+@233.0.21
+Hm. I was right to go and see for myself.
+
+@233.0.22
+Outside our state there are weapons we never imagined.
+
+@233.0.23
+Do you mean elephant units?
+
+@233.0.24
+No, those we have long known.
+
+@233.0.25
+The age of winning by close combat with beasts and swordsmanship is long past.
+
+@233.0.26
+Then should we develop catapults and fire arrows?
+
+@233.0.27
+Those are not worth mentioning.
+
+@233.0.28
+We must develop weapons and equipment of an entirely different conception.
+
+@233.0.29
+I will tell you my idea now. Listen well.
+
+@233.0.30
+...!!
+
+@233.0.31
+This astounds me. Even our tens of thousands of picked troops would be helpless before such a weapon!
+
+@233.0.32
+With a sense of danger, our military power will grow stronger still.
+
+@233.0.33
+Summon the talented men of every province at once, and begin research and development.
+
+@233.0.34
+Leave the prototype to the finest craftsman in the land.
+
+@233.0.35
+I expect you to give it your all.
+
+@233.0.37
+After reporting the course of the army reform to the ruler {00cf:"N"}, {00ce:"N"} at once took charge of research on the new weapon.
+
+@233.0.38
+Before it was fit for use, there were many discussions and prototypes, and mock battles were held again and again.
+
+@233.0.39
+The sleepless efforts of {00ce:"N"} changed the strategy of later times, and so the new weapon was born.
+

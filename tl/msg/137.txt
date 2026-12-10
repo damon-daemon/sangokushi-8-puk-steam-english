@@ -1,0 +1,60 @@
+@137.0.0
+{055b}, the Emperor is now under our protection.
+
+@137.0.1
+So we would hear, {055b}: what will you do with the Emperor?
+
+@137.0.3
+So we would hear, {055b}, what you will do with the Emperor.
+
+@137.0.4
+{00ce:"N"}, the Emperor is now under our protection.
+
+@137.0.5
+So, {00ce:"N"}, please tell us: what will you do with the Emperor?
+
+@137.0.7
+So please tell us, {055b}: what will you do with the Emperor?
+
+@137.0.8
+Tell me, what are the choices?
+
+@137.0.9
+The first path: remain the Emperor's subject and work to restore the Han.
+
+@137.0.10
+The second path: use the legitimacy of the Han to raise your own prestige, and go on to rule the land.
+
+@137.0.11
+Please decide which path to take, so that your ministers know where we are headed.
+
+@137.0.15
+{00ce:"N"},{R}which path will you choose?{R}Serve and restore the Han{R}Use him to rule the land
+
+@137.0.16
+I count myself a subject of the Han.
+
+@137.0.17
+Of course our goal is to restore the Han. I have no other design.
+
+@137.0.18
+Understand this, all of you, and prepare for what lies ahead!
+
+@137.0.19
+{00ce:"N"} declared the restoration of the Han as the goal.
+
+@137.0.20
+As expected of you, {055b}. Serving you is truly worth it.
+
+@137.0.22
+The Loyalty of {00ce:"N"} and the other retainers who strongly agreed with {00cf:"N"} rose.
+
+@137.0.23
+The Han has already fallen. To follow it blindly would not be wise.
+
+@137.0.24
+Our goal, of course, is to rule the land. The Court and the Emperor are useful pieces in our hand.
+
+@137.0.26
+{00ce:"N"} declared the resolve to rule the land.
+

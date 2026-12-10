@@ -1,0 +1,690 @@
+@23.0.0
+Proposed by: {00de:"N"}{R}Target: {00f0:"N"}{R}Status: {00f0:"MIBUN"}{R}Agent: {00df:"N"}
+
+@23.1.0
+Lord {00ee:"N"}, will you urge {0110:"N"} to submit?
+
+@23.1.1
+Lord {00ee:"N"}, {00df:"N"} would urge {0110:"N"} to submit. Do you agree?
+
+@23.1.2
+Lord {00ee:"N"}, will you send {00df:"N"} as envoy to urge {0110:"N"} to submit?
+
+@23.1.3
+Lord {00ee:"N"}, will you urge {00e0:"N"}, who serves {0110:"N"}, to submit?
+
+@23.1.4
+Lord {00ee:"N"}, will you allow {00df:"N"} to urge {00e0:"N"}, who serves {0110:"N"}, to submit?
+
+@23.1.5
+Lord {00ee:"N"}, will you appoint {00df:"N"} to urge {00e0:"N"}, who serves {0110:"N"}, to submit?
+
+@23.2.0
+I have nothing to say.
+
+@23.2.1
+I do not know much about it.
+
+@23.2.2
+Diplomacy turns on the talks. It is hard to predict.
+
+@23.2.3
+I have nothing to say.
+
+@23.2.4
+I do not know much about it.
+
+@23.2.5
+Diplomacy turns on the talks. It is hard to predict.
+
+@23.3.0
+The fate of {0567} is a candle in the wind. They are sure to submit to us.
+
+@23.3.1
+A good idea. This way we can avoid needless strife.
+
+@23.3.2
+A good idea. I will be sure to persuade {0567}.
+
+@23.3.3
+A good idea. {0567} is sure to heed your words, {055b}.
+
+@23.3.4
+A good idea. {0567} is sure to heed your words, {055b}.
+
+@23.4.0
+{0567} will not be brought to submit so easily.
+
+@23.4.1
+{00f0:"N"}'s army is in very good order. Persuading them to submit will not be easy.
+
+@23.4.2
+Most regrettably, I am not confident I can persuade {0567} to submit.
+
+@23.4.3
+I think even you, {055b}, would find it hard to persuade {0567} to submit.
+
+@23.4.4
+Even {0561} would find it hard to persuade {0567} to submit.
+
+@23.5.0
+{0561} will not accept this task.
+
+@23.5.1
+{0561} will not accept the appointment as envoy.
+
+@23.6.0
+{055b}, let us urge {0567} to submit.
+
+@23.6.1
+I would like to be the envoy. What do you say?
+
+@23.6.2
+How about you as the envoy?
+
+@23.6.3
+How about {0561} as the envoy?
+
+@23.7.0
+(...{0563} has no strength left to fight.)
+
+@23.7.1
+(...As things stand, even {0563} will submit.)
+
+@23.8.0
+(...{0563} will not submit to us.)
+
+@23.8.1
+(...Persuading {0563} to submit will not be easy.)
+
+@23.9.0
+(...Hard to say now whether they will heed the call.)
+
+@23.10.0
+(...{0561} will not accept this task.)
+
+@23.11.0
+Lord {0152:"N"},{R}on urging {00f0:"N"} to submit,{R}what is your advice?{R}Approve{R}Oppose
+
+@23.12.0
+With your approval, {055b}, I feel sure of it. I will go to {0569} at once.
+
+@23.12.1
+With your approval, {055b}, I feel sure of it. I will go to {0569} at once.
+
+@23.12.2
+With your approval, {055b}, I feel sure of it. I will make {0561} envoy at once.
+
+@23.13.0
+If you are against it, {055b}, it cannot be helped. Let us drop it!
+
+@23.13.1
+Understood. As you say, {055b}, we will let it go this time.
+
+@23.14.0
+In that case, leave this to me.
+
+@23.14.1
+At least you do not object.
+
+@23.14.2
+I will go to {0569} at once.
+
+@23.14.3
+In that case, {0561} will be sent as planned.
+
+@23.15.0
+{055b}, it seems {0567} no longer has the strength to resist.
+
+@23.15.1
+{055b}, as things stand, {0567} can only give up resisting.
+
+@23.15.2
+May I go and urge them to submit?
+
+@23.15.3
+Send me as the envoy to urge their submission.
+
+@23.15.4
+What do you say to going to urge {0567} to submit?
+
+@23.15.5
+What do you say to going to {0567} and urging submission?
+
+@23.15.6
+What do you say to sending {0561} to urge their submission?
+
+@23.15.7
+What do you say to sending {0561} as the envoy to urge their submission?
+
+@23.16.0
+A good idea. I will see to the persuading myself.
+
+@23.16.1
+Very well. I will urge {0567} to submit at once.
+
+@23.16.2
+A good idea. Go at once and urge {0567} to submit.
+
+@23.16.3
+Go. We will await good news.
+
+@23.16.4
+A good idea. Go at once and urge {0567} to submit.
+
+@23.16.5
+A good idea. I will make {0561} envoy at once.
+
+@23.16.6
+Very well. I will send {0561} at once to urge their submission.
+
+@23.16.7
+A good idea. {0561} is sure to win over {0567}.
+
+@23.17.0
+There must be other ways. I do not agree to this proposal.
+
+@23.17.1
+It does not interest me much. Let us discuss it another time.
+
+@23.17.2
+Even if we did it, nothing would be gained.
+
+@23.17.3
+I have ideas of my own. I do not approve of this plan.
+
+@23.18.0
+{055b}, I wish to urge {0565} to submit.
+
+@23.18.1
+Could I ask you to lend me a hand?
+
+@23.18.2
+Could you go to {0565} in my place?
+
+@23.19.0
+Lord {00df:"N"}, will you go as envoy to {00f0:"N"} to urge submission?
+
+@23.20.0
+Leave it to me. I will go at once.
+
+@23.20.1
+As you command. I will surely succeed.
+
+@23.20.2
+I accept gladly. Please await good news.
+
+@23.20.3
+Just leave it to me. I will go at once.
+
+@23.20.4
+As you command. I will surely succeed.
+
+@23.20.5
+I accept gladly. Please await good news.
+
+@23.21.0
+I am not confident I can persuade them. Please choose someone else.
+
+@23.21.1
+Others are better suited as envoy than I. Please choose someone else!
+
+@23.21.2
+The burden is too heavy for me. Forgive me, I must decline.
+
+@23.21.3
+I have thoughts of my own. Allow me to decline this time.
+
+@23.21.4
+I am not confident I can persuade them. I must firmly decline.
+
+@23.21.5
+Others are better suited as envoy than I. Please choose someone else!
+
+@23.21.6
+The burden is too heavy for me. Forgive me, I must decline.
+
+@23.21.7
+I have thoughts of my own. Forgive me, I must decline.
+
+@23.22.0
+That is a great pity.
+
+@23.22.1
+It cannot be helped. I will find another way.
+
+@23.22.2
+If that is so, it cannot be helped.
+
+@23.23.0
+{055b}, I have come today to discuss an important matter.
+
+@23.23.1
+{055b}, well met. My name is {00df:"N"}.
+
+@23.23.2
+I have come today to discuss an important matter with you directly.
+
+@23.23.3
+{055b}, I have come today to discuss an important matter.
+
+@23.23.4
+{055b}, I have come today to discuss an important matter.
+
+@23.23.5
+{055b}, in the name of my lord {010e:"N"},{s}
+
+@23.23.6
+I come today with a matter to discuss.
+
+@23.23.7
+I come today as an envoy.
+
+@23.23.8
+{055b}, well met. My name is {00df:"N"}.
+
+@23.23.9
+I have come today in the name of my lord {00de:"N"}.
+
+@23.23.10
+{055b}, in the name of my lord {00de:"N"},{s}
+
+@23.23.11
+I come today with a matter to discuss.
+
+@23.23.12
+I come today as an envoy.
+
+@23.23.13
+{055b}, in the name of my lord {010e:"N"},{s}
+
+@23.23.14
+I come today with a matter to discuss.
+
+@23.23.15
+I come today as an envoy.
+
+@23.23.16
+{055b}, in the name of corps commander {00ee:"N"},{s}
+
+@23.23.17
+I come today with a matter to discuss.
+
+@23.23.18
+I come today as an envoy.
+
+@23.23.19
+{055b}, well met. My name is {00df:"N"}.
+
+@23.23.20
+I have come today in the name of corps commander {00ee:"N"}.
+
+@23.23.21
+{055b}, in the name of corps commander {00de:"N"},{s}
+
+@23.23.22
+I come today with a matter to discuss.
+
+@23.23.23
+I come today as an envoy.
+
+@23.23.24
+{055b}, in the name of corps commander {00de:"N"},{s}
+
+@23.23.25
+I come today with a matter to discuss.
+
+@23.23.26
+I come today as an envoy.
+
+@23.24.0
+This does not sound like good news.
+
+@23.24.1
+At a time like this, what is your business?
+
+@23.24.2
+{055b}, what is your business?
+
+@23.24.3
+I would hear it in full. What exactly is your business?
+
+@23.25.0
+Your fate, {055b}, is like a candle in the wind.
+
+@23.25.1
+Resist any longer, {055b}, and you still will not win.
+
+@23.25.2
+Better to submit to me and be spared the ravages of war. What do you say?
+
+@23.25.3
+Why not admit defeat and submit to me?
+
+@23.25.4
+Your fate, {055b}, is like a candle in the wind.
+
+@23.25.5
+Resist any longer, {055b}, and you still will not win.
+
+@23.25.6
+Better to submit to me and be spared the ravages of war. What do you say?
+
+@23.25.7
+Why not admit defeat and pledge yourself to my lord?
+
+@23.25.8
+Your fate, {055b}, is a candle in the wind.
+
+@23.25.9
+Resist any longer, {055b}, and you still will not win.
+
+@23.25.10
+Better to submit to me and be spared the ravages of war. What do you say?
+
+@23.25.11
+Why not admit defeat and pledge yourself to my lord?
+
+@23.26.0
+(...If we fight on, we are sure to lose. In that case...)
+
+@23.26.1
+(...As things stand, we can only surrender.)
+
+@23.26.2
+(...True, fighting on would only add to the dead and wounded.)
+
+@23.27.0
+(...Surrender like this, and all our battles so far will have been for nothing.)
+
+@23.27.1
+(...There is no need to agree to their demand.)
+
+@23.27.2
+(...We fight on.)
+
+@23.28.0
+Lord {0154:"N"},{R}{010e:"N"} urges us to submit.{R}What is your advice?{R}Accept{R}Refuse{R}No advice
+
+@23.29.0
+Now that it has come to this, we can only surrender.
+
+@23.29.1
+We no longer have the strength to meet the enemy.
+
+@23.29.2
+To resist any longer would only add to the needless losses.
+
+@23.30.0
+With a rival like {0565}, whom we mean to fight to the finish, there is no need for talks.
+
+@23.30.1
+To surrender like this would wrong our fallen officers and men.
+
+@23.30.2
+They are a sworn foe. There is nothing to discuss. We should refuse flatly.
+
+@23.31.0
+With a rival like {0565}, whom we must fight to the finish, there is no need for talks.
+
+@23.31.1
+To surrender now would wrong our fallen officers and men.
+
+@23.31.2
+They are our rival. There is nothing to discuss. We should refuse flatly.
+
+@23.32.0
+So insolent an envoy should be driven out.
+
+@23.32.1
+We can still fight. Surrender now, and all our efforts will have been wasted.
+
+@23.33.0
+I have nothing to add.
+
+@23.33.1
+Let it be your decision, {055b}!
+
+@23.34.0
+Lord {00f0:"N"}, will you agree to {010e:"N"}'s call to submit?
+
+@23.35.0
+Now that it has come to this, let us simply surrender!
+
+@23.35.1
+Most regrettably, it is as you say, {055b}. Let us surrender!
+
+@23.35.2
+We have no hope of winning now. Let us surrender!
+
+@23.36.0
+If I surrendered now, I could not face my dead {0198} {0197}.
+
+@23.36.1
+I will have your head before long. Wait for it.
+
+@23.37.0
+If I surrendered now, I could not face my dead {019a} {0199}.
+
+@23.37.1
+Tell your lord I will have that head before long.
+
+@23.38.0
+I will not be looked down on. Go back! Show our guest out.
+
+@23.38.1
+We are not beaten yet. We will fight to the last man.
+
+@23.38.2
+I do not take kindly to being looked down on. Please go back!
+
+@23.38.3
+We are not beaten yet. We will fight to the end.
+
+@23.38.4
+To be looked down on like this is not to my liking. Guards, show our guest out!
+
+@23.38.5
+We are not beaten yet. We can rise again at any time.
+
+@23.38.6
+I will not be looked down on. Go back!
+
+@23.38.7
+We are not beaten yet. We will fight to the end.
+
+@23.38.8
+I will not be looked down on. Go back!
+
+@23.38.9
+We are not beaten yet. We will fight to the end.
+
+@23.38.10
+I will not be looked down on. Please go back!
+
+@23.38.11
+We are not beaten yet. We will fight to the end.
+
+@23.39.0
+A hard decision, and a good one. It spares us needless bloodshed.
+
+@23.39.1
+You know how the times stand, {055b}. The people will be glad too.
+
+@23.39.2
+A hard decision, and a good one. It spares us needless bloodshed.
+
+@23.39.3
+You know how the times stand, {055b}. The people will be glad too.
+
+@23.39.4
+A hard decision, and a good one. It spares us needless bloodshed.
+
+@23.39.5
+You know how the times stand, {055b}. The people will be glad too.
+
+@23.39.6
+A hard decision, and a good one. It spares us needless bloodshed.
+
+@23.39.7
+You know how the times stand, {055b}. The people will be glad too.
+
+@23.40.0
+I see. And I did this with your own good in mind, {055b}...
+
+@23.40.1
+I thought you saw the situation more clearly, but... so be it.
+
+@23.40.2
+{055b}, the tide will not turn.
+
+@23.40.3
+Is that so? And I did this with your own good in mind, {055b}...
+
+@23.40.4
+I thought you saw the situation more clearly, but... so be it.
+
+@23.40.5
+{055b}, the tide will not turn.
+
+@23.40.6
+Is that so? It sounds like nothing but bluster.
+
+@23.40.7
+I took you for one who saw the situation more clearly. So be it.
+
+@23.40.8
+I did this with your own good in mind, {055b}. So be it.
+
+@23.41.0
+{0565} has submitted to us.
+
+@23.41.1
+{0565} has submitted to us.
+
+@23.41.2
+{0565} has agreed to the call to surrender.
+
+@23.42.0
+{0565} did not agree to the call to surrender.
+
+@23.42.1
+I can hardly show my face. {0565} would not be persuaded to submit.
+
+@23.42.2
+Forgive me. {0565} would not be persuaded to submit.
+
+@23.43.0
+{055b}, well done.
+
+@23.43.1
+As expected of you, {055b}. You did not fail my trust.
+
+@23.43.2
+Well done. I will reward this deed richly later.
+
+@23.44.0
+It seems I have been taken lightly all along...
+
+@23.44.1
+It seems my judgment was rash...
+
+@23.44.2
+{055b}, the plan you proposed, to urge their submission, has ended in failure.
+
+@23.44.3
+How do you mean to answer for this failure!?
+
+@23.44.4
+Sooner or later you will make up for this blunder. Understood?
+
+@23.44.5
+I never thought I would be held so cheap...
+
+@23.44.6
+It seems my judgment was rash...
+
+@23.44.7
+{055b}, the plan you proposed, to urge their submission, has ended in failure.
+
+@23.44.8
+How do you mean to answer for this failure!
+
+@23.44.9
+Sooner or later you will make up for this blunder. Understood?
+
+@23.44.10
+It seems I underestimated the enemy...
+
+@23.44.11
+It seems my judgment was rash...
+
+@23.44.12
+{055b}, I regret to say the plan you proposed, to urge their submission, was refused.
+
+@23.44.13
+Do not let this happen again. Think it through before you propose.
+
+@23.44.14
+Sooner or later you will have to make up for this blunder. Understood?
+
+@23.45.0
+{00ee:"N"} sent {00f0:"N"} an envoy urging submission.
+
+@23.46.0
+I have just submitted to {0561}.
+
+@23.46.1
+To all of you who followed me, my heartfelt thanks.
+
+@23.46.2
+I have just submitted to {0561}.
+
+@23.46.3
+To all of you who followed me, my heartfelt thanks.
+
+@23.46.4
+From now on, bow to {0561} with me, and let us serve together.
+
+@23.47.0
+I have just surrendered to {0561}.
+
+@23.47.1
+Those who do not agree, please leave this place.
+
+@23.47.2
+I have surrendered to {0561}.
+
+@23.47.3
+Those who will not follow, get out!
+
+@23.48.0
+{0110:"N"} surrendered to {010e:"N"}.
+
+@23.49.0
+{00f0:"N"}, commander of {0130:"N"} under {0110:"N"}, surrendered to {010e:"N"}.
+
+@23.50.0
+{00f0:"N"}, Prefect of {0120:"N"} under {0110:"N"}, surrendered to {010e:"N"}.
+
+@23.51.0
+Lord {0191}, will you surrender to {010e:"N"} together with {00f0:"N"}?
+
+@23.52.0
+{0191}, Prefect of {0192} under {0110:"N"}, now serves {010e:"N"}.
+
+@23.53.0
+{0191}, Prefect of {0192} under {0110:"N"}, did not surrender.
+
+@23.54.0
+The following officers all surrendered to {010e:"N"}.{R}{01d7:00000000}
+
+@23.55.0
+{0191} fled {0192} and escaped to {01d7:00000000}.
+
+@23.56.0
+{0110:"N"} was expelled from the Coalition against {014e:"N"}.
+
+@23.57.0
+{00f0:"N"} refused {010e:"N"}'s call to submit.
+

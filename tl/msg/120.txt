@@ -1,0 +1,162 @@
+@120.0.0
+View the situation in 231?
+
+@120.0.1
+It was the age of the Three Kingdoms at the end of the Later Han, and three great powers had carved up China.{P}"Wei" ruled the north of China.{R}"Shu" ruled the southwest, the land of Shu.{R}"Wu" ruled the southeast, the land of Jiangdong.{P}The history of war, blood washed away with blood, showed no sign of pausing.{P}China lay in chaos, with no dynasty to unite it.
+
+@120.0.2
+In the 4th year of Wei's Taihe (230), Grand Viceroy Cao Zhen led Sima Yi and Liu Ye in a great offensive against Hanzhong.
+
+@120.0.3
+It was the first time Wei's army entered Shu territory since Shu's Northern Campaign began in the 1st year of Taihe.
+
+@120.0.4
+Against this, Zhuge Liang of Shu sent only Wang Ping and Zhang Yi with a small force. He had read the stars and knew that long rains were coming and that Cao's army would withdraw unfought.
+
+@120.0.5
+As he foresaw, Wei's army neared Hanzhong, but it rained for a month on end. Wei had to give up the attack and pull back.
+
+@120.0.6
+Zhuge Liang seized the moment and struck Cao Zhen's weary army. Wei was routed and Cao Zhen was wounded.
+
+@120.0.7
+Shu's food supply fell behind, so Wei's army escaped the danger. But Cao Zhen's wound worsened and he died in camp.
+
+@120.0.8
+Meanwhile Shu fell for Sima Yi's plot: word spread in Chengdu that Zhuge Liang meant to rebel. He was recalled to Chengdu and had to give up the counterattack.
+
+@120.0.9
+In the 9th year of Shu's Jianxing (231), Zhuge Liang prepared his fourth Northern Campaign.
+
+@120.0.10
+In Wei, Sima Yi took command in Cao Zhen's place and braced for Shu's attack.
+
+@120.0.11
+Zhuge Liang and Sima Yi, the two great commanders of the age, would meet on the battlefield once more.
+
+@120.0.12
+Your Majesty, it is now clear: the rumor in the last campaign that Lord Zhuge Liang meant to rebel was a plot of Wei.
+
+@120.0.13
+An official in charge of moving food was careless and Master Zhuge rebuked him. He bore a grudge and spread the rumor.
+
+@120.0.14
+Ah... So that was it.
+
+@120.0.15
+Forgive me, Chancellor. In a moment of folly I believed the rumor and wronged you.
+
+@120.0.16
+Now that Your Majesty's doubts are gone, let me return to Hanzhong and prepare to march!
+
+@120.0.17
+What? You will march again?
+
+@120.0.18
+Your Majesty, Wei means to unite the land. If we do not fight, we will be destroyed instead.
+
+@120.0.19
+Shu is weaker than Wei. We fight this bitter war because we have no choice.
+
+@120.0.20
+To win back the Central Plains from Wei, the destroyer of Han, was the late Emperor's dying wish.
+
+@120.0.21
+I have not many days left. I will give my all to win back the Central Plains.
+
+@120.0.22
+Please understand, Your Majesty, and send me!
+
+@120.0.23
+Very well. It will be hard on you, Chancellor. I count on you.
+
+@120.0.24
+Li Yan, do not fail the Chancellor's devotion to the state: the food must not be late.
+
+@120.0.25
+Yes, understood.
+
+@120.0.26
+My lords, Zhuge Liang has returned to Hanzhong and prepares to attack again.
+
+@120.0.27
+Without doubt his spear points at Chang'an. Who will go to meet him?
+
+@120.0.28
+With Lord Cao Zhen gone, only Sima Yi can now stand against Zhuge Liang.
+
+@120.0.29
+Sima Yi, what do you say?
+
+@120.0.30
+As you command. I will hurry to Chang'an at once.
+
+@120.0.31
+Good, I count on you. Who shall go as your deputy?
+
+@120.0.32
+Your Majesty, appoint me!
+
+@120.0.33
+Good. I appoint Zhang He. Help Sima Yi and crush Zhuge Liang's ambition.
+
+@120.0.35
+My lords, Zhuge Liang has returned to Hanzhong and prepares his fourth Northern Campaign.
+
+@120.0.36
+His resolve is plain to see. But can he succeed this time?
+
+@120.0.37
+As I see it, Shu has fought year after year and its strength has declined.
+
+@120.0.38
+In each Northern Campaign it ran short of food and let victory slip.
+
+@120.0.39
+Zhuge Liang may have some answer to that, yet somehow he seems to be in haste.
+
+@120.0.40
+Hm. I do not think he will take Chang'an this time.
+
+@120.0.41
+War changes in an instant. We should decide soon.
+
+@120.0.42
+Your Majesty, let us not wait for Shu to win. We should attack first.
+
+@120.0.43
+Once we move, Wei must split its troops and face both Wu and Shu at once.
+
+@120.0.44
+Then we will take the Central Plains before Shu does.
+
+@120.0.45
+True. We have built up a strong army. This may be the right time to attack.
+
+@120.0.46
+Your Majesty, if our army moves, the situation will change.
+
+@120.0.47
+If we move before Shu, Wei's main army will bear down on us.
+
+@120.0.48
+Then the defense west of the passes will weaken, and Zhuge Liang will seize Chang'an.
+
+@120.0.49
+Our army bleeds and Shu takes the Central Plains: that is not what Your Majesty wants.
+
+@120.0.50
+We must move only after Shu's attack has drawn Wei's attention.
+
+@120.0.51
+Is that it?
+
+@120.0.52
+Just as I think.
+
+@120.0.53
+I see. In any case, we too must hasten our armament.
+
+@120.0.54
+If the situation allows, we too will march into the Central Plains.
+

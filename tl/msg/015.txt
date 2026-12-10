@@ -1,0 +1,195 @@
+@15.0.0
+Proposer: {00de:"N"}{R}Agent: {00df:"N"}{R}Coalition leader: {0110:"N"}{R}Target force: {014e:"N"}{R}Coalition term: {01d7:00000000} months
+
+@15.1.0
+Lord {00ee:"N"}, will you announce that you leave the Coalition against {014e:"N"}?
+
+@15.1.1
+Lord {00ee:"N"}, will you send {00df:"N"} as envoy to leave the Coalition against {014e:"N"}?
+
+@15.1.2
+Lord {00ee:"N"}, will you send {00df:"N"} to leave the Coalition against {014e:"N"}?
+
+@15.2.0
+{055b}, there is nothing more to gain from staying in the Coalition against {014e:"N"}.
+
+@15.2.1
+{055b}, we no longer need the Coalition against {014e:"N"}!
+
+@15.2.2
+How about leaving the Coalition against {014e:"N"} with me as envoy?
+
+@15.2.3
+How about announcing yourself, {055b}, that we leave the Coalition against {014e:"N"}?
+
+@15.2.4
+What about leaving the Coalition against {014e:"N"} with {0561} as envoy?
+
+@15.3.0
+Perhaps that is indeed for the best. We leave!
+
+@15.3.1
+I think so too. We leave!
+
+@15.3.2
+Perhaps that is for the best. Go to {0563} at once!
+
+@15.3.3
+I am of the same mind. You shall be the envoy: go at once and make it known that we leave.
+
+@15.3.4
+Perhaps that is indeed for the best. Send an envoy at once!
+
+@15.3.5
+I was thinking just the same. Send an envoy at once!
+
+@15.4.0
+If we did that, we would be the next target. I cannot agree to it!
+
+@15.4.1
+That will not do. Let us look for another way!
+
+@15.5.0
+{055b}, our side wishes to leave the Coalition against {014e:"N"}.
+
+@15.5.1
+Will you be the envoy and tell {0561} that we mean to leave the coalition?
+
+@15.5.2
+So I would like you to go as envoy and convey that we mean to leave the coalition.
+
+@15.6.0
+Lord {00df:"N"}, are you willing to go as envoy and tell {0110:"N"} that we mean to leave the coalition?
+
+@15.7.0
+Understood. I will set out as envoy at once.
+
+@15.7.1
+A trifling matter.
+
+@15.7.2
+Understood. I will go at once.
+
+@15.8.0
+There are others better suited to be envoy than I. Order someone else to go!
+
+@15.8.1
+Forgive me, please allow me to decline this time!
+
+@15.8.2
+I have ideas of my own. Please let me decline this time!
+
+@15.9.0
+That is a pity.
+
+@15.9.1
+It cannot be helped. Let us look for another way!
+
+@15.9.2
+Is that so? It cannot be helped!
+
+@15.10.0
+{055b}, I have come to see you today because there is a matter to discuss.
+
+@15.10.1
+{055b}, we meet for the first time. I am {00df:"N"}.
+
+@15.10.2
+I have come today because there is a matter I wish to discuss in person.
+
+@15.10.3
+{055b}, I have come to see you today since there is a matter to discuss.
+
+@15.10.5
+{055f}, I have come in the name of my lord {010e:"N"} to discuss certain matters.
+
+@15.10.6
+{055f}, I have come as my lord's envoy.
+
+@15.10.7
+{055f}, we meet for the first time. I am {00df:"N"}.
+
+@15.10.8
+Today I have come to see you in the name of my lord {010e:"N"}.
+
+@15.10.9
+{055b}, in the name of my lord {010e:"N"},{s}
+
+@15.10.10
+I have come today to discuss a matter.
+
+@15.10.11
+I come to you today as envoy.
+
+@15.10.12
+{055f}, in the name of my lord {010e:"N"},{s}
+
+@15.10.13
+I have come today to talk some matters over.
+
+@15.10.14
+I come to you today as envoy.
+
+@15.11.0
+So respectful... What is it you wish to say?
+
+@15.11.1
+You have traveled far. What brings you here this time?
+
+@15.11.2
+{055b}, what brings you here?
+
+@15.11.3
+Let me hear it. What is this pressing matter?
+
+@15.12.0
+From today, please allow our force to leave the Coalition against {014e:"N"}.
+
+@15.12.1
+From this day, please allow our force to leave the Coalition against {014e:"N"}.
+
+@15.13.0
+What did you say? So you want to be rid of us, {055b}?
+
+@15.13.2
+What did you say? Have you forgotten our just cause, {055b}?
+
+@15.13.3
+What are you saying so suddenly! Do you mean to betray the just cause, {055b}?
+
+@15.13.4
+What did you say? So {0561} wants to be rid of us?
+
+@15.13.6
+What did you say? Has {0561} forgotten our just cause?
+
+@15.13.7
+What did you say? Does {0561} mean to disregard the just cause?
+
+@15.14.0
+I am sorry, but this is already decided.
+
+@15.14.1
+{055b}, from now on let each of us go our own way!
+
+@15.14.2
+There is no longer any just cause in this coalition.
+
+@15.14.4
+{055f}, I am only conveying the will of my lord.
+
+@15.14.5
+{055f}, I have only come to convey the intent of my lord.
+
+@15.15.0
+I have come only to tell you that we leave the coalition.
+
+@15.16.0
+From today, I declare that our force leaves the Coalition against {014e:"N"}.
+
+@15.17.0
+{010e:"N"} left the Coalition against {014e:"N"}.
+
+@15.18.0
+Among the retainers, distrust of {010e:"N"} is growing ever stronger.
+

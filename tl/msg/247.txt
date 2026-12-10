@@ -1,0 +1,129 @@
+@247.0.0
+{00ce:"MIBUN"} {00ce:"N"}, afterwards
+
+@247.0.1
+{00ce:"MIBUN"} {00ce:"N"}, afterwards
+
+@247.0.2
+{00ce:"N"}, are you really leaving?
+
+@247.0.3
+{055b}, are you really leaving?
+
+@247.0.4
+Yes. I have long awaited this moment.
+
+@247.0.5
+In the years of war there was no time even to admire the scenery.
+
+@247.0.6
+Now that peace has come, I want to be close to nature and the life of the people.
+
+@247.0.7
+I want to travel the land and pass my days composing poems.
+
+@247.0.9
+I understand. I will not hold you back any longer.
+
+@247.0.10
+{00ce:"N"}, drink a parting cup with me here.
+
+@247.0.11
+For once you pass this gate, there will be no one to drink with you.
+
+@247.0.13
+I understand. I will not hold you back any longer.
+
+@247.0.14
+{055b}, drink a parting cup with me here.
+
+@247.0.15
+For once you pass this gate, there will be no one to drink with you.
+
+@247.0.16
+I am sorry.
+
+@247.0.17
+This is only a parting for a time. As long as we live, we will meet again.
+
+@247.0.18
+Think of this place and of me now and then.
+
+@247.0.19
+Please think of this place and of me now and then.
+
+@247.0.20
+Of course I will. And I will write often from the road.
+
+@247.0.21
+Take care.
+
+@247.0.22
+Of course I will. And I will write often from the road.
+
+@247.0.23
+{055b}, please take care...
+
+@247.0.24
+I wish you a safe journey, {00ce:"N"}.
+
+@247.0.25
+I wish you a safe journey, {055b}.
+
+@247.0.26
+Traveler, what were you looking at just now?
+
+@247.0.27
+This landscape of hills and water reminds me of the home I miss.
+
+@247.0.28
+I was absorbed in composing a poem, to put this scene in a letter to my friends and kin.
+
+@247.0.29
+Oh, might I hear that poem?
+
+@247.0.30
+Then forgive my poor effort...
+
+@247.0.32
+What a beautiful poem.
+
+@247.0.33
+You shame me.
+
+@247.0.34
+On my travels I often think of my home and friends as I compose my poems.
+
+@247.0.35
+At the least I can let them know that I am well.
+
+@247.0.36
+May I ask your name?
+
+@247.0.37
+I am called {00ce:"N"}.
+
+@247.0.38
+{00ce:"N"}, you will be a poet whose name lives on in later ages.
+
+@247.0.39
+No, no, I still have far to go.
+
+@247.0.40
+I want to strive to leave poems that stir the feelings and touch the heart.
+
+@247.0.41
+I am loath to go, but it is time I left this place. Farewell.
+
+@247.0.42
+Thank you for letting me hear such a fine poem.
+
+@247.0.43
+I wish you a pleasant journey, {00ce:"N"}...
+
+@247.0.44
+{00ce:"N"} came to know the richness of nature and the varied life of the people, and put the feeling of each moment into his poems.
+
+@247.0.45
+The journey of {00ce:"N"} as a poet has only just begun...
+

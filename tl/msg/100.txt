@@ -1,0 +1,219 @@
+@100.0.0
+View the situation in 211?
+
+@100.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty that had ruled the land for two centuries was failing, worn down by endless revolts and the rise of the warlords.{R}The Court kept only an empty name, and the strong fought each other for the Central Plains.
+
+@100.0.2
+In the 13th year of Jian'an (208), Cao Cao led a great army into Wu, but lost the Battle of Chibi to the allied forces of Sun Quan and Liu Bei under Zhou Yu.
+
+@100.0.3
+Zhou Yu pressed on against Cao Cao's fortress of Jiangling and took it in the 15th year of Jian'an (210).
+
+@100.0.4
+But Zhou Yu was wounded by an arrow in that campaign and died young, at only 36.
+
+@100.0.5
+Lu Su, entrusted with Zhou Yu's work, looked to the military strength of Liu Bei, a close friend and ally.
+
+@100.0.6
+To rebuild the army first, he ceded Jiangling, which Zhou Yu had won, to Liu Bei, to guard against Cao Cao's march south.
+
+@100.0.7
+So Liu Bei gained half of Jingzhou and quickly rose to a power that could rival Cao Cao and Sun Quan.
+
+@100.0.8
+Cao Cao, meanwhile, learned of Zhou Yu's death and prepared to march on Jingzhou at once to wipe out the shame of Chibi.
+
+@100.0.9
+But if he led his great army south, Ma Teng, who ruled Xiliang, might seize the Central Plains.
+
+@100.0.10
+So Cao Cao devised a plan: he summoned Ma Teng with a forged imperial edict.
+
+@100.0.11
+Ma Teng obeyed the edict and came to the capital, where he was seized with his family and put to death by Cao Cao.
+
+@100.0.12
+But the plot did not go as he had wished.
+
+@100.0.13
+Ma Chao, Ma Teng's son, had stayed in Xiliang. In grief and rage he rose to avenge his father and brothers.
+
+@100.0.14
+Ma Chao's army swept all before it and took Chang'an in one stroke.
+
+@100.0.15
+Cao Cao could not make light of Ma Chao's attack. He sent the troops gathered for the south back west and took command himself.
+
+@100.0.16
+So Cao Cao summoned Ma Teng with a forged imperial edict, meaning to kill him in secret.
+
+@100.0.17
+Father, Cao Cao's men lie in ambush outside. We are completely surrounded.
+
+@100.0.18
+Cao Cao, you old villain! So it was a trap! Curse you!
+
+@100.0.19
+I was right to leave Ma Chao in Xiliang. At least our whole clan will not perish.
+
+@100.0.20
+But I have wronged you all. Ah...
+
+@100.0.21
+Father, luckily Ma Dai is outside the walls. He may yet escape with his life.
+
+@100.0.22
+Since it has come to this, let us cut our way out! Show them the spirit of the Xiliang army!
+
+@100.0.23
+Well said. But there is no sense in dying for nothing!
+
+@100.0.24
+If we cut a bloody path, one more of us may live.
+
+@100.0.25
+Mengqi, the rest is up to you...
+
+@100.0.26
+In this fight Ma Teng and his sons Ma Xiu and Ma Tie were all killed. Only Ma Teng's nephew Ma Dai barely escaped.
+
+@100.0.27
+Ma Dai fled toward Xiliang to report what had happened.
+
+@100.0.28
+What!? Then Father, and my brothers Ma Xiu and Ma Tie, are all...
+
+@100.0.29
+I... could not save them. I am deeply ashamed...
+
+@100.0.30
+Cao Cao, you old villain! Curse you! We did no wrong, yet you treat my house like this. I will never forgive you!
+
+@100.0.31
+I will take the old villain's head and avenge my father and brothers!
+
+@100.0.32
+Pang De, tell all the generals at once. Gather the troops and make ready for war.
+
+@100.0.33
+Yes, sir! Let me lead the vanguard in this war of revenge!
+
+@100.0.34
+No, name me to the vanguard!
+
+@100.0.35
+Good. With you at my side, we will surely avenge my father and brothers!
+
+@100.0.36
+First we take Chang'an, then crush Cao Cao's army in one stroke.
+
+@100.0.37
+Traitor, you will learn what "Ma Chao the Splendid" can do!
+
+@100.0.38
+Ma Chao gathered the armies of Xiliang at once and swore to defeat Cao Cao, the killer of his father and brothers. His attack surged like a great wave and took Chang'an.
+
+@100.0.39
+Ma Chao has taken Chang'an so soon? He is fighting like a man possessed.
+
+@100.0.40
+{055b}, Ma Chao is a hero, known as "Ma Chao the Splendid". We must act quickly.
+
+@100.0.41
+The attack on Jingzhou should be called off for now.
+
+@100.0.42
+Even so, if we relax our guard in the south, Liu Bei and Sun Quan will attack.
+
+@100.0.43
+We must leave at least the troops needed to hold it.
+
+@100.0.44
+Yes. Whatever happens, being caught between two enemies is the worst.
+
+@100.0.45
+We stop one side with diplomacy and plots.
+
+@100.0.46
+Meanwhile we can attack the other.
+
+@100.0.47
+But if Liu Bei, Sun Quan and Ma Chao join hands, we are in trouble. We must not give them the chance.
+
+@100.0.48
+Master Kongming, it is good that Lord Sun Quan gave us Jiangling, but how do we guard against Cao Cao?
+
+@100.0.49
+My lord, do not worry.
+
+@100.0.50
+You will have heard: Ma Teng of Xiliang was killed by Cao Cao, and his son Ma Chao has taken up arms.
+
+@100.0.51
+Ma Chao, known as "Ma Chao the Splendid", is a fierce general.
+
+@100.0.52
+Cao Cao will have a hard time subduing him.
+
+@100.0.53
+I see. Then Cao Cao must send part of his forces north.
+
+@100.0.54
+In that case, why don't we attack Cao Cao!
+
+@100.0.55
+Brother, give me some troops and I will raise havoc in Cao Cao's rear.
+
+@100.0.56
+Lord Zhang Fei, Cao Cao cannot send his whole army north. Haste would be dangerous.
+
+@100.0.57
+No, acting in concert with Ma Chao from afar would not be a bad fight for us.
+
+@100.0.58
+If we work as one and strike from front and rear, we may well hurt Cao Cao.
+
+@100.0.59
+Very well. Let us watch the war between Cao Cao and Ma Chao and then decide our course!
+
+@100.0.60
+Zhou Yu, dead so young... Does Heaven not favor me?
+
+@100.0.61
+My lord, Wu is full of talented young commanders. Do not lose heart!
+
+@100.0.62
+I, Lu Su, am no match for Lord Zhou Yu, but I will serve you to the death.
+
+@100.0.63
+Ah, Lu Su. Zhou Yu himself named you to succeed him.
+
+@100.0.64
+Now that Zhou Yu is gone, you are the only one I can trust with the state.
+
+@100.0.65
+So, how do you think we should proceed from here?
+
+@100.0.66
+In the north, Ma Chao of Xiliang has risen, and Cao Cao has his hands full. He cannot send troops south.
+
+@100.0.67
+Lord Liu Bei is in Jiangling. If we work together, we are a match for Cao Cao.
+
+@100.0.68
+My lord, whatever Lord Lu Su says, do not take Liu Bei lightly.
+
+@100.0.69
+Lord Zhou Yu also often warned us not to forget to be wary of Liu Bei.
+
+@100.0.70
+Yes, I know that too.
+
+@100.0.71
+But as Lu Su says, for now friendly ties with Liu Bei's army are the best course.
+
+@100.0.72
+We must watch Ma Chao as well. Let us follow the war in Xiliang and act accordingly.
+

@@ -1,0 +1,96 @@
+@187.0.0
+One day {00ce:"N"} visited the imperial lodge at the invitation of {00cf:"N"}.
+
+@187.0.1
+Welcome, {00ce:"N"}. There is someone I want you to meet today.
+
+@187.0.2
+Come, come, pay your respects.
+
+@187.0.3
+I am honored to meet you, {00ce:"N"}. My name is {00d0:"N"}.
+
+@187.0.4
+You seem close. Are you of the same family?
+
+@187.0.5
+Yes, she is a distant relative of mine.
+
+@187.0.6
+She has reached the age to marry, and I have been wondering where to give her.
+
+@187.0.7
+{00ce:"N"}, you hold half the realm and have risen to a throne. No one could find fault with you.
+
+@187.0.8
+Would you take her as your wife?
+
+@187.0.9
+{00ce:"N"},{R}will you marry {00d0:"N"}?{R}Marry her{R}Decline
+
+@187.0.10
+Thank you. The honor is more than I deserve.
+
+@187.0.11
+But I am deep in the wars and have hardly a moment to spare. Does that not matter?
+
+@187.0.12
+I am a distant relative of His Majesty, but my family fell into ruin and I have known hardship since childhood.
+
+@187.0.13
+I believe I can fully do my duty as the wife of {00ce:"N"}.
+
+@187.0.14
+Please let me stay at your side as your wife!
+
+@187.0.15
+{00ce:"N"}, the Han fell because I lacked virtue. {00d0:"N"} had no part in it.
+
+@187.0.16
+And if {00d0:"N"} marries you, the bloodline of the Han will not die out.
+
+@187.0.17
+Will you agree?
+
+@187.0.18
+If that is so, I can only obey with respect.
+
+@187.0.19
+Thank you. Now I have no more cares. I leave {00d0:"N"} in your hands.
+
+@187.0.21
+{00ce:"N"} took {00d0:"N"} as wife.
+
+@187.0.22
+{00ce:"N"}'s Fame rose by 1000.
+
+@187.0.23
+I am deeply grateful, but that she should marry so far beneath her is more than I dare accept.
+
+@187.0.24
+As long as I remain Your Majesty's subject, I cannot agree.
+
+@187.0.25
+{00ce:"N"}, the Han is already gone. You need have no such scruples.
+
+@187.0.26
+If you feel any pity for {00d0:"N"}, please agree!
+
+@187.0.27
+Your Majesty, the new court that {00ce:"N"} has founded has no need of the old court's bloodline.
+
+@187.0.28
+I am very sorry, but please withdraw your command.
+
+@187.0.29
+...I see. If you put it so, I will not press you.
+
+@187.0.30
+{00ce:"N"}, forgive me for calling you all this way.
+
+@187.0.31
+I am truly sorry that I could not do as Your Majesty wished. I take my leave.
+
+@187.0.32
+{00ce:"N"} declined the marriage with {00d0:"N"}.
+

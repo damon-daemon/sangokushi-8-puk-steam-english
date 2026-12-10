@@ -1,0 +1,204 @@
+@306.0.0
+{00ce:"N"}'s child {00d0:"N"} will soon turn nine.
+
+@306.0.1
+One day, {00ce:"N"} had just come home...
+
+@306.0.2
+Raised voices could be heard from inside the house...
+
+@306.0.3
+{00d0:"N"}, wait!
+
+@306.0.4
+Why did you do such a thing?
+
+@306.0.5
+Explain yourself properly.
+
+@306.0.7
+Why would you do such a thing?
+
+@306.0.9
+Mother, you nag too much.
+
+@306.0.10
+My hand slipped, that is all.
+
+@306.0.12
+I was only tempted for a moment.
+
+@306.0.14
+Father, you nag too much.
+
+@306.0.19
+What? What did you say!
+
+@306.0.20
+You broke your father's precious sword!
+
+@306.0.21
+You soiled your father's important books!
+
+@306.0.22
+How dare you squander your father's money!
+
+@306.0.23
+You tore your father's clothes!
+
+@306.0.24
+What is the meaning of this? Out with it!
+
+@306.0.25
+You broke your mother's favorite spear!
+
+@306.0.26
+You soiled your mother's important books!
+
+@306.0.27
+How dare you squander your mother's money!
+
+@306.0.28
+You smashed your mother's beloved mirror!
+
+@306.0.29
+(What!?)
+
+@306.0.30
+(What is going on!?)
+
+@306.0.31
+Ah, {00ce:"N"}!
+
+@306.0.32
+You are back at just the right time.
+
+@306.0.33
+I really do not know what to do...
+
+@306.0.37
+Mm, I heard it all from outside.
+
+@306.0.38
+Ah, I heard it all from outside.
+
+@306.0.39
+Oh, I heard it all from outside.
+
+@306.0.40
+Oh, I see...
+
+@306.0.41
+This is what happened: {00d0:"N"} broke your precious sword.
+
+@306.0.43
+This is what happened: {00d0:"N"} soiled your important books.
+
+@306.0.45
+This is what happened: {00d0:"N"} squandered your money.
+
+@306.0.46
+Ah, I see...
+
+@306.0.47
+This is what happened: {00d0:"N"} tore your clothes.
+
+@306.0.49
+This is what happened: {00d0:"N"} snapped your precious spear.
+
+@306.0.51
+This is what happened: {00d0:"N"} soiled those important books of yours.
+
+@306.0.55
+This is what happened: {00d0:"N"} smashed your beloved mirror.
+
+@306.0.57
+Where is {00d0:"N"} now?
+
+@306.0.60
+Hmm...
+
+@306.0.62
+Outside.
+
+@306.0.63
+Please give the child a good talking-to.
+
+@306.0.65
+You must give the child a sound scolding.
+
+@306.0.66
+(Now what on earth should I do...?)
+
+@306.0.67
+(Now, what should I do...?)
+
+@306.0.68
+{00ce:"N"}, what will you do?{R}Scold severely{R}Teach gently{R}Hear the child out{R}Explain what is right
+
+@306.0.69
+Yes, this calls for a proper scolding...
+
+@306.0.71
+Yes, the child must not be spoiled...
+
+@306.0.72
+No.
+
+@306.0.73
+Gentle teaching is the better way.
+
+@306.0.78
+At a time like this, I should first hear the child's reasons.
+
+@306.0.79
+At a time like this, it is best to hear the child's reasons first.
+
+@306.0.81
+No, no. Losing my temper and scolding harshly will do no good.
+
+@306.0.82
+The child must be made to see why it was wrong.
+
+@306.0.84
+What matters is that the child sees why it was wrong.
+
+@306.0.85
+No, no. Scolding harshly will do no good.
+
+@306.0.87
+Thinking it over, {00ce:"N"} walked out the door...
+
+@306.0.88
+After a while, {00d0:"N"} came back inside with a contrite look.
+
+@306.0.91
+I am sorry.
+
+@306.0.92
+I will never do it again. Please forgive me.
+
+@306.0.93
+Honestly... What are we to do with you?
+
+@306.0.94
+Still, it seems the lesson has sunk in.
+
+@306.0.95
+Never do such a thing again, now.
+
+@306.0.96
+Honestly... What am I to do with you?
+
+@306.0.98
+Never do such a thing again.
+
+@306.0.99
+Yes, Mother!
+
+@306.0.100
+Yes, Father!
+
+@306.0.101
+Through this, {00ce:"N"} and {00d0:"N"} grew closer.
+

@@ -1,0 +1,132 @@
+@127.0.0
+In Month {01dd} of {01dc}, {00ce:"N"}, having achieved "Punish the Traitor", went to court for an audience with {00cf:"N"}.
+
+@127.0.1
+{00ce:"N"}, you rid the Court of {01d7:01000000}. You have done well.
+
+@127.0.2
+I am unworthy of such words.
+
+@127.0.3
+In honor of your deeds the Court will grant you a reward. May you go on serving the Court in the days to come.
+
+@127.0.4
+{00ce:"N"} was granted the Nine Bestowments.
+
+@127.0.5
+{00ce:"N"} received 3000 gold.
+
+@127.0.6
+{00ce:"N"}, I hear that {01d7:01000000} is dead. Is it so?
+
+@127.0.7
+Yes. The force of {01d7:01000000} has vanished from the land.
+
+@127.0.8
+I could not cut down {01d7:01000000} with my own hand. I beg Your Majesty to forgive me.
+
+@127.0.9
+No, that {01d7:01000000} fell is all your doing.
+
+@127.0.10
+I have prepared a small reward. I hope you will go on serving the Court.
+
+@127.0.11
+{00ce:"N"} received 1000 gold.
+
+@127.0.12
+I thank Your Majesty for this great favor. From now on I will strive all the harder to guard Your Majesty's realm.
+
+@127.0.13
+Hm. I rely on you.
+
+@127.0.14
+In Month {01dd} of {01dc}, {00ce:"N"}, having achieved "Punish the Traitor", went to court for an audience with {00cf:"N"}.
+
+@127.0.15
+{00ce:"N"}, you rid the Court of {01d7:01000000}. You have done well.
+
+@127.0.16
+I am unworthy of such words.
+
+@127.0.17
+In honor of your deeds the Court will grant you a reward. May you go on serving the Court in the days to come.
+
+@127.0.18
+{00ce:"N"} was granted the Nine Bestowments.
+
+@127.0.19
+{00ce:"N"} received 3000 gold.
+
+@127.0.20
+{00ce:"N"}, I hear that {01d7:01000000} is dead. Is it so?
+
+@127.0.21
+Yes. The force of {01d7:01000000} has vanished from the land.
+
+@127.0.22
+I could not cut down {01d7:01000000} with my own hand. I beg Your Majesty to forgive me.
+
+@127.0.23
+No, that {01d7:01000000} fell is all your doing.
+
+@127.0.24
+I have prepared a small reward. I hope you will go on serving the Court.
+
+@127.0.25
+{00ce:"N"} received 1000 gold.
+
+@127.0.26
+{00ce:"N"}, we rely on you to support His Majesty from now on as well.
+
+@127.0.27
+I obey. From now on I will strive all the harder to guard Your Majesty's realm.
+
+@127.0.28
+In Month {01dd} of {01dc}, {00ce:"N"}, having achieved "Punish the Traitor", went to court for an audience with {00cf:"N"}.
+
+@127.0.29
+{00ce:"N"}, you rid the Court of {01d7:01000000}. You have done well.
+
+@127.0.30
+I am unworthy of such words.
+
+@127.0.31
+In honor of your deeds the Court will grant you a reward. May you go on serving the Court in the days to come.
+
+@127.0.32
+{00ce:"N"} was granted the Nine Bestowments.
+
+@127.0.33
+{00ce:"N"} received 3000 gold.
+
+@127.0.34
+{00ce:"N"}, I hear that {01d7:01000000} is dead. Is it so?
+
+@127.0.35
+Yes. The force of {01d7:01000000} has vanished from the land.
+
+@127.0.36
+I could not cut down {01d7:01000000} with my own hand. I beg Your Majesty to forgive me.
+
+@127.0.37
+Why blame yourself? That {01d7:01000000} fell is all your doing.
+
+@127.0.38
+In honor of your merit I have prepared a small reward. I hope you will go on serving the Court.
+
+@127.0.39
+{00ce:"N"} received 1000 gold.
+
+@127.0.40
+I thank Your Majesty for this great favor. From now on I will strive all the harder to guard Your Majesty's realm.
+
+@127.0.41
+Hm. From now on I rely on you.
+
+@127.0.42
+{00ce:"N"} achieved the force goal "Punish the Traitor".
+
+@127.0.43
+{00ce:"N"}'s Fame rose by 1000.
+

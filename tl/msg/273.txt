@@ -1,0 +1,51 @@
+@273.0.1
+{00ce:"N"} led the way with new policies, and governed the state in a manner wholly unlike the Han.
+
+@273.0.2
+But after {00ce:"N"} died, the imperial house lost its hold, and the government fell into the hands of powerful ministers.
+
+@273.0.3
+As the lords of the provinces began to vie with one another, the emperor, stripped of real power, at last became the puppet of the strongest lords.
+
+@273.0.4
+Sadly, {01d7:01000000} went the same way as the Han before it, and the great hopes of {00ce:"N"} were lost in the returning waves of history.
+
+@273.0.5
+Yet the names of {00ce:"N"} and his officers are now a part of history, written down in the chronicles.
+
+@273.0.7
+{00ce:"N"} led the way with new policies, and governed the state in a manner wholly unlike the Han.
+
+@273.0.8
+Once the nation's strength had returned, {00ce:"N"} set about subduing the borders and governing the Western Regions.
+
+@273.0.9
+In the reign of {00ce:"N"}, the lands of {01d7:01000000} surpassed those of the Han, and more than half the states of the Western Regions came under its rule.
+
+@273.0.10
+Through these campaigns the cultures of many lands mingled, and the capital of {01d7:01000000} prospered all the more as the meeting place of East and West.
+
+@273.0.11
+Through these campaigns the culture of the Western Regions flowed in, and the capital of {01d7:01000000} prospered all the more as a great international city full of foreign color.
+
+@273.0.12
+But the nation's strength returned slowly, and by the time it could subdue the borders, {00ce:"N"} had already left this world.
+
+@273.0.13
+After the north was pacified, {01d7:01000000} kept on with its campaigns and its rule of the Western Regions, until its lands rivaled the Han at its height.
+
+@273.0.15
+Through these campaigns the culture of the Western Regions flowed in, and the capital of {01d7:01000000} prospered all the more as a great international city full of foreign color.
+
+@273.0.18
+Before long, {00ce:"N"} took the throne as emperor and brought a new dynasty to the land.
+
+@273.0.20
+But after {00ce:"N"} died, the imperial house lost its hold, and the government fell into the hands of powerful ministers.
+
+@273.0.22
+Sadly, it went the same way as the Han before it, and the great hopes of {00ce:"N"} were lost in the returning waves of history.
+
+@273.0.23
+Yet the names of {00ce:"N"} and his officers are now a part of history, written down in the chronicles.
+

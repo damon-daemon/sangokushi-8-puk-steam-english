@@ -1,0 +1,276 @@
+@14.0.0
+Proposer: {00de:"N"}{R}Target city: All cities{R}Agent: {00df:"N"}{R}Skill: Divine Eye
+
+@14.0.1
+Proposer: {00de:"N"}{R}Target city: {0120:"N"}{R}Agent: {00df:"N"}{R}Skill: {01d7:00000000}
+
+@14.1.0
+Lord {00ee:"N"}, will you spy on {0120:"N"}?
+
+@14.1.1
+Lord {00ee:"N"}, do you agree to send {00df:"N"} to spy on {0120:"N"}?
+
+@14.1.2
+Lord {00ee:"N"}, will you order {00df:"N"} to spy on {0120:"N"}?
+
+@14.2.0
+{055b}, I would like to look into the state of {0120:"N"}.
+
+@14.2.1
+{055b}, will you not allow me to go and spy on {0120:"N"}?
+
+@14.2.2
+{055b}, order me to go and spy on {0120:"N"}!
+
+@14.2.3
+Spying is what I do best. Leave it to me, I will surely bring good results.
+
+@14.2.4
+{055b}, they say you have intelligence on every city. Could you share it with us?
+
+@14.2.5
+{055b}, could you go and look into the state of {0120:"N"}?
+
+@14.2.6
+{055b}, how about going to spy on {0120:"N"} yourself?
+
+@14.2.7
+{055b}, they say {0561} has intelligence on every city...
+
+@14.2.8
+How about having {0561} provide it?
+
+@14.2.9
+{055b}, how about ordering {0561} to spy on {0120:"N"}?
+
+@14.2.10
+{055b}, how about letting {0561} look into the state of {0120:"N"}?
+
+@14.2.11
+Spying is what {0561} does best. It will surely bring good results.
+
+@14.2.12
+{055b}, I would like to go and spy on {0120:"N"}.
+
+@14.2.13
+{055b}, please allow me to go and spy on {0120:"N"}.
+
+@14.2.14
+{055b}, please order me to go and spy on {0120:"N"}!
+
+@14.2.15
+Spying is what I do best. Leave it to me, I will surely bring good results.
+
+@14.2.16
+{055b}, it seems you have intelligence on every city. Could you share it with us?
+
+@14.2.17
+{055b}, could you go and look into the state of {0120:"N"}?
+
+@14.2.18
+{055b}, what about going to spy on {0120:"N"} yourself?
+
+@14.2.19
+{055b}, they say {0561} has intelligence on every city.
+
+@14.2.20
+What about having {0561} provide it?
+
+@14.2.21
+{055b}, what about ordering {0561} to spy on {0120:"N"}?
+
+@14.2.22
+{055b}, what about letting {0561} look into the state of {0120:"N"}?
+
+@14.2.23
+Spying is what he does best. It will surely bring notable results.
+
+@14.3.0
+Very well! I will tell you at once!
+
+@14.3.1
+Understood. If you think of a good plan, put it to me at once!
+
+@14.3.2
+That is a fine idea! Leave the spying to me!
+
+@14.3.3
+Understood. I will go and look into it at once.
+
+@14.3.4
+That is a fine idea! I will prepare at once!
+
+@14.3.5
+A fine idea. Go and gather intelligence for me at once!
+
+@14.3.6
+Agreed. Go and look into it for me at once!
+
+@14.3.7
+That is a fine idea! Go and prepare, quickly!
+
+@14.3.8
+Understood. I will have {0561} provide the intelligence at once.
+
+@14.3.9
+Understood. Let {0561} do a share of the work too.
+
+@14.3.10
+That is a fine idea! Order {0561} to go and spy at once.
+
+@14.3.11
+Understood. Have {0561} go and look into it at once.
+
+@14.3.12
+That is a fine idea! {0561} is sure to carry out the spying mission.
+
+@14.4.0
+There are other things to do. I cannot agree to that proposal!
+
+@14.4.1
+I am not in the mood for it. Let us leave that for next time!
+
+@14.4.2
+There is no need for that now.
+
+@14.4.3
+I have ideas of my own. I do not agree to that proposal.
+
+@14.5.0
+{055b}, there is something more I wish to say.
+
+@14.5.1
+In view of my past merits, will you allow me to go and spy on {0120:"N"}?
+
+@14.5.2
+{055b}, I have a special wish.
+
+@14.5.3
+Will you really not allow me to go and spy on {0120:"N"}?
+
+@14.5.4
+Spying is my strong point. I will surely bring good results.
+
+@14.6.0
+Since you put it that way, I agree. I await your good news!
+
+@14.6.1
+Since you wish it so much, I cannot ignore it. I agree!
+
+@14.6.2
+Since you go so far as to say that, I agree. I await your good news!
+
+@14.7.0
+{055b}, will you share with us your intelligence on every city?
+
+@14.7.1
+{055b}, go and look into the state of {0120:"N"}.
+
+@14.7.2
+{055b}, I want detailed intelligence on {0120:"N"}.
+
+@14.7.3
+{055b}, can you go and spy on {0120:"N"}?
+
+@14.8.0
+Lord {00df:"N"}, will you provide the intelligence on every city?
+
+@14.8.1
+Lord {00df:"N"}, are you willing to go and spy on {0120:"N"}?
+
+@14.9.0
+I am glad to tell you.
+
+@14.9.1
+I will gladly tell you!
+
+@14.9.2
+Spying is what I do best. I can learn about the surroundings as well.
+
+@14.9.3
+I am confident in spying, and I can learn about the surroundings too.
+
+@14.9.4
+Spying is my strong point. I gladly accept the task.
+
+@14.9.5
+Understood. I will arrange it at once!
+
+@14.9.6
+Understood. I will look into it at once!
+
+@14.9.7
+A trifling matter.
+
+@14.10.0
+I am very sorry, that cannot be done!
+
+@14.10.1
+Forgive me, I must refuse.
+
+@14.10.2
+Spying is not my task. Order someone else to go!
+
+@14.10.3
+I have ideas of my own. I cannot accept this time.
+
+@14.10.4
+I am truly sorry, I cannot accept this time.
+
+@14.10.5
+Spying is not my task. Please order someone else to go!
+
+@14.10.7
+I am sorry, I cannot accept this time.
+
+@14.11.0
+That is a pity.
+
+@14.11.1
+It cannot be helped. Let us think of another way!
+
+@14.11.2
+Is that so? It cannot be helped!
+
+@14.12.0
+This is the present situation as I know it. Please make use of it.
+
+@14.12.1
+This is the present situation as I know it. Check the details later!
+
+@14.12.2
+I have brought back intelligence on {0120:"N"} and its surroundings.
+
+@14.12.3
+I have finished scouting {0120:"N"} and its surroundings.
+
+@14.12.4
+I have just brought back intelligence on {0120:"N"} and its surroundings.
+
+@14.12.7
+Sorry to keep you waiting. I have brought back intelligence on {0120:"N"} and its surroundings.
+
+@14.12.8
+The agent is a Prefect or above.
+
+@14.12.9
+I have brought back intelligence on {0120:"N"}.
+
+@14.12.10
+I have finished scouting {0120:"N"}.
+
+@14.12.11
+I have just brought back intelligence from {0120:"N"}.
+
+@14.12.14
+Sorry to keep you waiting. I have brought back intelligence on {0120:"N"}.
+
+@14.13.0
+{00df:"N"} brought back intelligence on {0120:"N"}.
+
+@14.14.0
+{00df:"N"} brought back intelligence on these cities:{R}{01d7:00000000}.
+
+@14.15.0
+Received intelligence on every city from {00df:"N"}.
+

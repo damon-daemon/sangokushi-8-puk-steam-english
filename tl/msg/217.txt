@@ -1,0 +1,105 @@
+@217.0.0
+{00ce:"N"}, the town is talking of an immortal named Yu Ji. Do you know him?
+
+@217.0.1
+Yu Ji? No, I do not know him. What about this Yu Ji?
+
+@217.0.2
+Yes, I know him. What about Master Yu Ji?
+
+@217.0.3
+Of late Yu Ji's fame has outgrown that of {00ce:"N"}, and the people trust him.
+
+@217.0.4
+It is said he speaks ill of you, {00ce:"N"}, and lowers your standing.
+
+@217.0.5
+Why not meet him once?
+
+@217.0.6
+If that is true, it is a grave matter. Bring him here at once.
+
+@217.0.7
+{00ce:"N"}, why such an urgent summons?
+
+@217.0.8
+Master Yu Ji, the people seem to think very well of you these days.
+
+@217.0.9
+It is said you also damage my reputation to raise your own name.
+
+@217.0.10
+Why do you do this?
+
+@217.0.11
+That is nonsense. I swear I have never spread any rumor against you, my lord.
+
+@217.0.12
+I merely use my arts to help others.
+
+@217.0.13
+If I grant people's wishes, it is no wonder that some come to believe in me!
+
+@217.0.14
+...Leave the slander aside. Bewitching the people with dark arts will harm my rule in days to come.
+
+@217.0.15
+I ask you to mend your ways at once.
+
+@217.0.16
+What talk is this? If my renown exceeds yours, my lord,
+
+@217.0.17
+it shows that your rule falls short. That is no crime of mine!
+
+@217.0.18
+I merely do some good where your rule does not reach.
+
+@217.0.19
+{00ce:"N"},{R}how to deal with Yu Ji?{R}Behead him for misleading the people.{R}Apologize for heeding slander.
+
+@217.0.20
+You wretch, you find fault with my rule and lead the people astray.
+
+@217.0.21
+Get out at once! Or I will take the final step.
+
+@217.0.22
+I cannot abandon people in need. Behead me if you will!
+
+@217.0.23
+In the end Yu Ji would not obey, and {00ce:"N"}, fearing to lose the people's hearts, had him killed.
+
+@217.0.24
+Soon afterward {00ce:"N"} fell ill, and the people all feared it was Yu Ji's curse.
+
+@217.0.25
+{00ce:"N"} became "Very Ill".
+
+@217.0.26
+Perhaps my rule does have its failings.
+
+@217.0.27
+You make up for what I lack. I ought to thank you.
+
+@217.0.28
+Master Yu Ji, I have been discourteous.
+
+@217.0.29
+I hope you will go on helping the people as before.
+
+@217.0.30
+Not at all. I too was discourteous. Please forgive me.
+
+@217.0.31
+If you wish, I will teach you a secret art that I have mastered.
+
+@217.0.32
+That would be splendid. Please do.
+
+@217.0.33
+{00ce:"N"} learned the skill "Astronomy".
+
+@217.0.34
+{00ce:"N"}'s Fame rose by 100.
+

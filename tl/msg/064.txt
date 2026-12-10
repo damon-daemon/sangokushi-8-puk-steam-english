@@ -1,0 +1,120 @@
+@64.0.0
+New Officer List
+
+@64.1.0
+New officers are officers you create as you like.{R}Bringing fictional heroes onstage is fun too.
+
+@64.2.0
+　　　　　　　◆Registering and editing new officers
+
+@64.3.0
+ａ◆Registering and editing new officers{R}　The registered new officers appear in the list.{R}{R}　ｂ●Create a new officerｄ → "New"{R}　ｂ●Edit a created officerｄ → select in the list, "Change"{R}　ｂ●Remove a new officerｄ → select in the list, "Delete"{R}　ｂ●Set kinshipｄ → "Kinship"{R}{R}　　Kinship links new officers, or new and historical ones.{R}　　You can give anyone a daughter or brothers.{R}　　Note: ｃedits do not change officers in saved gamesｄ.
+
+@64.4.0
+Create/Edit New Officer
+
+@64.5.0
+Well now, who shall we make?{R}You can set things in great detail,{R}so you could even make someone just like you.
+
+@64.6.0
+　　　　　　　◆What you can set{R}　　　　　　　●Name, face{R}　　　　　　　●Kindred spirit, birth year, mind{R}　　　　　　　●Values, skills, Tactics
+
+@64.7.0
+ａ◆What you can set{R}　Besides name and face, you can set the personality.{R}　Created officers can be changed in many ways,{R}　but note that saved games are not affected:{R}　changes apply to games started anew.{R}{R}　ｂ●Name{R}　　Decide the family name, given name and style name.{R}　　In China, two-character family and given names are rare.{R}　ｂ●Face{R}　　This is important!{R}　　Choose male or female, then click "Change" to pick a face.
+
+@64.8.0
+　ｂ●Kindred spirit{R}　　Choose one person to be very close from the start. Only 1.{R}　ｂ●Birth year{R}　　Decide the year of birth: check how old the officer is when.{R}　　Note: officers with kinship set cannot change their birth year.{R}　ｂ●Mind{R}　　Choose aspiration, personality and type. They shape behavior when the officer is idle.{R}　　Values, skills and so on are also decided.
+
+@64.9.0
+　ｂ●Values{R}　　Set the values: distribute the bonus points.{R}　　If not satisfied, click "Change" to alter them.{R}　ｂ●Skills, Tactics{R}　　Skills and Tactics the officer has from the start.{R}　　ｃThe mind settles them to some degreeｄ, but if not satisfied, click "Change".{R}{R}　When everything is set, click "Decide".
+
+@64.10.0
+Kinship Settings
+
+@64.11.0
+Set kinship with other officers.{R}Kinship matters a great deal,{R}so think how it will affect the game.
+
+@64.12.0
+　　　　　　　◆Effects of kinship{R}　　　　　　　◆How to set it{R}　　　　　　　◆Removing kinship{R}　　{R}　　　　　　　★Note
+
+@64.13.0
+ａ◆Effects of kinship{R}　Sets parent and child between new officers, or a new and a historical officer.{R}　Officers with the same parents of course become siblings.{R}{R}　Kin are bound more closely than other officers.{R}　They are close from the start and care for each other: split between enemies, they grieve, which no doubt weighs heavily on the player!
+
+@64.14.0
+ａ◆How to set it{R}　First select the new officer in the list on the right.{R}　Then open the list on the left and choose the parent or child.{R}　To open the left list, double-click "Historical officers", say.{R}　New officers can be parent and child too. Officers who can take kinship are shown in another color.{R}{R}　With one officer chosen in each list, click the two triangle buttons at the top. Entered in the list, they are parent and child.
+
+@64.15.0
+ａ◆Removing kinship{R}　Select the officer in the left list, then click the triangle button at the bottom.{R}{R}ａ★Note{R}　There are some rules.{R}　First, officers close in age cannot be parent and child:{R}　the age gap must be at least 15 years.{R}　Also, a new officer cannot be a historical officer's father.{R}　And a new officer with kinship cannot change the birth year.{R}　To change the age, remove the kinship first.
+
+@64.16.0
+Choose a Face
+
+@64.17.0
+So many!{R}Choose a face that suits the name and personality.
+
+@64.18.0
+　　　　　　　New officer faces
+
+@64.19.0
+ａ◆New officer faces{R}　After choosing the face to use, click "Decide".{R}{R}　Two people cannot use the same face. Click the left and right buttons to turn pages.
+
+@64.20.0
+New Force
+
+@64.21.0
+A new force founded by registered new officers.{R}With many new officers,{R}you can also assign retainers.
+
+@64.22.0
+　　　　　　　◆Founding a new force
+
+@64.23.0
+ａ◆Founding a new force{R}　1) Click "Ruler", "Change" to choose the new officer as Ruler.{R}　　　New officers not shown are too young to take part.{R}　2) Click "Location" to choose the home city.{R}　　　Only empty cities: perhaps one with a large Population?{R}　3) Click "Retainers", "Change" to choose new officers to serve.{R}　　　Up to 9 retainers.{R}{R}　For several new forces, click the leftmost unused one and set it the same way.{R}　When all is set, click "Decide".
+
+@64.24.0
+Deploy New Officers
+
+@64.25.0
+You can place registered new officers wherever you like.
+
+@64.26.0
+　　　　　　　◆Deploying new officers{R}　　{R}　　　　　　　◇Officers not deployed
+
+@64.27.0
+ａ◆Deploying new officers{R}　The list on the right shows the new officers in this scenario.{R}　Select one, then click the city to place the officer in.{R}　Asked whether to serve, "Yes" puts the officer in service, "No" makes a Ronin in that city.{R}　Officers not in the list are too young or already in a new force.{R}{R}ｂ◇Officers not deployed{R}　If settings have new officers "Some appear", those not in a new force or deployed do not appear in the game.{R}　With "All appear", they are placed automatically.
+
+@64.28.0
+Battlefield Info
+
+@64.29.0
+This is the terrain of the battlefield.{R}Use it as a guide to decide your units'{R}types, troop numbers and so on.
+
+@64.30.0
+　　　　　　　◆Kinds of terrain{R}　　　　　　　◆Effects of terrain
+
+@64.31.0
+ａ◆Kinds of terrain{R}　A battlefield has several kinds of terrain, told apart by color:{R}　dark green is forest, brown hills, blue rivers, light green plains, and so on.{R}ａ◆Effects of terrain{R}　Terrain changes the speed and strength of units.{R}　Cavalry on a field of plains, infantry and archers among hills: there are many ideas.{R}　Where there is much water, an officer with the "Navy" skill is reassuring.{R}　Think your unit types and tactics through now.
+
+@64.32.0
+Retreat To
+
+@64.33.0
+Ah,{R}you are retreating!{R}I pray you arrive safely!
+
+@64.34.0
+　　　　　　　◆Choosing where to retreat
+
+@64.35.0
+ａ◆Choosing where to retreat{R}　Choose the city to retreat to from the list.{R}{R}　When a beaten unit withdraws from a battle, the destination hardly matters, but retreating after losing a city is serious!{R}　Choose a city from which ｃyou can strike back quickly and prepare for the next battleｄ!{R}{R}　A rear city turned front line with no one to fight is a crisis!
+
+@64.36.0
+Learn Tactic
+
+@64.37.0
+Wonderful!{R}This will make you better in battle!{R}Why not start drilling at once?
+
+@64.38.0
+　　　　　　　◆Choosing a Tactic to learn
+
+@64.39.0
+ａ◆Choosing a Tactic to learn{R}　Choose a Tactic you can learn.{R}{R}　Power, Tactic points and more are shown, but ｃwhat matters most is "Usable unit types"ｄ!{R}　If the Tactic suits your best unit type, learn it gladly!
+

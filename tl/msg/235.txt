@@ -1,0 +1,105 @@
+@235.0.0
+Corps Commander {00ce:"N"}, afterwards
+
+@235.0.1
+{055b}, I have called you here so suddenly for one reason only.
+
+@235.0.2
+The Qiang in the west show signs of mischief.
+
+@235.0.3
+The Qiang... to attack at a time like this...
+
+@235.0.4
+They must have planned to wait until China was unified and then seize it at one stroke.
+
+@235.0.5
+We must strike first, before we are attacked.
+
+@235.0.6
+So you shall take charge of the expedition.
+
+@235.0.7
+Am I truly to command the expedition to the Western Regions?
+
+@235.0.8
+Only you are equal to this task.
+
+@235.0.9
+You will accept, I trust.
+
+@235.0.10
+Leave it to me. I will not fail your hopes.
+
+@235.0.11
+Good. I await good news from you.
+
+@235.0.12
+{00ce:"N"}, the enemy army grows by the day.
+
+@235.0.13
+When do we attack?
+
+@235.0.14
+We wait for them to join forces.
+
+@235.0.15
+If we strike then, will one battle not settle it all?
+
+@235.0.16
+Will that not let the enemy's numbers grow?
+
+@235.0.17
+Our numbers and the enemy's are about even now. There is no need for alarm.
+
+@235.0.18
+Besides, with this plot, the more the enemy masses, the greater our effect.
+
+@235.0.19
+Let us show them that battles are not won by numbers alone.
+
+@235.0.20
+That aside, is our army ready?
+
+@235.0.21
+Yes. The troops are placed as you ordered.
+
+@235.0.22
+We await only your command, {00ce:"N"}.
+
+@235.0.23
+Good. Well done.
+
+@235.0.24
+Then I will now explain the plot.
+
+@235.0.25
+Listen closely, and do not miss a word.
+
+@235.0.27
+{00ce:"N"}! This is astonishing!
+
+@235.0.28
+With this plot we will surely defeat tens of thousands of the enemy.
+
+@235.0.29
+Yes. The fewer our troops, the greater the effect of the plot.
+
+@235.0.30
+But it will succeed only if we catch the enemy off guard.
+
+@235.0.31
+Act with care.
+
+@235.0.33
+Then we carry out the plot tomorrow.
+
+@235.0.34
+I look forward to your success.
+
+@235.0.36
+So {00ce:"N"}, on the expedition to the Western Regions, carried out the plot and swept up in one net the Qiang who had meant to invade China.
+
+@235.0.37
+The army led by {00ce:"N"} fought with a valor beyond its strength, and left the name of {00ce:"N"} ringing in the enemy camp.
+

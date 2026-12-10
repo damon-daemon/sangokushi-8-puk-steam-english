@@ -1,0 +1,120 @@
+@221.0.1
+In this great work of unification, {055b}, you did not fail my hopes.
+
+@221.0.2
+I will give you a post that matches your deeds.
+
+@221.0.3
+{055b}, I appoint you county magistrate.
+
+@221.0.4
+You shall also serve as judge; I entrust you with the right to try the people.
+
+@221.0.6
+I will strive for a lasting peace.
+
+@221.0.7
+Mm. I look forward to your good government.
+
+@221.0.8
+After taking office, {00ce:"N"} held a first trial as the county's keeper of the law.
+
+@221.0.9
+You forged coins to line your own pockets.
+
+@221.0.10
+Is that true?
+
+@221.0.11
+{00ce:"N"}, I am falsely accused!
+
+@221.0.12
+I am not lying!
+
+@221.0.13
+Oh, you seem very sure of yourself! Very sure indeed!
+
+@221.0.14
+But once you see this, you may well change your story.
+
+@221.0.15
+Witness, step forward!
+
+@221.0.16
+{00ce:"N"}, this fellow bought the most expensive goods in my shop with false coins.
+
+@221.0.17
+Ah! You wretched old man...!!
+
+@221.0.18
+I thought it strange at the time that such a poor-looking fellow should have so much money.
+
+@221.0.19
+Only later did I learn the coins were false. Even now I shake with anger when I think of it.
+
+@221.0.20
+Well? Will you still play innocent?
+
+@221.0.21
+I will never make the same mistake again.
+
+@221.0.22
+{00ce:"N"}, p-please spare me...
+
+@221.0.23
+According to the records, you have offended before.
+
+@221.0.24
+Did you beg for mercy then, just as you do now?
+
+@221.0.26
+Do you mean to lie your way to a pardon this time too?
+
+@221.0.27
+But I am not blind.
+
+@221.0.28
+Far from mending your ways, you offended again. There can be no leniency.
+
+@221.0.29
+I now pronounce sentence.
+
+@221.0.30
+You are banished to the frontier.
+
+@221.0.31
+You are never to set foot in this place again.
+
+@221.0.32
+Fair and strict, {00ce:"N"} was praised by the people, and that fame spread not only through {011e:"N"} but through the neighboring provinces.
+
+@221.0.33
+Besides the duties of a magistrate, {00ce:"N"} often went out among the people.
+
+@221.0.34
+Oh, {00ce:"N"}! What brings you here today?
+
+@221.0.35
+I came to see whether you are all working in peace.
+
+@221.0.36
+It looks like a good harvest this year.
+
+@221.0.37
+That is all thanks to your care for the people, {00ce:"N"}.
+
+@221.0.38
+If you have any trouble, come and talk to me at any time.
+
+@221.0.39
+We are most grateful.
+
+@221.0.40
+We will work as hard as we can for you, {00ce:"N"}.
+
+@221.0.41
+{00ce:"N"} showed great ability as a judge, and as magistrate won the love of the people.
+
+@221.0.42
+Later {00ce:"N"} took up a post in the central government and won renown again and again.
+

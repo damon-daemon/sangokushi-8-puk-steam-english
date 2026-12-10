@@ -1,0 +1,174 @@
+@319.0.0
+View the situation in 241?
+
+@319.0.1
+China was then split into three states, Wei, Shu and Wu: the age of the Three Kingdoms.{R}Zhuge Liang, Chancellor of Shu, presented his memorial "On Sending Out the Army" and five times attempted the Northern Campaign to fulfil the will of his late lord Liu Bei.{R}But the hard fighting of Sima Yi and others of Wei and failures of supply left him with nothing, and his dream died on the Wuzhang Plains.{R}Time passed.
+
+@319.0.2
+In the 8th month of the 12th year of Jianxing of Shu (234), Chancellor Zhuge Liang died of illness on the Wuzhang Plains. His five Northern Campaigns had failed, his ambition unfulfilled.
+
+@319.0.3
+The rule of Shu passed to Zhuge Liang's successors, Jiang Wan, Fei Yi and others. They halted the expeditions and worked to restore the state's strength.
+
+@319.0.4
+In Wei, which had stopped Zhuge Liang's Northern Campaign, the second emperor Cao Rui died in the 3rd year of Jingchu (239), and his son Cao Fang took the throne at the age of eight.
+
+@319.0.5
+On Cao Fang's accession, Cao Rui entrusted the boy to his kinsman Cao Shuang and to Sima Yi, the hero who had driven back Zhuge Liang.
+
+@319.0.6
+But Cao Shuang, seeking to enlarge the power of the Cao clan, had Sima Yi raised to an empty post without command of troops and took all power for himself.
+
+@319.0.7
+So the real power in Wei fell to Cao Shuang's faction, which assisted the child emperor. But the confusion of the change of rule invited invasion from outside.
+
+@319.0.8
+In the 4th year of Chiwu of Wu (241), Sun Quan, Emperor of Wu, ordered Quan Cong, Zhu Ran, Zhuge Jin, Zhuge Ke and others to attack Wei, and Quan Cong invaded as far as Huainan.
+
+@319.0.9
+Meanwhile Jiang Wan of Shu was steadily preparing his long-planned attack on Shangyong.
+
+@319.0.10
+Thus began the first war of Shu and Wu against Wei since Zhuge Liang's five Northern Campaigns.
+
+@319.0.11
+Quan Cong, you fought well this time. You have made our plan to advance into Huainan come true.
+
+@319.0.12
+This land has cost us much hardship, but this victory makes up for it.
+
+@319.0.13
+Your praise humbles me, Your Majesty.
+
+@319.0.14
+Next, to press into Wei's territory, I ask that reinforcements be sent to aid us.
+
+@319.0.15
+Well said. The best plan is to strike hard in one stroke, before Wei can order its army and hit back.
+
+@319.0.16
+Zhuge Ke, go to Shouchun at once and reinforce Quan Cong.
+
+@319.0.18
+Zhuge Jin and Zhu Ran will go on with the campaign in Jingzhou.
+
+@319.0.20
+I will win merit in battle, and I will not be outdone by General Quan.
+
+@319.0.21
+Wait, Your Majesty. Strengthening our defenses comes first. We must not lose Shouchun.
+
+@319.0.22
+Wei has Sima Yi. If we merely revel in a passing victory, he may well catch us off guard.
+
+@319.0.23
+What nonsense! Do you mean to dampen the high morale of our army?
+
+@319.0.24
+Or are you jealous of Quan Cong's merit?
+
+@319.0.25
+N-nothing of the kind...
+
+@319.0.26
+Silence! Just command the army in Jingzhou, and say no more.
+
+@319.0.28
+Well then, Quan Cong, I await good news.
+
+@319.0.30
+What? The Wu army has broken our line in Huainan?
+
+@319.0.31
+A small matter. Your Majesty need not be alarmed. I have already prepared to send reinforcements to Huainan.
+
+@319.0.32
+Oh, that was quick work. But whom will you send to Huainan?
+
+@319.0.33
+I believe Wang Jun will not fail Your Majesty's hopes and will defeat the enemy.
+
+@319.0.34
+Hm. Wang Jun, I count on you.
+
+@319.0.35
+Yes. I will drive back the Wu army and not fail Your Majesty's command.
+
+@319.0.36
+Your Majesty, the Wu army will invade not only through Huainan but through Jingzhou as well.
+
+@319.0.37
+Why not send a fine commander to take charge of the defense there?
+
+@319.0.38
+Then Lord Sima Yi would be the right man, surely.
+
+@319.0.39
+With that I can rest easy. Sima Yi, will you take on this heavy duty?
+
+@319.0.40
+If it is Your Majesty's will, I will go anywhere.
+
+@319.0.41
+Good. The court is dismissed. Work together, all of you, and see us through this trial.
+
+@319.0.42
+Your Majesty, the Wu general Quan Cong has taken Huainan and plans to march on north.
+
+@319.0.43
+We must not let this chance pass. Our army too should begin its attack on Wei.
+
+@319.0.44
+Hm, yes. Do you have a good plan?
+
+@319.0.45
+The attack on Wei is the great work the late Chancellor could not complete.
+
+@319.0.46
+Your Majesty, my talent is no match for the Chancellor's. If I take the same road he did, I may not win.
+
+@319.0.47
+So I believe we should not take the north, where the Chancellor marched, but advance to the east.
+
+@319.0.48
+Oh, you mean to attack Jingzhou?
+
+@319.0.49
+Exactly so. Wei's main army is not at Hanzhong but at Chang'an in the north.
+
+@319.0.50
+Shangyong in the east is weakly defended.
+
+@319.0.51
+We feign a march north and go east. If we attack Jingzhou together with the Wu army, we will surely beat Wei.
+
+@319.0.52
+Your Majesty, I oppose marching now.
+
+@319.0.53
+When the late Emperor was defeated at Yiling, the army along the Han River could hardly withdraw, and so never returned.
+
+@319.0.54
+It was to avoid this danger that the Chancellor did not advance east. Please think again.
+
+@319.0.55
+Your Majesty, I understand very well what Lord Fei Yi says.
+
+@319.0.56
+But I am without talent and can think of no better plan.
+
+@319.0.57
+I too have grown old. I think this will be the last time I serve the state.
+
+@319.0.58
+Whatever else, please approve the march!
+
+@319.0.59
+Hm. Your loyalty to Shu is truly moving, but I need time to think.
+
+@319.0.60
+Let us hold the army for now, and act once we have seen how the struggle of Wu and Wei ends.
+
+@319.0.61
+Hear my order, all of you: ready the army and stand by.
+

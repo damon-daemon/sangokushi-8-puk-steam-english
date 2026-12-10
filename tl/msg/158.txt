@@ -1,0 +1,60 @@
+@158.0.2
+Mm. However, the fighting is not wholly over.
+
+@158.0.3
+Mm. But the fighting is not wholly over.
+
+@158.0.4
+Do you mean we are to go on fighting?
+
+@158.0.6
+Just so. Not only the heartland: no corner of the borders may be spared.
+
+@158.0.7
+Unless everyone who opposes me is rooted out, {01d7:01000000} can hardly reach the prosperity I envision.
+
+@158.0.9
+Unless all who oppose me are rooted out, {01d7:01000000} can hardly reach the prosperity I envision.
+
+@158.0.10
+That may be so, but the people are already weary.
+
+@158.0.11
+Should we not avoid war for now and first restore the state's strength?
+
+@158.0.12
+There is reason in what you say, {055b}, but the people are already weary.
+
+@158.0.14
+I agree. A change of era always brings discontent with it.
+
+@158.0.15
+Now is the time to purge that discontent and show a sovereign's majesty. Only then can the state be governed.
+
+@158.0.18
+No. Now is precisely the time to secure the throne and stand firm.
+
+@158.0.21
+All of you, keep the corps under your command ready to march at any moment.
+
+@158.0.24
+{055b}, the dream of uniting the realm has finally come true.
+
+@158.0.28
+Do you mean we are still to go on fighting?
+
+@158.0.31
+Unless everyone who opposes me is rooted out, we can hardly reach the prosperity I envision.
+
+@158.0.35
+Should we not avoid war for now and restore the state's strength first?
+
+@158.0.36
+What you say is reasonable, {055b}, yet the people are utterly worn out.
+
+@158.0.38
+I agree. A change of era is sure to bring discontent with it.
+
+@158.0.45
+Everyone, keep the corps under your command ready to march at any moment.
+

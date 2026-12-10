@@ -1,0 +1,159 @@
+@115.0.0
+View the situation in 226?
+
+@115.0.1
+In the Three Kingdoms era after the Eastern Han, three mighty powers divided China.{R}Wei held the north, half the land.{R}Shu held Sichuan in the southwest.{R}Wu ruled Jiangdong in the southeast.{R}The bloody wars showed no sign of ending. No dynasty united the land, and the age of chaos went on.
+
+@115.0.2
+In the 1st year of Jianxing (223), Liu Bei, Emperor Zhaolie of Shu, died. The second emperor, Liu Chan, was still a child, and Shu declined sharply.
+
+@115.0.3
+Taking this chance, Meng Huo, King of the Nanman, built his own force in Nanzhong and prepared to defy Shu.
+
+@115.0.4
+In the 3rd year of Jianxing (225), Meng Huo at last led a great army against Shu.
+
+@115.0.5
+Yong Kai, Zhu Bao and Gao Ding, who ruled southern Yizhou, answered Meng Huo and raised the banner of revolt against Shu. Events moved fast.
+
+@115.0.6
+Meng Huo's army took in officers who had deserted Shu and swelled at once. Shu could no longer stand by.
+
+@115.0.7
+To defeat Meng Huo and his allies while he could, Zhuge Liang, Chancellor of Shu, formed a punitive army and marched to subdue Nanzhong.
+
+@115.0.8
+Zhuge Liang went first against Yong Kai and the other rebels of southern Yizhou and put them down by sowing discord.
+
+@115.0.9
+He then faced Meng Huo's army and, with one plot after another, captured Meng Huo several times.
+
+@115.0.10
+Each time Meng Huo was captured he was set free and came back to fight again: seven times taken, seven times released. At last, moved by Zhuge Liang's kindness,
+
+@115.0.11
+he surrendered.
+
+@115.0.12
+Zhuge Liang pardoned Meng Huo and left Nanzhong in his charge, and Meng Huo and his men swore obedience to Shu. So the revolt in Shu was put down.
+
+@115.0.13
+In Wei, meanwhile, the first emperor Cao Pi died of illness and his son Cao Rui took the throne. The clouds of war drifted north again.
+
+@115.0.14
+The late emperor has passed away, and I, Cao Rui, succeed him as Emperor of Great Wei.
+
+@115.0.15
+I trust all of you will go on serving loyally.
+
+@115.0.17
+The revolt in Shu is over. Zhuge Liang's next target must be Chang'an.
+
+@115.0.18
+I am new to the throne, and Zhuge Liang may march north. How should we answer?
+
+@115.0.19
+Then, Your Majesty, grant me the army of Yongzhou.
+
+@115.0.20
+I will drill strong troops and guard against Zhuge Liang's invasion.
+
+@115.0.21
+Your Majesty, that land is remote, but its soldiers are fierce and unrest never ends there.
+
+@115.0.22
+Is it not dangerous to place its army in one man's hands?
+
+@115.0.23
+No. For that very reason, none but Sima Yi can govern the west.
+
+@115.0.24
+Sima Yi, I leave the defense against Zhuge Liang to you.
+
+@115.0.25
+Yes, sire. I will set out at once!
+
+@115.0.26
+With Nanzhong settled, Shu may join with Wu and make war on Wei.
+
+@115.0.27
+All of you, watch Shu's movements and strengthen our defenses.
+
+@115.0.28
+Chancellor, you have toiled hard on this campaign.
+
+@115.0.29
+Nanzhong is pacified and Meng Huo has yielded heart and soul. It is all your doing, Chancellor.
+
+@115.0.30
+You praise me far too highly. It is all owed to Your Majesty's renown.
+
+@115.0.31
+What matters now, I believe, is to govern our lands well and answer their hopes.
+
+@115.0.32
+Mm. Then shall we set campaigns aside for a time and attend to domestic affairs?
+
+@115.0.33
+Your Majesty, restoring the Central Plains is a task we must fulfil,
+
+@115.0.34
+but victory turns on seizing the moment. Now is not the time to attack.
+
+@115.0.35
+I hear Cao Pi of Wei is dead. Do you still think this is not the time, Chancellor?
+
+@115.0.36
+Your Majesty, it is reported that with Cao Rui's accession Sima Yi has entered Yongzhou.
+
+@115.0.37
+Cao Rui is not to be feared, but we cannot be careless with Sima Yi.
+
+@115.0.38
+Ma Su speaks sense, but Ma Chao, who guarded the north, has just died of illness.
+
+@115.0.39
+Our most pressing task is to rest the army back from the south and reorganize all our forces.
+
+@115.0.40
+Mm, I understand. First we restore the state's strength and prepare for the coming Northern Campaign.
+
+@115.0.42
+Shu has finished its southern campaign, Cao Pi of Wei is dead, and Cao Rui has succeeded him.
+
+@115.0.43
+Zhuge Liang's next target may then be Chang'an. What do you think?
+
+@115.0.44
+My lord, they say Sima Yi has gone to Yongzhou to guard against Zhuge Liang.
+
+@115.0.45
+If Wei too is well prepared, Zhuge Liang cannot move lightly.
+
+@115.0.46
+My lord, then what if we attack the army of Wei in Jingzhou?
+
+@115.0.47
+The Emperor of Wei is newly enthroned, and his rule is not yet steady.
+
+@115.0.48
+Sima Yi's move to the west is a fine chance for us.
+
+@115.0.49
+Lord Xu Sheng speaks sense, but we should act with care.
+
+@115.0.50
+Sima Yi is a man even Zhuge Liang admires. He would not leave Jingzhou open for the taking.
+
+@115.0.51
+Let us first learn how things stand in Wei and, if a chance comes, attack Jingzhou together with Shu.
+
+@115.0.52
+Mm, I understand. Do as Lu Xun says, and let no one act rashly.
+
+@115.0.53
+If Shu means to attack Chang'an, the defenses of Jingzhou and Huainan are sure to thin.
+
+@115.0.54
+We must be ready for that day.
+

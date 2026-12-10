@@ -1,0 +1,69 @@
+@175.0.0
+Everyone, Jingzhou is back in our hands, and the Wu army has left the front.
+
+@175.0.1
+In the south I have no rival left.
+
+@175.0.2
+The tide now runs our way. We have no reason to waste it!
+
+@175.0.3
+We must not ease the attack. We must press on in one stroke!
+
+@175.0.5
+Ride the momentum now, do not ease the attack, and press on in one stroke!
+
+@175.0.7
+Not only Wu: all who defy my will shall be made to kneel and beg for mercy!
+
+@175.0.8
+In Month {01dd} of {01dc}, {00ce:"N"}, having beaten Sun Quan, declared anew the intent to unify the land.
+
+@175.0.9
+In Month {01dd} of {01dc}, {00ce:"N"}, having broken into Yangzhou, declared anew the intent to unify the land.
+
+@175.0.13
+Everyone, at last we have secured a firm base in Jingzhou.
+
+@175.0.14
+This too is thanks to your efforts. You have my deepest gratitude!
+
+@175.0.15
+{055b}, Jingzhou is the key base for the plan to divide the land in three.
+
+@175.0.16
+Do not grow proud over this. To hold the region fully, we must work out our next move.
+
+@175.0.17
+Yes, I understand. Our struggle has only just begun.
+
+@175.0.18
+I know I will trouble you all still more, but I count on you from here on!
+
+@175.0.19
+In Month {01dd} of {01dc}, {00ce:"N"} completed the counterattack on Jingzhou and declared anew the intent to unify the land.
+
+@175.0.23
+Everyone, the threat of invasion from Jingzhou is gone for now.
+
+@175.0.24
+That we could hold Jiangdong is truly thanks to your efforts.
+
+@175.0.25
+{055b}, we must not be careless.
+
+@175.0.26
+Unless every enemy in Jingzhou and Huainan is driven back, Jiangdong cannot be kept safe.
+
+@175.0.27
+Let us redeploy our forces on every side and go on working out further measures!
+
+@175.0.28
+Yes, I understand. The fight has only just begun.
+
+@175.0.29
+I will trouble you all still more from now on, but I hope you will keep up your efforts!
+
+@175.0.30
+In Month {01dd} of {01dc}, {00ce:"N"} repelled the invasion from Jingzhou and declared anew the intent to unify the land.
+

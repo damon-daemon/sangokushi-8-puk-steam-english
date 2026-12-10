@@ -1,0 +1,285 @@
+@189.0.0
+One day a woman he did not know came to the residence of {00ce:"N"}.
+
+@189.0.1
+Forgive my intrusion. Is {00ce:"N"} at home?
+
+@189.0.2
+That is me. What is it?
+
+@189.0.3
+I live nearby. My name is {00cf:"N"}.
+
+@189.0.4
+My father is gravely ill and cannot rise from his bed, and the town physician is away. I do not know what to do.
+
+@189.0.5
+I hear that {00ce:"N"} is skilled in medicine. Could you see him?
+
+@189.0.6
+{00ce:"N"},{R}will you treat this woman's father?{R}Treat him{R}Do not go
+
+@189.0.7
+I am sorry, I am busy just now. Could you ask someone else?
+
+@189.0.8
+...I see. A pity. I will take my leave.
+
+@189.0.9
+{00ce:"N"} refused the woman's request.
+
+@189.0.10
+I am glad to be of help. Lead the way!
+
+@189.0.11
+The treatment by {00ce:"N"} worked well, and the woman's father soon recovered.
+
+@189.0.12
+Thanks to {00ce:"N"} my life was spared. I have nothing to repay you with.
+
+@189.0.13
+My father recovered so quickly. {00ce:"N"}, we owe you his life.
+
+@189.0.14
+You are too kind. Nothing pleases me more than to have been of help.
+
+@189.0.15
+I hear you were once a high minister of the Han. How did you come to live here?
+
+@189.0.16
+My father came to loathe the Han court, where bribery ran wild, and gave up his office.
+
+@189.0.17
+Later he spent his whole fortune to rebuild the town and was left without a coin.
+
+@189.0.18
+Hm. That is not something most men would do.
+
+@189.0.19
+You shame me.
+
+@189.0.20
+As my daughter says, I have nothing. But I do have one treasure.
+
+@189.0.21
+I give it to you in thanks. Please accept it.
+
+@189.0.22
+A treasure? How could our house have such a thing?
+
+@189.0.23
+Of course it has. It is you, standing before me, {00cf:"N"}.
+
+@189.0.24
+What?
+
+@189.0.25
+When I gave up my office, did you not follow me without a word?
+
+@189.0.26
+And now, to save me, you brought {00ce:"N"}. You are a daughter I am proud of.
+
+@189.0.27
+You are of an age to marry, and no one could find fault with {00ce:"N"}.
+
+@189.0.28
+{00ce:"N"}, will you accept my treasure?
+
+@189.0.29
+{00ce:"N"},{R}will you marry {00cf:"N"}?{R}Marry her{R}Decline
+
+@189.0.30
+I have always wished to marry a woman of both talent and beauty like {00cf:"N"}.
+
+@189.0.31
+{00cf:"N"}, if you do not mind me, please say yes.
+
+@189.0.32
+I...
+
+@189.0.33
+{00cf:"N"}, are you worried about your father? From now on you must think of yourself.
+
+@189.0.35
+I am of little worth, but I wish to stay at the side of {00ce:"N"}.
+
+@189.0.36
+Please be kind to me.
+
+@189.0.37
+{00ce:"N"}, I leave my daughter in your hands.
+
+@189.0.38
+Rest easy. I gladly accept your treasure.
+
+@189.0.39
+I cannot accept your kindness. I have no wish to take a wife just now.
+
+@189.0.40
+Tending the sick is simply the duty of one who knows medicine. I take no reward.
+
+@189.0.41
+Besides, {00cf:"N"} does not want to leave you.
+
+@189.0.42
+...Yes. I am sorry, but I do worry about my father.
+
+@189.0.43
+...Is that so? If you put it that way...
+
+@189.0.44
+Good fortune to you, {00ce:"N"}!
+
+@189.0.45
+Thank you. Farewell.
+
+@189.0.46
+One day a woman he did not know came to see {00ce:"N"}.
+
+@189.0.47
+Forgive me. Is {00ce:"N"} at home?
+
+@189.0.48
+That is me. What is it?
+
+@189.0.49
+My name is {00cf:"N"}. I live near here.
+
+@189.0.50
+My father is gravely ill and cannot rise from his bed, and we have no money for medicine.
+
+@189.0.51
+{00ce:"N"}, could you lend me 5000 gold?
+
+@189.0.52
+{00ce:"N"},{R}will you lend this woman 5000 gold?{R}Lend it{R}Refuse
+
+@189.0.53
+I am sorry, I do not have that much money. Could you ask someone else?
+
+@189.0.54
+...I see. Forgive my intrusion.
+
+@189.0.55
+I am in a hurry. I will take my leave.
+
+@189.0.56
+{00ce:"N"} refused the woman's request.
+
+@189.0.57
+I am glad to be of service. Wait a moment.
+
+@189.0.58
+{00ce:"N"} went with the woman to buy the medicine. It suited the illness well, and a few days later her father was cured.
+
+@189.0.59
+Thanks to {00ce:"N"} my life was spared. I have nothing to repay you with.
+
+@189.0.60
+My father is fully recovered. {00ce:"N"}, we owe you his life.
+
+@189.0.61
+You are too kind. Nothing is better than to have been of some help.
+
+@189.0.62
+I hear you were once a high minister of the Han, sir. Why are you living here?
+
+@189.0.63
+My father came to loathe the Court, where bribery ran wild, and gave up his office.
+
+@189.0.64
+Later he used up his whole fortune to rebuild the town and was left without a coin.
+
+@189.0.65
+Hm. That is not what most men would do.
+
+@189.0.66
+I am ashamed.
+
+@189.0.67
+As my daughter says, I have nothing. Only one treasure is left to me.
+
+@189.0.68
+I wish to give you this treasure in thanks. Please accept it.
+
+@189.0.69
+A treasure? What treasure is there in our house?
+
+@189.0.70
+Of course there is one. It is you, standing here before me, {00cf:"N"}.
+
+@189.0.71
+What?
+
+@189.0.72
+When I gave up my office, you followed me without a word.
+
+@189.0.73
+And now, for my sake, you brought {00ce:"N"}. You are a daughter I am proud of.
+
+@189.0.74
+You are of an age to marry, and with {00ce:"N"} there is no fault to find.
+
+@189.0.75
+{00ce:"N"}, would you accept my treasure?
+
+@189.0.76
+{00ce:"N"},{R}will you marry {00cf:"N"}?{R}Marry her{R}Decline
+
+@189.0.77
+I have always wished to marry a woman of both talent and beauty like {00cf:"N"}.
+
+@189.0.78
+{00cf:"N"}, if you do not mind me, please say yes.
+
+@189.0.79
+I... I...
+
+@189.0.80
+{00cf:"N"}, do not worry about your father. From now on you must think of yourself.
+
+@189.0.82
+I am of little worth, but I wish to stay at the side of {00ce:"N"}.
+
+@189.0.83
+Please be kind to me from now on.
+
+@189.0.84
+{00ce:"N"}, I entrust my daughter to you.
+
+@189.0.85
+Rest easy. I gladly accept your treasure.
+
+@189.0.86
+I cannot accept your kindness. I have no thought of taking a wife yet.
+
+@189.0.87
+As long as I can help someone, I want no reward.
+
+@189.0.88
+Besides, {00cf:"N"} does not want to leave you, does she?
+
+@189.0.89
+...Yes. I am ashamed, but I worry about my father.
+
+@189.0.90
+...Is that so? Since you put it that way...
+
+@189.0.91
+Good fortune to you, {00ce:"N"}.
+
+@189.0.92
+Thank you. I take my leave.
+
+@189.0.93
+{00ce:"N"} declined the marriage with {00cf:"N"}.
+
+@189.0.94
+{00ce:"N"}'s Fame rose by 100.
+
+@189.0.95
+{00ce:"N"} took {00cf:"N"} as wife.
+
+@189.0.96
+{00ce:"N"}'s Fame rose by 100.
+

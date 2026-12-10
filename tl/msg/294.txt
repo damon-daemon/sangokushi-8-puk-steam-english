@@ -1,0 +1,78 @@
+@294.0.0
+{00d0:"N"}, child of {00ce:"N"}, is about to turn {01d7:00000000}.
+
+@294.0.1
+One day...
+
+@294.0.2
+Oh, {055b}, here you are.
+
+@294.0.3
+How is {0561}? Doing well?
+
+@294.0.9
+Just started playing kickball lately, and in fine health.
+
+@294.0.10
+Always busy with toys and never listening to me.
+
+@294.0.11
+Lately starting to take an interest in all sorts of things, it seems.
+
+@294.0.12
+Yes,
+
+@294.0.16
+Oh, {055b}, you have grown.
+
+@294.0.17
+Have you been doing as your mother says?
+
+@294.0.18
+Oh, {055b}, how you have grown.
+
+@294.0.21
+Have you been doing as your father says?
+
+@294.0.23
+Oh, is that so. What a good child.
+
+@294.0.24
+Then today...
+
+@294.0.25
+Oh, is that so? What a good child.
+
+@294.0.29
+Today...{R}Play kickball together{R}Read you a storybook{R}Take a walk together{R}Buy you a smart outfit
+
+@294.0.30
+Today...{R}Play kickball together{R}Read you a storybook{R}Take a walk together{R}Buy you a mirror
+
+@294.0.31
+Let us play kickball, you and your father.
+
+@294.0.33
+Let us play kickball, you and your mother.
+
+@294.0.34
+Shall your father read you a storybook?
+
+@294.0.36
+Shall your mother read you a storybook?
+
+@294.0.40
+Since you are a boy, {055b}, let us go and buy you a smart outfit.
+
+@294.0.41
+You are a girl, {055b}, so let us go and buy a mirror together.
+
+@294.0.43
+Since you are a girl, {055b}, let us go and buy a mirror together.
+
+@294.0.44
+Since you are a boy, {055b}, let us go and buy you a smart outfit.
+
+@294.0.45
+Since you are a girl, {055b}, let us go and buy a mirror together.
+

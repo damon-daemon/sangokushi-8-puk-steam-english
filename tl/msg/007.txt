@@ -1,0 +1,1140 @@
+@7.0.0
+Shall I explain the Council?
+
+@7.1.0
+The wandering army's Council is about to begin, but first let me explain.
+
+@7.1.1
+The Council is held every three months: in months 1, 4, 7 and 10.
+
+@7.1.2
+In the Council we decide "strategy", such as military matters. If you have a proposal, you can make it then.
+
+@7.1.3
+Normally, once the strategy is settled, officers are put in charge of the "domestic work",
+
+@7.1.4
+but our wandering army has no city of its own, so domestic affairs are skipped.
+
+@7.1.5
+When the Council ends, everyone is free to act on their own.
+
+@7.1.6
+That is all about the Council.
+
+@7.1.7
+The regular Council is about to begin, but first let me explain.
+
+@7.1.9
+In the Council we decide "strategy", such as military matters.
+
+@7.1.10
+If you have a proposal, you can make it then.
+
+@7.1.11
+Once the strategy is settled, officers are put in charge of the "domestic work".
+
+@7.1.12
+Those appointed must strive to meet their goal before the next Council.
+
+@7.1.13
+Whether in work or in strategy, those with excellent results will be commended.
+
+@7.2.0
+I now announce the results of your work and commend those who excelled.
+
+@7.3.0
+This time I wish to commend {055b} above all.
+
+@7.3.1
+{055b}, your work has been truly astonishing.
+
+@7.4.0
+Lord {00de:"N"}, shall we grant {00e0:"N"} a reward of {01d7:00000000} gold?
+
+@7.5.0
+For negotiating our alliance with {01d7:00000000}, you are awarded {01d7:01000000} gold.
+
+@7.6.0
+It is my honor to serve you, {055b}.
+
+@7.6.1
+I am glad I did not fail your hopes, {055b}.
+
+@7.6.2
+I am deeply grateful.
+
+@7.6.3
+I am most honored by your praise.
+
+@7.7.0
+You negotiated the alliance with {01d7:00000000} successfully. Very well done.
+
+@7.8.2
+You are too kind.
+
+@7.9.0
+You succeeded in destroying {01d7:00000000}. You are awarded {01d7:01000000} gold.
+
+@7.9.1
+Well done. Keep up the good work.
+
+@7.9.2
+You succeeded in destroying {01d7:00000000}. You are awarded {01d7:01000000} gold and a strategy privilege.
+
+@7.10.0
+Wrecking walls is my specialty. I will surely succeed next time too.
+
+@7.10.1
+I am confident in sabotage. Leave it to me next time too!
+
+@7.10.4
+Thank you for your praise. Give me your orders at any time.
+
+@7.10.5
+Thank you for your praise. Expect more of me from now on.
+
+@7.10.6
+Leave it to me! Next time too, I will not fail your hopes, {055b}.
+
+@7.11.0
+Well done. You succeeded in destroying {01d7:00000000}. I count on you again.
+
+@7.11.1
+You succeeded in destroying {01d7:00000000}. You are awarded a strategy privilege.
+
+@7.11.2
+I look forward to more fine plans from you.
+
+@7.13.0
+You stirred up {01d7:00000000} with great success. You are awarded {01d7:01000000} gold.
+
+@7.13.1
+Well done. May you win more merit in the future.
+
+@7.13.2
+You stirred up {01d7:00000000} with great success. You are awarded {01d7:01000000} gold and a strategy privilege.
+
+@7.14.0
+Stirring up unrest is my specialty. I will surely succeed next time too.
+
+@7.14.1
+I am confident in agitation. Leave it to me next time too!
+
+@7.15.0
+Well done. Your agitation in {01d7:00000000} was a great success. I count on you again.
+
+@7.15.1
+You stirred up {01d7:00000000} with great success. You are awarded a strategy privilege.
+
+@7.16.1
+I am confident in agitation. Leave it to me next time too!
+
+@7.16.6
+Leave it to me. Next time too, I will not fail your hopes, {055b}.
+
+@7.17.0
+For sowing discord with {01d7:00000000}, you are awarded {01d7:01000000} gold.
+
+@7.17.2
+For sowing discord with {01d7:00000000}, you are awarded {01d7:01000000} gold and a strategy privilege.
+
+@7.18.0
+Sowing discord is my specialty. I will surely succeed next time too.
+
+@7.18.1
+I am confident in sowing discord. Leave it to me next time too!
+
+@7.18.3
+I am glad I did not fail your hopes, {055b}.
+
+@7.18.6
+Leave it to me. Next time too, I will not fail your hopes, {055b}.
+
+@7.19.0
+Well done. You sowed discord with {01d7:00000000}. I count on you again.
+
+@7.19.1
+For sowing discord with {01d7:00000000}, you are awarded a strategy privilege.
+
+@7.20.0
+Sowing discord is my specialty. I will surely succeed next time too.
+
+@7.20.1
+I am confident in sowing discord. Leave it to me next time too!
+
+@7.20.3
+I am so glad I did not fail your hopes, {055b}.
+
+@7.20.6
+Leave it to me. Next time too, I will not fail your hopes, {055b}.
+
+@7.21.0
+For your successful ambush in {01d7:00000000}, you are awarded {01d7:01000000} gold.
+
+@7.21.2
+For your successful ambush in {01d7:00000000}, you are awarded {01d7:01000000} gold and a strategy privilege.
+
+@7.22.0
+Ambushes are my specialty. I will surely succeed next time too.
+
+@7.22.1
+I am confident in ambushes. Leave it to me next time too!
+
+@7.22.3
+I am glad I did not fail your hopes, {055b}.
+
+@7.23.0
+Well done. Your ambush in {01d7:00000000} succeeded. I count on you again.
+
+@7.23.1
+For your successful ambush in {01d7:00000000}, you are awarded a strategy privilege.
+
+@7.24.0
+Ambushes are my specialty. I will surely succeed next time too.
+
+@7.24.1
+I am confident in ambushes. Leave it to me next time too!
+
+@7.24.3
+I am glad I did not fail your hopes, {055b}.
+
+@7.25.0
+For winning over {01d7:00000000} in secret, you are awarded {01d7:01000000} gold.
+
+@7.25.2
+For winning over {01d7:00000000} in secret, you are awarded {01d7:01000000} gold and a strategy privilege.
+
+@7.26.0
+Arranging turncoats is my specialty. I will surely succeed next time too.
+
+@7.26.1
+I am confident in arranging turncoats. Leave it to me next time too.
+
+@7.26.3
+I am glad I did not fail your hopes, {055b}.
+
+@7.26.4
+Thank you for your praise. Command me at any time.
+
+@7.27.0
+Well done. You won over {01d7:00000000} in secret. I count on you again.
+
+@7.27.1
+For winning over {01d7:00000000} in secret, you are awarded a strategy privilege.
+
+@7.28.0
+Arranging turncoats is my specialty. I will surely succeed next time too.
+
+@7.28.1
+I am confident in arranging turncoats. Leave it to me next time too!
+
+@7.28.3
+I am glad I did not fail your hopes, {055b}.
+
+@7.28.4
+Thank you for your praise. Command me at any time.
+
+@7.29.0
+For hiring {01d7:00000000}, you are awarded {01d7:01000000} gold.
+
+@7.29.2
+For hiring {01d7:00000000}, you are awarded {01d7:01000000} gold and a strategy privilege.
+
+@7.30.0
+Hiring talent is my specialty. I will surely succeed next time too.
+
+@7.30.1
+I am confident in hiring talent. Leave it to me next time too!
+
+@7.30.3
+I am glad I did not fail your hopes, {055b}.
+
+@7.30.4
+Thank you for your praise. I will always keep an eye out for men of talent.
+
+@7.30.5
+Thank you for your praise. I am glad to be of service to you, {055b}.
+
+@7.31.0
+Well done. You hired {01d7:00000000}. I count on you again.
+
+@7.31.1
+For hiring {01d7:00000000}, you are awarded a strategy privilege.
+
+@7.32.0
+Hiring talent is my specialty. I will surely succeed next time too.
+
+@7.32.1
+I am confident in hiring talent. Leave it to me next time too!
+
+@7.32.3
+I am glad I did not fail your hopes, {055b}.
+
+@7.32.4
+Thank you for your praise. I will always keep an eye out for men of talent.
+
+@7.32.5
+Thank you for your praise. I am honored to be of service to you, {055b}.
+
+@7.32.6
+Leave it to me! Next time too, I will surely not fail your hopes, {055b}.
+
+@7.33.0
+For persuading {01d7:00000000} to submit, you are awarded {01d7:01000000} gold.
+
+@7.33.2
+For persuading {01d7:00000000} to submit, you are awarded {01d7:01000000} gold and a strategy privilege.
+
+@7.34.0
+Negotiation is my specialty. I will surely succeed next time too.
+
+@7.34.1
+I am confident in diplomacy. Leave it to me next time too!
+
+@7.34.3
+I am glad I did not fail your hopes, {055b}.
+
+@7.34.6
+Leave it to me! Next time too, I will surely not fail your hopes, {055b}.
+
+@7.35.0
+Well done. You persuaded {01d7:00000000} to submit. I count on you again.
+
+@7.35.1
+For persuading {01d7:00000000} to submit, you are awarded a strategy privilege.
+
+@7.36.0
+Negotiation is my specialty. I will surely succeed next time too.
+
+@7.36.1
+I am confident in diplomacy. Leave it to me next time too!
+
+@7.36.3
+I am glad I did not fail your hopes, {055b}.
+
+@7.36.6
+Leave it to me! Next time too, I will surely not fail your hopes, {055b}.
+
+@7.37.0
+Those are this season's work results.
+
+@7.37.1
+Those are this season's work results.
+
+@7.38.0
+Lord {00de:"N"}, {00e0:"N"} achieved outstanding results. Shall we grant a reward of {01d7:00000000} gold?
+
+@7.39.0
+{055b}, your work on {01d7:01000000} was outstanding. You are awarded {01d7:02000000} gold.
+
+@7.39.1
+I look forward to great things from you, {055b}.
+
+@7.39.2
+{055b}, your work on {01d7:01000000} was outstanding. You are awarded {01d7:02000000} gold and a strategy privilege.
+
+@7.40.0
+Thank you very much. My toil has paid off at last.
+
+@7.40.1
+Leave it to me! I will not let you down next time either.
+
+@7.40.2
+Leave it to me next time too!
+
+@7.40.3
+A reward is a boundless honor. My toil has paid off at last.
+
+@7.40.4
+Thank you very much. Look forward to what I do next time.
+
+@7.40.5
+Thank you very much. Please leave it to me next time too!
+
+@7.41.0
+{055b}, you carried out your task well. I count on you again.
+
+@7.41.1
+{055b}, your work on {01d7:01000000} was outstanding. You are awarded a strategy privilege.
+
+@7.41.2
+The growth of {011e:"N"} rests on you, {055b}. Do your best.
+
+@7.42.0
+Thank you very much. My hard work was not in vain.
+
+@7.42.4
+Thank you very much. Look forward to my next showing.
+
+@7.42.5
+Thank you very much. Please leave it to me next time too!
+
+@7.43.0
+Lord {00de:"N"}, {00e0:"N"} did excellent work under the assigned policy. Shall we grant a reward of {01d7:00000000} gold?
+
+@7.44.0
+{055b}, this season you did very well under the {01d7:01000000} policy.
+
+@7.44.1
+In recognition of your merit, {055b}, I award you {01d7:02000000} gold. Keep it up next time.
+
+@7.45.0
+Yes.
+
+@7.45.3
+Please leave it to me next time too!
+
+@7.45.4
+Next time I will strive not to fail your hopes, {055b}.
+
+@7.46.1
+Keep striving for the growth of {011e:"N"}.
+
+@7.48.0
+{055b}, what on earth have you been doing? No results at all!
+
+@7.48.2
+{055b}, what is the meaning of this? No results at all!
+
+@7.49.0
+It seems others are the same: they did not put their hearts into it at all.
+
+@7.50.0
+I will not have this happen again! Understood?
+
+@7.50.1
+Next time, put more heart into it.
+
+@7.50.4
+Do your work properly from now on. This must not happen again.
+
+@7.50.5
+Next time, put more heart into it. Understood?
+
+@7.51.0
+{055b}, these results of yours are a disgrace!
+
+@7.51.1
+If you do not work harder, you will put me in a difficult position.
+
+@7.51.2
+I hope you will work harder next time. Do not fail my hopes.
+
+@7.52.0
+Thanks to everyone's efforts, this season brought considerable results. Keep it up next time.
+
+@7.52.1
+This season we achieved the results we expected. Well done, everyone.
+
+@7.53.0
+This season's results are not encouraging. I hope everyone will do better next time.
+
+@7.53.1
+Regrettably, this season's results fell short of expectations. Reflect and improve.
+
+@7.54.0
+This season's results were fair enough. Well done, everyone.
+
+@7.54.1
+Everyone achieved something this season. Thank you for your efforts.
+
+@7.55.0
+No one was assigned work this season. I trust you have all been training hard!
+
+@7.55.1
+I look forward to better things from now on.
+
+@7.56.0
+Received 1 privilege. Use it after a strategy proposal and the proposal is sure to pass.
+
+@7.57.0
+{055b}, your present position seems to be a burden to you.
+
+@7.57.1
+So I have decided to strike your past Deeds and demote you to {01d7:00000000}. Please start afresh!
+
+@7.57.2
+So I have decided to strike your past Deeds and demote you to {01d7:00000000}. Start afresh!
+
+@7.58.0
+{055b}, after your repeated failures of late, some punishment is in order.
+
+@7.59.0
+{055b}, you fail again and again. What on earth are you doing!
+
+@7.59.1
+I have decided to strike your past Deeds and demote you to {01d7:00000000}. Reflect on it!
+
+@7.59.2
+I have decided to strike your past Deeds and demote you to {01d7:00000000}. Reflect on it well!
+
+@7.60.0
+I am sorry. I will do all I can so that this never happens again.
+
+@7.60.1
+I am sorry. I will do all I can to make up for this disgrace.
+
+@7.60.2
+I will give my all, and next time I will not fail your hopes, {055b}.
+
+@7.60.3
+Forgive me. I will do all I can so that this never happens again.
+
+@7.60.4
+Forgive me. I will do all I can to make up for this disgrace.
+
+@7.60.5
+From now on I will strive not to fail your hopes, {055b}.
+
+@7.61.0
+{00e0:"N"} was demoted to {01d7:00000000}. Wages are now {01d7:01000000}.
+
+@7.62.0
+{00e0:"N"} was demoted to {01d7:00000000}.
+
+@7.63.0
+{055b}, in recognition of your past services, I promote you to {01d7:00000000}.
+
+@7.63.1
+{055b}, in view of your daily toil, I promote you to {01d7:00000000}.
+
+@7.64.0
+I will better myself day by day to be worthy of my new office.
+
+@7.64.1
+From now on I will work twice as hard so as not to fail your hopes, {055b}.
+
+@7.64.2
+Thank you very much.
+
+@7.64.4
+I am honored. I will work twice as hard so as not to fail your hopes.
+
+@7.65.0
+{055b}, promoted to {01d7:00000000}! That is quite something.
+
+@7.65.1
+{055b}, you have risen to {01d7:00000000}? Congratulations.
+
+@7.65.2
+So {055b} is now {01d7:00000000}? No more slacking from now on.
+
+@7.66.0
+{055b}, I have been promoted to {01d7:00000000}.
+
+@7.66.1
+Take me as your goal and work hard!
+
+@7.66.2
+{055b}, I have been made {01d7:00000000}.
+
+@7.66.3
+And when will you ever be promoted? Hahaha.
+
+@7.66.6
+{055b}, I have become {01d7:00000000}.
+
+@7.66.7
+And when will you ever be promoted, I wonder?
+
+@7.66.9
+You must work harder too if you want to be like me.
+
+@7.66.10
+{055b}, this time I have been promoted to {01d7:00000000}.
+
+@7.66.11
+If you want to rise to {01d7:00000000} too, then work hard!
+
+@7.67.1
+If you thought you would always be above me, you were badly mistaken.
+
+@7.67.3
+One day I will surely surpass you.
+
+@7.67.7
+One day I will surpass you for certain.
+
+@7.67.9
+If I keep training hard, one day I will surely catch up with you.
+
+@7.67.11
+Your rank is still higher now, but I will work hard and soon catch up with you.
+
+@7.68.1
+Now our ranks are equal. The real contest begins here.
+
+@7.68.3
+Next time I will be the one promoted first.
+
+@7.68.9
+Now our ranks are equal. Let us both do our best!
+
+@7.68.11
+As men of equal rank, let us strive together for the highest merit!
+
+@7.69.0
+{00e0:"N"} was honored for Deeds and became {01d7:00000000}. Wages rose to {01d7:01000000}.
+
+@7.70.0
+As a reward for the promotion, {00e0:"N"} received 1 privilege.
+
+@7.71.0
+{00e0:"N"} was honored for Deeds and became {01d7:00000000}.
+
+@7.72.0
+The deadline for the city policy goal of {011e:"N"} has come, but it seems the goal was not met.
+
+@7.72.1
+We will set a new goal and continue the present policy.
+
+@7.73.1
+We will continue the policy of putting domestic affairs first.
+
+@7.73.2
+We must strive to reach the goal as soon as possible.
+
+@7.73.3
+I ask you all to help reach the goal as soon as possible.
+
+@7.74.1
+With the capture of {01d7:00000000} as our goal, we will continue the policy of putting war first.
+
+@7.75.0
+The deadline for the city policy goal of {011e:"N"} has come, but it seems the goal was not met.
+
+@7.75.1
+We will continue the policy of putting transport to {01d7:00000000} first.
+
+@7.76.0
+{00e0:"N"}, the deadline for the city policy goal I gave you, {055b}, has come.
+
+@7.76.1
+{057f}... It seems it has not been met yet.
+
+@7.76.2
+I order you to set a new goal and continue the present policy. This time, be sure to reach it.
+
+@7.77.0
+{055b}, the deadline for the city policy goal set for {0120:"N"} has come.
+
+@7.77.1
+But it seems the goal has not been reached yet.
+
+@7.77.2
+The policy of {0120:"N"} remains to put domestic affairs first.
+
+@7.77.3
+I leave it to you. Reach the goal as soon as possible.
+
+@7.78.2
+Continue the policy of putting war first, and capture {01d7:00000000}.
+
+@7.79.1
+But it seems the goal has not been met yet.
+
+@7.79.2
+The policy of {0120:"N"} remains to put transport first.
+
+@7.79.3
+I leave it to you. Gather the target supplies in {01d7:00000000} as soon as possible.
+
+@7.80.0
+{00e0:"MIBUN"} {00e0:"N"} of {0120:"N"} captured {01d7:00000000} and met the goal of putting war first.
+
+@7.81.0
+{00e0:"MIBUN"} {00e0:"N"} of {0120:"N"} met the goal of putting domestic affairs first.
+
+@7.82.0
+{00e0:"MIBUN"} {00e0:"N"} of {0120:"N"} met the goal of putting transport first.
+
+@7.83.0
+{00e0:"N"}, Prefect of {0120:"N"}, captured {01d7:00000000} and met the goal of putting war first.
+
+@7.84.0
+Lord {00de:"N"}, shall we grant {00e0:"N"}, Prefect of {0120:"N"}, a reward of {01d7:00000000} gold?
+
+@7.85.0
+{00e0:"N"}, Prefect of {0120:"N"}, met the goal of putting domestic affairs first.
+
+@7.87.0
+{00e0:"N"}, Prefect of {0120:"N"}, met the goal of putting transport first.
+
+@7.89.0
+{01d7:00000000} has been captured. The goal is met.
+
+@7.89.1
+Everyone, {01d7:00000000} has now been captured. Our goal is achieved.
+
+@7.89.2
+But the war has only begun. Take heart, everyone.
+
+@7.89.3
+Everyone, the capture of {01d7:00000000} is complete. Our goal is achieved.
+
+@7.89.4
+But the war has only just begun. Take heart, everyone.
+
+@7.89.5
+It was with everyone's help that we subdued our target, {01d7:00000000}.
+
+@7.89.6
+Well done. Let us keep working as one toward our goals.
+
+@7.90.0
+Splendid. It seems the domestic goal of {0120:"N"} has been met.
+
+@7.90.1
+Everyone, the domestic goal of {0120:"N"} has been met.
+
+@7.90.2
+When a new goal is set, keep to this policy. I am counting on you all.
+
+@7.90.5
+It was with everyone's help that we met the domestic goal of {0120:"N"}.
+
+@7.91.0
+The supplies sent seem to have reached the target amount. The transport goal is met.
+
+@7.91.1
+Everyone, the transport goal of {0120:"N"} has been met.
+
+@7.91.3
+Everyone, it seems the target supplies have all been delivered.
+
+@7.91.5
+It was with everyone's help that the target supplies were all delivered.
+
+@7.92.0
+{055b}, well done. You met the goal of capturing {01d7:00000000}.
+
+@7.92.1
+{055b}, well done. You captured {01d7:00000000} as the policy required.
+
+@7.92.2
+{00e0:"N"}, Prefect of {0120:"N"}, well done. You met the goal of capturing {01d7:00000000}.
+
+@7.92.3
+{00e0:"N"}, Prefect of {0120:"N"}, well done. You captured {01d7:00000000} as the policy required.
+
+@7.93.0
+{055b}, well done. You met the domestic goal of {0120:"N"}.
+
+@7.93.1
+{00e0:"N"}, Prefect of {0120:"N"}, well done. You met the city's domestic goal.
+
+@7.94.0
+{055b}, well done. You met the transport goal set for {0120:"N"}.
+
+@7.94.1
+{055b}, well done. You delivered the supplies as the policy required.
+
+@7.94.2
+{00e0:"N"}, Prefect of {0120:"N"}, well done. You met the goal of transporting funds to {01d7:00000000}.
+
+@7.94.3
+{00e0:"N"}, Prefect of {0120:"N"}, well done. You met the transport goal set for the city.
+
+@7.94.4
+{00e0:"N"}, Prefect of {0120:"N"}, well done. You delivered the supplies as the policy required.
+
+@7.95.0
+I expect great things from you from now on.
+
+@7.95.1
+I look forward to seeing the next goal met as well.
+
+@7.95.4
+With it in your hands I can rest easy. I will be relying on you.
+
+@7.95.5
+From now on I entrust everything to you. I will be relying on you.
+
+@7.96.1
+I will strive not to betray your trust, {055b}.
+
+@7.96.3
+Thank you very much. I will work even harder.
+
+@7.97.0
+However, the deadline had passed, so the Deeds are halved.
+
+@7.97.1
+If you do not strive to finish on time next time, it will not go well for you.
+
+@7.97.2
+But the deadline had passed, so the Deeds are half of what they would have been.
+
+@7.97.3
+Next time, please be sure to meet the goal on time.
+
+@7.97.4
+But the deadline had passed, so the Deeds are halved.
+
+@7.97.6
+But the deadline had passed, so the Deeds are cut to half.
+
+@7.97.8
+But regrettably, the deadline had passed.
+
+@7.97.9
+The Deeds are halved this time. I hope you will try harder next time.
+
+@7.97.10
+But the deadline had passed, so the Deeds are half the usual.
+
+@7.97.11
+Next time, please meet the goal on time.
+
+@7.98.0
+I am ashamed. Next time I will finish on time without fail.
+
+@7.98.1
+I will do my best. Next time I will not betray your trust, {055b}.
+
+@7.98.2
+I am sorry. Next time I will finish on time without fail.
+
+@7.99.0
+As a reward, you receive {01d7:00000000} gold.
+
+@7.99.1
+For your Deeds, {055b}, you receive {01d7:00000000} gold.
+
+@7.100.2
+Thank you very much. Please leave things to me in the future too!
+
+@7.101.0
+I hear Safety in {0120:"N"} is poor. First you must find a way to improve it.
+
+@7.101.1
+They say Safety in {0120:"N"} is poor. It must be improved.
+
+@7.102.0
+I hear {0120:"N"} has few troops. First conscript and build up its arms.
+
+@7.102.1
+They say {0120:"N"} has few troops. First build up its arms.
+
+@7.103.0
+I hear {0120:"N"} has few troops. Take care not to lose the city we have just won.
+
+@7.104.0
+Lord {00de:"N"}, shall we grant {00e0:"N"}, corps commander of {0130:"N"}, a reward of {01d7:01000000} gold?
+
+@7.106.0
+{055b}, well done. You met the goal of defeating {01d7:00000000}.
+
+@7.106.1
+{055b}, well done. You defeated {01d7:00000000}.
+
+@7.106.2
+{00e0:"N"}, corps commander of {0130:"N"}, well done. You met the goal of defeating {01d7:00000000}.
+
+@7.106.3
+{00e0:"N"}, corps commander of {0130:"N"}, well done. You defeated {01d7:00000000}.
+
+@7.107.0
+{055b}, well done. You met the goal of conquering {01d7:00000000}.
+
+@7.107.1
+{055b}, well done. You conquered {01d7:00000000} as the policy required.
+
+@7.107.2
+{00e0:"N"}, corps commander of {0130:"N"}, well done. You met the goal of conquering {01d7:00000000}.
+
+@7.107.3
+{00e0:"N"}, corps commander of {0130:"N"}, well done. You conquered {01d7:00000000} as the policy required.
+
+@7.108.0
+As a reward, you receive {01d7:00000000} gold.
+
+@7.109.2
+Thank you very much. Please leave things to me in the future too.
+
+@7.110.0
+I look forward to great things from you from now on.
+
+@7.110.4
+With it in your hands I can rest easy. From now on it is up to you.
+
+@7.110.5
+From now on I entrust everything to you. I am in your care.
+
+@7.111.0
+It is my honor to serve you, {055b}.
+
+@7.111.1
+I will strive not to betray your trust, {055b}.
+
+@7.111.3
+Thank you very much. I will work all the harder.
+
+@7.112.0
+{011e:"N"} is already well developed. There is no need to assign work!
+
+@7.112.1
+{011e:"N"} can be called fully developed. No work will be assigned this time.
+
+@7.112.2
+Everyone, drill and train hard, and be ready for an emergency.
+
+@7.112.3
+Everyone, broaden your horizons in and around the city, and stand ready for orders.
+
+@7.112.4
+Everyone, take this chance to widen your acquaintance, and stand ready for orders.
+
+@7.112.5
+{011e:"N"} is well developed. There is no need to assign work!
+
+@7.112.6
+{011e:"N"} can be called fully developed. No work will be assigned.
+
+@7.113.0
+Regrettably, {011e:"N"} has no funds to assign work.
+
+@7.113.1
+Regrettably, Gold is short, so no work can be assigned.
+
+@7.113.5
+Regrettably, {011e:"N"} has no Gold to assign work.
+
+@7.113.7
+Everyone, you must drill and train hard, and be ready for an emergency.
+
+@7.113.8
+Broaden your horizons in and around the city, and stand ready for orders.
+
+@7.113.9
+Take this chance to widen your acquaintance, and await orders.
+
+@7.114.0
+At present the domestic priority is {01d7:00000000}. Does anyone have a proposal?
+
+@7.115.0
+Now then, we will assign the work. Does anyone have an opinion?
+
+@7.116.0
+Lord {00e0:"N"}, will you propose work?
+
+@7.117.0
+Leave {01d7:00000000} to me!
+
+@7.117.1
+What we need now is {01d7:00000000}. Please leave it to me!
+
+@7.117.2
+Please leave {01d7:00000000} to me!
+
+@7.117.3
+I would like to work on {01d7:00000000}.
+
+@7.118.0
+Lord {00de:"N"}, are you sure no work is to be assigned this season?
+
+@7.119.0
+No work will be assigned this season, but none of you may slacken in your training, in case of an emergency.
+
+@7.119.1
+No work will be assigned this season. Each of you, do whatever you judge best.
+
+@7.119.2
+No work will be assigned this season, but none of you may neglect your training, in case of an emergency.
+
+@7.119.3
+No work will be assigned this season. Each of you must do whatever you judge best.
+
+@7.120.0
+This season's work is assigned as follows.
+
+@7.120.1
+I announce this season's division of work.
+
+@7.121.0
+{055b}, take charge of {01d7:00000000}.
+
+@7.121.1
+{055b}, this season take charge of {01d7:00000000}.
+
+@7.121.2
+{00e0:"N"}, you take charge of {01d7:00000000}.
+
+@7.121.3
+{00e0:"N"}, this season you will do {01d7:00000000}.
+
+@7.121.4
+{00e0:"N"}, you are in charge of {01d7:00000000}.
+
+@7.122.0
+{055b} and {01d7:01000000} others, take charge of {01d7:00000000}.
+
+@7.122.1
+{055b} and {01d7:01000000} others, see to {01d7:00000000}.
+
+@7.122.2
+{00e0:"N"} and {01d7:01000000} others, take charge of {01d7:00000000}.
+
+@7.122.3
+{00e0:"N"} and {01d7:01000000} others, this season take charge of {01d7:00000000}.
+
+@7.122.4
+{00e0:"N"} and {01d7:01000000} others, see that {01d7:00000000} is done well.
+
+@7.123.0
+Mm, the {01d7:00000000} I proposed just now. Leave it to me!
+
+@7.123.1
+Yes. I will be sure to achieve the best results.
+
+@7.123.2
+Oh, the {01d7:00000000} I proposed. Leave it to me!
+
+@7.123.4
+{01d7:00000000}, is it? I accept the order.
+
+@7.124.0
+{01d7:00000000} for me? Watch what I can do!
+
+@7.124.1
+{01d7:00000000}, is it? With pleasure.
+
+@7.124.2
+{01d7:00000000} for me? Await my good news!
+
+@7.124.3
+{01d7:00000000}, is it? Wait and see.
+
+@7.124.4
+Yes, as you command.
+
+@7.125.0
+{01d7:00000000}... If it is your order, {055b}, there is no help for it.
+
+@7.125.1
+...Understood.
+
+@7.125.2
+If it is your order, {055b}, I dare not disobey...
+
+@7.126.1
+As you command.
+
+@7.126.3
+Yes, as you command.
+
+@7.126.4
+Yes, I accept the order.
+
+@7.127.0
+Those without assigned work, keep up your training and act in line with the policy.
+
+@7.127.1
+Those without assigned work, train yourselves for the growth of our force.
+
+@7.128.0
+Remember: every one of you must work hard for {011e:"N"}!
+
+@7.128.1
+Everyone, give your best for {011e:"N"}!
+
+@7.129.0
+Those without assigned work, listen and observe, and learn how the people fare.
+
+@7.129.1
+Those without assigned work, do not forget to train yourselves well.
+
+@7.130.0
+The growth of {011e:"N"} rests on you all. I count on you.
+
+@7.130.1
+Everyone, do your best. I look forward to the results in 3 months.
+
+@7.130.3
+I hope you will all do your best. I look forward to the results in 3 months.
+
+@7.131.0
+Those without assigned work, drill and train hard, and be ready for an emergency.
+
+@7.131.1
+Each of you, keep working hard, and keep up your drill and training in readiness for war.
+
+@7.132.0
+Let us all strive together for the growth of {011e:"N"}!
+
+@7.132.1
+You have all been given duties, but do not forget to drill and train regularly in case war comes.
+
+@7.133.0
+Those without assigned work, train hard and await the next Council.
+
+@7.133.1
+Those without assigned work, do not forget to visit other cities and gather what information you can.
+
+@7.133.2
+Those without assigned work, train yourselves hard and await the next Council.
+
+@7.134.0
+You all have duties, but do not forget to train yourselves.
+
+@7.134.1
+You all have duties, but you would do well to visit other cities often and prepare for the next Council.
+
+@7.135.0
+Those without assigned work, train and drill hard.
+
+@7.135.1
+Those without assigned work, broaden your horizons as far as you can and widen your acquaintance.
+
+@7.136.0
+Everyone, work hard. I look forward to your results.
+
+@7.136.1
+You all have duties, but do not forget to train yourselves at all times.
+
+@7.137.0
+{055b}, we both have {01d7:00000000}. I will not lose to you.
+
+@7.137.1
+{055b}, we are in charge of the same work. But I will surely do better than you.
+
+@7.138.0
+{055b}, we have been given the same work. Let us do our best together!
+
+@7.138.1
+{055b}, my work is the same as yours.
+
+@7.139.0
+{055b}, I have been assigned {01d7:00000000}. My results will not be worse than yours.
+
+@7.139.1
+{055b}, our work is different, but I will not lose to you.
+
+@7.140.0
+{055b}, I have been assigned {01d7:00000000}. Let us both do our best!
+
+@7.140.1
+{055b}, my work is different from yours, but let us both do our best!
+
+@7.141.0
+Then, dismissed.
+
+@7.142.0
+Those with duties may draw {01d7:00000000} gold. I hope you will all do your best!
+
+@7.142.1
+Those with duties may draw {01d7:00000000} gold. Then, dismissed!
+
+@7.143.0
+{055b}, {01d7:00000000} keeps growing and has become hard to govern.
+
+@7.143.1
+It would be better to split {01d7:00000000} in two and appoint a new corps commander to govern!
+
+@7.144.1
+It would be better to move cities of {01d7:00000000} into another corps!
+
+@7.145.1
+We need to change the corps commander, or adjust the size of the corps!
+

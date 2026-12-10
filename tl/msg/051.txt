@@ -1,0 +1,939 @@
+@51.0.0
+If only we had a bounty more often, that would be grand.
+
+@51.0.1
+The locusts have eaten everything bare.
+
+@51.0.2
+Heave-ho, heave-ho, put your back into the plowing.
+
+@51.0.3
+Spring is the season of sprouts. Time to plow and sow.
+
+@51.0.4
+In spring the soil is soft. It is the best season to break new land.
+
+@51.0.5
+Don't let the water run dry! Heave-ho, heave-ho.
+
+@51.0.6
+Soon it is July and the harvest. A good crop gladdens the heart.
+
+@51.0.7
+In the south, summer brings typhoons.
+
+@51.0.8
+Heave-ho, heave-ho, level the ground after the harvest.
+
+@51.0.9
+Autumn is a fine season. There is good food on the table at home.
+
+@51.0.10
+What lovely ears of grain! This is the fruit of our labor.
+
+@51.0.11
+Heave-ho, heave-ho, move about a bit and you will warm up!
+
+@51.0.12
+Winter is here, which means spring is near. Come on, to the fields!
+
+@51.0.13
+Work hard, and the land will surely repay you.
+
+@51.1.0
+Hey, come and look, everyone, big fish came in today.
+
+@51.1.1
+Hey, come and look, everyone, good beans came in today.
+
+@51.1.2
+Hey, come and look, everyone, we have fresh vegetables today too.
+
+@51.1.3
+Prices go up while a disaster lasts.
+
+@51.2.0
+My fish is fresh! Eat it and your cheeks will glow.
+
+@51.2.1
+My beans are delicious! That other shop's can't compare.
+
+@51.2.2
+My vegetables are the freshest! Taste them once and you'll never forget.
+
+@51.3.0
+Cheap! Cheap! Big sale! Today only!
+
+@51.3.1
+Come and look, everyone! Don't buy now and you'll regret it all your life.
+
+@51.3.2
+Welcome, welcome!
+
+@51.4.0
+Heave-ho, heave-ho!
+
+@51.4.1
+Pile up the stones to make the soil rich!
+
+@51.4.2
+Mend the walls so that not even an ant can slip in!
+
+@51.5.0
+Nothing to report.
+
+@51.5.1
+When I think that the peace of this city rests on our shoulders, I feel the weight of duty.
+
+@51.5.2
+If thieves are not punished when they appear, Safety will never improve.
+
+@51.5.3
+With good Safety the Population grows easily. Without it the Population falls.
+
+@51.5.4
+As a city is developed, its Safety begins to worsen. Keep an eye on it.
+
+@51.6.0
+Hah! Hah! Be prepared and you need not worry.
+
+@51.6.1
+Drill is a soldier's schooling. It must not be neglected.
+
+@51.6.2
+War may come at any time. Daily training is what counts.
+
+@51.7.0
+When the Population of {011f:"N"} passes 200,000, the city will grow in size.
+
+@51.8.0
+When the Population of {011f:"N"} passes 400,000, the city will grow in size.
+
+@51.9.0
+{011f:"N"} is well developed in every way.
+
+@51.10.0
+The workshop studies new techniques every day.
+
+@51.10.1
+The forge fire is so hot that I am always getting burned.
+
+@51.10.2
+When I hammer iron my mind grows calm and I can concentrate.
+
+@51.11.0
+- Notice: Volunteers -{R}{011e:"N"} is short of soldiers.{R}Let the willing come quickly and join the volunteers.
+
+@51.12.0
+- Notice: Contributions -{R}{011e:"N"} is short of funds.{R}Let the willing give generously in support.
+
+@51.12.1
+4: Other cases:
+
+@51.13.0
+- Rules for the People -{R}Cherish your parents and brothers.{R}The dutiful will be honored.
+
+@51.14.0
+Judging by this notice board, Lord {00de:"N"} must be in quite a fix!
+
+@51.14.1
+How about we do our part too and join the volunteers?
+
+@51.15.0
+Thanks to the notice board, volunteers gathered.{R}{011e:"N"} gained 1000 soldiers.
+
+@51.16.1
+Let us give our money and our strength as well!
+
+@51.17.0
+Thanks to the notice board, contributions were collected.{R}{011e:"N"} gained 1000 gold.
+
+@51.18.0
+Judging by this notice board, {00de:"N"} seems to be a fine person.
+
+@51.18.1
+Then we can all live and work in peace.
+
+@51.19.0
+Thanks to the notice board,{R}{00de:"N"}'s Fame rose by 100.
+
+@51.20.0
+What's this, what's this? What does it say?
+
+@51.21.0
+How can anyone call {011f:"N"} a peaceful city!
+
+@51.22.0
+Indeed! Will an age without war ever come soon?
+
+@51.23.0
+We have always done business here in {011f:"N"}.
+
+@51.23.1
+When there is Food to trade, we always ask at the castle.
+
+@51.23.2
+They say there is a counting tool in the world called an abacus.
+
+@51.23.3
+If a thing like that comes on the market, our prices will go up.
+
+@51.24.0
+We are traveling merchants who go round the cities where trade thrives.
+
+@51.24.1
+They say someone made a fortune speculating in Food.
+
+@51.24.2
+We would like to do the same.
+
+@51.24.3
+The price of Food rises in summer, before the harvest.
+
+@51.24.4
+In autumn, after the harvest, it seems to be cheap.
+
+@51.25.0
+Master Kongming, when a force grows large, it becomes hard to pass orders to the Prefects.
+
+@51.25.1
+Then it is better to form corps and leave the governing to corps commanders.
+
+@51.25.2
+Ah, Master Kongming, I have finished the cleaning!
+
+@51.25.3
+Master Kongming, it is important to take a good rest now and then!
+
+@51.25.4
+Master Kongming, do look at my lessons once in a while!
+
+@51.25.5
+Master Kongming, where are you going today?
+
+@51.25.6
+Master Kongming, Master Cui Zhouping came to call the other day.
+
+@51.25.7
+Master Kongming, Master Guangyuan and Master Meng Gongwei came to call the other day.
+
+@51.25.8
+Ah! Master Kongming, I have finished the cleaning!
+
+@51.25.11
+Master Kongming, you have been so busy lately that you have no time even for fishing!
+
+@51.25.12
+Master Kongming, the other day Master Cui Zhouping came to call.
+
+@51.25.13
+Master Kongming, the other day Master Shi Guangyuan and Master Meng Gongwei came to call.
+
+@51.25.14
+Lord {00de:"N"}, when a force grows large, it becomes hard to pass orders to the Prefects.
+
+@51.25.16
+Ah, Lord {00de:"N"}, I have finished the cleaning!
+
+@51.25.17
+Lord {00de:"N"}, it is important to take a good rest now and then!
+
+@51.26.0
+Master Kongming, raise your Deeds by {01d7:00000000} more and you will become {01d7:01000000}.
+
+@51.26.1
+Lord {00de:"N"}, raise your Deeds by {01d7:00000000} more and you will become {01d7:01000000}.
+
+@51.27.0
+Ah, Master Kongming, I found this in the storehouse while cleaning!
+
+@51.27.1
+Ah, Lord {00de:"N"}, I found this in the storehouse while cleaning!
+
+@51.28.0
+Received {01d7:00000000} gold.
+
+@51.29.0
+A plague seems to be going round lately. {00de:"AZANA"},{s}
+
+@51.29.1
+{00de:"N"},{s}
+
+@51.29.2
+please do not overdo things.
+
+@51.29.3
+A plague seems to be going round lately. Do take care yourself.
+
+@51.29.4
+With the flood, the river has spilled into the streets. You be careful too.
+
+@51.29.5
+With the flood, the river has spilled into the streets. Do be careful too.
+
+@51.29.6
+With the flood, the river has spilled into the streets. Please be careful.
+
+@51.29.7
+With the typhoon, a dreadful wind is blowing outside. Do take good care too.
+
+@51.29.9
+With the typhoon, a dreadful wind is blowing outside. Do take good care too.
+
+@51.29.10
+On a day of heavy snow like this, is it not pleasant to stay quietly at home?
+
+@51.29.11
+On a day of heavy snow like this, how good it would be to stay quietly at home...
+
+@51.29.12
+On a day of heavy snow like this, I wish we could stay quietly at home...
+
+@51.29.13
+{00de:"AZANA"},{s}
+
+@51.29.15
+when a force grows large, it becomes hard to pass orders to the Prefects.
+
+@51.29.16
+Then it is better to form corps and leave the governing to corps commanders.
+
+@51.29.19
+I caught big game on the hunt. Eat this and you will be full of vigor.
+
+@51.29.20
+To share my life with a woman like {00de:"AZANA"}...{s}
+
+@51.29.21
+To share my life with a woman like {00de:"N"}...{s}
+
+@51.29.22
+I am truly a happy man.
+
+@51.29.25
+do not worry about the house. Give it your best!
+
+@51.29.26
+Little by little I find myself missing your cooking again...
+
+@51.29.29
+when peace comes, I would like the two of us to travel the land.
+
+@51.29.30
+It is important to take a good rest now and then.
+
+@51.29.31
+When a force grows large, it becomes hard to pass orders to the Prefects.
+
+@51.29.33
+Lord {00de:"AZANA"},{s}
+
+@51.29.34
+Lord {00de:"N"},{s}
+
+@51.29.37
+Lord Gongjin, it is long since I heard your flute. Will you let me hear it?
+
+@51.29.38
+Husband, if it is martial practice you want, I will join you any time.
+
+@51.29.39
+How good it would be if I could fight at your side...
+
+@51.29.41
+How good it would be if I too could fight at your side...
+
+@51.29.42
+When you are away, I feel so lonely... No, it is nothing.
+
+@51.29.43
+Now and then I remember the days when I sang and danced...
+
+@51.29.44
+If you wish it, I will perform for you any time.
+
+@51.29.45
+When you are away, I suddenly grow lonely... No, it is nothing.
+
+@51.29.46
+The other day Father came to visit, for he had been worried about me.
+
+@51.29.47
+My zither playing has improved a good deal lately. Do listen to it this time.
+
+@51.29.49
+The other day Father came to visit, as he had been worried about me.
+
+@51.29.52
+If it is martial practice, I will keep you company any time.
+
+@51.29.54
+When you are away I suddenly grow lonely... No, it is nothing.
+
+@51.29.55
+You know, Father came by the other day. He looked well, and I am relieved.
+
+@51.29.56
+I have read nearly every book in the house. Unless we buy more...
+
+@51.29.58
+The other day Wenji came to call. She looked well, so I am relieved.
+
+@51.29.59
+My own zither playing has improved a good deal lately. Do listen to it this time.
+
+@51.29.61
+You know, Father came by the other day. He looked well, and I am much relieved.
+
+@51.29.63
+My zither playing has come on a good deal lately. Do listen to it this time!
+
+@51.29.65
+Please take a good rest!
+
+@51.29.66
+Husband, will you have your meal? Or...
+
+@51.29.67
+You need not worry about the house. Just do your best!
+
+@51.29.68
+I will show my skill with today's meal. Look forward to it!
+
+@51.29.69
+Husband, how about a good rest once in a while?
+
+@51.29.70
+Lord {00de:"AZANA"}, welcome home.{s}
+
+@51.29.71
+Lord {00de:"N"}, welcome home.{s}
+
+@51.29.72
+Please rest well!
+
+@51.29.75
+Will you have your meal? Or...
+
+@51.29.78
+there is nothing to worry about at home. Only remember that.
+
+@51.29.79
+I will show my skill with today's dishes. Look forward to it!
+
+@51.29.80
+When the realm is at peace, shall the two of us travel the land together?
+
+@51.29.81
+It is also important to take a good rest now and then.
+
+@51.30.0
+Raise your Deeds by {01d7:00000000} more and you can become {01d7:01000000}.
+
+@51.30.1
+Raise your Deeds by {01d7:00000000} more and you will become {01d7:01000000}.
+
+@51.31.2
+you look pale. Do rest well!
+
+@51.31.3
+You look pale. You really should rest well!
+
+@51.31.6
+you look pale. Do rest well!
+
+@51.32.0
+After seeing the physician,{R}{00de:"N"} recovered.
+
+@51.33.0
+Oh, is this for me? Was it no trouble? I hardly know what to say. I am so happy!
+
+@51.33.1
+Oh my, this is for me? Thank you very much.
+
+@51.33.2
+Oh, this is for me? Thank you so much. I am so happy!
+
+@51.34.0
+{00de:"N"} gave {01d7:00000000}.
+
+@51.35.2
+thank you!
+
+@51.35.3
+This is a token of my feelings. Please treasure it.
+
+@51.35.4
+I thank you. This is a token of my feelings. Please treasure it.
+
+@51.35.7
+thank you!
+
+@51.35.8
+I thank you from my heart. This is a token of my feelings. Please treasure it.
+
+@51.36.0
+{00de:"N"} received the Seven Star Sword.
+
+@51.37.2
+while tidying the house, I found this in the storehouse.
+
+@51.37.3
+Look at this. I found it in the storehouse while cleaning.
+
+@51.39.0
+Reporting, Lord {00de:"N"}: nothing amiss at present!
+
+@51.39.1
+Where Safety is poor, bandits soon appear.
+
+@51.39.2
+Now and then a wandering officer becomes a bandit chief.
+
+@51.40.0
+A plague seems to be going round lately. Do take care too, Lord {00de:"N"}.
+
+@51.40.1
+Oh my, Lord {00de:"N"}, out and about even on a day like this. That is something.
+
+@51.40.3
+On such a cold day, won't you warm yourself in our shop before you go on?
+
+@51.40.4
+Lord {00de:"N"}, won't you drop in today?
+
+@51.40.5
+Lord {00de:"N"}, good wine came in today!
+
+@51.40.6
+Wandering armies often lodge at this Tavern.
+
+@51.41.0
+The plague has everyone worried, so I must keep my spirits up all the more!
+
+@51.41.1
+Lord {00de:"N"}, there is standing water in many places. Do take care.
+
+@51.41.2
+Ah, Lord {00de:"N"}, the wind is strong. Do be careful.
+
+@51.41.3
+Ah, Lord {00de:"N"}, the snow makes it slippery underfoot. Do be careful.
+
+@51.41.4
+Common folk often stay at this Inn.
+
+@51.41.5
+People here for gatherings, and physicians, often lodge at this Inn.
+
+@51.41.6
+Many of the guests here move on to another city every season.
+
+@51.42.0
+The dog is digging for something. Search the ground?
+
+@51.43.0
+Dug up {01d7:00000000} gold!
+
+@51.44.0
+Nothing turned up.
+
+@51.45.0
+Bitten by the dog.
+
+@51.46.0
+Not a single bite...
+
+@51.46.1
+To fish at my ease like this is the whole meaning of my life.
+
+@51.46.2
+Ah, it got away again.
+
+@51.47.0
+A bite, a bite!
+
+@51.47.1
+It's a big one!
+
+@51.47.2
+That's supper!
+
+@51.48.0
+They say locusts may strike anywhere in spring.
+
+@51.48.1
+They say floods strike everywhere in summer.
+
+@51.48.2
+They say typhoons sometimes hit the south in summer.
+
+@51.48.3
+They say blizzards fall on the north and the Central Plains in winter.
+
+@51.49.0
+Could you be the famous Lord {00de:"N"}!?
+
+@51.49.1
+I must boast to everyone that I met you!
+
+@51.49.2
+I know who you are! You're Lord {00de:"N"}, aren't you!
+
+@51.49.3
+Mister,{s}
+
+@51.49.4
+Miss,{s}
+
+@51.49.5
+who are you?
+
+@51.50.0
+Waah, waah... I'm lost!
+
+@51.51.0
+Help look for the child's parents?
+
+@51.52.0
+Thank you!{s}
+
+@51.52.1
+Mister!
+
+@51.52.2
+Miss!
+
+@51.53.0
+Hmph! Stingy!
+
+@51.54.0
+To eat good food and sing for joy: that is happiness.
+
+@51.54.1
+If only the day would come when the world is at peace, without war.
+
+@51.54.2
+There is no greater happiness than dutiful children and grandchildren.
+
+@51.55.0
+{011f:"N"} is a fine, wealthy city.
+
+@51.55.1
+The soil of {011f:"N"} is rich, and the crops grow very well.
+
+@51.55.2
+The merchants of {011f:"N"} have a gift for trade, and the whole city is full of life.
+
+@51.55.3
+The workshops of {011f:"N"} have gathered fine craftsmen who take on new techniques.
+
+@51.55.4
+The walls of {011f:"N"} stand on solid foundations.
+
+@51.56.0
+This place is always hot and sticky.
+
+@51.56.1
+Spring is lovely. So mild and warm that I always want to sleep.
+
+@51.56.2
+I hate summer. The heat is unbearable.
+
+@51.56.3
+How good autumn is. Neither cold nor hot, just pleasant.
+
+@51.56.4
+This place is as cold as an icehouse. I want to move somewhere warm.
+
+@51.56.5
+How I hate winter. It is deathly cold.
+
+@51.57.0
+Conscript without end and the Population cannot grow.
+
+@51.57.1
+Develop without end and Safety gets worse and worse.
+
+@51.57.2
+If a city's Safety is poor, the townsfolk may riot.
+
+@51.58.0
+What are you looking at? Get lost!
+
+@51.58.1
+...? Could it be Lord {00de:"N"}... Waaah! Please forgive me.
+
+@51.58.3
+...? Could it be the famous Lord {00de:"N"}? I was far too rude! Please pardon me!
+
+@51.58.5
+...? Could it be Lord {00de:"N"}... Ah! Please pardon me!!
+
+@51.59.0
+Oh no, I've been found out! Let me go and I'll reward you well.
+
+@51.60.0
+Let the thief go?
+
+@51.61.0
+Thanks, here's your reward. You're a bit of a rogue yourself, sir...
+
+@51.62.0
+Received 200 gold.
+
+@51.63.0
+Ah, I'm done for...
+
+@51.64.0
+Hic, another, another! I... I'm not drunk at all!
+
+@51.65.0
+Look after the drunkard?
+
+@51.66.0
+I'm sorry for the trouble. Thanks to your care I feel much better.
+
+@51.67.0
+By looking after the drunkard,{R}{00de:"N"} lost {01d7:00000000} AP.
+
+@51.68.0
+Get away! If a man feared his wife... could he ever drink!
+
+@51.69.0
+Oh, please help us... My husband, my husband...
+
+@51.69.1
+Husband! Hold on!
+
+@51.69.2
+Ugh, my body...
+
+@51.70.0
+Cough, cough...{R}Cough, cough, cough...
+
+@51.70.1
+Cough, cough, cough, cough...
+
+@51.70.2
+It... it hurts so...
+
+@51.71.0
+Ugh, I am finished.
+
+@51.71.1
+Stay away from me. You will catch it...
+
+@51.72.0
+Cough, cough, cough...
+
+@51.72.1
+Cough, cough...{R}Cough, cough, cough...
+
+@51.73.0
+Why can't I go out? I want to play outside...
+
+@51.73.1
+There's a pond outside the town! Where did all the fields go?
+
+@51.73.2
+Father,{s}
+
+@51.73.3
+Mother,{s}
+
+@51.73.4
+is our house going to break? That big noise is scary...
+
+@51.73.5
+So much snow! It's all white outside the window. I can't see anything.
+
+@51.73.6
+Do you have to work today too?{s}
+
+@51.73.7
+I want to play with Father.
+
+@51.73.8
+I want to play with Mother.
+
+@51.73.9
+A sweet little bird flew into the yard yesterday!
+
+@51.73.10
+Please, can't I? I want to ride a horse too.
+
+@51.73.11
+You're going to work, aren't you? I want to come too.{s}
+
+@51.73.12
+I want to lend Father a hand!
+
+@51.73.13
+I want to lend Mother a hand!
+
+@51.73.14
+Father, don't go.{s}
+
+@51.73.15
+Mother, don't go.{s}
+
+@51.73.16
+Play with me.
+
+@51.73.17
+Mother praised me yesterday.{s}
+
+@51.73.18
+Father praised me yesterday.{s}
+
+@51.73.19
+Aren't I great!
+
+@51.74.0
+I hear a plague is going round.{s}
+
+@51.74.1
+Father, please take good care of yourself...
+
+@51.74.2
+Mother, please take good care of yourself...
+
+@51.74.3
+I hear there has been a flood. Will there be famine this year?
+
+@51.74.4
+A typhoon has come. It is dangerous to go outside at a time like this...
+
+@51.74.5
+A lot of snow has fallen. Take care not to catch a chill.
+
+@51.74.6
+Go safely, and do your best!
+
+@51.74.7
+I hope I can help Father soon.{s}
+
+@51.74.8
+I hope I can help Mother soon.{s}
+
+@51.74.9
+I will become all that you hope for. I will work hard!
+
+@51.74.10
+Next time, please train with me in arms.
+
+@51.74.11
+Loneliness... I can bear it. Please do not worry.
+
+@51.74.12
+What will you be doing today?{s}
+
+@51.74.13
+I will keep the house with Mother, so be at ease.
+
+@51.74.14
+I will keep the house with Father, so be at ease.
+
+@51.74.15
+My studies... are coming along well. You can be at ease.
+
+@51.75.0
+I can't go out? Why?
+
+@51.75.1
+There's a pond outside the town! I wonder what became of the fields?
+
+@51.75.2
+Father,{s}
+
+@51.75.3
+Mother,{s}
+
+@51.75.4
+what a big noise. Is our house all right?
+
+@51.75.5
+So much snow. It's all white outside the window. I can't see a thing!
+
+@51.75.6
+Working again today?{s}
+
+@51.75.7
+I want to play with Father...
+
+@51.75.8
+I want to play with Mother...
+
+@51.75.10
+Horses are so tall...{s}
+
+@51.75.11
+Isn't Father scared?
+
+@51.75.12
+Isn't Mother scared?
+
+@51.75.13
+You're going to work, aren't you? I want to go too.{s}
+
+@51.75.14
+I want to help Father.
+
+@51.75.15
+I want to help Mother.
+
+@51.75.18
+I want you to play with me...
+
+@51.76.0
+I hear a plague is going round...{s}
+
+@51.76.1
+Father, please take good care of yourself...
+
+@51.76.2
+Mother, please take good care of yourself...
+
+@51.76.3
+I hear there has been a flood. Will there be famine this year...
+
+@51.76.4
+A typhoon has come. It is dangerous to go outside at a time like this...
+
+@51.76.5
+So much snow. Should you not change into warmer clothes?
+
+@51.76.6
+Go safely, and do your best.
+
+@51.76.7
+I hope to help Father as soon as I can.{s}
+
+@51.76.8
+I hope to help Mother as soon as I can.{s}
+
+@51.76.9
+I will become all that you hope for. I will work hard!
+
+@51.76.10
+I am still practicing the martial arts. When you have time, will you teach me?
+
+@51.76.11
+I am not lonely at all,{s}
+
+@51.76.12
+for I am with Mother.{s}
+
+@51.76.13
+for I am with Father.{s}
+
+@51.76.14
+Please do not worry.
+
+@51.76.15
+What will you do today? Please take care not to tire yourself.
+
+@51.76.16
+My studies... are coming along well. You can be at ease!
+

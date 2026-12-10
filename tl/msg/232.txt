@@ -1,0 +1,141 @@
+@232.0.0
+Corps Commander {00ce:"N"}, afterwards
+
+@232.0.1
+{055b}, you seem full of vigor.
+
+@232.0.2
+Thanks to you, {055b}, China is unified. You fought well.
+
+@232.0.3
+To ride the battlefield was all I ever wished.
+
+@232.0.4
+But now there is peace, and my task is done.
+
+@232.0.5
+What are you saying? To keep the land at peace, I still need your strength.
+
+@232.0.6
+Your very presence is an unseen pressure on the states around us.
+
+@232.0.7
+You praise me too highly. I am humbled.
+
+@232.0.8
+If you have any wish, {055b}, speak freely.
+
+@232.0.9
+Then, may I be granted leave for a time?
+
+@232.0.10
+I wish to think over how I should serve the state from now on.
+
+@232.0.11
+Your mind seems made up... But when trouble comes, lend me your strength again.
+
+@232.0.12
+Understood. I will hasten back, even from the ends of the earth.
+
+@232.0.13
+{055b}! Grave news!
+
+@232.0.14
+What is it!
+
+@232.0.15
+Rebels have seized the imperial city!
+
+@232.0.16
+What! Is {0561} safe!?
+
+@232.0.17
+His Majesty was away touring the provinces, not in the capital, and so is unharmed.
+
+@232.0.18
+But there is no one to command the army, and the capital is in chaos.
+
+@232.0.19
+I have come to read His Majesty's decree: {00ce:"N"} is to command the army.
+
+@232.0.20
+You have done well to come.
+
+@232.0.21
+Before {0561} returns, the capital must be freed at all costs...
+
+@232.0.22
+If I take command of the army openly, the rebels in the provinces will hear of it, and things will get out of hand.
+
+@232.0.23
+We can only retake the imperial city swiftly, before word reaches the provinces.
+
+@232.0.24
+We ride for the imperial city at once. Ready the horses.
+
+@232.0.26
+{00ce:"N"} raced for the imperial city with a handful of soldiers.
+
+@232.0.27
+He left the soldiers to a subordinate for the moment, ordered them to draw the rebels' attention, and stormed the rear gate himself with a few good fighters.
+
+@232.0.28
+Taken by surprise, the rebels could not stand against the picked men led by {00ce:"N"} and broke one after another.
+
+@232.0.29
+{00ce:"N"} seized the panicked rebel leader and put down the rebels in an instant. So the imperial city was freed.
+
+@232.0.30
+Thanks to your valor, {055b}, I can return to this city.
+
+@232.0.31
+I thank you once again.
+
+@232.0.32
+To protect you, {055b}, is only a subject's duty.
+
+@232.0.33
+China has only just been unified.
+
+@232.0.34
+Without you to stand guard, who knows when such troublemakers will appear again.
+
+@232.0.35
+To build an age of peace, I need your courage and your wits at all costs.
+
+@232.0.36
+{055b}, take the post of Grand General and support our state.
+
+@232.0.37
+What! Grand General... I am not worthy of it.
+
+@232.0.38
+Your deeds in war, your ability and your character all befit a Grand General.
+
+@232.0.39
+Besides, this time everyone has seen what you can do.
+
+@232.0.40
+No one will object.
+
+@232.0.41
+I never thought I would be held in such high regard...
+
+@232.0.43
+I will do the duty of Grand General at the cost of my life, so as not to shame the imperial command.
+
+@232.0.44
+Good. I can entrust the whole army to you with an easy heart.
+
+@232.0.45
+May you win many more victories.
+
+@232.0.46
+So {00ce:"N"} became the highest authority in the army.
+
+@232.0.47
+{00ce:"N"} reformed army discipline, and in times of trouble led the army himself and settled matters swiftly.
+
+@232.0.48
+The fame and deeds of {00ce:"N"} were known to all within the state, and were a deterrent to those outside it.
+

@@ -1,0 +1,246 @@
+@101.0.0
+View the situation in 212?
+
+@101.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty that had ruled the land for two centuries was failing, worn down by endless revolts and the rise of the warlords.{R}The Court kept only an empty name, and the strong fought each other to win the Central Plains and unite the land.
+
+@101.0.2
+In the 16th year of Jian'an (211), Ma Chao rose in arms with his ally Han Sui, for Cao Cao had killed his father Ma Teng.
+
+@101.0.3
+Bent on revenge, Ma Chao took Chang'an in one stroke and then closed on Tong Pass.
+
+@101.0.4
+Cao Cao met him in the field, but found Ma Chao's mighty cavalry hard to handle and sought to break it by a plot.
+
+@101.0.5
+Cao Cao made a show of friendship toward Han Sui, so that Ma Chao suspected Han Sui of siding with Cao Cao. Han Sui had no choice but to surrender to Cao Cao.
+
+@101.0.6
+Cao Cao's army seized on Han Sui's defection. Ma Chao was routed and fled back to Longxi.
+
+@101.0.7
+With this battle Cao Cao's army entered Guanxi.{R}The lords of the southwest, who had stood neutral, now also felt its threat.
+
+@101.0.8
+Zhang Lu of Hanzhong, which links the Central Plains and Yizhou, feared Cao Cao's advance west most of all.
+
+@101.0.9
+So Zhang Lu planned to seize Yizhou, held by Liu Zhang, to stand against Cao Cao.
+
+@101.0.10
+Liu Zhang saw that Zhang Lu had designs on Yizhou and asked Liu Bei of Jingzhou for help.
+
+@101.0.11
+Liu Bei agreed. He left Guan Yu and Zhuge Liang to hold Jingzhou and set out for Yizhou with Pang Tong.
+
+@101.0.12
+So Liu Bei entered Yizhou, in the 17th year of Jian'an (212).
+
+@101.0.13
+Lord Liu Zhang, you honor me too much by coming out to meet me.
+
+@101.0.14
+Not at all. I am most grateful that you came so far.
+
+@101.0.15
+Now Zhang Lu cannot attack Yizhou.
+
+@101.0.16
+I do not know how to thank you, Lord Liu Bei.
+
+@101.0.17
+You and I are both of the Liu clan, Lord Liu Zhang. It is only right that I help. Please, no ceremony.
+
+@101.0.18
+I will defeat Zhang Lu without fail, so as not to betray your hopes.
+
+@101.0.19
+Now there is hope. Then, Lord Liu Bei, please camp at Fu, on the front line of my lands.
+
+@101.0.20
+Crush Zhang Lu's ambition and protect the lives of the people of Yizhou.
+
+@101.0.21
+Lord Liu Zhang, we are far from Jingzhou. You can imagine how hard it is to supply us.
+
+@101.0.22
+For now we would ask you to provide gold and food.
+
+@101.0.23
+Oh, of course.
+
+@101.0.24
+Then we will send gold and food to Fu.
+
+@101.0.25
+Then I will arrange it!
+
+@101.0.26
+My lord, wait a moment.
+
+@101.0.27
+We must not grant their requests so easily...
+
+@101.0.28
+Enough, both of you.
+
+@101.0.29
+Lord Liu Bei, I am counting on you.
+
+@101.0.30
+As you wish. Leave the rest to us!
+
+@101.0.31
+{055b}, our brother should have reached Chengdu by now!
+
+@101.0.32
+{055b}, our lord has Pang Tong with him, so there is no need to worry.
+
+@101.0.33
+Our task is defense. We must give all our care to holding Jingzhou.
+
+@101.0.34
+You are quite right, {055b}. But what must we do to hold Jingzhou?
+
+@101.0.35
+Stay friends with Sun Quan in the east, and guard against Cao Cao in the north.
+
+@101.0.36
+If we can do that, Jingzhou is perfectly safe.
+
+@101.0.37
+Lord Guan Yu, holding Jingzhou is important, but we must also support our lord.
+
+@101.0.38
+If Liu Zhang should change his mind, we would be cut apart.
+
+@101.0.39
+Zhao Yun has a point too.
+
+@101.0.40
+To support our brother means to build up our strength,
+
+@101.0.41
+and to be ready to give our all when the crisis comes.
+
+@101.0.43
+What!? Liu Bei has answered Liu Zhang's call and camped in Yizhou?
+
+@101.0.44
+Yes. They say Liu Bei has already entered Fu to guard against us.
+
+@101.0.45
+Hmm, this is trouble.
+
+@101.0.46
+My lord, why hesitate? We have only two roads, north or south.
+
+@101.0.47
+Cao Cao or Liu Bei: is it not plain which one we should attack?
+
+@101.0.48
+Hmm. In any case, making enemies of Cao Cao and Liu Bei at once makes no sense.
+
+@101.0.49
+Before we attack, we make peace with one of them. No objections, I trust!
+
+@101.0.50
+What? Liu Bei has answered Liu Zhang's call and entered Yizhou?
+
+@101.0.51
+Yes. It seems Zhang Lu is waiting for a chance to attack Yizhou.
+
+@101.0.52
+They say Liu Zhang invited Liu Bei to guard against Zhang Lu.
+
+@101.0.53
+Liu Zhang is a fool! As if Liu Bei would answer his call for nothing.
+
+@101.0.54
+But now that Liu Bei has split his forces too, Jingzhou's defense is thinner.
+
+@101.0.55
+My lord, Sun Quan and Liu Bei are now nearly our equals in strength. They will be hard to destroy.
+
+@101.0.56
+But Ma Chao, who fled last year, and Zhang Lu, who is stirring now, have no strength to resist us.
+
+@101.0.57
+Should we not conquer them first and then march south?
+
+@101.0.58
+Yes, I agree with Xun You.
+
+@101.0.59
+Xiahou Yuan, you stay in Guanxi and attack Ma Chao and the others.
+
+@101.0.61
+The rest of you, prepare to march south.
+
+@101.0.62
+We cannot let Liu Bei and Sun Quan swagger about forever.
+
+@101.0.63
+You have all heard, I think: Liu Bei has entered Shu at Liu Zhang's request.
+
+@101.0.64
+My lord, Liu Bei has split his forces. Jingzhou must be thinly held.
+
+@101.0.65
+Why not take this chance to seize Jingzhou and weaken Liu Bei?
+
+@101.0.66
+No, that would be wrong. Our lord's sister is married to Lord Liu Bei.
+
+@101.0.67
+To attack an ally because he is weak would stain our name!
+
+@101.0.68
+My lord, Lord Liu Bei stands against Cao Cao's ambition, just as we do.
+
+@101.0.69
+As his friends, we too gain when Lord Liu Bei grows stronger.
+
+@101.0.70
+If we drive Jingzhou into the enemy camp, we make the foolish mistake of fighting in the north and the west at once.
+
+@101.0.71
+Yes. As Lu Su says, fighting two enemies at once is a fool's strategy.
+
+@101.0.72
+But to count on Liu Bei as our ally forever is far too hopeful.
+
+@101.0.73
+For now our enemy is Cao Cao in the north, but the situation may change.
+
+@101.0.74
+I ask you all to work as one and build up our strength.
+
+@101.0.76
+It is infuriating. To think Han Sui would betray us...
+
+@101.0.77
+But I will not give up. Until my father and brothers are avenged, I cannot die in peace.
+
+@101.0.78
+My lord, our army survives, but with less than half of last year's numbers.
+
+@101.0.79
+We could hardly reach Chang'an, let alone punish Cao Cao.
+
+@101.0.80
+Our first task is to gather strength again and form a corps that can stand against Cao Cao's army.
+
+@101.0.81
+No, we are not strong enough to face Cao Cao alone.
+
+@101.0.82
+The best plan would be to join with Zhang Lu of Hanzhong and Liu Zhang of Shu, so that Cao Cao's army is attacked from north and south.
+
+@101.0.83
+Hmm. They say Liu Bei of Jingzhou has entered Shu and now faces Zhang Lu's army.
+
+@101.0.84
+It would be splendid to find a way to use their quarrel.
+

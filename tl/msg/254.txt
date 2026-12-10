@@ -1,0 +1,114 @@
+@254.0.0
+Ruler {00ce:"N"}, afterwards
+
+@254.0.1
+Uniting China is only the beginning of my grand ambition!
+
+@254.0.2
+If the nation is to be strong and prosper forever, it needs gold in plenty.
+
+@254.0.3
+To win that wealth, we march on the Western Regions!
+
+@254.0.5
+Our opponents are foreign peoples. With a different culture, their way of war must differ too.
+
+@254.0.6
+I want to see the wealth and fighting strength of the Western Regions with my own eyes.
+
+@254.0.7
+You will come with me to scout.
+
+@254.0.8
+As you command. With our lives we will{s}
+
+@254.0.9
+guard Your Majesty.
+
+@254.0.10
+guard you, Emperor {00ce:"N"}.
+
+@254.0.11
+Good. Then make ready to depart.
+
+@254.0.13
+To hide all rank, {00ce:"N"} dressed as a traveler and slipped into the Western Regions with a few retainers.
+
+@254.0.14
+(Your Majesty,{s}
+
+@254.0.15
+(Emperor {00ce:"N"},{s}
+
+@254.0.16
+the foreigners' military strength seems great.)
+
+@254.0.17
+(The soldiers are all well drilled. Their fighting power is not to be taken lightly.)
+
+@254.0.18
+(Above all, they have weapons that our country does not.)
+
+@254.0.19
+(Hmm... They look like a hard opponent.)
+
+@254.0.20
+(I will take the Western Regions, whatever the cost.)
+
+@254.0.21
+(Is there no opening to exploit...)
+
+@254.0.22
+(Your Majesty,{s}
+
+@254.0.23
+({00ce:"N"},{s}
+
+@254.0.24
+we may learn something useful from the common folk.)
+
+@254.0.25
+(Yes. Keep your ears open, all of you.)
+
+@254.0.26
+I hear the chief is going to war again.
+
+@254.0.27
+Every war they collect gold and goods from us. Our burden will grow heavier again.
+
+@254.0.28
+Ever since the new chief took over, it has been nothing but war, and our lives grow harder and harder!
+
+@254.0.29
+Lately the build-up of arms has been on no small scale.
+
+@254.0.30
+Another levy would be the same as seizing everything we own!
+
+@254.0.31
+Ah...! That hateful chief, how much must he squeeze from us before he is satisfied?
+
+@254.0.32
+(This chief seems to be none too well liked.)
+
+@254.0.33
+(Making use of the people's feelings here may work...)
+
+@254.0.34
+(Stir up the common folk, throw the city into turmoil, and strike in the confusion.)
+
+@254.0.35
+(We return at once and have the Tactician draw up a plan of battle.)
+
+@254.0.36
+For our nation to prosper forever, the wealth of the Western Regions must be ours!
+
+@254.0.37
+Officers, we march!
+
+@254.0.38
+Dreaming of ruling the Western Regions, {00ce:"N"} set out from {011e:"N"}.
+
+@254.0.39
+But subduing the foreign peoples proved far harder than {00ce:"N"} had ever foreseen...
+

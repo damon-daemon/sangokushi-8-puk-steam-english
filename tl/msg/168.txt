@@ -1,0 +1,51 @@
+@168.0.0
+{055b}, we hold the Emperor and control the capital,
+
+@168.0.1
+but Luoyang today lies in ruins. It is not a fit place to protect the Emperor.
+
+@168.0.2
+So I have a proposal: what of moving the capital?
+
+@168.0.3
+Hm. True, restoring Luoyang will take time, and the people are uneasy.
+
+@168.0.4
+Then where do you think the capital should move?
+
+@168.0.5
+Xuchang in Yuzhou is near Luyang. Its trade thrives, and it can serve as a capital.
+
+@168.0.6
+The house of Cao is of the Earth element, and seen from Luoyang, Xuchang lies in the direction of Earth.
+
+@168.0.7
+If we move there, your great cause is sure to flourish.
+
+@168.0.8
+{00ce:"N"},{R}move the capital to Xuchang?{R}Move it{R}Do not move it
+
+@168.0.9
+You speak well, {055b}. I think as you do.
+
+@168.0.10
+Good. Tomorrow I will petition His Majesty to move the capital to Xuchang.
+
+@168.0.11
+And I will show the whole land that I am the Emperor's protector.
+
+@168.0.12
+As you command. I will prepare the move to Xuchang at once!
+
+@168.0.13
+In Month {01dd} of {01dc}, {00ce:"N"} resolutely moved the capital to Xuchang.
+
+@168.0.15
+There is much sense in what you say, {055b}. But if I force a move, the lords across the land will not keep silent.
+
+@168.0.16
+For now it is better to restore Luoyang, step by steady step!{05d9}
+
+@168.0.17
+{00ce:"N"} gave up the idea of moving the capital to Xuchang.
+

@@ -1,0 +1,66 @@
+@261.0.0
+Prefect {00ce:"N"}, afterwards
+
+@261.0.1
+{00ce:"N"}, here to attend you.
+
+@261.0.2
+I have summoned you today for one reason only.
+
+@261.0.3
+I wish to speak with you about your post from now on.
+
+@261.0.4
+I hear you are well spoken of as Prefect and seem to have won the Trust of the people.
+
+@261.0.5
+So I would have you stay on as Prefect there.
+
+@261.0.6
+I am most grateful.
+
+@261.0.7
+To work for the good of the people in a place I know well is my dream.
+
+@261.0.8
+Good. I look to you to govern well.
+
+@261.0.10
+{00ce:"N"}, what was decided?
+
+@261.0.11
+{00ce:"N"}, you will stay on as Prefect of {011e:"N"}, surely.
+
+@261.0.12
+Yes, just as you say. I am to continue as Prefect of {011e:"N"}.
+
+@261.0.13
+{00ce:"N"}, congratulations.
+
+@261.0.14
+As long as you are here, {00ce:"N"}, {011e:"N"} will stay at peace.
+
+@261.0.15
+I too am glad that I can do my part for {011e:"N"}.
+
+@261.0.16
+To make {011e:"N"} more prosperous still, I need the support of you all.
+
+@261.0.17
+If you need help, you have only to say so!
+
+@261.0.18
+I will give it my all!
+
+@261.0.19
+If you are ever in difficulty, do not hold back. Tell me freely.
+
+@261.0.20
+Let us join hands and build a prosperous city together.
+
+@261.0.21
+Staying on as Prefect after the unification, {00ce:"N"} listened closely to the voice of the people and spared no effort for the growth of {011e:"N"}.
+
+@261.0.22
+{00ce:"N"} governed well and was deeply loved by the people. In time, people from nearby cities even moved there to settle.
+

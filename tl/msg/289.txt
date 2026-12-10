@@ -1,0 +1,198 @@
+@289.0.0
+{00d0:"N"}, child of {00ce:"N"}, is coming to the age of mischief.
+
+@289.0.1
+One day...
+
+@289.0.2
+How is {00d0:"N"} these days? Playing with plenty of spirit?
+
+@289.0.5
+Oh yes, simply bursting with energy.
+
+@289.0.6
+But always getting into fights with the neighborhood children...
+
+@289.0.7
+A little rascal, and quite a headache.
+
+@289.0.8
+But always getting into fights with the boys...
+
+@289.0.9
+A naughty girl, and truly a headache.
+
+@289.0.10
+A story is all it takes to make that child happy,
+
+@289.0.11
+so I often tell one before bedtime.
+
+@289.0.13
+so I often tell a story before bedtime.
+
+@289.0.14
+Always playing outside with friends... Truly full of energy.
+
+@289.0.15
+A little precocious, always in front of the mirror pretending to put on makeup...
+
+@289.0.16
+What is one to do?
+
+@289.0.18
+Playing in good health every day.
+
+@289.0.19
+But always getting into fights with the children around here...
+
+@289.0.23
+A story is enough to make that child happy,
+
+@289.0.27
+Always off playing everywhere with friends... Truly full of energy.
+
+@289.0.28
+A little precocious, always in front of the mirror copying how grown-ups put on makeup...
+
+@289.0.31
+Hahaha, yes, the child is nearly five now.
+
+@289.0.32
+Almost the age to take an interest in all sorts of things.
+
+@289.0.35
+Yes, come to think of it, the child is already five.
+
+@289.0.37
+But... there is one thing that troubles me...
+
+@289.0.38
+Our little prankster killed the carp in the pond.
+
+@289.0.39
+Never doing as told, and always scribbling in the books.
+
+@289.0.41
+Our little prankster scratched the mirror.
+
+@289.0.42
+But... the troubling thing is...
+
+@289.0.43
+Our little mischief-maker killed the carp in the pond.
+
+@289.0.46
+Our little rascal broke the mirror.
+
+@289.0.47
+What! Where is {00d0:"N"} now?
+
+@289.0.50
+Outside.
+
+@289.0.52
+Oh, {00d0:"N"}, how goes it? Having fun?
+
+@289.0.53
+Oh, {00d0:"N"}, how you have grown.
+
+@289.0.54
+Oh, {00d0:"N"}, how is it? Are you having fun?
+
+@289.0.55
+Yes, {055b}!
+
+@289.0.57
+Oh, good, good. Mm, mm...
+
+@289.0.58
+Mm, mm, good, good...
+
+@289.0.59
+I am so glad...
+
+@289.0.60
+The carp in the pond is dead. Do you know why, {00d0:"N"}?
+
+@289.0.61
+The carp is the guardian spirit of our house. Whoever killed it did a shameful thing.
+
+@289.0.66
+Several books have been dirtied. Do you know why, {00d0:"N"}?
+
+@289.0.67
+Books are the tools that pass knowledge on to us. Whoever dirtied them did a shameful thing.
+
+@289.0.75
+Books are the tools that hand knowledge down to us. Whoever dirtied them did a shameful thing.
+
+@289.0.78
+Mother's mirror has been scratched. Do you know why, {00d0:"N"}?
+
+@289.0.79
+A mirror reflects the image of all things. Whoever scratched it did a shameful thing.
+
+@289.0.82
+My mirror has been scratched. Do you know why, {00d0:"N"}?
+
+@289.0.84
+Um... I don't know...
+
+@289.0.85
+Is that so... You don't remember? ...
+
+@289.0.86
+{00d0:"N"}! You dare lie to your father!
+
+@289.0.87
+It was your doing, {00d0:"N"}. I have already heard it from your mother.
+
+@289.0.88
+... You don't remember?
+
+@289.0.89
+{00d0:"N"}! You dare lie to your mother?
+
+@289.0.90
+It was your doing, {00d0:"N"}. I have already heard it from your father!
+
+@289.0.91
+...{055b}, please forgive me. {00d0:"N"} did it...
+
+@289.0.92
+Good. I am glad you told the truth.
+
+@289.0.93
+Never take a life lightly. Keep that in your heart.
+
+@289.0.97
+Do not take a life lightly. Keep that in your heart.
+
+@289.0.99
+No more pranks like this.
+
+@289.0.104
+Good. I am glad you told the truth.
+
+@289.0.111
+Mother is at a loss without a mirror. Let us go and buy a new one together.
+
+@289.0.113
+Mother is at a loss without a mirror. Let us go and buy a new one together.
+
+@289.0.115
+Come, let us go and buy a new mirror together.
+
+@289.0.116
+Yes... {055b}.
+
+@289.0.117
+Good, what a good child you are, {00d0:"N"}.
+
+@289.0.118
+Mm, what a good child you are, {00d0:"N"}.
+
+@289.0.119
+Hahaha, what a good child you are, {00d0:"N"}.
+

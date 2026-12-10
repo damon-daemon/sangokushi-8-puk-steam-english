@@ -1,0 +1,45 @@
+@159.0.0
+In Month {01dd} of {01dc}, the five officers {00cf:"N"}, {00d0:"N"}, {00d1:"N"}, {00d2:"N"} and {00d3:"N"} were summoned by {00ce:"N"}.
+
+@159.0.1
+Welcome, all of you.
+
+@159.0.2
+You who are gathered here are the mainstay of my army.
+
+@159.0.3
+To reward your services, I wish to grant you 1000 gold and the title of Five Tiger Generals.
+
+@159.0.4
+Oh, the Five Tiger Generals! A mighty name indeed!
+
+@159.0.5
+Oh, the Five Tiger Generals?
+
+@159.0.6
+It is a title that befits you. Please accept it!
+
+@159.0.7
+We accept with all respect!
+
+@159.0.8
+We will bring no shame on the title of Five Tiger Generals.
+
+@159.0.9
+Leave the affairs of war to us from now on as well!
+
+@159.0.10
+Mm, I expect great things!
+
+@159.0.11
+Ooh!
+
+@159.0.13
+{00cf:"N"}, {00d0:"N"}, {00d1:"N"}, {00d2:"N"} and {00d3:"N"} received the title of Five Tiger Generals and 1000 gold.
+
+@159.0.14
+The Five Tiger Generals learned the skill "Majesty".
+
+@159.0.15
+The Fame of {00cf:"N"}, {00d0:"N"}, {00d1:"N"}, {00d2:"N"} and {00d3:"N"} rose by 300.
+

@@ -1,0 +1,141 @@
+@285.0.0
+That day, the house of {00ce:"N"} was full of tension and hope.
+
+@285.0.1
+The heir of {00ce:"N"} was about to be born.
+
+@285.0.2
+That day, the house of {00cf:"N"} was full of tension and hope.
+
+@285.0.3
+The heir of {00cf:"N"} was about to be born.
+
+@285.0.4
+{00ce:"N"}! The child is born!
+
+@285.0.5
+A very healthy boy.
+
+@285.0.6
+A very lovely girl.
+
+@285.0.7
+Oh! Is that so!
+
+@285.0.8
+I want to see my child with my own eyes right now.
+
+@285.0.9
+Is {00cf:"N"} well? All is fine?
+
+@285.0.12
+{00cf:"N"} is well. All is fine.
+
+@285.0.13
+It was an easy birth, so there is strength enough to talk.
+
+@285.0.14
+The boy is being bathed. You can see him in a moment.
+
+@285.0.15
+The girl is being bathed. You can see her in a moment.
+
+@285.0.16
+{00ce:"N"}, congratulations.
+
+@285.0.17
+On behalf of everyone, I offer you our good wishes.
+
+@285.0.18
+{055b}, my heartfelt congratulations.
+
+@285.0.19
+As the matchmaker for the two of you, I am as glad as if it were my own joy.
+
+@285.0.20
+I am overjoyed!
+
+@285.0.21
+Then I will go and see my child at once.
+
+@285.0.22
+Thank you. Then I will go and see my child now.
+
+@285.0.23
+Let me have a good look. Oh, what a healthy child.
+
+@285.0.24
+{00cf:"N"}, you have done a great thing!
+
+@285.0.25
+The child was born safely, so I am at ease.
+
+@285.0.26
+What kind of child will this grow up to be...?
+
+@285.0.27
+Let the two of us raise this child together, with one heart.
+
+@285.0.28
+This child will surely not disappoint our hopes.
+
+@285.0.29
+Now, what name shall we choose?
+
+@285.0.30
+{00ce:"N"}, in truth I have already thought of one.
+
+@285.0.31
+Let us name this child...
+
+@285.0.36
+Let the two of us raise this child with all our care.
+
+@285.0.39
+{00ce:"N"}, in truth I have already thought about it.
+
+@285.0.41
+{00ce:"N"},{R}please give this boy a name.
+
+@285.0.42
+{00cf:"N"},{R}please give this boy a name.
+
+@285.0.43
+{00ce:"N"},{R}please give this girl a name.
+
+@285.0.44
+{00cf:"N"},{R}please give this girl a name.
+
+@285.1.0
+How about {00d0:"N"}?
+
+@285.1.1
+Oh, {00d0:"N"}, a fine name. My child, {00d0:"N"}, grow up strong and healthy.
+
+@285.1.4
+Being the child of you two,{s}
+
+@285.1.5
+this will surely be a clever child.
+
+@285.1.6
+this will surely be a brave child.
+
+@285.1.7
+this will surely be a gifted child.
+
+@285.1.8
+this will surely be a child whom all respect.
+
+@285.1.9
+this will surely be a beautiful child.
+
+@285.1.10
+this will surely be a child of noble bearing.
+
+@285.1.11
+{00d0:"N"}, child of {00ce:"N"}, was born in {008e:"N"}.
+
+@285.1.12
+{00d0:"N"}, child of {00cf:"N"}, was born in {008f:"N"}.
+

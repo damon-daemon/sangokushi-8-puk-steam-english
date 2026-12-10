@@ -1,0 +1,93 @@
+@211.0.0
+A month after his first visit, Liu Bei again led Guan Yu and Zhang Fei to Zhuge Liang's thatched cottage in Longzhong.
+
+@211.0.1
+You must be Master Kongming. I am honored to meet you.
+
+@211.0.2
+...You have the wrong man. And you are?
+
+@211.0.3
+This is Liu Bei Xuande, who came to call on Master Zhuge last month.
+
+@211.0.4
+Is that so? Forgive my rudeness.
+
+@211.0.5
+I am Zhuge Jun. Zhuge Liang is my elder brother.
+
+@211.0.6
+I see. Then please announce me to the master!
+
+@211.0.7
+I am sorry. My brother went out with his friend Cui Zhouping just three days ago.
+
+@211.0.8
+Ah, so that is how it is.
+
+@211.0.9
+The brother is out. Nothing for it but to go back.
+
+@211.0.10
+I will tell my brother of your visit.
+
+@211.0.11
+Perhaps my brother will call on you, Master Liu Bei.
+
+@211.0.12
+No, no. I will come in person again another day.
+
+@211.0.13
+I would like to borrow brush and paper to leave the master a note.
+
+@211.0.14
+Of course. Please come in.
+
+@211.0.15
+In his note Liu Bei poured out his grief at this age of rival warlords, and his wish to bring about an age of peace in which the people could live and work in safety.
+
+@211.0.16
+To that end, he wrote, he hoped for Zhuge Liang's help. Leaving the note, Liu Bei and his men departed from Longzhong.
+
+@211.0.17
+A few days after Liu Bei's visit, Zhuge Liang came home.
+
+@211.0.18
+Welcome back, Brother.
+
+@211.0.19
+Ah, you are back too. I am glad everyone is safe and well.
+
+@211.0.20
+Xiaoyu, did anyone come while I was away?
+
+@211.0.21
+Master Shi Guangyuan and Master Meng Gongwei came. And also...
+
+@211.0.22
+Lord Liu Bei Xuande came to call on you, Brother. This was already the second time.
+
+@211.0.23
+Lord Liu Bei Xuande... Hm...
+
+@211.0.24
+He said he would come again, and he left a letter.
+
+@211.0.25
+Brother, why not call on Master Liu Bei yourself next time?
+
+@211.0.26
+Hm. First let me see the letter Master Liu Bei left!
+
+@211.0.27
+Xiaoyu, where is the letter?
+
+@211.0.28
+I will bring it at once.
+
+@211.0.29
+The letter showed his grief at the people's suffering and spoke earnestly of his wish to end the age of war.
+
+@211.0.30
+This was Zhuge Liang's own ideal. Only Liu Bei is a lord who would give himself for the people... Zhuge Liang was deeply moved.
+

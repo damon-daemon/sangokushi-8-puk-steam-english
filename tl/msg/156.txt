@@ -1,0 +1,72 @@
+@156.0.0
+{055b}, the dream of uniting the realm has come true at last.
+
+@156.0.2
+Mm. That we have such an age of peace is thanks to all of you.
+
+@156.0.5
+No, we did no more than carry out our duty.
+
+@156.0.6
+This is wholly the fruit of Your Majesty's kindness and virtue.
+
+@156.0.7
+We did no more than lend Your Majesty our trifling strength.
+
+@156.0.8
+To serve a wise ruler like you, {055b}, is all we wish for.
+
+@156.0.9
+To serve a wise ruler like you is all we wish for.
+
+@156.0.10
+No, ending the age of chaos was only one part of our mission.
+
+@156.0.11
+In the history of {01d7:01000000}, the truly important time begins now.
+
+@156.0.14
+No, ending the age of chaos was only one part of my mission.
+
+@156.0.16
+We should take the Han as a mirror.
+
+@156.0.17
+Let us learn from the failure of the Han and create new laws and a new order.
+
+@156.0.20
+The realm is at peace for now, yet on the borders there remain many who do not bow to us.
+
+@156.0.21
+Your Majesty has only to give the order, and I will march at once to subdue them.
+
+@156.0.22
+{055b}, the realm is at peace, yet on the borders there remain many who do not bow to us.
+
+@156.0.23
+If you leave it to me, I will gladly march at once to subdue them.
+
+@156.0.24
+No. To send out troops lightly would only drain the state and trouble the people.
+
+@156.0.25
+I wish to trade in peace with foreign lands and prosper together.
+
+@156.0.28
+A wise judgment indeed. Then we must strengthen our preparations for a sphere of trade.
+
+@156.0.30
+Mm. Beyond that, we will need men of talent skilled in both war and government.
+
+@156.0.32
+I know it is hard on you all. But for the prosperity of the next generation, now is the crucial moment.
+
+@156.0.33
+Go on giving your all for me and for the people!
+
+@156.0.38
+We will do our utmost not to fail Your Majesty's hopes.
+
+@156.0.39
+We will do our utmost to make your wish come true, {055b}.
+

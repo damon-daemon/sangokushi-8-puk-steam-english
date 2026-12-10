@@ -1,0 +1,192 @@
+@112.0.0
+View the situation in 223?
+
+@112.0.1
+In the age of the Three Kingdoms that followed the Eastern Han, China was divided among three mighty forces.{R}"Wei" held the north and ruled the northern half of the land.{R}"Shu" held Sichuan in the southwest.{R}"Wu" governed Jiangdong in the southeast.{R}The history of wars that washed blood with blood showed no sign of ending. No dynasty united the realm, and the age of chaos went on.
+
+@112.0.2
+In the 1st year of Zhangwu of Shu (221), Liu Bei invaded Jingzhou to defeat Sun Quan of Wu and avenge Guan Yu and Zhang Fei, his sworn brothers in life and death.
+
+@112.0.3
+Sun Quan met him, but the army of Shu, bent on revenge, was in high spirits. Liu Bei's army cut down its foes one by one and surged on in swift, fierce attacks.
+
+@112.0.4
+Driven to the brink, Sun Quan named Lu Xun to the post of Lu Meng, the hero of the taking of Jingzhou, and entrusted him with command.
+
+@112.0.5
+Lu Xun fortified his positions and fought a war of attrition. Then the summer heat set in, and Liu Bei made camp in the shade of the wooded hills.
+
+@112.0.6
+Lu Xun had been waiting for Liu Bei to enter the woods. He turned at a stroke from holding out to a surprise attack and burned the camps of Shu on every hill.
+
+@112.0.7
+Liu Bei's camps, their morale worn down by the long standoff, were engulfed in hellfire, and the defeat was crushing. Many officers and men gave their lives to protect Liu Bei.
+
+@112.0.8
+After his great victory Lu Xun, fearing an attack by Wei from behind, soon withdrew. So ended the Battle of Yiling.
+
+@112.0.9
+Liu Bei escaped by luck to Baidicheng in Yong'an, but his grief for so many loyal and brave men would not heal, and he died of illness in Month 4 of the 1st year of Jianxing of Shu (223).
+
+@112.0.10
+After Liu Bei's death Liu Chan took the throne, but the great defeat at Yiling had plainly sapped the state's strength.
+
+@112.0.11
+The great army of Shu had driven Wu to the brink, yet a year later Shu itself stood under threat of invasion.
+
+@112.0.12
+The army of Shu was routed at Yiling. Liu Bei has died at Baidicheng. His heir Liu Chan is still a child.
+
+@112.0.13
+As things stand, I would destroy Shu in one stroke and then attack Wu. What do you say?
+
+@112.0.14
+Your Majesty, Liu Bei is dead, but Shu has Zhuge Liang. He must never be taken lightly.
+
+@112.0.15
+No, no, now is a once-in-a-lifetime chance to destroy Shu!
+
+@112.0.16
+Shu's rule is not secure: in Nanzhong the Nanman king Meng Huo has risen in revolt.
+
+@112.0.17
+If we attack at the same time as the armies of Sun Quan and Meng Huo, Shu is finished.
+
+@112.0.18
+But Sun Quan and the others may not help us.
+
+@112.0.19
+We once invaded Wu while Lu Xun was away. Sun Quan must be on his guard against us!
+
+@112.0.20
+Even if Sun Quan and the others do not attack, Liu Chan must spread his troops over every front.
+
+@112.0.21
+With Shu's strength as it is now, sending enough troops everywhere will be very hard.
+
+@112.0.22
+Now is the time to retake Hanzhong and invade Shu. My lords, prepare to set out!
+
+@112.0.24
+Lu Xun, splendidly fought! Your ability does not merely match that of Zhou Yu and Lu Meng, it surpasses it!
+
+@112.0.25
+From this day on, serve me well at my side.
+
+@112.0.26
+You praise me too highly. We won because every officer and man fought with all his might.
+
+@112.0.27
+Please do not forget to reward them.
+
+@112.0.28
+Hm, you are right.
+
+@112.0.29
+As to our course from here: Lu Xun, how do you think we should set it?
+
+@112.0.30
+In Shu the emperor has changed and the state is weakened. For now it will send no army far afield.
+
+@112.0.31
+And in Nanzhong Meng Huo has risen in revolt. They must put down his disorder.
+
+@112.0.32
+Wei, meanwhile, took no part in the fight for Jingzhou, and its strength is ample.
+
+@112.0.33
+So I believe Wei will be the next to move: it will try to destroy Shu in one stroke.
+
+@112.0.34
+Hm. Then how should we act?
+
+@112.0.35
+Shu has Zhuge Kongming. Even short of troops, it can withstand Wei's attack.
+
+@112.0.36
+But if Wei wins and destroys Shu, we will not be able to stand against Wei.
+
+@112.0.37
+So if Shu has the upper hand, we need only let the two of them fight.
+
+@112.0.38
+But if Shu is losing, should we not enter western Sichuan first and take Shu ourselves?
+
+@112.0.39
+Hm, I understand.
+
+@112.0.40
+For the battles that will follow one upon another, we must build up our strength well and be ready.
+
+@112.0.42
+From this day Liu Chan, in place of his late father, is Emperor of Shu.
+
+@112.0.43
+I hope you will all assist and help me as you did in my father's time.
+
+@112.0.45
+Our state of Shu lost a great part of its troops in the defeat at Yiling.
+
+@112.0.46
+And in Nanzhong Meng Huo has risen and is building a force of his own.
+
+@112.0.47
+Chancellor, my second father, tell me: what should we do now?
+
+@112.0.48
+Your Majesty, our plight is a fine chance for the other states. We should prepare without delay.
+
+@112.0.49
+The one that will attack for now is Wei, which has kept its troops,
+
+@112.0.50
+but we must also guard against Meng Huo and Sun Quan of Wu.
+
+@112.0.51
+H-how do we guard against them?
+
+@112.0.52
+Let Ma Chao hold the north on his own, and give Hanzhong to Zhao Yun to defend.
+
+@112.0.53
+Let Wei Yan deal with Meng Huo and give Yong'an to Li Yan. Then every side is covered.
+
+@112.0.54
+Zhang Bao and Guan Xing shall form a mobile force, ready to reinforce any front. Is that not a complete plan?
+
+@112.0.55
+You have thought it through so deeply, Chancellor, that I have no objection.
+
+@112.0.56
+Then the army shall be placed as the Chancellor says. All of you, prepare accordingly.
+
+@112.0.57
+As you command. We will prepare at once!
+
+@112.0.58
+Liu Bei of Shu is dead, and that son of his, Liu Chan, is still a child.
+
+@112.0.59
+We were never Liu Bei's people. Why should we obey the suckling Liu Chan!
+
+@112.0.60
+I hear Shu was no match for Sun Quan of Jiangdong and its army has withered.
+
+@112.0.61
+Now Cao Pi of Wei will attack as well, so they will have their hands full.
+
+@112.0.62
+Then can we not beat Shu?
+
+@112.0.63
+No, no. I hear Shu's great strategist Zhuge Liang is full of wisdom and schemes.
+
+@112.0.64
+We must not be careless.
+
+@112.0.65
+Bah, I hear it is not that Zhuge Liang is so strong: his opponents were just too weak!
+
+@112.0.66
+Hmph! If he shows himself before me, I'll twist his head off with my own hands!
+

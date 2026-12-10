@@ -1,0 +1,63 @@
+@135.0.0
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned by Emperor Ling and went to the palace.
+
+@135.0.1
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned by Emperor Shao and went to the palace.
+
+@135.0.2
+In Month {01dd} of {01dc}, {00ce:"N"} was summoned by Emperor Xian and went to the palace.
+
+@135.0.3
+{00ce:"N"}, you now hold most of the land in your hand.
+
+@135.0.4
+The one to win the realm can be none but you. Everyone knows it.
+
+@135.0.5
+I too must now accept that the Han's allotted span has run out.
+
+@135.0.6
+Oh? Then Your Majesty has resolved to abdicate?
+
+@135.0.7
+The Han will perish by my hand. I wrong my ancestors, yet Heaven's mandate cannot be defied.
+
+@135.0.8
+I wish to yield the realm to you. I hope you will love the people as your children and keep them ever at peace.
+
+@135.0.9
+Your Majesty is wise indeed.
+
+@135.0.10
+From now on, leave the affairs of the realm to me!
+
+@135.0.11
+{s}Your Majesty may go and enjoy the rest of your days in peace.
+
+@135.0.12
+{s}Your Majesty may go and enjoy the rest of your days in peace.
+
+@135.0.13
+Very well. I leave it to you from now on.
+
+@135.0.14
+Good. Leave everything to me!
+
+@135.0.15
+{00ce:"N"} received the abdication of Emperor Ling and took the throne as the new Emperor.
+
+@135.0.16
+{00ce:"N"} received the abdication of Emperor Shao and took the throne as the new Emperor.
+
+@135.0.17
+{00ce:"N"} received the abdication of Emperor Xian and took the throne as the new Emperor.
+
+@135.0.18
+{00ce:"N"} named the dynasty "{01d7:02000000}".
+
+@135.0.19
+{00ce:"N"} obtained the Imperial Seal.
+
+@135.0.20
+{00ce:"N"}'s Fame rose by 2000.
+

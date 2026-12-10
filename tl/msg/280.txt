@@ -1,0 +1,1200 @@
+@280.0.0
+To put down the Nanman who had risen against Shu, Zhuge Liang captured and released Meng Huo, King of the Nanman, seven times.
+
+@280.0.1
+The Nanman people swore allegiance to Shu. With nothing left to fear in his rear, Kongming began the Northern Campaign.
+
+@280.0.2
+Facing him was the Wei commander Xiahou Mao, son of the famed Xiahou Yuan and adopted son of Xiahou Dun.
+
+@280.0.3
+He has never seen real battle. We need not worry about facing Xiahou Mao.
+
+@280.0.4
+Our troops are few beside the enemy's strength, but this is a battle we will surely win.
+
+@280.0.5
+We must win this first battle. All the fighting to come depends on it.
+
+@280.0.7
+I hear Xiahou Mao has found a fierce warrior named Han De.
+
+@280.0.8
+I will go and cut him down, and show them what our army can do.
+
+@280.0.9
+Good. I look forward to seeing young Guan Xing and Zhang Bao win merit, too...
+
+@280.0.12
+Branch condition{R}- Capture Xiahou Mao
+
+@280.1.0
+So you are Zhao Yun! You are no match for me. Out of my way, now!
+
+@280.2.0
+You fool, you do not know your place. What can you do? Go and call out your commander.
+
+@280.3.0
+Lord Xiahou Mao need not lift a hand. I, Han De, will take you myself!
+
+@280.4.0
+Hmph, worthless. Hey! Who is my next opponent?
+
+@280.5.0
+The Morale of the Wei units fell by 5.
+
+@280.6.0
+I had heard that Zhao Yun was the famous hero of Changban, but...
+
+@280.6.1
+I never thought he would be this fierce. Cheng Wu, have you a plan?
+
+@280.7.0
+As I see it, Zhao Yun is nothing but a reckless brawler.
+
+@280.7.1
+Let us catch him with a trick.
+
+@280.8.0
+The officers in Xiahou Mao's camp began to devise a way to capture Zhao Yun.
+
+@280.8.1
+They decided to lure him out, surround him on all sides, and take him prisoner.
+
+@280.8.2
+At once a troop was sent out to provoke Zhao Yun.
+
+@280.9.0
+Hm? Here again? Hmph, a petty trick! Watch me seize Xiahou Mao!
+
+@280.10.0
+Zhao Yun charged out. The Wei troops could not hold and fled in a panic, and Zhao Yun pressed the pursuit.
+
+@280.10.1
+But by the time he saw that something was wrong, his way back was cut off. Worse, the enemy had him surrounded on all sides.
+
+@280.10.2
+Zhao Yun's unit fell into confusion.
+
+@280.11.0
+General! Are you unharmed?
+
+@280.12.0
+I heard General Zhao Yun was in danger and rushed here at once. I am glad you are safe!
+
+@280.13.0
+Oh, if it isn't Zhang Bao and Guan Xing! I am glad you came.
+
+@280.13.1
+You are both still young, but your skill at arms is in no way below your fathers'.
+
+@280.13.2
+I cannot let myself be outdone. I must win some merit too!
+
+@280.14.0
+Zhao Yun's unit recovered its Morale.{R}The Morale of the Shu units rose by 10.
+
+@280.15.0
+Hey, if you mean to block my way, you had better be ready for it!
+
+@280.16.0
+So you are Zhang Fei's son. Do not think your father's name will frighten anyone!
+
+@280.17.0
+I, Zhang Bao, have slain the enemy officer Xue Ze!
+
+@280.18.0
+And what are you? Do you want a taste of my Green Dragon Crescent Blade?
+
+@280.19.0
+That weapon is your father's keepsake, is it? Run home with your tail between your legs before you disgrace his name!
+
+@280.20.0
+I am Guan Xing, son of Guan Yu! I have taken the head of the Wei officer Dong Xi!
+
+@280.21.0
+Why is this battle going so badly? The Shu army is a hard enemy indeed!
+
+@280.21.1
+This is not my fault. I have had enough, retreat! Do as you please, all of you!
+
+@280.22.0
+Xiahou Mao's unit seems to be preparing to retreat and leave the field.
+
+@280.23.0
+Ah... it's no use! I will die if this goes on. Back to Chang'an, quickly!
+
+@280.24.0
+Sir, the road back to Chang'an has been cut by the Shu army...
+
+@280.25.0
+Wh-what!? Ah, I must get away somehow. Tianshui, we go to Tianshui!
+
+@280.26.0
+Xiahou Mao retreated.{R}The Shu army is victorious.
+
+@280.27.0
+Damn it, what is going on? Why is the Wei army so feeble?
+
+@280.27.1
+Ah, why must I be so unlucky...
+
+@280.27.2
+I do not want to die here. I am still young...
+
+@280.28.0
+That is no way for a commander to behave.
+
+@280.28.1
+To entrust an army to such a man is a jest carried too far.
+
+@280.28.2
+He cannot even run away properly. Still, he may be worth something in a bargain. We will keep him as a hostage...
+
+@280.29.0
+Xiahou Mao was captured.{R}The Shu army is victorious.
+
+@280.30.0
+The first battle of the Northern Campaign was fought at Mount Fengming. The opponent was Xiahou Mao, son of the famed Xiahou Yuan and adopted son of Xiahou Dun.
+
+@280.30.1
+But Xiahou Mao, who had never seen real battle, was no match for Zhuge Liang, and was captured with ease.
+
+@280.30.2
+Later, in the attack on Tianshui, the Shu army used him as a bargaining chip to win another young officer over to Shu.
+
+@280.30.3
+The man who became a Shu officer in place of the useless Xiahou Mao was named Jiang Wei. Kongming called him the Qilin child.
+
+@280.31.0
+A Wei army led by Xiahou Mao, a commander who had never seen real battle, was no match for Zhuge Liang.
+
+@280.31.1
+Badly beaten, Xiahou Mao found his road back to Chang'an cut off and had no choice but to flee to Tianshui.
+
+@280.31.2
+Zhuge Liang, for his part, also marched on Tianshui to secure the ground in his rear.
+
+@280.32.0
+Zhuge Liang failed to win the first battle of his Northern Campaign.
+
+@280.32.1
+Beaten by a Wei commander who knew nothing of war, his Northern Campaign met with a setback at its very start.
+
+@280.32.2
+The gap between the strength of Shu and Wei was too wide. Kongming's power alone could no longer turn the tide.
+
+@280.33.0
+After his victory at Mount Fengming, Zhuge Liang marched not on Chang'an but on Tianshui.
+
+@280.33.1
+One reason was that the beaten Xiahou Mao had fled to Tianshui. But there was also another, truer purpose.
+
+@280.33.2
+By taking the strongholds around Tianshui one by one, he would build up the strength of Shu: Zhuge Liang was preparing his Northern Campaign for a long war.
+
+@280.33.3
+For a small village like this, surely there is no need to send the main force...
+
+@280.33.4
+With my troops alone I could have it in hand within ten days.
+
+@280.33.5
+No. It is not a place that can be taken so easily.
+
+@280.33.6
+Besides, force of arms alone will not bring the people here over to Shu.
+
+@280.33.7
+I see. You are quite right.
+
+@280.33.8
+Even if we catch Xiahou Mao, he is worth little.
+
+@280.33.9
+To win the hearts of the people: that alone is the aim of this battle. Do you understand?
+
+@280.33.12
+Branch condition{R}- Jiang Wei submits
+
+@280.34.0
+You whelp, who do you think you are!
+
+@280.35.0
+Wei Yan, I have heard your name. If you want to know my skill, come and try me!
+
+@280.36.0
+Hmph, running away? We have not settled this yet!
+
+@280.37.0
+Oh, I see. You mean to spring an ambush on me? I will not fall for it. Retreat!
+
+@280.37.1
+(Orders or not, a feigned retreat is a sorry business. Still, that young man is truly formidable...!)
+
+@280.38.0
+The Morale of Wei Yan's unit fell by 5.{R}The Morale of all Wei units rose by 5.
+
+@280.39.0
+Halt! Enemy general Zhao Yun, I would test myself against you!
+
+@280.40.0
+You are young, do not be in such a hurry to die. But if you wish to, then come at me!
+
+@280.41.0
+Truly Zhao Zilong of Changshan. To defeat you is far too hard.
+
+@280.42.0
+To think there is such a master of the spear! He is the equal of me, Zhao Yun...
+
+@280.43.0
+The Morale of Zhao Yun's unit fell by 5.{R}The Morale of the Wei units rose by 5.
+
+@280.44.0
+Hearing that a great Shu army was approaching, Jiang Wei drew up his lines outside the castle to meet the enemy.
+
+@280.44.1
+He hid many men in ambush outside the walls and waited patiently for the enemy to draw near. And at last the moment came...
+
+@280.45.0
+Ha, the Shu army has walked right in, knowing nothing. Men, at them!!
+
+@280.46.0
+Suddenly surrounded by enemy soldiers on all sides, the Shu army fell into hopeless disorder.
+
+@280.46.1
+The Shu units near the fort fell into confusion.
+
+@280.47.0
+What a surprise... He is an enemy, yet I cannot help but admire him...!
+
+@280.48.0
+Now that it has come to this, there is no point in staying here.
+
+@280.48.1
+Take the short way back into the castle. Hurry!!
+
+@280.49.0
+Jiang Wei's unit withdrew into the castle.
+
+@280.50.0
+Now that it has come to this... let us show them that we will fight to the end.
+
+@280.50.1
+Charge!!
+
+@280.51.0
+Young man, why are you in such a hurry to throw your life away?
+
+@280.51.1
+All can see your loyalty. There is no shame in surrender.
+
+@280.52.0
+Jiang Wei ignored Zhuge Liang's call. Resolved to fight to the death, he launched a final charge. But...
+
+@280.52.1
+His mother appeared before him, guarded by Wei Yan's men.
+
+@280.53.0
+M-Mother...
+
+@280.53.1
+...I have nothing to say. I leave it to fate.
+
+@280.54.0
+Ever since I left Longzhong, I have been seeking someone worthy to receive all that I know of the art of war.
+
+@280.54.1
+Now that I have met you, my wish can at last come true.
+
+@280.54.2
+Jiang Wei, will you stay at my side and lend your talents to Shu?
+
+@280.55.0
+Such generous treatment for a beaten enemy officer... I do not know how to thank you.
+
+@280.55.1
+I, Jiang Wei, pledge my loyalty to Shu with all my heart.
+
+@280.56.0
+Jiang Wei surrendered to Shu.
+
+@280.57.0
+Jiang Wei, do you have a way to make the enemy officers Yin Shang and Liang Xu submit?
+
+@280.58.0
+Give me a single arrow and it will be done.
+
+@280.59.0
+Is that so? Then I leave the matter to you.
+
+@280.60.0
+Jiang Wei at once wrote a letter to Yin Shang and Liang Xu and shot it into the castle on an arrow.
+
+@280.60.1
+The letter held nothing but everyday greetings, yet everyone in the castle took it for a signal to turncoats.
+
+@280.60.2
+When Yin Shang and Liang Xu heard of the arrow letter, they saw at once the danger they were in. Left with no choice, they resolved to surrender to Shu.
+
+@280.61.0
+Well done, Jiang Wei. Yin Shang, Liang Xu, I am glad that you have come over to our Shu Han.
+
+@280.61.1
+Your task from now on is to win the Trust of the people.
+
+@280.63.0
+Yin Shang and Liang Xu surrendered.
+
+@280.64.0
+Zhuge Liang was hit hard by Jiang Wei. But he learned that Jiang Wei was devoted to his mother, and that she was in Jicheng.
+
+@280.65.0
+Jiang Wei... If we could bring his mother into our camp, he would surely surrender to us.
+
+@280.65.1
+But for that, we must send enough troops to Jicheng.
+
+@280.65.2
+Should I send the troops of Wei Yan's unit to Jicheng...!
+
+@280.66.0
+Send two thirds of Wei Yan's unit to Jicheng?
+
+@280.67.0
+Wei Yan, take your men and attack Jicheng.
+
+@280.67.1
+Jiang Wei's mother must be brought to our camp, whatever it takes.
+
+@280.67.2
+I ask you to act with the greatest care.
+
+@280.67.3
+Should you meet Jiang Wei, pretend to be beaten and retreat. He must not be harmed.
+
+@280.69.0
+Two thirds of Wei Yan's unit set out for Jicheng.
+
+@280.70.0
+No, there is no need to send Wei Yan's unit.
+
+@280.70.1
+Wei Yan, if you meet Jiang Wei, pretend to be beaten and retreat at once.
+
+@280.70.2
+That Qilin child must not be harmed. Remember that!
+
+@280.71.0
+While pursuing Xiahou Mao, Zhuge Liang met the young Jiang Wei and succeeded in making him his retainer.
+
+@280.71.1
+The aim of pacifying Tianshui was also achieved, and the Shu army began its march on Chang'an.
+
+@280.72.0
+The Shu army was dealt a painful blow by a young officer named Jiang Wei.
+
+@280.72.1
+Shu had won, but Wei sent Sima Yi into the field, and the advance had to be given up.
+
+@280.72.2
+Zhuge Liang decided to fall back to Hanzhong.
+
+@280.73.0
+Zhuge Liang failed to pacify Tianshui and retreated in misery.
+
+@280.73.1
+The battle made the name of Jiang Wei, the young officer who routed Zhuge Liang, known throughout the land.
+
+@280.74.0
+Using Xiahou Mao, captured at Mount Fengming, Zhuge Liang won the young officer Jiang Wei from Wei in exchange.
+
+@280.74.1
+Jiang Wei, whom Zhuge Liang called the Qilin child, went on to become a famed general of Shu and set out on a new road.
+
+@280.74.2
+I hear the enemy has made Cao Zhen Grand Viceroy and is bearing down on us.
+
+@280.74.3
+Cao Zhen is far stronger than Xiahou Mao, but in this first battle he is still no match for us.
+
+@280.74.4
+What worries me is that Wei may restore Sima Yi to power. If we do not take Chang'an before then...
+
+@280.74.5
+So an opponent like the one before us must be dealt with at once!
+
+@280.74.6
+Indeed. If we cannot win even now, the revival of the Han is nothing but an idle dream.
+
+@280.74.9
+Branch condition{R}- Sima Yi heads for Jieting
+
+@280.75.0
+I am Wang Lang of Wei. I would have a word with Lord Zhuge Liang, and ask for a hearing.
+
+@280.76.0
+Ah, Lord Wang. I have long known your great name.
+
+@280.76.1
+I would hear your wise opinion.
+
+@280.77.0
+That I have come to call on you, Lord Zhuge Liang, is the will of Heaven. And those who follow Heaven prosper.
+
+@280.77.1
+His Majesty Cao Pi followed the sage kings of old and inherited the throne from the house of Han. Wei, therefore, is the rightful dynasty.
+
+@280.77.2
+Follow the right path, and you will win glory in the world, and the people will live in peace. How can you turn against the will of Heaven?
+
+@280.78.0
+Hmph. I listened out of respect for your years, only to hear the babble of a child. I am dumbfounded.
+
+@280.78.1
+Now let me ask something of you, a minister of the Later Han.
+
+@280.78.2
+The house of Han has been usurped by fawning ministers and traitors. To help the imperial Liu clan restore it is the bounden duty of any subject.
+
+@280.78.3
+Yet you fawned on the traitor Cao and helped him seize the throne, an act of the foulest treason.
+
+@280.78.4
+What right have you to go on living? A traitor to the state, prating of the way of Heaven and the right path! Heaven and earth have no place for such a wretch!
+
+@280.79.0
+Y-you... Zhuge Liang... Aaah!!
+
+@280.80.0
+Wang Lang died.{R}The Morale of the Shu units rose by 5.{R}The Morale of the Wei units fell by 5.
+
+@280.81.0
+We, the picked troops of the Qiang, have come to aid Wei, our benefactor!
+
+@280.82.0
+The Shu army is no match for us at all. Let us smash them to pieces!
+
+@280.83.0
+You whelps, I will teach you what the soldiers of the Western Qiang can do!
+
+@280.84.0
+My father is with me. I will never fear the likes of you!
+
+@280.85.0
+Now you have seen our strength, soldiers of the Western Qiang! You have no chance of winning!
+
+@280.86.0
+The Morale of the Shu units rose by 5.{R}The Morale of Che Liji's unit fell by 10.
+
+@280.87.0
+When the Wei Emperor Cao Rui heard how poorly Cao Zhen had fared, he turned pale and lamented that there was no one to save the state.
+
+@280.87.1
+Then the Grand Tutor Zhong Yao recommended a man: Sima Yi, who had been demoted on suspicion of plotting rebellion.
+
+@280.87.2
+Hearing that the charge might have been a slander planted by another state, Cao Rui restored him to his post and sent him against the Shu army.
+
+@280.87.3
+Zhuge Liang, for his part, also received word that Sima Yi had been restored.
+
+@280.88.0
+Once restored, Sima Yi is sure to come with an army. We must settle things with the Wei army soon, or else...
+
+@280.88.1
+Listen, all of you. We must defeat the Wei army before Sima Yi arrives!
+
+@280.89.0
+Ah, we are here at last.
+
+@280.89.1
+Listen, all of you. From this moment the Shu army is not to come one step nearer to Chang'an!
+
+@280.89.2
+Shi, Zhao, my sons, fight bravely for Wei.
+
+@280.90.0
+Yes, Father!!
+
+@280.91.0
+I have studied the Shu army's dispositions and found that Jieting is their weak point. I have decided to strike there.
+
+@280.91.1
+I must leave here for a while. Work together and help Lord Cao Zhen.
+
+@280.92.0
+Yes. Take good care of yourself too, Father.
+
+@280.93.0
+Reinforcements led by Sima Yi arrived.
+
+@280.93.1
+Sima Yi has made Jieting his target...
+
+@280.94.0
+If Jieting falls, the Shu army can only fall back to Hanzhong.
+
+@280.94.1
+We march on Jieting. Make ready at once!
+
+@280.95.0
+Sima Yi's unit retreated.
+
+@280.96.0
+The Wei army under its commander Cao Zhen was helpless against the stratagems of Zhuge Liang.
+
+@280.96.1
+The ruler of Wei restored Sima Yi to his post and sent him against Zhuge Liang.
+
+@280.96.2
+Hearing this news, Zhuge Liang judged Jieting to be vital and sent Ma Su to hold it...
+
+@280.97.0
+Studying the Shu dispositions, Sima Yi saw that Jieting was vital. While Zhuge Liang was locked in battle with Cao Zhen, he seized it.
+
+@280.97.1
+So although Cao Zhen's army was beaten, Zhuge Liang's Northern Campaign still ended in failure.
+
+@280.97.2
+Out of options, Zhuge Liang could only prepare to fall back to Hanzhong.
+
+@280.98.0
+Zhuge Liang was routed by the Wei army under Grand Viceroy Cao Zhen, its commander.
+
+@280.98.1
+This defeat brought the failure of the Northern Campaign, and even touched the fate of Shu itself.
+
+@280.99.0
+After the failure of the Northern Campaign, Zhuge Liang ordered the whole army to withdraw to Hanzhong.
+
+@280.99.1
+The unit led by General Zhao Yun is still at the front.
+
+@280.99.2
+If we were to lose even General Zhao Yun in this battle... then Shu would be finished.
+
+@280.99.3
+General Zhao Yun must be saved at any cost. Guan Xing, Zhang Bao, I leave it to you!
+
+@280.99.4
+Yes. We will do all we can to rescue the old general!
+
+@280.99.7
+Branch condition{R}- Zhao Yun's unit is captured or retreats
+
+@280.100.0
+Hmph, so you are Zhao Yun! Today I will settle things with you. Here I come!!
+
+@280.101.0
+So you are Zhang He! I have never had a proper lesson from you. Come!
+
+@280.102.0
+Curse it, I cannot fight this to the end. It galls me, but I must not linger here. We will fight another day.
+
+@280.103.0
+H-halt! Curse you, treating me like a child of three...
+
+@280.104.0
+The Morale of all Shu units rose by 5.{R}The Morale of all Wei units fell by 5.
+
+@280.105.0
+Terrible news! A great enemy host is closing in on this castle!!
+
+@280.106.0
+Do not panic! If I could not see through Sima Yi's mind, I would not be Kongming.
+
+@280.106.1
+Open the gates and sweep the streets! And have my zither made ready at once!
+
+@280.107.0
+Zhuge Liang climbed the gate tower and calmly played his zither before the great enemy army. The gentle notes drifted far away on the wind.
+
+@280.107.1
+Hearing the zither, Sima Yi was deeply puzzled.
+
+@280.108.0
+That Zhuge Liang, what is he trying to do...? Is he playing some trick on us?
+
+@280.109.0
+Sima Yi began to doubt everything. At that very moment, a clamor of gongs rose behind him.
+
+@280.109.1
+An ambush... Sima Yi believed he had fallen into a trap. Now badly shaken, he lost command of his whole army.
+
+@280.109.2
+All Wei units fell into confusion.
+
+@280.110.0
+Alas, is the dream of restoring the Han that the late Emperor entrusted to us never to come true...!
+
+@280.110.1
+The great work of restoration... I must leave to you, Strategist... I entrust it all to you...
+
+@280.111.0
+Zhao Yun! Let me show you the strength of Sun Li, the tiger slayer!
+
+@280.112.0
+Very well. Come and try yourself against Zhao Zilong.
+
+@280.113.0
+With skill like that he really could kill a tiger. I had better pull back for now.
+
+@280.114.0
+Huff, huff... His breath is steady and his face unchanged. Truly Zhao Zilong, the man with a dragon in his name...
+
+@280.115.0
+The Morale of the Shu units rose by 5.{R}The Morale of the Wei units fell by 5.
+
+@280.116.0
+Giving up the Northern Campaign, the Shu army withdrew safely to Hanzhong.
+
+@280.116.1
+Without the valor of Zhao Yun, one of the Five Tiger Generals, this victory would never have been won.
+
+@280.116.2
+By the time Shu had at last regained its strength and marched north again, several years had gone by.
+
+@280.117.0
+The Shu army managed to withdraw to Hanzhong, but at a terrible cost: it lost Zhao Yun, the veteran who had followed the late Emperor through so many battles.
+
+@280.117.1
+In Shu the gloom would not lift, and no one supported the Northern Campaign any longer.
+
+@280.117.2
+Wei saw its chance to defeat Shu. It prepared to make Sima Yi commander and send him with an army to Jiange to crush Shu.
+
+@280.118.0
+The retreat of the Shu army from its Northern Campaign failed.
+
+@280.118.1
+The army lost nearly all of its main strength, and the state itself faced its gravest hour...
+
+@280.119.0
+Cao Rui, ruler of Wei, turned ashen at news of the crushing defeat. He summoned his ministers at once and called for a man to save the state.
+
+@280.119.1
+And so Sima Yi stepped forward. The cunning general whom even Zhuge Liang feared was marching at last.
+
+@280.119.2
+The one truly formidable man in Wei is Sima Yi. Now that he has taken the field,
+
+@280.119.3
+this battle is not likely to be as simple as those before.
+
+@280.119.4
+Please send me to defend the vital ground of Jieting. I will not fail your trust.
+
+@280.119.5
+Ma Su...!
+
+@280.119.6
+You know well how vital that place is. If you fail, you will answer for it under military law!
+
+@280.119.7
+I understand. I am prepared for that.
+
+@280.119.8
+So Ma Su set out for Jieting as leader of the force that was to hold it. But...
+
+@280.119.9
+Ma Su disobeyed Zhuge Liang's orders and pitched his camp on the hill. Sima Yi seized on the opening, and Ma Su was driven to the brink.
+
+@280.119.10
+What...! Jieting must be held, whatever it takes!
+
+@280.119.11
+All officers, hear my order: go to Ma Su's aid at once and hold our fort to the death! Let there be no mistake!!
+
+@280.119.13
+Special defeat conditions{R}- Ma Su is captured{R}- The fort falls
+
+@280.120.0
+Halt, Zhang He! Your opponent is here. I will not let you take one step further!
+
+@280.121.0
+Ugh, this Wei Yan is a stubborn one... At this rate Ma Su will get away.
+
+@280.122.0
+Curse it, I cannot hold any longer. Ma Su seems to have got away anyway. Now is the time, retreat!
+
+@280.123.0
+The Morale of Wei Yan's unit rose by 10.
+
+@280.124.0
+You are Wang Ping! ...For old times' sake I will spare you. Now get out of my way!
+
+@280.125.0
+Silence, you villain! Even if it costs me my life, I will not let you pass!
+
+@280.126.0
+Whew, truly the famed Zhang He. But Lord Ma Su is safe now, and my task is done.
+
+@280.127.0
+The Morale of Wang Ping's unit rose by 10.
+
+@280.128.0
+Wang Ping, if you wish to return to Wei, I will put in a word for you. What do you say?
+
+@280.129.0
+Nonsense. I have resolved to live and die with Shu.
+
+@280.130.0
+Good. We have held them up for a while, and that is success enough. Retreat!
+
+@280.132.0
+I cannot let you pass here. Taste my spear first!
+
+@280.133.0
+Big words! Do not let the Shu soldiers get home alive!
+
+@280.134.0
+The time has come for us to withdraw. The time we have won is enough.
+
+@280.136.0
+If only I had set the camp as the Chancellor instructed... How bitter.
+
+@280.136.1
+I, Ma Su, will atone with my death...
+
+@280.137.0
+Ma Su was captured.{R}The Shu army is defeated.
+
+@280.138.0
+The fort guarding Jieting fell.{R}The Shu army is defeated.
+
+@280.139.0
+Ma Su had gravely broken military law, but thanks to the tireless courage of the officers and men, the Shu army held Jieting in the end.
+
+@280.139.1
+The question was what to do with Ma Su. His offense against military law was grave, and even Zhuge Liang, who cherished him, could not pardon it.
+
+@280.140.0
+...Ma Su.
+
+@280.140.1
+You disobeyed my orders, and in the end brought about what cannot be undone.
+
+@280.140.2
+Why did you do it? Speak.
+
+@280.141.0
+The Chancellor said to camp at the foot of the hill without fail, but...
+
+@280.141.1
+The art of war says that he who strikes from the heights is like a blade splitting bamboo.
+
+@280.142.0
+Fool!! You understand only half of the art of war!
+
+@280.142.1
+I thought you had grown somewhat, but, Ma Su... Military orders are as firm as a mountain, and death cannot be spared you... Guards, take him out and behead him.
+
+@280.143.0
+And so Ma Su was put to death for breaking military law.
+
+@280.143.1
+After Ma Su was beheaded, Zhuge Liang, tormented by remorse and self-reproach, could not stop weeping.
+
+@280.144.0
+Zhuge Liang entrusted the vital ground of Jieting to Ma Su, but Ma Su broke military law and the battle ended in defeat.
+
+@280.144.1
+Having suffered losses beyond counting, Shu had to give up all thought of the Northern Campaign.
+
+@280.145.0
+In its retreat to Hanzhong the Shu army suffered heavy losses, even losing Zhao Yun, its greatest hero since the founding of the state.
+
+@280.145.1
+And just when the spirits of the whole Shu army were at their lowest, word came that a great Wei army was bearing down on them.
+
+@280.145.2
+For the sake of the land of Shu, Zhuge Liang drew up his forces once more and marched to Jiange.
+
+@280.145.3
+After the last battle, the Wei army has grown in strength.
+
+@280.145.4
+Our army, beaten, has suffered grievous losses. We have lost even Zhao Yun.
+
+@280.145.5
+It is a heavy blow to me as well. But I cannot let the state that the late Emperor entrusted to me perish.
+
+@280.145.6
+We must win this battle, whatever it takes! First we must break the enemy's spirit.
+
+@280.145.7
+But how are we to do that?
+
+@280.145.8
+Zhang He, who once fought Zhang Fei to a draw, has taken the field with the enemy.
+
+@280.145.9
+If we can defeat Zhang He, the enemy's morale is sure to fall. That may lay the ground for our victory.
+
+@280.145.10
+A man of brute courage is easily fooled.
+
+@280.145.11
+Guan Xing, Zhang Bao: challenge Zhang He to single combat, and he is sure to accept.
+
+@280.145.12
+But you are not to attack in earnest. The aim is to draw him toward us.
+
+@280.146.0
+You there, Zhang He! Have you the nerve to face my Green Dragon Crescent Blade?
+
+@280.147.0
+Such insolence from a brat! Go and regret it in the underworld!
+
+@280.148.0
+Hmph, running away! Your father would be ashamed of you!
+
+@280.149.0
+If I play about here with you, I will miss my chance to win great merit. I will fight you another time!
+
+@280.149.1
+(Good, good, his blood is starting to boil. This looks promising...)
+
+@280.150.0
+I wondered who it was, and it is only Zhang He. If you have lost your way, shall I see you back to the Wei camp?
+
+@280.151.0
+You milk-mouthed brat, it is I who will send you off to where your father is!
+
+@280.152.0
+Running away? Halt! Are you so afraid to die?
+
+@280.153.0
+I have just remembered that I have more important things to do than kill you. I will play with you at leisure another time!
+
+@280.153.1
+(What a hot-blooded man. Seeing how young I am, he has dropped his guard.)
+
+@280.154.0
+He suspects nothing, and he has come out. Loose the fire arrows!!
+
+@280.155.0
+Aaah!! An ambush!! Retreat, retreat!!
+
+@280.156.0
+Zhang He's unit fell into confusion.
+
+@280.157.0
+This is the perfect chance to take Zhang He. Now let us rid Shu of its bane!!
+
+@280.158.0
+The Morale of the Wei units fell by 10.
+
+@280.159.0
+Curse it, to think I fell for the enemy's trick...
+
+@280.159.1
+Am I never to see the fall of Shu...!
+
+@280.160.0
+Zhang He was captured.
+
+@280.160.1
+The Morale of the Shu units rose by 20.
+
+@280.161.0
+With the stronghold of Jiange lost to Wei, Shu no longer had the strength to resist the Wei advance.
+
+@280.161.1
+The Wei army swept on unchecked, and Chengdu itself was about to fall...
+
+@280.162.0
+After the failure of the Northern Campaign, Zhuge Liang devoted himself to restoring the strength of the state.
+
+@280.162.1
+For about seven years there were no expeditions. Shu slowly recovered, until at last it was strong enough to march north again.
+
+@280.162.2
+But in those years Zhao Yun, Guan Xing, Zhang Bao... one after another, the famed generals of Shu passed away.
+
+@280.162.3
+For Zhuge Liang, too, little time remained... If this battle were lost, there would be no tomorrow.
+
+@280.162.4
+Zhuge Liang memorialized the Later Lord on the Northern Campaign and set out once more, to fulfill his cherished wish of recovering the Central Plains.
+
+@280.162.5
+The first stop of the advance was the Wuzhang Plains, only a short step from Chang'an, the goal of the Northern Campaign...
+
+@280.162.6
+Sima Yi shows no sign of coming out to fight. Like this we cannot strike.
+
+@280.162.7
+Perhaps Sima Yi sees that his own star is not in a favorable place, and so avoids a decisive battle...
+
+@280.162.8
+While he stays shut up in his castle, there is nothing we can do...
+
+@280.162.11
+Branch condition{R}- Zhuge Liang dies a natural death
+
+@280.163.0
+Oh, a letter from Zhuge Liang. And with it he has sent... women's clothes...?
+
+@280.164.0
+"To Sima Zhongda, in his camp"
+
+@280.164.1
+"Of late you stay deep in your quarters with your tent flaps closed, and seem to pass your days at leisure."
+
+@280.164.2
+"I see that you have grown a stranger to armor and sword."
+
+@280.164.3
+"I therefore send you garments and headdress that suit you. I hope they please you."
+
+@280.164.4
+"If you have grown weary of the art of war, you might take up dancing from now on. What do you say?"
+
+@280.165.0
+(Heh heh... I know he is trying to provoke me.)
+
+@280.165.1
+(It also shows that you can do nothing against our firm defense...)
+
+@280.166.0
+T-to suffer such an insult... how can we swallow it in silence! Please give the order to march!
+
+@280.167.0
+Silence, all of you! We will not change our plan of battle over such a trifle!
+
+@280.167.1
+(Hmph, the officers flared up in an instant. Your trick works well, Kongming...)
+
+@280.168.0
+All Wei units except Sima Yi's were provoked.
+
+@280.169.0
+So you are Jiang Wei. You traitor, you have some nerve to show your face.
+
+@280.170.0
+A man dies for the one who knows his worth. I did not change masters for my own gain.
+
+@280.170.1
+You are valued only because you are Xiahou Yuan's son. If you cannot understand even that, you are truly to be pitied.
+
+@280.171.0
+Let me tell you... I will show you what I can do!
+
+@280.172.0
+Hmph, such insolence... Where does he get such force...!
+
+@280.173.0
+Worn down by years of toil, Zhuge Liang grew weaker by the day. He himself knew that he had not long to live.
+
+@280.173.1
+The heavens showed the same sign: Zhuge Liang's star had lost its light and seemed about to vanish.
+
+@280.174.0
+Jiang Wei, my life is nearing its end. The stars show it all too plainly...
+
+@280.175.0
+Please do not say such sad things. Why do we not pray to Heaven for longer life?
+
+@280.175.1
+Is there not a rite of praying to the stars?
+
+@280.176.0
+Oh, that is so!! Jiang Wei, you do well to remind me.
+
+@280.176.1
+I have even practiced that rite. How could I forget the one thing that might save my own fate?
+
+@280.176.2
+Lamps are lit on the altar. If they burn seven days and nights without going out, it may succeed.
+
+@280.177.0
+Zhuge Liang ordered Jiang Wei to prepare the rite at once, then shut himself in the chamber made ready for it and prayed through the night...
+
+@280.178.0
+Six days had passed since Zhuge Liang began to pray, and the lamp had burned all the while.
+
+@280.178.1
+Believing that his prayer had succeeded, Zhuge Liang could not hold back his joy. But...
+
+@280.179.0
+Chancellor!! Terrible news, the enemy is on the move!
+
+@280.180.0
+A soldier, eager to tell Zhuge Liang at once that the enemy was moving, came bursting in.
+
+@280.180.1
+One more night of light and the rite would have succeeded. But at that very moment... the wind of his hurried steps blew out the lamp.
+
+@280.181.0
+Ah, what a pity! So my life is to end here...
+
+@280.182.0
+Zhuge Liang's rite of prayer to Heaven failed. He was now resolved to end his days on the Wuzhang Plains...
+
+@280.183.0
+Death was now drawing steadily nearer to Zhuge Liang. After the prayer failed, he knew it better than anyone, and he entrusted what was to come after to his officials.
+
+@280.183.1
+Zhuge Liang looked up at the night sky and sought out his own star. Before long a star fell to earth, and in that same moment Zhuge Liang breathed his last.
+
+@280.184.0
+Chancellor!? Chancellor!!
+
+@280.185.0
+Zhuge Liang passed away at the age of 54.
+
+@280.185.1
+Following the instructions Zhuge Liang had left, the Shu army began to withdraw at once.
+
+@280.185.2
+Meanwhile Sima Yi, who watched the heavens night and day, also saw that Zhuge Liang had died, and at once sent troops in pursuit...
+
+@280.186.0
+Zhuge Liang marched to the Wuzhang Plains with the last of his hopes, but in the end those hopes were dashed.
+
+@280.186.1
+Before long Zhuge Liang died of illness and the Shu army withdrew to Hanzhong. So ended the Northern Campaign of Shu.
+
+@280.187.0
+Having held Jieting, the Shu army at last marched on Chang'an, the goal of the Northern Campaign.
+
+@280.187.1
+Since the late Emperor passed away, to complete the Northern Campaign has been my one wish.
+
+@280.187.2
+Taking Chang'an will not be the end of the Northern Campaign. The fight must go on.
+
+@280.187.3
+But what matters most right now is that we all stand united and work as one to recover Chang'an.
+
+@280.187.4
+Bear my words in mind and fight with all your might. Understood?
+
+@280.188.0
+Does none of you know me? I am the Duke of Shanyang of Wei.
+
+@280.189.0
+Wh-what! His Majesty the Emperor of Han! My name is Zhuge Liang.
+
+@280.189.1
+I did not know Your Majesty had come and failed to go out to meet you. I deserve death ten thousand times.
+
+@280.190.0
+Rise, quickly. I am a subject of Wei now. How could I accept such homage from a minister of Shu?
+
+@280.191.0
+From Your Majesty's words... do you mean to bear with the tyranny of the shameless men who have usurped the imperial title in Wei?
+
+@280.191.1
+Shu holds the throne for a time only to safeguard the house of Han. Shu is where Your Majesty belongs.
+
+@280.191.2
+At present my lord Liu Chan holds the throne in your stead. If Your Majesty were to return...
+
+@280.192.0
+No, there is no need. I lost to Cao Pi. What is there for me to say now?
+
+@280.192.1
+I came here only to join the Shu army as one of its officers.
+
+@280.192.2
+Through my weakness the Han was put to shame, and I cannot face Gaozu and Emperor Guangwu. Let me atone...
+
+@280.193.0
+I understand...
+
+@280.193.1
+(What an honest and intelligent man. Had he only had someone to support him, things today would be...)
+
+@280.194.0
+The Morale of the Shu units rose by 10.
+
+@280.195.0
+Xiahou Ba! We have come all the way here. Prepare yourself!
+
+@280.196.0
+Silence! Shu is the enemy that killed my father Xiahou Yuan, and you are a traitor.
+
+@280.196.1
+With my skill, I will never lose to the likes of you!!
+
+@280.197.0
+Hey, why have you put up your spear? We have not settled this yet!
+
+@280.198.0
+Xiahou Ba, do you truly believe you can beat us?
+
+@280.198.1
+If Wei falls, you surely know what will become of the Cao and Xiahou houses.
+
+@280.198.2
+The whole family, old and young alike, will be put to death... Have you thought of that?
+
+@280.199.0
+...It cannot be helped. That is the way of an age of chaos...
+
+@280.200.0
+You may wish to die on the battlefield, but do you feel no pity for your wife, your children and your elders?
+
+@280.200.1
+I know a way to help you now: submit to Shu and make up for it with your deeds.
+
+@280.200.2
+With your merits in battle you can save the lives of your whole family. ...What do you say?
+
+@280.201.0
+...The historians of later ages will no doubt mock me as a coward.
+
+@280.201.1
+But it cannot be helped. It is far better than having my whole family die, young and old...
+
+@280.202.0
+Xiahou Ba submitted to Shu.{R}The Morale of the Shu units rose by 5.
+
+@280.203.0
+So this is the end...? In the end I was no match for Zhuge Liang after all.
+
+@280.204.0
+Sima Yi was captured.{R}The Morale of the Shu units rose by 5.
+
+@280.205.0
+Oh? I wondered who it was, and it is the Duke of Shanyang.
+
+@280.205.1
+What are you doing here?
+
+@280.206.0
+I am the Duke of Shanyang no longer. I have gone over to Shu.
+
+@280.206.1
+Now I am only a soldier sworn to defeat Wei.
+
+@280.207.0
+Let me ask you... to whom do you owe it that you are alive today?
+
+@280.207.1
+Was it not my grandfather Cao Cao and my father Cao Pi who showed such special favor to a good-for-nothing like you?
+
+@280.208.0
+It was you, the Cao house, who made use of the name of the Han dynasty.
+
+@280.208.1
+If things go on like this, I will not be able to face Gaozu and Emperor Guangwu in the world below.
+
+@280.208.2
+Unless I repay you in kind and wipe out this shame, I will never rest in my grave!
+
+@280.209.0
+Zhuge Liang pressed close to Chang'an, but in the end he was beaten by the Wei army that Cao Rui led into the field in person.
+
+@280.209.1
+The Shu army had no choice but to fall back to Hanzhong and look for its next chance for a Northern Campaign.
+
+@280.210.0
+Yue Ji, you seem very sure of yourself. Come, let us test each other.
+
+@280.211.0
+Hey, isn't that Xiahou Ba! Come and try yourself against me.
+

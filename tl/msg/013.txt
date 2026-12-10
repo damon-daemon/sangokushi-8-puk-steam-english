@@ -1,0 +1,951 @@
+@13.0.0
+{055b}, well met. I am {00df:"N"}.
+
+@13.0.1
+This {01d7:00000000} is a {01d7:01000000} that I have long treasured.
+
+@13.0.2
+I would like you to have it as a token of our friendship. Please accept it.
+
+@13.0.3
+{055b}, this {01d7:00000000} is a {01d7:01000000} that I hold very dear.
+
+@13.0.4
+But it will be of more use to you. Please take it.
+
+@13.0.5
+If you do not mind, I would like to pass it on to you. Please accept it.
+
+@13.0.7
+If you do not mind, I would like to give it to you. Please accept it.
+
+@13.0.13
+If you do not mind, I would like to present it to you. Please accept it.
+
+@13.1.0
+Lord {00e0:"N"},{R}will you accept the {01d7:00000000}?{R}Accept with great joy{R}Accept gladly{R}Refuse
+
+@13.2.0
+I have no reason to accept a gift from you. Please take it back!
+
+@13.2.1
+Thank you for the thought, but what have I done to deserve such a treasure?
+
+@13.2.2
+I appreciate the kindness all the same.
+
+@13.3.0
+Thank you for your kindness. Then I shall gratefully accept.
+
+@13.3.1
+Do you mean it? You would really give me the {01d7:00000000}?
+
+@13.3.2
+Such a fine thing, for me!? Thank you, thank you.
+
+@13.3.3
+You are too generous! I will treasure it always.
+
+@13.4.0
+Thank you for your goodwill. Then I shall gratefully accept.
+
+@13.4.1
+Do you mean it? You would really give me the {01d7:00000000}? Thank you, thank you.
+
+@13.4.2
+You are too kind. I will treasure it always.
+
+@13.4.4
+Thank you for your regard. You are too kind. I will treasure it always.
+
+@13.5.1
+I am sorry, but the {01d7:00000000} does not interest me.
+
+@13.6.0
+Thank you for your kindness. Then I will take it.
+
+@13.6.1
+{05b7}, you would give me the {01d7:00000000}?
+
+@13.6.2
+Thank you. Then I will take it.
+
+@13.7.1
+I cannot accept so valuable a gift.
+
+@13.8.0
+{00e0:"N"} received the {01d7:00000000}.
+
+@13.9.0
+{055b}, well met, well met. I am {00df:"N"}.
+
+@13.9.1
+{055b}, well met, well met.
+
+@13.9.2
+I am {00df:"N"}, in the service of {010f:"N"}.
+
+@13.10.0
+I am {00e0:"N"}. I hope for your guidance from now on.
+
+@13.11.0
+{055b}, we are friends in life and death.
+
+@13.11.1
+Will you lend me your strength?
+
+@13.11.2
+{055b}, sworn brothers should fight side by side with one heart.
+
+@13.11.3
+I need your help. Will you fight at my side?
+
+@13.11.4
+{055b}, it would be a waste for you to stay buried in obscurity.
+
+@13.11.5
+Why not join me and put your {01d8:e8030000} to full use?
+
+@13.11.6
+Well? Will you lend me your strength?
+
+@13.11.8
+Will you fight with me for my lord {010f:"N"}?
+
+@13.11.10
+Will you lend your strength to my lord {010f:"N"}?
+
+@13.11.11
+{055b}, I think highly of your ability, and I have a request.
+
+@13.11.12
+Will you put your {01d8:e8030000} to use for my lord {010f:"N"}?
+
+@13.11.13
+Well? Will you lend your strength to my lord {010f:"N"}?
+
+@13.12.0
+Lord {00e0:"N"}, will you answer the call of {00df:"N"}?
+
+@13.12.1
+Lord {00e0:"N"}, will you accept the recommendation of {00df:"N"}, who serves {010f:"N"}?
+
+@13.13.0
+Very well. I will follow where you lead, {055b}.
+
+@13.13.1
+How could I refuse your request, {055b}? I gladly obey.
+
+@13.13.2
+As it happens, I too am unhappy with how things stand. Let me help you!
+
+@13.13.3
+I have no wish to stay buried in obscurity either. Let me serve you!
+
+@13.13.4
+I have long awaited the day I could serve you, {055b}.
+
+@13.13.5
+I will follow you, {055b}.
+
+@13.13.6
+Only you, {055b}, are worth giving my life for.
+
+@13.13.7
+My humble life is yours to command.
+
+@13.13.8
+Under your banner, {055b}, I can truly serve the people of the realm.
+
+@13.13.9
+My life is in your hands, {055b}.
+
+@13.13.10
+I never thought you would come to see me in person, {055b}. I am overwhelmed by the honor.
+
+@13.13.12
+This too is for the people of the realm. Let me serve you as best I can.
+
+@13.13.14
+With you as my true lord, {055b}, I can surely show what I am worth. Let me follow you!
+
+@13.13.15
+Very well. I will follow you, {055b}.
+
+@13.13.16
+Very well. If you do not mind my meager ability, command me as you please.
+
+@13.13.17
+I have long waited to hear those words from you, {055b}. Let us set out at once!
+
+@13.13.18
+Very well. I will serve {0561}.
+
+@13.13.19
+How could I refuse so gracious an invitation from {0561}? I will gladly serve.
+
+@13.13.20
+Very well. I will serve Lord {010f:"N"}.
+
+@13.13.21
+If you say so, {055b}, I am sure it cannot be wrong. Let us go together!
+
+@13.13.22
+I too am unhappy with how things stand. I will lend you my strength.
+
+@13.13.23
+I have no wish to stay buried in obscurity either. I will lend you my strength.
+
+@13.13.24
+I have long waited for a wise ruler like Lord {010f:"N"}.
+
+@13.13.25
+I will follow Lord {010f:"N"}.
+
+@13.13.26
+Only Lord {010f:"N"} is worth giving my life for.
+
+@13.13.27
+Please present me to Lord {010f:"N"}.
+
+@13.13.28
+Under Lord {010f:"N"}, I should be able to serve the people of the realm!
+
+@13.13.29
+My life is in the hands of Lord {010f:"N"}.
+
+@13.13.30
+This too is for the people of the realm. I will serve a wise ruler.
+
+@13.13.31
+I have no wish to stay buried in obscurity either. I will follow a wise ruler.
+
+@13.13.32
+For Lord {010f:"N"}, I can surely show what I am worth. I offer all my strength.
+
+@13.13.33
+Very well. I will follow Lord {010f:"N"}.
+
+@13.13.34
+My heart has long been with Lord {010f:"N"}. Now my wish is granted at last.
+
+@13.13.35
+Very well. Please present me to Lord {010f:"N"}!
+
+@13.14.0
+Do not make me laugh! Who would work for a sworn foe? Go home!
+
+@13.14.2
+Talk until your tongue wears out, {055b}, I will never agree. Please leave!
+
+@13.14.4
+I have grown used to an idle life. Please leave!
+
+@13.14.5
+I have no wish to serve anyone. Please leave!
+
+@13.14.6
+I am still considering whom to serve. Please leave for today!
+
+@13.15.3
+Talk until your tongue wears out, {055b}, I will not betray my lord. Speak of it no more.
+
+@13.15.6
+A loyal retainer does not serve two lords. Please leave!
+
+@13.15.7
+Does Your Excellency take me for a wretch who betrays a lord so lightly? You think far too little of me!
+
+@13.15.8
+I have no wish to serve {0561}. I must decline.
+
+@13.16.2
+We have our own ambitions. We must decline.
+
+@13.17.0
+Well then, how much spirit can you show under my banner?
+
+@13.17.2
+Please allow him to serve.
+
+@13.18.0
+I have gathered some men of honor and have a small following of my own. But...
+
+@13.18.1
+I am willing to support Lord {010f:"N"} with all my heart.
+
+@13.19.0
+For you, {055b}, I would not grudge even my life. Let me lend you my strength.
+
+@13.19.1
+As your sworn brother, I wish to fight under the same banner. You must let me join.
+
+@13.19.3
+As brothers bound by a blood oath, I wish to fight under the same banner. You must let me join.
+
+@13.19.4
+You, {055b}, are the truly wise lord I wish to serve. Let me follow you.
+
+@13.19.5
+If you will have me, I will give my all to repay your recognition.
+
+@13.19.6
+I have little talent, but please command me as you see fit.
+
+@13.20.0
+For you, {055b}, I will set life and death aside.
+
+@13.20.1
+For you, {055b}, I will serve like a hound or a horse and fight at your side.
+
+@13.20.2
+I will prove that I alone am worth a thousand troops and horses. Wait and see!
+
+@13.20.3
+I am confident in my wits and schemes. You must let me serve Lord {010f:"N"}.
+
+@13.20.4
+I have faith in my ability. You must let me serve Lord {010f:"N"}.
+
+@13.20.5
+I have some confidence in strategy and tactics. You must let me serve.
+
+@13.20.6
+For you, {055b}, I will set life and death aside. You must let me serve you.
+
+@13.20.7
+You must let me serve Lord {010f:"N"}.
+
+@13.21.0
+As your sworn brother, I wish to fight at your side. You must let me join.
+
+@13.21.1
+As a brother who has shared your hardships, I wish to fight at your side. You must let me join.
+
+@13.21.2
+I have long admired your name. If you will have me, I am willing to serve.
+
+@13.21.3
+Today I have brought the other officers of {0120:"N"} to submit to you.
+
+@13.21.4
+You must let me follow you.
+
+@13.22.0
+{00df:"N"} was hired by {0110:"N"}.
+
+@13.23.0
+Lord {01d7:00000000}, will you go over to {0110:"N"} together with {00df:"N"}?
+
+@13.24.0
+{00df:"N"}, corps commander of {012f:"N"} under {010f:"N"}, went over to {0110:"N"}.
+
+@13.25.0
+{01d7:00000000} became a retainer of {0110:"N"}.
+
+@13.26.0
+{01d7:00000000} fled to {01d7:01000000}.
+
+@13.30.0
+{00df:"N"}, Prefect of {011f:"N"} under {010f:"N"}, went over to {0110:"N"}.
+
+@13.37.0
+{01d7:00000000} and {00df:"N"} became retainers of {0110:"N"} together.
+
+@13.38.0
+{00df:"N"} led the officers of the same city over to {0110:"N"}.
+
+@13.39.0
+{00df:"N"} became a retainer of {0110:"N"}.
+
+@13.43.0
+{00df:"N"} failed to hire {00e0:"N"}.
+
+@13.44.0
+Rumor in the city says {00df:"N"} of {011f:"N"} met in secret with men of {010e:"N"}'s force.
+
+@13.45.0
+{0110:"N"} did not allow {00df:"N"} to serve.
+
+@13.47.0
+Which Tactic shall we drill?
+
+@13.47.1
+To win merit on the battlefield, one must drill hard every day. What shall we drill?
+
+@13.47.2
+Which Tactic will you drill?
+
+@13.47.3
+To win merit on the battlefield, one must drill hard every day. What will you drill?
+
+@13.48.0
+{01d7:00000000} is a Tactic of the kind called {01d7:01000000}.
+
+@13.49.0
+Charge is a Tactic that, if it succeeds, deals heavy damage to the enemy.
+
+@13.50.0
+Flurry is a Tactic that, if it succeeds, damages the enemy several times.
+
+@13.51.0
+Disrupt is a Tactic that, if it succeeds, confuses the enemy and deals damage.
+
+@13.52.0
+Surprise is a Tactic that, if it succeeds, panics the enemy and deals damage.
+
+@13.53.0
+Spear Wall is a Tactic that, if it succeeds, panics the enemy and deals huge damage. It is the strongest Tactic of the infantry.
+
+@13.54.0
+Wheel is a Tactic that, if it succeeds, confuses the enemy and deals huge damage. It is the strongest Tactic of the cavalry.
+
+@13.55.0
+Fire Arrow is a Tactic that, if it succeeds, surrounds the enemy with fire.
+
+@13.56.0
+Salvo is a Tactic in which the whole unit shoots at once; if it succeeds, it deals huge damage.
+
+@13.57.0
+Volley is a Tactic of ceaseless shooting; if it succeeds, it damages the enemy several times.
+
+@13.58.0
+Arrow Storm is a Tactic that, if it succeeds, confuses the enemy and deals huge damage. It is the strongest Tactic of the crossbowmen.
+
+@13.59.0
+Torrent is a Tactic that, if it succeeds, confuses enemies aboard ships.
+
+@13.60.0
+Blaze is a Tactic that, if it succeeds, surrounds the enemy with fire and deals damage.
+
+@13.61.0
+Rockfall is a Tactic that, if it succeeds, confuses the enemy and deals damage.
+
+@13.62.0
+Witchcraft is a Tactic that, if it succeeds, confuses the enemy and deals damage.
+
+@13.63.0
+Siege is a Tactic that, if it succeeds, deals huge damage when breaking into a castle.
+
+@13.64.0
+We now begin drilling {01d7:00000000}. Move out!
+
+@13.64.1
+Good, let us drill {01d7:00000000}!
+
+@13.65.0
+Mm, I have grasped the basics. Next time I must keep at it.
+
+@13.65.1
+I have the knack of it now. If I keep drilling like this, I will soon master it!
+
+@13.66.0
+Some points still escape me. Next time I must drill harder.
+
+@13.66.1
+I am still not quite practiced, but it is some progress.
+
+@13.67.0
+Mastery of {01d7:00000000} became {01d7:01000000}!
+
+@13.68.0
+{01d7:00000000} XP became {01d7:01000000} (+{01d7:02000000}).
+
+@13.69.0
+{00df:"N"} learned the skill "{01d7:00000000}".
+
+@13.70.0
+Excellent! We conscripted {01d7:00000000} men.
+
+@13.70.1
+Excellent! We conscripted {01d7:00000000} soldiers.
+
+@13.70.2
+Excellent! We mustered {01d7:00000000} men.
+
+@13.71.0
+We conscripted only {01d7:00000000} soldiers.
+
+@13.71.1
+Hm, only {01d7:00000000} men mustered...
+
+@13.72.0
+We conscripted {01d7:00000000} soldiers.
+
+@13.72.1
+We mustered {01d7:00000000} soldiers.
+
+@13.72.2
+{01d7:00000000} soldiers joined our army.
+
+@13.73.0
+{00de:"N"} conscripted and raised {01d7:00000000} soldiers.
+
+@13.74.0
+Took {01d7:00000000} gold for the war chest.
+
+@13.75.0
+Drew {01d7:00000000} gold from the war chest.
+
+@13.76.0
+On the path of learning, what counts most is to build up day by day.
+
+@13.76.1
+The only way to improve is hard practice every day.
+
+@13.76.2
+Phew, that is enough for today!
+
+@13.76.3
+Today's effort will surely bear fruit in days to come.
+
+@13.77.0
+{055c}, I hear you are training {01d7:00000000}. Is that true?
+
+@13.77.1
+{055c}, is your {01d7:00000000} training making progress?
+
+@13.78.0
+{055c}, this is a good chance. Why don't we train together?
+
+@13.78.1
+{055c}, what do you say we train together?
+
+@13.79.0
+{00df:"N"} and {00e0:"N"} trained {01d7:00000000} hard together.
+
+@13.80.0
+{00df:"N"} and {00e0:"N"} improved their {01d7:00000000} together.
+
+@13.81.0
+{00df:"N"} was distracted by {00e0:"N"} and could not train in earnest.
+
+@13.82.0
+The training had no effect.
+
+@13.83.0
+Through training, {00df:"N"} learned the skill "{01d7:00000000}".
+
+@13.84.0
+I mean to hold a banquet. Shall we enjoy the blossoms together?
+
+@13.84.1
+I have laid out wine to ease your weariness. Please do not hold back.
+
+@13.84.2
+I wish to invite you to drink and view the blossoms with me. Will you honor me?
+
+@13.84.3
+Shall we all drink together and view the blossoms?
+
+@13.84.4
+To ease the daily toil of you all, I have laid out wine at my humble home. Please come, everyone.
+
+@13.84.5
+To drink while admiring the peach blossoms vying in beauty: is that not one of life's great joys?
+
+@13.84.8
+On so fine a day, why not raise our cups, talk merrily and admire the flowers in bloom?
+
+@13.85.0
+The plum trees are heavy with fruit. Shall we hold a banquet?
+
+@13.85.1
+What do you say we raise our cups today and talk until dawn?
+
+@13.85.2
+With the fresh scent of plums in the air, let us drink and make merry!
+
+@13.85.4
+I have laid out wine at my humble home today. Let us all drink until dawn!
+
+@13.85.7
+I have laid out wine. Let us all drink until dawn!
+
+@13.85.8
+With the fresh scent of plums in the air, let us drink and make merry together!
+
+@13.86.0
+Let us hold a banquet and drink while viewing the autumn leaves!
+
+@13.86.1
+I sincerely invite you to raise a cup and make merry with me. What do you say?
+
+@13.86.2
+I have fine wine and good food ready. They only wait for you to come and drink your fill.
+
+@13.86.3
+Shall we all hold a banquet and drink while viewing the autumn leaves?
+
+@13.86.6
+What do you say we drink while viewing the autumn leaves?
+
+@13.86.7
+Let us raise our cups and make merry today!
+
+@13.86.8
+I have fine wine and good food ready. Come, let us drink our fill together!
+
+@13.87.0
+Let us hold a banquet and drink to our hearts' content!
+
+@13.87.1
+I have warmed the wine. Why not drink to our hearts' content and talk of the affairs of the realm?
+
+@13.88.0
+Let us hold a banquet and drink while viewing the snow!
+
+@13.88.2
+It is freezing cold. Why not warm some wine, chat idly and warm ourselves?
+
+@13.89.0
+Lord {01d7:00000000}, will you attend the banquet held by {00df:"N"}?
+
+@13.90.0
+I am very sorry, but I am tied up with many matters today and cannot attend.
+
+@13.90.1
+Thank you for your kindness, but I am unwell today and fear I cannot attend.
+
+@13.90.2
+Thank you for the kind invitation, but I must decline with thanks.
+
+@13.91.0
+...No one accepted the invitation to the banquet.
+
+@13.92.0
+These officers came to the banquet:{R}{01d7:00000000}.
+
+@13.93.0
+{055b}, welcome. Please enjoy yourself to the full.
+
+@13.93.1
+{055b}, it is not bad to drink like this now and then, just the two of us, is it?
+
+@13.94.0
+Good, then I will not stand on ceremony.
+
+@13.94.1
+Heh heh, I was waiting for you. Today we drink until we drop.
+
+@13.94.2
+In that case, I will keep you company to the end.
+
+@13.94.3
+Thank you for your generous hospitality.
+
+@13.95.0
+Thank you all for coming. Do not hold back, enjoy yourselves to the full!
+
+@13.95.1
+Do not hold back, any of you. I will have the kitchen bring the wine at once.
+
+@13.96.0
+{055b}, thank you for the kind invitation. Then I will not stand on ceremony.
+
+@13.96.1
+Also, {0566} happened to be visiting me, so I brought him along.
+
+@13.96.3
+Also, Lord {01d7:01000000} of {01d7:00000000} wished to join us, so I brought him along.
+
+@13.96.8
+{055b}, I am greatly honored by your invitation today.
+
+@13.97.0
+I am {00e1:"N"}. I heard there was a banquet at your home and was bold enough to come uninvited.
+
+@13.98.0
+Not at all, well met, well met. One who comes from afar is a guest. Please, take a seat.
+
+@13.99.0
+{00df:"N"} and {01d7:00000000} became good friends.
+
+@13.100.0
+{055b}, today was a true delight. Let us talk again when we have the chance!
+
+@13.101.0
+The Bond with the officers at the banquet rose.
+
+@13.102.0
+{00df:"N"}'s slander of {00e0:"N"} failed.
+
+@13.103.0
+Rumor in the city says {00df:"N"} is the source of the slander.
+
+@13.104.0
+{00df:"N"}'s slander of {00e0:"N"} succeeded.
+
+@13.105.0
+{00e0:"N"}'s reputation fell.
+
+@13.106.0
+Ill rumors about {00e0:"N"} are spreading all over the city.
+
+@13.107.0
+I have weighed many things and have decided to resign.
+
+@13.107.1
+Our army should fare well enough even without me.
+
+@13.107.2
+My mind is made up. I will seek a new path.
+
+@13.108.0
+{055b}, I hear you mean to resign?
+
+@13.108.1
+Why did you decide to resign without consulting me? Do you take me for a stranger?
+
+@13.108.2
+{055b}, why would you resign without consulting me?
+
+@13.108.3
+This is a grave matter. Please reconsider!
+
+@13.109.0
+{055b}, you mean to resign? Is this true?
+
+@13.109.1
+Why this sudden thought? Please reconsider!
+
+@13.109.2
+{055b}, wait. Why on earth would you resign without consulting me?
+
+@13.109.3
+This is no small matter. Think it over again!
+
+@13.109.4
+{055b}, do you mean to cast us aside and abandon us?
+
+@13.109.5
+Whatever the case, please think twice.
+
+@13.110.3
+This is no child's play. Please think twice.
+
+@13.110.4
+{055b}, wait. Will you not think it over again?
+
+@13.110.5
+Wait, {055b}. Can you not give up this idea?
+
+@13.111.0
+Lord {00df:"N"}, will you still resign?
+
+@13.112.0
+Mm, this decision does seem a little too hasty.
+
+@13.112.1
+I will drop the matter of resigning. Forgive me for worrying everyone.
+
+@13.112.2
+Mm, to leave you behind, {055b}, would indeed be unwise.
+
+@13.112.5
+I will drop the matter of resigning. I am sorry for worrying everyone.
+
+@13.112.6
+Mm, indeed. I had better think it over calmly once more.
+
+@13.112.7
+I am sorry for worrying everyone.
+
+@13.112.14
+Mm, indeed. I had better think it over calmly once more.
+
+@13.113.0
+Lord {00df:"N"}, will you invite {01d7:00000000} to form a wandering army?
+
+@13.114.0
+No, I have my own ideas.
+
+@13.114.1
+I have decided this. Let us discuss it no more.
+
+@13.114.2
+{055b}, why not resign with me and open a new path?
+
+@13.115.0
+Lord {00e0:"N"}, will you accept the proposal of {00df:"N"}?
+
+@13.116.0
+Even at your invitation, {055b}, I cannot agree.
+
+@13.116.1
+But should you ever be in trouble, {055b}, I will still lend you my strength.
+
+@13.116.2
+{055b}, I am sorry, but this I cannot agree to.
+
+@13.116.3
+If you ever need me, only send word and I will hurry to you from a thousand li away.
+
+@13.117.0
+Lord {00df:"N"}, please choose an Heir.
+
+@13.118.0
+Lord {00df:"N"}, will you name {01d7:00000000} as Heir?
+
+@13.119.0
+{00df:"N"} named {01d7:00000000} as Heir.
+
+@13.120.0
+Since your mind is made up, my lord, it is a pity, but there is no help for it.
+
+@13.120.1
+This is money given by the retainers under {00df:"N"}. Please accept it.
+
+@13.121.0
+Thank you all for your care. Look after yourselves too.
+
+@13.122.0
+No, I have my own ideas. Urge me no more.
+
+@13.122.1
+I have decided this. Urge me no more.
+
+@13.122.2
+No, I have my own road to walk.
+
+@13.123.0
+Is that so... In that case, this is a token of my regard. Please accept it!
+
+@13.123.1
+Since you are set on leaving, I will say no more.
+
+@13.123.2
+It is not much money, but please accept it!
+
+@13.124.0
+Thank you. Farewell.
+
+@13.124.1
+Thank you, I accept it. Well then, farewell.
+
+@13.125.0
+{00df:"N"} resigned.
+
+@13.126.0
+Hmm... Very well. Roaming about as a wandering army is not so bad.
+
+@13.126.1
+Hmm... Good, I will stand or fall with you, {055b}.
+
+@13.127.0
+{00df:"N"} and {01d7:00000000} formed a wandering army.
+
+@13.128.0
+Lord {01d7:00000000}, {00df:"N"} has formed a wandering army. Will you hurry to join it?
+
+@13.129.0
+{00df:"N"} resigned and formed a wandering army.
+
+@13.130.0
+{01d7:00000000} also resigned and joined {00df:"N"}'s wandering army.
+
+@13.131.0
+Today, here, I will form a new wandering army.
+
+@13.131.1
+All who share my aims, come and win the realm with me!
+
+@13.131.2
+Today I will form a wandering army to achieve great things.
+
+@13.131.3
+Which hero among you is willing to fight at my side?
+
+@13.132.0
+Lord {01d7:00000000}, will you join {00df:"N"}'s wandering army?
+
+@13.133.0
+I have been waiting for this moment. My life is in your hands, {055b}!
+
+@13.133.1
+How could this be done without me? Count me in!
+
+@13.133.2
+So you have decided at last? I too will fight at your side.
+
+@13.133.3
+Now that you have raised your banner, {055b}, I cannot idle my days away either.
+
+@13.133.4
+Only one such as you, {055b}, is my true lord. Let me follow at your side.
+
+@13.133.5
+Let me join your wandering army too, {055b}!
+
+@13.133.6
+{055b}, I too will lend you my strength.
+
+@13.134.0
+I am sorry, {055b}, but I cannot agree.
+
+@13.134.2
+I am sorry, I cannot serve you, {055b}.
+
+@13.134.3
+I have a road that I must walk. Please excuse me.
+
+@13.134.4
+Following you, {055b}, I fear I would never rise in the world. I cannot agree.
+
+@13.134.5
+I have my own considerations. I am sorry to disappoint you.
+
+@13.134.6
+Forgive me, I must take my leave.
+
+@13.134.7
+I will not follow you, {055b}. Give up the idea!
+
+@13.134.8
+I do not wish to leave the banner of {0561}. I am sorry.
+
+@13.134.11
+Forgive me, I cannot serve you, {055b}.
+
+@13.134.14
+I have my own ideas. I am sorry to disappoint you.
+
+@13.134.15
+Forgive me, I must be going.
+
+@13.135.0
+Good! From now on we are good brothers and good comrades!
+
+@13.135.1
+Thank you all for following me. From now on we will work as one and build our future together!
+
+@13.136.0
+Well then, what should we do first?
+
+@13.136.1
+Well then, how should we take our first step?
+
+@13.137.0
+First we should raise our Fame, recruit new soldiers and establish a base for our army!
+
+@13.137.1
+We should raise our Fame, recruit new soldiers and establish a base for our army!
+
+@13.137.3
+For now it would be best to raise our Fame, recruit new soldiers and secure a base for our army.
+
+@13.138.0
+No one agrees? It seems I should raise my Fame and make more friends first.
+
+@13.138.1
+It seems I was too hasty. I should make more friends and raise my Fame first.
+
+@13.139.0
+{00df:"N"} formed a wandering army in {011f:"N"}.
+
+@13.140.0
+In {011f:"N"}, {00df:"N"} formed a wandering army.
+
+@13.141.0
+{00df:"N"} failed to form a wandering army in {011f:"N"}.
+

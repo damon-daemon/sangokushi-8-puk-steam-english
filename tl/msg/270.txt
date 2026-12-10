@@ -1,0 +1,30 @@
+@270.0.0
+A strangely dressed warrior came to the home of {00ce:"N"} in {008e:"N"}.
+
+@270.0.1
+{00ce:"N"}, I am most grateful that Your Excellency receives me.
+
+@270.0.2
+I am a chief of the Nanman troops stationed in the far south.
+
+@270.0.6
+Word has it that {00ce:"N"} is gathering strong soldiers.
+
+@270.0.7
+Pressing forward through forest and marsh is what we Nanman troops do best.
+
+@270.0.8
+I believe we can lend {00ce:"N"} our strength, and so I have come to pay my respects.
+
+@270.0.9
+From this day on, we Nanman troops will follow Your Excellency's commands.
+
+@270.0.10
+Ah, that is splendid. I thank you deeply for your brave loyalty.
+
+@270.0.11
+Ah, I could wish for nothing better. Let us fight as one from now on!
+
+@270.0.12
+{00ce:"N"}'s force can now form "Nanman troops".
+

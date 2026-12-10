@@ -1,0 +1,498 @@
+@48.0.0
+Please start the game at a screen resolution of 800 x 600 pixels or higher.
+
+@48.1.0
+Quit the game?
+
+@48.2.0
+Late in the Later Han, Emperor Ling favors Zhang Rang and the other eunuchs known as the Ten Attendants, and the court falls into disorder. Famine and revolt spread. The greatest is the Yellow Turban Rebellion of Zhang Jiao, which Grand General He Jin puts down without mercy. The people await a hero to open a new age.
+
+@48.3.0
+The Yellow Turban Rebellion of 184 ended when its leader Zhang Jiao died of illness, but it deepened distrust of the rotten court. Zhang Yan and his Black Mountain bandits fight on in the north, and Han Sui and Bian Zhang have risen in Liangzhou. The worn-out court has no troops to send, and its weakness is plain.
+
+@48.4.0
+The Yellow Turbans fell within a year, but risings went on. The court bought off Zhang Yan of the Black Mountain bandits with a post, yet the revolt of Han Sui and Bian Zhang in Liangzhou is unbroken after a year, and its authority is gone. Grand General He Jin raises a new army and sends Zhang Wen against Liangzhou.
+
+@48.5.0
+Revolts have kept the court busy since the Yellow Turbans. In 187 Zhang Ju, calling himself Son of Heaven, rose in Youzhou with Wuhuan backing. Han Sui rebelled again in Longxi, and Ou Xing rose in Changsha. The court sends Gongsun Zan, Dong Zhuo and Sun Jian to put down Youzhou, Longxi and Changsha.
+
+@48.6.0
+In 187 revolts broke out all along the frontiers. Sun Jian put down Ou Xing in Changsha, but Zhang Ju in Youzhou and Han Sui in Liangzhou hold out, and Grand General He Jin sends reinforcements. Meanwhile Liu Yan, posted to Yizhou, quells the revolt there and begins to build a force of his own.
+
+@48.7.0
+In 189 Emperor Ling died and Emperor Shao took the throne. Grand General He Jin held power, but was killed by the Ten Attendants, who were then wiped out by Yuan Shao. In the chaos Dong Zhuo of Liangzhou seized the capital. He means to depose the Emperor; outraged, Ding Yuan takes up arms against him.
+
+@48.8.0
+Dong Zhuo, now in power, clashed with Ding Yuan over deposing Emperor Shao. He won over Ding Yuan's mighty retainer Lu Bu with the steed Red Hare and had him murder his master, then enthroned Emperor Xian. The angered lords answer Cao Cao's call to arms and form a coalition under Yuan Shao.
+
+@48.9.0
+The Coalition against Dong Zhuo won at Hulao Pass. Dong Zhuo burned Luoyang and moved the capital to Chang'an. But Sun Jian fell out with the leader Yuan Shao and left, and the coalition broke up. Yuan Shao took Jizhou from Han Fu and fights Gongsun Zan; Sun Jian joins Yuan Shu to attack Liu Biao's Jingzhou.
+
+@48.10.0
+In 192 Dong Zhuo fell to Wang Yun's chain scheme and died at the hand of his adopted son Lu Bu. Lu Bu holds Chang'an, but Li Jue and Dong Zhuo's other men wait in Longxi to retake it. In Jingzhou, Sun Jian has fallen fighting Liu Biao, and the lords scramble for his lands. No one fights for the court any longer.
+
+@48.11.0
+Lu Bu was driven from Chang'an by Li Jue, Wang Yun was killed, and the court fell to villains again. In the Central Plains, Cao Cao grows strong in Yanzhou. Tao Qian of Xuzhou hosted Cao Cao's father Cao Song to win an alliance, but his men murdered the guest. A furious Cao Cao marches on Xuzhou for revenge.
+
+@48.12.0
+While Cao Cao invaded Xuzhou to avenge his father, Lu Bu seized his unguarded base, Yanzhou. Cao Cao made a hasty truce with Tao Qian and now faces Lu Bu. Liu Bei, who came to Tao Qian's aid, is settled at Xiaopei. Sun Ce has traded the Imperial Seal to Yuan Shu for troops and prepares to enter Jiangdong.
+
+@48.13.0
+Cao Cao beat Lu Bu at Dingtao and retook Yanzhou. Lu Bu fled to Xuzhou, where Liu Bei, its ruler since Tao Qian's death, posted him at Xiaopei against Cao Cao. Sun Ce, with troops borrowed from Yuan Shu against the Imperial Seal, has beaten Liu Yao at Moling and Yan Baihu of Wu, and grows steadily.
+
+@48.14.0
+Li Jue held Emperor Xian in Chang'an and ruled as cruelly as Dong Zhuo, but while he quarreled with Guo Si the Emperor slipped away. Emperor Xian fled to Luoyang and called on the lords for protection; the first to answer is Cao Cao of Yanzhou. In Jiangdong, Sun Ce now rules the Wu region.
+
+@48.15.0
+While Liu Bei fought Yuan Shu, the drunken Zhang Fei lost Xuzhou to Lu Bu. Liu Bei made peace with Lu Bu, fell out with him again, and fled to Cao Cao in Yuzhou. Yuan Shu, holding the Imperial Seal he had from Sun Ce, proclaims himself emperor. Cao Cao joins Sun Ce, Lu Bu and Liu Bei against the false emperor.
+
+@48.16.0
+Cao Cao and his allies routed the false emperor Yuan Shu at Nanyang. He then plotted with Liu Bei to destroy Lu Bu, but Lu Bu learned of it and crushed Liu Bei. Yet the betrayal of Chen Deng and others drives Lu Bu to the brink. In Hebei, the feud between Yuan Shao and Gongsun Zan of Beiping grows fiercer.
+
+@48.17.0
+Besieged by Cao Cao in Xiapi, Lu Bu was betrayed by his men and beheaded. In the north Yuan Shao destroyed Gongsun Zan, and all Hebei is his. The ruined Yuan Shu tries to join his brother Yuan Shao, and Cao Cao sends Liu Bei to stop him. Meanwhile Dong Cheng secretly plots Cao Cao's overthrow.
+
+@48.18.0
+Liu Bei destroyed the false emperor Yuan Shu, but his part in Dong Cheng's plot to kill Cao Cao came out, and Cao Cao drove him from Xuzhou. His men scattered, and his sworn brother Guan Yu surrendered. Meanwhile Yuan Shao of Hebei has massed a great army on Cao Cao's border. The Battle of Guandu is about to begin.
+
+@48.19.0
+In the Battle of Guandu, Yuan Shao's numbers told at first, but Cao Cao raided his grain depot and routed him. Liu Bei left Yuan Shao, rejoined Guan Yu and Zhang Fei, and entered Runan. In Jiangnan, Sun Ce, the "Little Conqueror", died young, and his brother Sun Quan succeeded him.
+
+@48.20.0
+Two years after Guandu, Yuan Shao died. His third son Yuan Shang took the succession, with Yuan Xi in Youzhou and Gao Gan in Bingzhou behind him, but the eldest, Yuan Tan of Qingzhou, defies him. Cao Cao marches north to destroy the Yuan clan. Liu Bei, beaten again in Runan, flees to Liu Biao in Jingzhou.
+
+@48.21.0
+Yuan Shao's sons Yuan Shang and Yuan Tan fight over the succession. The outnumbered Yuan Tan sought Cao Cao's help, and Cao Cao turned on Ye, Yuan Shang's seat. Yuan Shang leaves Shen Pei to hold it and marches on Yuan Tan himself. With Cao Cao's hand in it, the days of the Yuan house are numbered.
+
+@48.22.0
+Allied for a time with Yuan Tan, Cao Cao attacked Ye, seat of Yuan Shang. Shen Pei held hard, and the city fell only through traitors inside; Yuan Shang fled north. Yuan Tan wanted Ye for himself, Cao Cao refused, and the two broke. No match for Cao Cao, Yuan Tan is now isolated at Pingyuan.
+
+@48.23.0
+Having taken Ye, Cao Cao turned on his former ally Yuan Tan, who died in battle. Of the divided Yuan clan only Yuan Shang remains. Still hoping to recover, he orders his cousin Gao Gan, who guards Bingzhou, to hold Hu Pass and block Cao Cao's way north.
+
+@48.24.0
+Cao Cao attacked Hu Pass in Bingzhou. Gao Gan fought well but fell for a false surrender and fled. Yuan Shang, having lost Jizhou and Bingzhou, fled to his brother Yuan Xi in Youzhou. He is cornered, but Tadun, chief of the Wuhuan, now rides to his aid with his horsemen.
+
+@48.25.0
+Cao Cao holds Jizhou, Qingzhou and Bingzhou and marches on Youzhou, where Yuan Shang stands with Wuhuan help. The lords of the south, fearing they are next, ready their defenses. Liu Biao of Jingzhou has Liu Bei guard Xinye, and Liu Bei takes Xu Shu as his Tactician.
+
+@48.26.0
+Beaten at Mount Bailang, Yuan Shang and Yuan Xi fled to Gongsun Kang of Liaodong, who killed them. Cao Cao turned south. Liu Bei won Zhuge Liang as his Tactician with three visits, but Liu Biao's heir Liu Cong surrendered Jingzhou, and he fled to Jiangxia. Sun Quan of Wu resolves to fight and allies with Liu Bei.
+
+@48.27.0
+Master of the north and of Jingzhou, Cao Cao led his fleet against Jiangdong. Sun Quan allied with Liu Bei and gave Zhou Yu the command. Zhou Yu burned the fleet at Chibi, and Cao Cao fled for his life. Zhou Yu now presses into Jingzhou, while Liu Bei takes its four southern commanderies as a new base.
+
+@48.28.0
+After Chibi, Zhou Yu took Jiangling from Cao Ren in a hard fight, despite an arrow wound. Liu Bei won Pang Tong, famed as Zhuge Liang's equal, and grew quickly. Cao Cao looked to strike back, but Sun Quan's sister Sun Shangxiang married Liu Bei, binding the two closer, and he cannot come south.
+
+@48.29.0
+Zhou Yu took Jiangling but died young of his arrow wound. Sun Quan named Lu Su in his place and gave Jiangling to Liu Bei as a shield against Cao Cao. To secure his rear, Cao Cao had Ma Teng of Xiliang killed by a trick. Ma Teng's son Ma Chao attacks Chang'an in fury, and Cao Cao turns to meet him.
+
+@48.30.0
+Ma Chao took Chang'an, but Cao Cao's ploy of discord set him against his comrade Han Sui, and he was beaten. Zhang Lu of Hanzhong, fearing Cao Cao, set out to seize Liu Zhang's Yizhou. Liu Zhang called on Liu Bei, who leaves Guan Yu to hold Jingzhou and leads Pang Tong into Yizhou.
+
+@48.31.0
+Liu Zhang asked Liu Bei for help against Zhang Lu of Hanzhong. The two were friendly at first, but Liu Zhang's retainers distrusted the guest, and the armies came to blows. Liu Bei has driven almost to Chengdu, but Liu Zhang's army resists stubbornly, and Liu Bei, cut off from Jingzhou, stands alone.
+
+@48.32.0
+Liu Bei entered Yizhou at Liu Zhang's request, but suspicion made them enemies. Liu Bei lost his Tactician Pang Tong at Fallen Phoenix Slope, yet won with reinforcements from Jingzhou. Ma Chao joined him, and Liu Zhang surrendered. Cao Cao, alarmed at Liu Bei's growth, invades Zhang Lu's Hanzhong.
+
+@48.33.0
+Cao Cao beat Zhang Lu at Yangping Pass and now threatens Liu Bei in Yizhou. In answer Liu Bei ceded Jiangxia, Changsha and Guiyang to Sun Quan, so that Sun Quan would attack Hefei, Cao Cao's eastern stronghold. Cao Cao has Xiahou Yuan hold Hanzhong and orders Zhang Liao at Hefei to stand ready.
+
+@48.34.0
+Sun Quan received three commanderies of Jingzhou from Liu Bei in return for attacking Hefei, but a surprise attack by its defender Zhang Liao routed him. He waits at Ruxukou for another chance, and Cao Cao brings a great army to Hefei. The two now open the greatest battle since Chibi.
+
+@48.35.0
+After heavy losses at Ruxukou, Sun Quan asked Cao Cao for a truce. Lu Su died, and Lu Meng took his place in Jingzhou. Liu Bei of Yizhou gathers troops to seize Hanzhong, the gateway to the north, and Cao Cao sends Cao Hong to aid its defender Xiahou Yuan. The war shifts west once more.
+
+@48.36.0
+Liu Bei is set on taking Hanzhong, the gateway between Yizhou and the Central Plains. Cao Hong checked his first attack, but he marches again with the veteran Huang Zhong in the vanguard. Cao Cao prepares to come in person to relieve Xiahou Yuan. The struggle for Hanzhong nears white heat.
+
+@48.37.0
+Huang Zhong slew Xiahou Yuan at Mount Dingjun, and Hanzhong fell to Liu Bei, who proclaimed himself King of Hanzhong and gave Guan Yu charge of all Jingzhou. Cao Cao sends Yu Jin and Pang De to Xiangyang against Guan Yu. Sun Quan, his rival for Jingzhou, orders Lu Meng to attack.
+
+@48.38.0
+Guan Yu besieged Cao Ren in Fancheng and beat Yu Jin and Pang De. But Lu Meng tricked Mi Fang and Fu Shiren into surrender behind him, and Guan Yu was captured and beheaded. Southern Jingzhou is Sun Quan's again. Lu Meng soon died; Cao Cao, sent Guan Yu's head, died too, and Cao Pi succeeded him.
+
+@48.39.0
+Cao Pi ended the Han and founded Wei. Liu Bei took the throne of Shu to oppose him and planned to avenge Guan Yu on Sun Quan. Then Zhang Fei was killed by his own men, who took his head to Wu. In his fury Liu Bei ignores Zhuge Liang's pleas and marches on Jingzhou with Guan Xing and Zhang Bao.
+
+@48.40.0
+Sworn to avenge Guan Yu and Zhang Fei, Liu Bei threw wave after wave at Jingzhou. Sun Quan's army fell back, and the turncoats who killed the two were taken. Sun Quan names Lu Xun, recommended by Lu Meng, Grand Viceroy. Liu Bei has lost Huang Zhong, but morale is high, and the armies meet at Yiling.
+
+@48.41.0
+Liu Bei's invasion was crushed at Yiling by Lu Xun, Grand Viceroy of Wu. He fled to Baidicheng and died there. Zhuge Liang, entrusted with his last wishes, set Liu Chan on the throne, but Shu is badly weakened. Emperor Cao Pi of Wei joins Sun Quan and the Nanman king Meng Huo to invade Shu.
+
+@48.42.0
+On Liu Bei's death, Cao Pi of Wei joined Sun Quan and the Nanman king Meng Huo to invade Shu by five routes. Zhuge Liang turned back four, leaving only Sun Quan's, and sent Deng Zhi to make peace with Wu. Sun Quan agreed. Cao Pi at once sends an army against Wu, and Sun Quan orders Xu Sheng to meet it.
+
+@48.43.0
+Cao Pi's great army attacked Sun Quan, now friendly with Shu, but Xu Sheng routed it. In Shu, Yong Kai, Zhu Bao and Gao Ding rebelled in concert with the Nanman king Meng Huo, who rose in Nanzhong. For Zhuge Liang, whose aim is the Central Plains, the south must be settled first, so he marches there himself.
+
+@48.44.0
+Zhuge Liang captured and freed the Nanman king Meng Huo seven times, until he submitted with all his heart; he kept his lands, and the Nanman swore loyalty to Shu. In Wei, Emperor Cao Pi died suddenly and his son Cao Rui took the throne. Sima Yi offers to go to Yongzhou to guard against Zhuge Liang.
+
+@48.45.0
+The Northern Campaign was Liu Bei's dying wish and is Zhuge Liang's mission. With the Nanman pacified, he first used Ma Su's scheme to make Cao Rui dismiss Sima Yi, then presented his memorial, the Chu Shi Biao, and led the army against Chang'an. The alarmed Cao Rui gives Xiahou Mao the command.
+
+@48.46.0
+Zhuge Liang beat Xiahou Mao and won over Jiang Wei at Tianshui. Cao Zhen took command with Qiang allies, but was driven back too. The Shu army has reached Jieting, and Meng Da, who once went over to Wei, has turned back to Shu; Chang'an seems within reach. Cao Rui recalls Sima Yi to face Zhuge Liang.
+
+@48.47.0
+Sima Yi struck back: Meng Da died at Shangyong, and Jieting was lost by Ma Su's blunder. Zhuge Liang withdrew to Hanzhong and, in tears, had Ma Su executed. But Cao Xiu of Wei fell for Zhou Fang's ruse and was crushed by Lu Xun at Shiting. Zhuge Liang presents a second Chu Shi Biao and moves on Chencang, held by Hao Zhao.
+
+@48.48.0
+In 229 Sun Quan took the title of emperor and founded Wu: the land truly stands in three. Repulsed once by Hao Zhao at Chencang, Zhuge Liang began a third Northern Campaign after Hao Zhao's death. He took Chencang and beat Sima Yi at Wudu, but fell ill and withdrew. Cao Zhen now invades Shu with Sima Yi and Liu Ye.
+
+@48.49.0
+Heavy rain stopped Cao Zhen's invasion of Shu; then Zhuge Liang raided his camp, and Cao Zhen died of rage. A slander of treason had Liu Chan recall Zhuge Liang, but once cleared he began his fourth Northern Campaign and marched on Mount Qi. Cao Rui gives the command to Sima Yi, who faces him with Zhang He.
+
+@48.50.0
+In his fourth Northern Campaign Zhuge Liang beat Sima Yi and reached Mount Qi. But Li Yan, to hide his failure to deliver food, falsely reported an attack by Wu, and the army withdrew after killing only Zhang He. Li Yan was made a commoner, and Zhuge Liang halts the campaigns to restore the state at home.
+
+@48.51.0
+Years of Northern Campaigns have drained Shu, and Zhuge Liang has given up a fifth to devote himself to domestic affairs. For the first time since 227, the border between Wei and Shu is quiet for a while. Yet everyone knows that Zhuge Liang will march north again, and Wei does not relax for a moment, ready for the Shu army at any time.
+
+@48.52.0
+After three years of domestic work, Zhuge Liang begins his fifth Northern Campaign in 234. Sima Yi of Wei faces him on the Wuzhang Plains. Sun Quan moves north in step with Shu and sends Lu Xun to attack. The alarmed Cao Rui leaves Shu to Sima Yi and marches against Wu himself with Man Chong.
+
+@48.53.0
+In 239 Cao Fang became emperor of Wei, with Cao Shuang and Sima Yi as guardians, but Cao Shuang soon ousted Sima Yi and holds power alone. Sun Quan of Wu sends Quan Cong and others against Wei by four routes. In Shu, Jiang Wan, recalling how want of food failed Zhuge Liang, plans to strike Weixing and Shangyong by river.
+
+@48.54.0
+In 249 Sima Yi, driven from court by Cao Shuang, staged a coup and seized power. Cao Shuang's faction was wiped out, and his kinsman Xiahou Ba fled to Shu. Hearing of this, Jiang Wei of Shu marches on Yongzhou with Xiahou Ba. It is the first northern campaign of Jiang Wei, heir to Zhuge Liang's will.
+
+@48.55.0
+Jiang Wei, Zhuge Liang's successor, tried the north again and again, but Deng Ai's defense denied him success. Worn by these campaigns and by the rule of Liu Chan, who favored the eunuch Huang Hao, Shu declined fast. Sima Zhao of Wei orders Zhong Hui and Deng Ai to conquer it. The realm Liu Bei founded nears its end.
+
+@48.56.0
+Since Sima Yi's coup the Sima clan holds the real power in Wei, above the emperor. The Wei general Zhuge Dan, troubled by this, rose in 257 against Sima Zhao and asked Wu for help; Sun Chen of Wu marched into Huainan. Sima Zhao takes the field himself. Meanwhile Jiang Wei of Shu plans another northern campaign.
+
+@48.57.0
+Sima Zhao's army destroyed Shu: Zhong Hui drew Jiang Wei to Jiange while Deng Ai took Chengdu. Deng Ai's efforts to restore order there were suspected as revolt. In the confusion Zhong Hui enters Chengdu, gathers the army, and plots independence with Jiang Wei. The old lands of Shu are wasted by a new civil war.
+
+@48.58.0
+This time, 51 scenarios from the years 184 to 234 have been prepared for you.
+
+@48.58.1
+The scenarios are divided into 8 eras.
+
+@48.58.2
+Please choose a scenario you like from the eras below.
+
+@48.59.0
+Start a new game. Choose an era first, then a scenario.
+
+@48.60.0
+Zhang Jiao raises revolt;{R}the Peach Garden oath
+
+@48.61.0
+Yellow Turbans fall, war returns;{R}the Han cannot keep the peace
+
+@48.62.0
+The court's army loses face;{R}Zhang Wen is sent west
+
+@48.63.0
+Zhang Ju claims the throne;{R}Sun Jian's fame in Changsha
+
+@48.64.0
+Dong Zhuo fights Liangzhou;{R}Gongsun Zan quells Youzhou
+
+@48.65.0
+Ten Attendants kill He Jin;{R}Dong Zhuo seizes the Emperor
+
+@48.66.0
+Cao Cao flees and raises arms;{R}the lords march on the traitor
+
+@48.67.0
+Yuan Shao takes Jizhou;{R}Sun Jian attacks Jingzhou
+
+@48.68.0
+Dong Zhuo meets his end;{R}Lu Bu takes the capital
+
+@48.69.0
+Cao Cao's revenge on Xuzhou;{R}Lu Bu loses the capital
+
+@48.70.0
+Lu Bu seizes empty Yanzhou;{R}Sun Ce enters Jiangdong
+
+@48.71.0
+Cao Cao beats Lu Bu;{R}Liu Bei lets a tiger in
+
+@48.72.0
+Li and Guo ravage the capital;{R}Cao Cao shelters the Emperor
+
+@48.73.0
+Yuan Shu, the false emperor;{R}Cao Cao and allies strike
+
+@48.74.0
+Cao and Liu besiege Lu Bu;{R}Yuan Shao fights at Yijing
+
+@48.75.0
+The false emperor's last road;{R}Liu Bei enters Xuzhou
+
+@48.76.0
+Yuan Shao crosses the river;{R}Cao Cao stands at Guandu
+
+@48.77.0
+Liu Bei enters Runan;{R}the Little Conqueror dies
+
+@48.78.0
+Yuan sons fight over Hebei;{R}Liu Bei flees to Liu Biao
+
+@48.79.0
+Cao Cao marches on Liyang;{R}Yuan Tan borrows troops
+
+@48.80.0
+Ye falls, Shen Pei dies;{R}pact broken, Yuan Tan rebels
+
+@48.81.0
+Cao Cao destroys Yuan Tan;{R}Gao Gan holds Hu Pass
+
+@48.82.0
+Yuan Shang flees north;{R}Liu Bei meets a sage
+
+@48.83.0
+Liu Bei's three cottage visits;{R}the Yuan turn to the Wuhuan
+
+@48.84.0
+Cao Cao attacks Jiangnan;{R}Zhou Yu burns Chibi
+
+@48.85.0
+Zhou Yu eyes Jingzhou;{R}Liu Bei takes four cities
+
+@48.86.0
+Sun's sister weds Liu Bei;{R}Zhou Yu wins Jingzhou
+
+@48.87.0
+Cao Cao lures Ma Teng;{R}Ma Chao breaks Tong Pass
+
+@48.88.0
+Zhang Lu covets Yizhou;{R}Liu Bei enters to stop him
+
+@48.89.0
+Liu Bei turns his spear in Shu;{R}Liu Zhang fights the foe within
+
+@48.90.0
+Liu Bei takes Chengdu;{R}the realm stands in three
+
+@48.91.0
+Cao Cao pacifies Hanzhong;{R}Liu and Sun divide Jingzhou
+
+@48.92.0
+Zhang Liao at Xiaoyao Ford;{R}Wei's lord at Ruxukou
+
+@48.93.0
+A star falls over Wu;{R}Liu Bei eyes Hanzhong
+
+@48.94.0
+Liu and Cao fight for Hanzhong;{R}old general's fame at Dingjun
+
+@48.95.0
+Liu Bei, King of Hanzhong;{R}Guan Yu fights Wei and Wu
+
+@48.96.0
+Guan Yu dies, the oath ends;{R}Wei ends the Han
+
+@48.97.0
+Liu Bei continues the Han;{R}Zhang Fei is murdered
+
+@48.98.0
+Liu Bei marches for revenge;{R}Lu Xun waits at Yiling
+
+@48.99.0
+Liu Bei entrusts Zhuge Liang;{R}Cao Pi invades by five routes
+
+@48.100.0
+Shu and Wu ally once more;{R}Cao Pi in anger attacks Wu
+
+@48.101.0
+Meng Huo, seven times caught;{R}Kongming, seven times freeing
+
+@48.102.0
+Zhuge Liang looks north;{R}Sima Yi goes west
+
+@48.103.0
+Sima Yi loses his command;{R}Zhuge Liang's Chu Shi Biao
+
+@48.104.0
+Meng Da turns to Kongming;{R}Zhongda holds Jieting
+
+@48.105.0
+The second Chu Shi Biao;{R}Hao Zhao's fame at Chencang
+
+@48.106.0
+Sun Quan founds Wu;{R}Cao Zhen attacks Shu
+
+@48.107.0
+Cao Zhen tricked to his death;{R}Kongming duels Zhongda
+
+@48.108.0
+Kongming leaves Mount Qi;{R}Wei and Shu keep the peace
+
+@48.109.0
+Zhuge Liang rests his troops;{R}Sima Yi and sons stand ready
+
+@48.110.0
+Zhuge's last wish at Wuzhang;{R}his image frightens Sima Yi
+
+@48.111.0
+Quan Cong attacks Huainan;{R}Jiang Wan eyes Shangyong
+
+@48.112.0
+Zhongda's false illness;{R}Boyue marches on Yongzhou
+
+@48.113.0
+Zhong Hui besieges Jiange;{R}Deng Ai presses on Chengdu
+
+@48.114.0
+Zhuge Dan rebels with Wu;{R}Sima Zhao besieges Shouchun
+
+@48.115.0
+Zhong Hui's ambition;{R}Jiang Wei's vow for Shu
+
+@48.116.0
+Next, please choose the officers you will play.
+
+@48.116.1
+Choose from the officer list. You may pick up to 8.
+
+@48.116.2
+If you have registered new officers, you can choose them and create new forces.
+
+@48.116.3
+To create a new force, press the New Force button.
+
+@48.116.4
+To set the city where a new officer appears, press the Place button.
+
+@48.116.5
+New officers that are not placed will be set by the system.
+
+@48.116.6
+If, in the settings that follow, you set registered officers to "Partial" only,
+
+@48.116.7
+then new officers who belong to no new force and have not been placed will not appear in the game.
+
+@48.117.0
+Please choose the officers you will play.
+
+@48.118.0
+The chosen officers and the new force and new officer setup will be discarded. Is that all right?
+
+@48.119.0
+Here you can create and delete fictional new forces that never appeared in history.
+
+@48.119.1
+Only new officers you have registered can join a new force.
+
+@48.119.2
+You can create 8 new forces. Choose a new force to create, then set its Ruler and location.
+
+@48.119.3
+Each force can be given 9 officers.
+
+@48.120.0
+Delete this new force?
+
+@48.121.0
+Update the settings of all new forces?
+
+@48.122.0
+Cancel all changes to the new force settings?
+
+@48.123.0
+Both brave and calm
+
+@48.124.0
+Brave and decisive but lacking calm
+
+@48.125.0
+Neither very brave nor timid
+
+@48.126.0
+Calm and composed but lacking courage
+
+@48.127.0
+Shrinks back in the face of hardship
+
+@48.128.0
+Strong sense of justice, high ideals
+
+@48.129.0
+Unselfish, values honor
+
+@48.130.0
+Wants to get ahead like anyone else
+
+@48.131.0
+Strives to rise and hopes for change
+
+@48.132.0
+Ambitious, seeks only personal glory
+
+@48.133.0
+Warrior type who fights at the very front
+
+@48.134.0
+Schemer type skilled in plots
+
+@48.135.0
+Official type skilled in domestic rule
+
+@48.136.0
+Noble type full of personal charm
+
+@48.137.0
+Commander type skilled in land battles
+
+@48.138.0
+Commander type skilled in naval battles
+
+@48.139.0
+Staff type versed in domestic affairs and plots
+
+@48.140.0
+Great general type, skilled in both war and rule
+
+@48.141.0
+Ordinary type with no special talent
+
+@48.142.0
+You can place the new officers you registered in any city you like.
+
+@48.142.1
+Select an officer in the list, then press a city button on the map.
+
+@48.142.2
+To return to the state before placement, press the "Cancel" button.
+
+@48.143.0
+A force already exists in Chengdu. Will you belong to this force?
+
+@48.144.0
+From the list of forces in Chengdu, choose the force the new officer will belong to.
+
+@48.145.0
+Next, please set up the game's settings.
+
+@48.145.1
+Choose the item you want to set.
+
+@48.145.2
+The settings can also be changed during the game.
+
+@48.146.0
+Game settings. Choose the item you want to set.
+
+@48.147.0
+Then the game will begin with these settings.
+
+@48.147.1
+May victory be yours from the first battle.
+
+@48.148.0
+Stop the settings and return to the officer selection screen?
+

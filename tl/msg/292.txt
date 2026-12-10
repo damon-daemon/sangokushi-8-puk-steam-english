@@ -1,0 +1,69 @@
+@292.0.0
+{00d0:"N"}, child of {00ce:"N"}, will soon turn {01d7:00000000}.
+
+@292.0.1
+One day...
+
+@292.0.2
+How is {0561} lately? In good health?
+
+@292.0.3
+I worry the child may have quite forgotten what Father looks like.
+
+@292.0.4
+How is {0561} lately? Doing well?
+
+@292.0.5
+I worry the child may have quite forgotten what Father looks like...
+
+@292.0.7
+I worry the child may have quite forgotten what Mother looks like...
+
+@292.0.8
+Mm, doing very well indeed.
+
+@292.0.9
+Always eating so much that I worry our little one is getting a bit plump lately.
+
+@292.0.10
+Always busy with toys, and never listening to a word I say.
+
+@292.0.11
+Mm, doing very well indeed.
+
+@292.0.13
+Always busy with toys and never listening to a word I say.
+
+@292.0.14
+I leave everything to you. I am truly sorry.
+
+@292.0.15
+I cannot spare more time for our child. I am not fit to be a father.
+
+@292.0.16
+I always leave everything to you. I am truly sorry.
+
+@292.0.19
+I cannot spare more time for our child. I am not fit to be a mother.
+
+@292.0.20
+Do not say so, {055b}. You bear a duty on which the fate of the state hangs.
+
+@292.0.21
+For this child's sake, please put your duty first.
+
+@292.0.22
+Mm, you are right.
+
+@292.0.28
+If there is a chance...{R}Eat with {00d0:"N"}{R}Buy {00d0:"N"} a ring puzzle
+
+@292.0.29
+Let us have a meal together with {00d0:"N"}.
+
+@292.0.32
+Let me buy {00d0:"N"} a ring puzzle to play with.
+
+@292.0.35
+Yes, the child will surely be delighted too.
+

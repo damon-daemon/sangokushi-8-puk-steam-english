@@ -1,0 +1,528 @@
+@32.0.0
+Proposer: {00de:"N"}{R}Target force: {0110:"N"}{R}Agent: {00df:"N"}{R}Gift: {01d7:00000000}
+
+@32.1.0
+Lord {00ee:"N"},{R}send a gift to {0110:"N"}?
+
+@32.1.1
+Lord {00ee:"N"},{R}{00df:"N"} would send a gift to {0110:"N"}.{R}Allow it?
+
+@32.1.2
+Lord {00ee:"N"},{R}name {00df:"N"} envoy to take a gift to {0110:"N"}?
+
+@32.2.2
+Diplomacy turns on how the talks go. It is hard to foresee, you know.
+
+@32.2.5
+Diplomacy turns on how the talks go. It is hard to foresee, I fear.
+
+@32.3.0
+{0569} will surely be pleased.
+
+@32.3.1
+A clever plan.
+
+@32.3.2
+If we befriend {0569}, we gain more room for our strategy.
+
+@32.4.0
+I cannot imagine {0569} accepting gladly, whatever we do.
+
+@32.4.1
+I cannot believe {0569} wants friendship with us, whatever we do.
+
+@32.4.2
+{0569} may refuse. We should act with care.
+
+@32.5.0
+{0561} will not accept this task!
+
+@32.5.1
+I do not believe {0561} understands an envoy's duty.
+
+@32.6.0
+{055b}, as a token of friendship I wish to give {0569} {01da} {01db}.
+
+@32.6.2
+I would have you go as envoy. What do you say?
+
+@32.6.3
+I would have {0561} go as envoy. What do you say?
+
+@32.7.0
+{055b}, as a token of friendship I wish to give {0569} {01da}.
+
+@32.8.0
+(...I expect {0563} will not refuse!)
+
+@32.8.1
+(...{0563} too must wish for friendship with us!)
+
+@32.9.0
+(...I do not think {0563} will accept gladly.)
+
+@32.9.1
+(...I do not think {0563} wishes for friendship with us.)
+
+@32.10.0
+(...Whether they will respond is still hard to say.)
+
+@32.11.0
+(...I do not think {0561} will accept this task.)
+
+@32.12.0
+Lord {0152:"N"},{R}what of the gift to {0110:"N"}?{R}Approve{R}Oppose
+
+@32.13.0
+Having your approval, {055b}, my mind is at ease. Go to {0569} at once!
+
+@32.13.2
+Having your approval, {055b}, my mind is at ease. Name {0561} envoy at once!
+
+@32.14.0
+If you oppose it, {055b}, there is no help for it. Let us give it up!
+
+@32.14.1
+Understood. This time we shall do as you say, {055b}, and leave it there!
+
+@32.15.0
+Is that so? Then leave this matter to me!
+
+@32.15.2
+Please go to {0569} at once.
+
+@32.15.3
+Is that so? Then I shall order {0561} to see to it, as planned.
+
+@32.16.0
+{055b}, how about sending {0569} a gift as a token of friendship?
+
+@32.16.1
+I would like to serve as envoy.
+
+@32.16.2
+I think you are well suited to serve as envoy.
+
+@32.16.3
+I think {0561} is well suited to serve as envoy.
+
+@32.17.0
+A clever plan. Please allow me to serve as envoy.
+
+@32.17.1
+Understood. Go to {0569} at once!
+
+@32.17.2
+A fine plan. Make ready at once!
+
+@32.17.3
+A clever plan. Go to {0569} at once!
+
+@32.17.4
+Agreed. I look forward to good news.
+
+@32.17.5
+A clever plan. Make ready at once!
+
+@32.17.6
+A clever plan. I shall name {0561} envoy at once.
+
+@32.17.7
+Understood. I shall send {0561} to handle the talks at once.
+
+@32.17.8
+A fine plan. {0561} should be equal to an envoy's task.
+
+@32.18.0
+There are other things that must be done. I cannot agree to this proposal.
+
+@32.18.1
+I have little interest in it. Let us speak of it another time.
+
+@32.18.2
+There is no need for it now.
+
+@32.18.3
+I have other plans. I cannot agree to this proposal.
+
+@32.19.0
+{055b}, I wish to deepen our friendship with {0568}.
+
+@32.19.1
+Will you go as envoy and deliver {01da}?
+
+@32.21.0
+Lord {00df:"N"},{R}go as envoy with a gift for {0110:"N"}?
+
+@32.22.0
+Leave it to me. I shall set out as envoy at once.
+
+@32.22.1
+Gladly. Please await good news.
+
+@32.22.2
+Leave it to me. I shall go and negotiate at once.
+
+@32.23.0
+I am not confident of success. Please order someone else!
+
+@32.23.1
+There are others more able than I. I am truly sorry.
+
+@32.23.2
+I have other plans. Please allow me to decline this time.
+
+@32.23.3
+I am not confident of success. I refuse.
+
+@32.23.4
+There are others more able than I. Please order someone else!
+
+@32.24.0
+That is a great pity.
+
+@32.24.1
+Nothing to be done. Let us find another way!
+
+@32.24.2
+Is that so? It cannot be helped.
+
+@32.25.0
+{055b}, I call on you today with an important matter to report.
+
+@32.25.1
+{055b}, we meet for the first time. My name is {00df:"N"}.
+
+@32.25.2
+I have come today because there is a matter to discuss in person.
+
+@32.25.3
+{055b}, I have come today with an important matter to discuss.
+
+@32.25.4
+{055b}, I call on you today with an important matter to tell you.
+
+@32.25.5
+{055f}, today on behalf of my lord {010e:"N"},{s}
+
+@32.25.6
+I have a matter to discuss.
+
+@32.25.7
+I come to call on you as an envoy.
+
+@32.25.8
+{055f}, we meet for the first time. My name is {00df:"N"}.
+
+@32.25.9
+I call on you today on behalf of my lord {010e:"N"}.
+
+@32.25.10
+{055b}, today on behalf of my lord {010e:"N"},{s}
+
+@32.26.0
+It is nothing ill-omened.
+
+@32.26.1
+You have had a hard journey. What brings you this time?
+
+@32.26.2
+{055b}, what brings you here?
+
+@32.26.3
+Let me hear your purpose. What is it?
+
+@32.27.0
+As a token of friendship, I have brought {01da} {01db}.
+
+@32.27.1
+Please accept it with my compliments.
+
+@32.27.2
+As a token of friendship, I wish to offer {01da} {01db}.
+
+@32.27.3
+It is a mark of my regard. Will you accept it?
+
+@32.27.6
+As a token of friendship, I would like to offer {01da} {01db}.
+
+@32.27.7
+It is a mark of my regard. Please accept it.
+
+@32.27.10
+As a token of friendship, I would like to offer {01da} {01db}.
+
+@32.27.11
+Will you accept this mark of my lord's regard?
+
+@32.27.14
+As a token of friendship, allow me to offer {01da} {01db}.
+
+@32.27.15
+It is a mark of my lord's regard. Please accept it.
+
+@32.28.0
+As a token of friendship, I have brought {01da}.
+
+@32.28.2
+As a token of friendship, I wish to offer {01da}.
+
+@32.28.3
+This is a mark of my regard. Will you accept it?
+
+@32.28.4
+I have brought {01da} to show our friendship.
+
+@32.28.7
+This is a mark of my regard. Please accept it.
+
+@32.28.11
+This is a mark of my lord's regard. Will you accept it?
+
+@32.28.14
+As a token of friendship, allow me to offer {01da}.
+
+@32.28.15
+This is a mark of my lord's regard. Please accept it.
+
+@32.29.0
+(...It is not ill meant.)
+
+@32.29.1
+(...There is no need to refuse.)
+
+@32.29.2
+(...One should not spurn another's goodwill.)
+
+@32.30.0
+(...They are the enemy, and for that very reason cannot be trusted.)
+
+@32.30.1
+(...Even if this makes us friends, it would do us no harm.)
+
+@32.31.0
+Lord {0154:"N"},{R}advise on {010e:"N"}'s gift?{R}Accept{R}Refuse{R}No advice
+
+@32.32.0
+Friendship with {010f:"N"} is to our benefit. Let us accept!
+
+@32.32.1
+We could ask for nothing better. Let us accept!
+
+@32.32.2
+It is a rare kindness. There is no reason to refuse.
+
+@32.32.3
+Friendship with {010f:"N"} benefits us as well. Please accept it.
+
+@32.32.4
+We could ask for nothing better. Please accept it.
+
+@32.32.5
+It is a rare kindness. Please accept it.
+
+@32.33.0
+An offer like this, made now, must be refused.
+
+@32.33.1
+They are not to be trusted. We must refuse.
+
+@32.33.2
+Considering who they are, there is nothing to discuss. We must refuse.
+
+@32.33.3
+That they offer this now shows their scheme. We must refuse.
+
+@32.34.0
+We are short of Food at present. Better not to make more enemies.
+
+@32.35.0
+Our Food balance is in deficit. Please take care!
+
+@32.36.0
+It shows they harbor some hidden design. We should refuse.
+
+@32.36.1
+Judging by the situation, we should not accept lightly.
+
+@32.36.2
+One should choose one's friends with care. This should be refused!
+
+@32.37.0
+I have no counsel to add. I leave it to you, {055b}!
+
+@32.37.1
+It is not my place to speak here.
+
+@32.37.2
+I have nothing much to say.
+
+@32.37.3
+Do as you think best here.
+
+@32.38.0
+Lord {0110:"N"},{R}accept {010e:"N"}'s gift?
+
+@32.39.0
+I too wish for friendship with you, {055b}. I accept gladly.
+
+@32.39.1
+My thanks. I accept gladly.
+
+@32.39.2
+I too wish for friendly ties with {0568}. I accept gladly.
+
+@32.39.4
+Please give {0568} my regards.
+
+@32.39.9
+My thanks. Please give {0568} my regards.
+
+@32.40.0
+The day my {0198} {0197} was killed was a glorious one for you, {0560}.
+
+@32.40.1
+Before long I will take that head. Just you wait!
+
+@32.41.0
+And now you come seeking friendship from the foe who killed my {019a} {0199}?
+
+@32.41.1
+Tell your lord I will take that head before long.
+
+@32.42.0
+I regret that I cannot accept. Please take it back this time.
+
+@32.42.1
+Friendship with you, {055b}, is of no benefit to us. I cannot accept.
+
+@32.42.2
+It is a pity, but I cannot accept. Please take it back this time.
+
+@32.42.3
+Friendship with you, {055b}, brings us no benefit. I cannot accept.
+
+@32.42.4
+It is good of you to come, but you cannot be trusted, {055b}. Please take it back this time.
+
+@32.42.5
+Forming a friendship with you, {055b}, brings us no benefit. I cannot accept.
+
+@32.42.6
+It is good of you to come, but I cannot accept such a gift. Please take it back!
+
+@32.42.7
+The thought is kind, but I cannot accept. Please go back this time!
+
+@32.42.8
+It is good of you to visit, but I cannot accept such a gift. Please take it back!
+
+@32.42.9
+The thought is kind, but I truly cannot accept it. Please go back this time!
+
+@32.42.10
+It is good of you to call, but I cannot accept such a gift. Please take it back this time.
+
+@32.42.11
+The thought is kind, but I cannot accept. Please take it back!
+
+@32.43.0
+May we remain friends forever.
+
+@32.43.1
+Let us go on helping one another!
+
+@32.43.2
+May our friendship last forever.
+
+@32.43.3
+My task is done and my mind is at ease. I shall take my leave.
+
+@32.44.0
+Remember those words, and do not regret them.
+
+@32.44.1
+So be it. We shall meet next on the battlefield!
+
+@32.44.6
+I had thought you would understand, {055b}...
+
+@32.44.7
+So be it. We shall talk again on the battlefield!
+
+@32.44.10
+I had hoped to avoid a needless war...
+
+@32.44.11
+So be it. We meet next on the battlefield.
+
+@32.45.0
+Is that so? Ah well, it cannot be helped.
+
+@32.45.1
+I had hoped that you and I might help one another, {055b}...
+
+@32.45.2
+Is that so? It cannot be helped.
+
+@32.45.4
+Is that so? It truly cannot be helped.
+
+@32.45.6
+Is that so? Ah, it cannot be helped.
+
+@32.46.0
+{0568} accepted the gift.
+
+@32.47.0
+I regret to say {0568} refused the gift.
+
+@32.48.0
+You did very well, {055b}.
+
+@32.48.1
+Well done. Choosing you as envoy was the right decision.
+
+@32.49.0
+I did not think my gift would be refused...
+
+@32.49.1
+It seems my judgment was too rash...
+
+@32.49.2
+{055b}, the gift you proposed has ended in failure.
+
+@32.49.3
+Learn the lesson of this failure!
+
+@32.49.4
+Sooner or later you must make up for this blunder with good service!
+
+@32.49.5
+I did not think my gift would meet with refusal...
+
+@32.49.6
+It seems my judgment was too rash...
+
+@32.49.8
+Mark well the lesson of this failure!
+
+@32.49.11
+It seems my judgment was too rash after all...
+
+@32.49.12
+{055b}, I regret to say the gift you proposed was refused.
+
+@32.49.13
+From now on, think deeply before you propose, so that this does not happen again.
+
+@32.50.0
+{010e:"N"} seems to have sent {0110:"N"} an envoy with a gift.
+
+@32.51.0
+{0110:"N"} accepted {010e:"N"}'s gift.
+
+@32.52.0
+{0110:"N"} refused {010e:"N"}'s gift.
+

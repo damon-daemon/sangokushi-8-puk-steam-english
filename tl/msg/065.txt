@@ -1,0 +1,51 @@
+@65.0.0
+Dictionary of Terms
+
+@65.1.0
+　　　　　　　　　　　　　Relations{R}　　{R}　　　　　　　　　　　　　Status{R}　　{R}　　　　　　　　　　　　　Skills{R}　　{R}　　　　　　　　　　　　　War{R}　　{R}　　　　　　　　　　　　　Other{R}　　{R}　　　　　　　　　　　　　Council
+
+@65.2.0
+Relations
+
+@65.3.0
+　　　　Sworn brother{R}　　　　Sworn foe{R}　　　　Rival{R}　　　　Bond{R}　　　　Loyalty{R}　　　　Friendship (forces)
+
+@65.4.0
+Status
+
+@65.5.0
+　　　　Status{R}　　　　Officer{R}　　　　Class{R}　　　　Court Rank{R}　　　　Tactician{R}　　　　Ruler{R}　　　　Corps commander{R}　　　　Emperor{R}　　　　Merchant{R}　　　　Bandits{R}　　　　Prefect{R}　　　　Leader{R}　　　　Comrade{R}　　　　Coalition leader{R}　　　　Ronin
+
+@65.6.0
+Skills
+
+@65.7.0
+　　　　Skills{R}　　　　Medicine{R}　　　　Majesty{R}　　　　Rumor{R}　　　　Guard{R}　　　　Farming{R}　　　　Confusion{R}　　　　Building{R}　　　　Counselor{R}　　　　Trade{R}　　　　Virtue{R}　　　　Navy{R}　　　　Provoke{R}　　　　Statecraft{R}　　　　Scout{R}　　　　Astronomy{R}　　　　Invent
+
+@65.8.0
+　　　　Counter{R}　　　　Eloquence{R}　　　　Warrior
+
+@65.9.0
+War
+
+@65.10.0
+　　　　War{R}　　　　Unit types{R}　　　　Corps{R}　　　　Reinforcements{R}　　　　Cavalry{R}　　　　Plots{R}　　　　War council{R}　　　　Council points{R}　　　　Siege weapons{R}　　　　Stratagems{R}　　　　Adviser{R}　　　　Sight{R}　　　　Battle tactics{R}　　　　Tactics{R}　　　　Strategy points{R}　　　　Commander{R}　　　　Crossbow
+
+@65.11.0
+　　　　Unit{R}　　　　Supply limit{R}　　　　Infantry{R}　　　　Hold castle{R}　　　　Fort{R}　　　　Traps{R}　　　　Turn
+
+@65.12.0
+Other
+
+@65.13.0
+　　　　Items{R}　　　　Roads{R}　　　　Marriage{R}　　　　AP{R}　　　　State name{R}　　　　Disasters{R}　　　　Provinces{R}　　　　Work{R}　　　　Force{R}　　　　Coalition{R}　　　　New officers{R}　　　　Wandering army{R}　　　　City{R}　　　　Size (city){R}　　　　Type (city){R}　　　　Fame
+
+@65.14.0
+Council
+
+@65.15.0
+　　　　Council{R}　　　　Deeds{R}　　　　Goals{R}　　　　Land{R}　　　　Cultivate{R}　　　　Safety{R}　　　　Spy{R}　　　　Spy period{R}　　　　Defense{R}　　　　Fortify{R}　　　　Commerce{R}　　　　Tech{R}　　　　Tech level{R}　　　　Politics (POL){R}　　　　Intelligence (INT){R}　　　　Food{R}　　　　Population
+
+@65.16.0
+　　　　Soldiers{R}　　　　Gold{R}　　　　War (WAR){R}　　　　Charisma (CHA){R}　　　　Trust
+

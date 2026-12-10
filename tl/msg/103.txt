@@ -1,0 +1,165 @@
+@103.0.0
+View the situation in 214?
+
+@103.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty that had ruled the land for two centuries was failing, worn down by endless revolts and the rise of the warlords.{R}The Court kept only an empty name, and the strong warred without end for supremacy and the Central Plains.
+
+@103.0.2
+Yizhou, the land of Shu in the west. Ringed by the mountains of the southwest, it had no part in the battles of the Central Plains and was long spared the ravages of war.
+
+@103.0.3
+But once Zhang Lu of Hanzhong planned to attack Yizhou, everything there changed in a moment.
+
+@103.0.4
+Liu Zhang of Yizhou asked Liu Bei of Jingzhou for help against Zhang Lu.
+
+@103.0.5
+Liu Bei came to Yizhou in person to face Zhang Lu. Zhang Lu gave up his advance, and war seemed to have been averted.
+
+@103.0.6
+But then events took a sudden turn. This time relations between Liu Zhang and Liu Bei soured, and in the end the two went to war.
+
+@103.0.7
+Liu Bei's army fought hard and lost its Tactician Pang Tong at Luofeng Slope. But reinforcements from Jingzhou turned defeat into victory and pressed on to Chengdu, Liu Zhang's seat.
+
+@103.0.8
+Driven into a corner, Liu Zhang asked his old enemy Zhang Lu for help. Zhang Lu agreed and sent Ma Chao.
+
+@103.0.9
+But through a plot of Zhuge Liang, Zhang Lu came to suspect Ma Chao. Bitterly disappointed, Ma Chao went over to Liu Bei.
+
+@103.0.10
+With even Ma Chao on Liu Bei's side, Liu Zhang lost the will to resist and surrendered to Liu Bei.
+
+@103.0.11
+So Liu Bei succeeded in taking Shu. The land entered the age of the Three Kingdoms, with Cao Cao, Liu Bei and Sun Quan standing against one another.
+
+@103.0.12
+Ma Chao, well done! Thanks to you, needless bloodshed was avoided.
+
+@103.0.13
+I am glad to have been of service to you.
+
+@103.0.14
+You have all worked hard. But we lost our Tactician Pang Tong. Ah, it grieves me deeply.
+
+@103.0.15
+Yet we have won Shu, and with it the strength to rival the two great powers, Cao Cao and Sun Quan.
+
+@103.0.16
+My lord, we have only just enlarged our territory. Our strength is not yet equal to Cao Cao's.
+
+@103.0.17
+For now we must work at domestic affairs, win the people's trust and slowly gather the strength to rival Cao Cao.
+
+@103.0.18
+The place where we may soon fight Cao Cao is Jingzhou, where General Guan Yu is.
+
+@103.0.19
+Yes. We prepare to support Jingzhou and work to build up our strength.
+
+@103.0.20
+Yes, I understand. Guan Yu, I leave Jingzhou to you.
+
+@103.0.21
+Yes, my lord! I will hold Jingzhou even at the cost of my life.
+
+@103.0.22
+Oh dear, I never thought Ma Chao would go over to Liu Bei.
+
+@103.0.23
+We are caught between Cao Cao and Liu Bei. What are we to do?
+
+@103.0.24
+Do not worry. Liu Bei has only just won Shu and will not attack at once.
+
+@103.0.25
+But Cao Cao may attack very soon. We must be on our guard.
+
+@103.0.26
+My lord, Hanzhong has the fortress of Yangping Pass.
+
+@103.0.27
+However strong Cao Cao is, he cannot break it easily.
+
+@103.0.28
+I too owe Lord Zhang Lu a debt. Let me take the field!
+
+@103.0.29
+Pang De was Ma Chao's retainer, but illness had kept him from marching out with him, and he had stayed in Hanzhong.
+
+@103.0.30
+Oh, with you in the fight I feel much surer.
+
+@103.0.31
+Now there is nothing for it but to raise more troops and drive Cao Cao back.
+
+@103.0.32
+Ready the troops at once!
+
+@103.0.34
+So Liu Bei has entered Shu after all?
+
+@103.0.35
+I can no longer let that fellow do as he likes. Is there a way?
+
+@103.0.36
+{055b}, there are only two roads for a campaign against Liu Bei in Shu.
+
+@103.0.37
+One is from Jingzhou, the other from Hanzhong.
+
+@103.0.38
+Quite right, but Zhang Lu is in Hanzhong.
+
+@103.0.39
+Zhang Lu now stands alone, without help. If our army attacks, he falls at one blow.
+
+@103.0.40
+So from now on, an attack on Liu Bei in Shu is better begun from Hanzhong than from Jingzhou.
+
+@103.0.41
+Hmm, that is true. And if Liu Bei takes Hanzhong, Chang'an is in danger.
+
+@103.0.42
+We must send more troops west at once and prepare to attack Hanzhong.
+
+@103.0.43
+Xiahou Yuan, Zhang He: I name you the vanguard of the western campaign.
+
+@103.0.44
+Take Hanzhong and give us the advantage for the attack on Shu.
+
+@103.0.46
+The rest of you, prepare to support the western campaign and keep guarding the south.
+
+@103.0.48
+So Liu Bei has taken Shu in the end. Cao Cao cannot make light of that either.
+
+@103.0.49
+What will Cao Cao do?
+
+@103.0.50
+Liu Bei has only just entered Shu, and his strength has not yet grown.
+
+@103.0.51
+Will Cao Cao not want to attack Hanzhong before Shu grows stronger?
+
+@103.0.52
+Oh, in that case Cao Cao's guard against us may slacken.
+
+@103.0.53
+No, no. Cao Cao is sure to keep a strong enough guard against us.
+
+@103.0.54
+But if we strike his rear while Cao Cao marches on Hanzhong and Shu,
+
+@103.0.55
+Cao Cao must fight on two fronts, and that favors us.
+
+@103.0.56
+Good. Then once Cao Cao's army marches west and gives us an opening, we attack the north.
+
+@103.0.57
+Yes, my lord! I will ready the troops at once.
+

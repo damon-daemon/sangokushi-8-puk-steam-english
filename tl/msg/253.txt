@@ -1,0 +1,99 @@
+@253.0.0
+Ruler {00ce:"N"}, afterwards
+
+@253.0.1
+I am deeply honored to behold Your Majesty for the first time.
+
+@253.0.2
+So you are the merchant from the Western Regions?
+
+@253.0.3
+What business do you have with me?
+
+@253.0.4
+We beg your leave to trade in this country.
+
+@253.0.5
+We wish to bring the precious goods of the West to China, and the fine things of China to the West.
+
+@253.0.6
+Also, we have brought a work of craft that even the West calls a supreme treasure.
+
+@253.0.7
+Pray accept it, Your Majesty.
+
+@253.0.8
+Oh, how beautiful. Such exquisite workmanship...
+
+@253.0.9
+Very well. I grant you leave to trade in my country.
+
+@253.0.10
+We are grateful beyond words.
+
+@253.0.11
+Taking in the culture of other lands will also further the prosperity of our own.
+
+@253.0.12
+We must make haste to build trade roads within the country as well.
+
+@253.0.13
+Touring the provinces and seeing how the cities had grown, {00ce:"N"} felt the fruits of domestic rule.
+
+@253.0.14
+As a base for exchange with other cultures, this city is sure to grow greater still.
+
+@253.0.15
+Let us go and see the city and its people at once.
+
+@253.0.16
+Your Majesty!
+
+@253.0.17
+{00ce:"N"}!
+
+@253.0.18
+Your Majesty!{s}
+
+@253.0.19
+{00ce:"N"}!{s}
+
+@253.0.20
+That you should trouble yourself to come to such a place...
+
+@253.0.21
+Do not be alarmed. I only wished to see with my own eyes how you all fare.
+
+@253.0.22
+Our lives have changed greatly, and everyone is content.
+
+@253.0.23
+We cannot thank you enough!
+
+@253.0.24
+In this age when the fires of war are out, I can devote myself to writing. That is what gives life its meaning.
+
+@253.0.25
+We owe it all to Your Majesty.
+
+@253.0.26
+No, we owe it all to {00ce:"N"}.
+
+@253.0.27
+Good. I thank you all for your encouragement.
+
+@253.0.28
+Your efforts are the very force behind richer lives, growing cities and a prosperous nation.
+
+@253.0.29
+We must all work twice as hard from now on.
+
+@253.0.30
+We will give it our all.
+
+@253.0.31
+{00ce:"N"} showed uncommon ability in governing the state and built a great empire.
+
+@253.0.32
+Good rule that heeded the pleas of the people brought great growth to industry and culture alike, and these deeds were told far and wide in later ages.
+

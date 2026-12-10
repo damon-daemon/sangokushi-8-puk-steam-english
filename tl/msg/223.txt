@@ -1,0 +1,84 @@
+@223.0.1
+China is unified, but the problems are piled high as a mountain.
+
+@223.0.2
+The laws and institutions of a great state must be put in order at once.
+
+@223.0.3
+Your work begins now, {055b}.
+
+@223.0.4
+{055b}, it is an honor to serve the state loyally, but...
+
+@223.0.5
+{055b}, is something not to your liking?
+
+@223.0.6
+Forgive my unworthy ignorance, but I have one request.
+
+@223.0.7
+I wish to spend the rest of my life as one of the common people.
+
+@223.0.8
+You wish to resign your office?
+
+@223.0.9
+Many ministers are gathered around you, {055b}.
+
+@223.0.10
+Let them serve loyally in my place.
+
+@223.0.11
+I want to use what I have learned to help the people.
+
+@223.0.12
+I see... A pity, but it cannot be helped.
+
+@223.0.13
+From now on, live as you please.
+
+@223.0.14
+I am most grateful.
+
+@223.0.15
+{00ce:"N"}, we have had nothing but clear skies and no rain of late. We are at our wits' end.
+
+@223.0.16
+At this rate there will be no harvest at all this year.
+
+@223.0.17
+Then let me read the signs.
+
+@223.0.18
+The heavens show that rain will surely fall soon.
+
+@223.0.19
+Do not give up hope; keep at your work.
+
+@223.0.20
+Oh, there could be no better news.
+
+@223.0.21
+If you say so, {00ce:"N"}, we all feel there is hope.
+
+@223.0.22
+By the way, the medicine you asked me to brew the other day is ready.
+
+@223.0.23
+Oh, then my grandchild is saved.
+
+@223.0.24
+I am sorry to trouble you with such things, {00ce:"N"}.
+
+@223.0.25
+What I learned, I learned to help each one of you.
+
+@223.0.26
+Think nothing of it.
+
+@223.0.27
+So {00ce:"N"} used that learning to better the lives of the people.
+
+@223.0.28
+Before long the fame of {00ce:"N"} spread far and wide, and more people came calling on {00ce:"N"} every day...
+

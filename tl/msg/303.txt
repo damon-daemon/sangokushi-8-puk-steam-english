@@ -1,0 +1,96 @@
+@303.0.0
+{00ce:"N"}'s child {00d0:"N"} will soon turn six.
+
+@303.0.5
+Yes, I am here looking at the horses.
+
+@303.0.6
+It was the first time {00d0:"N"} had seen a horse from so close.
+
+@303.0.7
+Oh, is that so?
+
+@303.0.8
+{00d0:"N"} will soon be old enough to ride, too.
+
+@303.0.12
+{00d0:"N"} will soon be old enough to ride.
+
+@303.0.13
+Yes, {055b}!
+
+@303.0.14
+I can hardly wait to learn to ride and gallop everywhere with you, {055b}.
+
+@303.0.15
+Once I learn to ride, I will not lose to any boy.
+
+@303.0.16
+Mm.
+
+@303.0.17
+Well then...
+
+@303.0.22
+Well then...{R}I will give you this horse{R}Let us talk about a horse's price{R}Try riding this horse yourself{R}I will teach you how to ride
+
+@303.0.24
+Well then, try riding this horse!
+
+@303.0.25
+Riding together with your father, there is no danger at all.
+
+@303.0.28
+Well then, would you like to try riding this horse?
+
+@303.0.29
+Riding together with your mother, there is no danger at all, dear.
+
+@303.0.32
+{00ce:"N"} and {00d0:"N"} enjoyed a ride together.
+
+@303.0.33
+To learn to ride, you must first understand horses.
+
+@303.0.34
+Your father will teach you about horses.
+
+@303.0.36
+Your father will teach you all about horses.
+
+@303.0.38
+Shall your mother teach you about horses, {00d0:"N"}?
+
+@303.0.41
+{00ce:"N"} explained the secrets of riding to {00d0:"N"}.
+
+@303.0.42
+{00d0:"N"}, do you know what a horse is worth?
+
+@303.0.43
+Let your father tell you.
+
+@303.0.47
+Let your mother tell you.
+
+@303.0.50
+{00ce:"N"} explained the value of a horse to {00d0:"N"}.
+
+@303.0.51
+Since you say so, this horse shall be yours, {00d0:"N"}.
+
+@303.0.52
+Be sure to take good care of it.
+
+@303.0.55
+Since you say so...
+
+@303.0.56
+This horse shall be yours, {00d0:"N"}.
+
+@303.0.57
+Take very good care of it, dear.
+
+@303.0.60
+{00ce:"N"} gave the horse to {00d0:"N"}.
+

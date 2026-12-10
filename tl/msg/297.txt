@@ -1,0 +1,81 @@
+@297.0.0
+{00d0:"N"}, child of {00ce:"N"}, will soon turn {01d7:00000000}.
+
+@297.0.1
+One day...
+
+@297.0.2
+Oh, {055b}, so this is where you were, eh.
+
+@297.0.5
+Yes, {055b}!
+
+@297.0.6
+I was looking at the stars...
+
+@297.0.7
+In the heavens there is a power that we cannot hope to contend with.
+
+@297.0.8
+Oh, looking at the stars. The sky is vast indeed.
+
+@297.0.9
+Beside it, the strife down here on earth is a trifling thing.
+
+@297.0.10
+Oh, looking at the stars? The sky is vast indeed.
+
+@297.0.12
+Ah, looking at the stars? The sky is vast indeed.
+
+@297.0.14
+Mm, so it is.
+
+@297.0.16
+Ah, it has turned chilly.
+
+@297.0.17
+Time to go back to the house.
+
+@297.0.18
+Ah, it has turned cold.
+
+@297.0.19
+Shall we go inside?
+
+@297.0.21
+Time to go back to the house, is it not?
+
+@297.0.22
+Back at the house, until dawn...{R}Discuss Sunzi{R}Discuss the Shiji{R}Discuss the Analects{R}Play the zither
+
+@297.0.24
+Let us talk of Sunzi all night until dawn, you and your father.
+
+@297.0.26
+Let us talk of Sunzi all night until dawn, you and your mother.
+
+@297.0.27
+Let us talk of the Shiji all night until dawn, you and your father.
+
+@297.0.29
+Let us talk of the Shiji all night until dawn, you and your mother.
+
+@297.0.30
+Let us talk of the Analects all night until dawn, you and your father.
+
+@297.0.32
+Let us talk of the Analects all night until dawn, you and your mother.
+
+@297.0.33
+
+
+@297.0.34
+Let us play the zither all night until dawn, you and your father.
+
+@297.0.36
+Let us play the zither all night until dawn, you and your mother.
+
+@297.0.37
+Yes, {055b}.
+

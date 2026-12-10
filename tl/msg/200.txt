@@ -1,0 +1,69 @@
+@200.0.0
+One day Hua Tuo came to the bedside of {00ce:"N"}, who lay ill.
+
+@200.0.1
+Why, Master Hua Tuo. Welcome.
+
+@200.0.2
+I chanced to hear that {00ce:"N"} had fallen ill, and hurried here.
+
+@200.0.3
+{00ce:"N"} and I are good friends. Let me begin the treatment at once!
+
+@200.0.4
+Madam, please prepare hot water.
+
+@200.0.5
+Yes, I will see to it at once.
+
+@200.0.6
+Master Hua Tuo, I am in your hands.
+
+@200.0.7
+Treated by Hua Tuo, {00ce:"N"} recovered.
+
+@200.0.8
+I chanced to hear that {00ce:"N"} had fallen ill, and came specially.
+
+@200.0.9
+I have brought a sure remedy for the illness of {00ce:"N"}.
+
+@200.0.10
+Madam, please brew the medicine at once and have {00ce:"N"} drink it.
+
+@200.0.11
+I understand. I will brew it at once.
+
+@200.0.12
+After taking Hua Tuo's secret medicine, {00ce:"N"} recovered.
+
+@200.0.13
+One day Hua Tuo came to the bedside of {00ce:"N"}, who lay ill.
+
+@200.0.14
+Why, Master Hua Tuo. Welcome.
+
+@200.0.15
+I chanced to hear that you had fallen ill, {00ce:"N"}, and came to call.
+
+@200.0.16
+You and I are good friends, {00ce:"N"}. I will treat you right now.
+
+@200.0.17
+Thank you. Please examine me!
+
+@200.0.18
+Treated by Hua Tuo, {00ce:"N"} recovered.
+
+@200.0.19
+I chanced to hear that you had fallen ill, {00ce:"N"}, and came to call.
+
+@200.0.20
+I have brought a sure remedy for your illness, {00ce:"N"}. Please take it.
+
+@200.0.21
+Thank you. I will take it at once.
+
+@200.0.22
+After taking Hua Tuo's secret medicine, {00ce:"N"} recovered.
+

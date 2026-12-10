@@ -1,0 +1,66 @@
+@126.0.0
+The Court sent an envoy, who came to the residence of {00ce:"N"}.
+
+@126.0.1
+Lord Envoy, you honor me with your visit today.
+
+@126.0.2
+{s}Is there some weighty matter?
+
+@126.0.3
+{s}Is there some weighty matter?
+
+@126.0.4
+His Majesty now wishes to repair the aging walls on the northern border.
+
+@126.0.5
+His Majesty now wishes to rebuild his aging palace chambers.
+
+@126.0.6
+His Majesty now wishes to put the streets of the capital in order.
+
+@126.0.7
+He therefore hopes that {00ce:"N"} too can provide 2000 gold in aid.
+
+@126.0.8
+{00ce:"N"}, please lend your help.
+
+@126.0.9
+{00ce:"N"},{R}give the Court 2000 gold in aid?{R}Agree{R}Refuse
+
+@126.0.10
+Please tell His Majesty that his humble servant gladly offers 2000 gold in return for his great favor.
+
+@126.0.11
+Oh, you agree, my lord? His Majesty will surely be most pleased.
+
+@126.0.12
+{00ce:"N"} gave the Court 2000 gold in aid.
+
+@126.0.13
+Then, {00ce:"N"}, I shall take my leave.
+
+@126.0.14
+{00ce:"N"}'s Fame rose by 500.
+
+@126.0.15
+It is not that I lack the will to serve my sovereign,
+
+@126.0.16
+{s}but this commandery truly has nothing to spare for aid.
+
+@126.0.17
+{s}but this commandery truly lacks the means to give aid.
+
+@126.0.18
+This time, I fear, I can do nothing.
+
+@126.0.19
+What? I never thought even {00ce:"N"} would grudge so small a sum.
+
+@126.0.20
+Ah, has the Han no loyal subjects left...
+
+@126.0.21
+{00ce:"N"} refused to give aid.
+

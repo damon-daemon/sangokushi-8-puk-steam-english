@@ -1,0 +1,189 @@
+@220.0.0
+Officer {00ce:"N"}, afterwards
+
+@220.0.1
+What nonsense! Whose achievement was the great work of unifying China?
+
+@220.0.2
+There should have been a huge reward...!
+
+@220.0.3
+Quite so. Why does {00cf:"N"} not give us our due?
+
+@220.0.4
+I want to pile up a fortune and live out my days in ease.
+
+@220.0.5
+But how can that be done...?
+
+@220.0.6
+This is just the place to set our eyes on the fortunes of the rich.
+
+@220.0.7
+A way that is easily found out will not do.
+
+@220.0.8
+Then how about levying a new tax and making the people bear it?
+
+@220.0.9
+The state's income is growing, but none of it reaches our pockets.
+
+@220.0.10
+To begin with, the new order since unification is far too strict about graft, is it not?
+
+@220.0.11
+Then how about making counterfeit coins?
+
+@220.0.12
+Do we have the skill to make exact counterfeits?
+
+@220.0.13
+Wait a moment!
+
+@220.0.14
+No, wait!
+
+@220.0.15
+Of course we would not make them ourselves. We hire a master of the smelter's craft...
+
+@220.0.16
+The question is how to hire one.
+
+@220.0.17
+A counterfeit coin looks no different from an ordinary one.
+
+@220.0.18
+Once the false coins are in common use, there is a fortune to be made. Persuade him with that, and it is done.
+
+@220.0.19
+And if it fails? If someone informs on us, we will be put to death.
+
+@220.0.20
+Worrying is no use. Tell a man he can make a fortune, and who does not take the bait?
+
+@220.0.21
+... That is true.
+
+@220.0.22
+Then let us try it.
+
+@220.0.23
+Good, let us try it.
+
+@220.0.24
+I look forward to it. Tell me as soon as it works.
+
+@220.0.25
+Report what has happened since.
+
+@220.0.26
+{00ce:"N"} has bribed a craftsman and begun making counterfeit coins.
+
+@220.0.27
+Hm, so it has begun. A smooth start.
+
+@220.0.28
+Keep watching {00ce:"N"} and report to me.
+
+@220.0.29
+Judge the moment, then move on to the next step.
+
+@220.0.30
+Yes, sir.
+
+@220.0.31
+{00ce:"N"}, how goes the making of the false coins?
+
+@220.0.32
+As you see, they are truly well made.
+
+@220.0.33
+Hm, splendid. They are no different from the real thing.
+
+@220.0.34
+With these, my future is secure.
+
+@220.0.35
+Speaking of which, a stall is selling a jar by a famous potter at a low price.
+
+@220.0.36
+Why not try whether the false coins pass there?
+
+@220.0.37
+What! I have long wanted that jar!
+
+@220.0.38
+I must buy it cheap before some rich man gets his hands on it!
+
+@220.0.39
+Now that it is settled, shall we go to the market?
+
+@220.0.40
+But walking about with so much money makes me nervous.
+
+@220.0.41
+That is why I have hired guards.
+
+@220.0.42
+Shall we make ready and be on our way!
+
+@220.0.43
+{00ce:"N"} stepped out of the door in delight.
+
+@220.0.44
+But in an instant the delight turned to shock. {00ce:"N"} was bound by soldiers waiting at the gate.
+
+@220.0.45
+{0560}! Have you forgotten that a civil official must devote himself to the state and the people?
+
+@220.0.46
+Why would you make false coins, an act that defiles the state?
+
+@220.0.48
+I have long had doubts about your conduct.
+
+@220.0.49
+Having you watched was the right course.
+
+@220.0.50
+Watched...? ... Is that it? You wretch!
+
+@220.0.51
+To think you posed as a friend and led me into a trap...!
+
+@220.0.52
+You deserve the extreme penalty that fits your crime...
+
+@220.0.53
+M-mercy, I beg you...
+
+@220.0.54
+For my part, if I order execution after execution, later ages will judge me ill.
+
+@220.0.55
+Depending on your conduct from now on, I will consider a lighter sentence.
+
+@220.0.56
+I will do anything, if only my life is spared.
+
+@220.0.57
+First you go to prison. Reflect on yourself there.
+
+@220.0.58
+For so kind a judgment, I cannot find even a word of thanks.
+
+@220.0.59
+The laughter would not stop.
+
+@220.0.60
+The jailers had been given false coins, and they jumped for joy!
+
+@220.0.61
+Now then, in which town shall I spend this money?
+
+@220.0.62
+Hugging a great heap of false coins, {00ce:"N"} slipped out of {011e:"N"} unseen.
+
+@220.0.63
+After that {00ce:"N"}, having learned nothing, passed false coins in every province and stopped at no misdeed.
+

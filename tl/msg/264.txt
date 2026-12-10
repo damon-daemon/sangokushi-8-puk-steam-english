@@ -1,0 +1,42 @@
+@264.0.0
+Lightly armed troops; can be formed in any city
+
+@264.1.0
+Stronger defense than light infantry
+
+@264.2.0
+High mobility in forest and marsh
+
+@264.3.0
+More mobile than infantry, but weaker defense
+
+@264.4.0
+Stronger defense than light cavalry, less mobile
+
+@264.5.0
+Northern horse nomads. High mobility in hills
+
+@264.6.0
+Troops with crossbows. Can attack from afar
+
+@264.7.0
+Ranged unit. Destructive, but slow
+
+@264.8.0
+Elephant riders. Strong attack and defense
+
+@264.9.0
+Siege engine. Great damage to cities
+
+@264.10.0
+Siege engine. Hurls stones at cities from afar
+
+@264.11.0
+Siege engine. Very effective against defenders
+
+@264.12.0
+Covered assault ship. Available to all unit types
+
+@264.13.0
+A great warship three decks high
+

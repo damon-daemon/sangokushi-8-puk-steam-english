@@ -1,0 +1,99 @@
+@258.0.0
+Prefect {00ce:"N"}, afterwards
+
+@258.0.1
+To the north, south and west of China lie the states of foreign peoples.
+
+@258.0.2
+All of them are wary of China, and there is no telling when they may attack.
+
+@258.0.3
+Yet it would be unwise to send troops to the borders and weaken the defense of the capital.
+
+@258.0.4
+We must save our strength as far as we can and guard every side.
+
+@258.0.5
+...We must not cling rigidly to one way.
+
+@258.0.6
+Your valor in the wars to unite China has been highly praised.
+
+@258.0.7
+In view of your ability, {055b}, I appoint you to defend the north.
+
+@258.0.8
+I cannot spare you many troops, but I hope you will carry out this heavy duty.
+
+@258.0.9
+Understood. I will do my utmost to see it done.
+
+@258.0.10
+Good. I leave it to you.
+
+@258.0.11
+Report!
+
+@258.0.12
+An army of the foreign peoples is marching on our castle!
+
+@258.0.13
+How many?
+
+@258.0.14
+A hundred thousand!
+
+@258.0.15
+Xianbei whelps... Do they think to beat our army with a force like that?
+
+@258.0.16
+Our soldiers are few, but our fierce warriors and counselors are many. A rabble like that is beneath our notice.
+
+@258.0.17
+Hit them hard, so that they never dare cross the border again.
+
+@258.0.18
+Officers and men, we march!
+
+@258.0.20
+On hearing of the enemy advance, {00ce:"N"} formed up the units at once and sallied out.
+
+@258.0.21
+{00ce:"N"} lured the enemy into a ravine, took up position by the hillside, and loosed arrows and rolling rocks upon them all at once.
+
+@258.0.22
+Then fierce warriors charged into the confused enemy and cut down their leaders one after another. Helpless, the foreign army fled in utter defeat.
+
+@258.0.23
+{00ce:"N"} is back!
+
+@258.0.24
+{00ce:"N"}, magnificent!
+
+@258.0.25
+I never thought you would come all this way to greet me...
+
+@258.0.26
+{00ce:"N"}, the days of living in fear will not come again, will they?
+
+@258.0.27
+No. We beat them black and blue.
+
+@258.0.28
+Now that they have tasted our army's might, they should have no courage left to fight again.
+
+@258.0.29
+Then we too can sleep in peace.
+
+@258.0.30
+{00ce:"N"}, thank you.
+
+@258.0.31
+Thanks to the valiant fight of {00ce:"N"}'s army, the cities of the north were kept safe, and the people gave {00ce:"N"} a rousing welcome.
+
+@258.0.32
+The mighty name of {00ce:"N"} spread to every land, and the foreign peoples all around came to dread it.
+
+@258.0.33
+As long as {00ce:"N"} was there, the north knew days of peace.
+

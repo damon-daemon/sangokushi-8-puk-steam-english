@@ -1,0 +1,36 @@
+@46.0.0
+{0140:"N"}'s army broke into {0120:"N"}!
+
+@46.1.0
+{0140:"N"}'s army that broke in was wiped out.
+
+@46.2.0
+{0140:"N"}'s army was wiped out!
+
+@46.3.0
+The Defense of {0120:"N"} fell to 0.
+
+@46.4.0
+{0140:"N"}'s army won.
+
+@46.5.0
+{0140:"N"}'s units held {0120:"N"}.
+
+@46.6.0
+{0140:"N"}'s units failed to take {0120:"N"}.
+
+@46.7.0
+{0140:"N"}'s units held the castle.
+
+@46.8.0
+{00e0:"N"} of {0143:"N"}'s army defected to {0142:"N"}'s army.
+
+@46.9.0
+{00e0:"N"} of {0142:"N"}'s army defected to {0143:"N"}'s army.
+
+@46.10.0
+The turns ran out with no victor.
+
+@46.11.0
+{0140:"N"}'s units escaped.
+

@@ -1,0 +1,171 @@
+@118.0.0
+View the situation in 229?
+
+@118.0.1
+It was the Three Kingdoms era at the end of the Later Han, and three great powers had carved up China.{P}Wei ruled the north.{R}Shu ruled the southwest.{R}Wu ruled Jiangdong in the southeast.{P}The history of blood washed in blood showed no sign of pause.{P}China lay in turmoil, with no dynasty to unite it.
+
+@118.0.2
+The 5th year of Jianxing in Shu (227).{R}Chancellor Zhuge Liang presented the "Chu Shi Biao" and began the Northern Campaign, aiming straight at Chang'an.
+
+@118.0.3
+Zhuge Liang beat the armies of Wei sent by Cao Rui under Xiahou Mao and Cao Zhen one after another and advanced to Jieting.
+
+@118.0.4
+Seeing him sweep all before him, Meng Da, Prefect of Shangyong and once an officer of Shu, conspired with the army of Shu and rose against Wei. The Central Plains seemed about to fall to Shu.
+
+@118.0.5
+But Cao Rui gave Sima Yi command of the defense, and the tide turned.
+
+@118.0.6
+Sima Yi fell on Meng Da at Shangyong. Meng Da had not expected him to strike so fast and was killed in the fighting.
+
+@118.0.7
+Sima Yi then stormed Jieting, the forward base of the army of Shu.
+
+@118.0.8
+Jieting was held by Ma Su, an officer dear to Zhuge Liang.
+
+@118.0.9
+But Ma Su, proud of his talent, ignored Zhuge Liang's warnings, acted on his own and was crushed by Sima Yi's fierce assault.
+
+@118.0.10
+Ma Su's rout left the army of Shu in dire straits. The advance had to stop, and Zhuge Liang ordered a retreat to Hanzhong.
+
+@118.0.11
+So Zhuge Liang's first Northern Campaign failed. In tears he had Ma Su beheaded, and he resigned as Chancellor to answer for the defeat.
+
+@118.0.12
+Yet his zeal was undimmed, and the army of Shu armed for a second Northern Campaign.
+
+@118.0.13
+In the 9th month of the 6th year of Jianxing (228), Cao Xiu of Wei was routed at Shiting by Lu Xun of Wu.
+
+@118.0.14
+On this news, in the 12th month Zhuge Liang again presented a "Chu Shi Biao" and prepared to attack Chang'an.
+
+@118.0.15
+Chancellor, it is not a year since the last Northern Campaign. Must you attack again?
+
+@118.0.16
+Your Majesty, the taking of Chang'an is the mission the late emperor entrusted to me.
+
+@118.0.17
+The time to fulfil it has come. Please approve my memorial.
+
+@118.0.18
+What time do you speak of?
+
+@118.0.19
+Wei was beaten at Shiting last year and has not yet recovered.
+
+@118.0.20
+Our best course is to use this chance and take Chang'an in one stroke.
+
+@118.0.21
+But our Zhao Yun has fallen ill, and our state too is weak.
+
+@118.0.22
+Can we attack Chang'an as things are?
+
+@118.0.23
+Your Majesty, it is Wei, pressed by Shu and Wu from both sides, that is weak.
+
+@118.0.24
+Shu and Wei are as fire and water. If we do not attack, they will attack us.
+
+@118.0.25
+Zhao Yun's death is a bitter grief, but if we do not strike now, Wei will recover.
+
+@118.0.26
+I understand. March as you see fit, Chancellor!
+
+@118.0.27
+Yes, sire. Please await good news!
+
+@118.0.28
+All of you, Zhuge Liang means to attack Chang'an again and is preparing to march.
+
+@118.0.29
+Our army was routed by Wu at Shiting, and Cao Xiu, who held Shouchun, has died of his wounds.
+
+@118.0.30
+How are we to get through this crisis?
+
+@118.0.31
+Your Majesty, Hao Zhao has already been set to hold Chang'an.
+
+@118.0.32
+Zhuge Liang will not have his way easily.
+
+@118.0.33
+Hmph. Hao Zhao, can you hold alone when Zhuge Liang comes?
+
+@118.0.34
+I am ready to resist Zhuge Liang to the death. I have only one request.
+
+@118.0.35
+Please send a corps that can meet Zhuge Liang's army in the field.
+
+@118.0.36
+Your Majesty, leave the task of meeting Zhuge Liang to me!
+
+@118.0.37
+Good. I may leave it to you, then?
+
+@118.0.38
+Please let me fight, and wipe away the shame of last year's defeat by Zhuge Liang.
+
+@118.0.39
+Good. The task of meeting Zhuge Liang is yours.
+
+@118.0.40
+And who will guard against an attack by Wu?
+
+@118.0.41
+Only Lord Man Chong is fit for that duty.
+
+@118.0.42
+Mm. Man Chong could indeed hold the east. Man Chong, do you object?
+
+@118.0.43
+As Your Majesty commands.
+
+@118.0.44
+Good, all is arranged. The rest is up to you.
+
+@118.0.45
+I am counting on you all.
+
+@118.0.47
+Zhou Fang, this victory at Shiting was all owed to your plot.
+
+@118.0.48
+The deed shall be written on bamboo slips and handed down to later ages.
+
+@118.0.49
+You honor me. It was worth cutting off my hair to deceive Cao Xiu.
+
+@118.0.50
+My lord, Wei lost heavily in its defeat at Shiting.
+
+@118.0.51
+Zhuge Liang will not sit and watch. He is sure to march again.
+
+@118.0.52
+Oh? Then may we attack Wei once more as well?
+
+@118.0.53
+My lord, Zhuge Liang is the great commander of his age, but Chang'an is a fortress easy to hold and hard to take.
+
+@118.0.54
+If we are to take the Central Plains, our best course is to watch Zhuge Liang's moves and advance when the chance comes.
+
+@118.0.55
+While Shu and Wei fight, I believe we should build up our strength for the decisive battle to come.
+
+@118.0.56
+Mm, indeed. Shu and Wei are draining themselves in war. We need not keep them company.
+
+@118.0.57
+Our best course is to watch how Shu's war goes and move when the time is right.
+

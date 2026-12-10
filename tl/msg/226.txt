@@ -1,0 +1,87 @@
+@226.0.0
+Officer {00ce:"N"}, afterwards
+
+@226.0.1
+Just how much did you contribute to the unification of the land?
+
+@226.0.2
+{055b}, report to me.
+
+@226.0.3
+...I won no merit. I am truly ashamed.
+
+@226.0.4
+Time and again you acted in ways that harmed the standing of the state.
+
+@226.0.5
+...I have nothing to say for myself.
+
+@226.0.6
+A severe punishment is called for.
+
+@226.0.7
+But you may yet be pardoned, depending on your conduct from now on.
+
+@226.0.8
+What do you intend to do from here on?
+
+@226.0.9
+I will mend my ways and start life anew.
+
+@226.0.10
+I will leave the city and go into training.
+
+@226.0.11
+Leave the court? That is not a bad idea.
+
+@226.0.13
+That fool {00cf:"N"}! Who would take a pardon from the likes of that!
+
+@226.0.14
+To live for battle is my wish. A quiet life does not suit me.
+
+@226.0.15
+To taste again those days when I did as I pleased in the name of war,
+
+@226.0.16
+I will make Liangshan my base.
+
+@226.0.17
+I will fight on until the last moment of my life.
+
+@226.0.18
+Hohoho!
+
+@226.0.19
+Hahaha!
+
+@226.0.20
+The guards alone cannot put down the rebels after all...
+
+@226.0.21
+The rebels' strength is out of the ordinary. There is not a moment to lose.
+
+@226.0.22
+You, {00ce:"N"}! To treat me in this way is beyond forgiveness!
+
+@226.0.23
+Send a punitive army to Liangshan and crush those who break the peace!
+
+@226.0.24
+Oh, so {010e:"N"}'s army has moved at last?
+
+@226.0.25
+But our army is fully ready for battle. There is nothing to fear...
+
+@226.0.26
+It has been long since my blood ran this hot. I can hardly wait.
+
+@226.0.27
+Brothers, let us give {00cf:"N"} a taste of how hard we hit back.
+
+@226.0.28
+{00ce:"N"} and a force of picked troops went out to meet {010e:"N"}'s army.
+
+@226.0.29
+The fight to the death that {00ce:"N"} had longed for was about to begin.
+

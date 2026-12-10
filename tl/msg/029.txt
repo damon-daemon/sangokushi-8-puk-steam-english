@@ -1,0 +1,1392 @@
+@29.0.0
+Proposer: {00de:"N"}{R}Target: {00e0:"N"}{R}Wages: {01d7:00000000}{R}Expenses: {01d7:01000000}{R}Item: {01d7:02000000}{R}Agent: {00df:"N"}
+
+@29.1.0
+Lord {00ee:"N"},{R}persuade {00e0:"N"} to serve us?
+
+@29.1.1
+Lord {00ee:"N"},{R}{00df:"N"} wants to persuade {00e0:"N"}. Agree?
+
+@29.1.2
+Lord {00ee:"N"},{R}order {00df:"N"} to persuade {00e0:"N"}?
+
+@29.2.0
+I have no particular opinion.
+
+@29.2.1
+I cannot understand it.
+
+@29.2.2
+I have no particular opinion.
+
+@29.2.3
+I cannot understand it.
+
+@29.3.0
+A good idea. I will be sure to persuade {0563}.
+
+@29.3.1
+Leave it to me! I am confident I can persuade {0563}.
+
+@29.3.2
+If it is left to me, I will persuade {0563} without fail.
+
+@29.3.3
+A good idea. You will surely persuade {0563}, {055b}.
+
+@29.3.4
+You, {055b}, can surely persuade {0563}.
+
+@29.3.5
+If you go, {055b}, the heart of {0563} is sure to waver.
+
+@29.3.6
+A good idea. {0563} can surely be persuaded.
+
+@29.3.7
+If {0561} does the persuading, the offer will surely be accepted!
+
+@29.3.8
+If {0561} goes, the heart of {0563} is sure to waver.
+
+@29.3.9
+A good idea. I will persuade {0563} without fail.
+
+@29.3.10
+Please leave it to me! I am confident I can persuade {0563}.
+
+@29.3.11
+If it is left to me, I will persuade {0563} without fail.
+
+@29.3.12
+A good idea. You will surely persuade {0563}, {055b}.
+
+@29.3.13
+You, {055b}, can surely persuade {0563}.
+
+@29.3.14
+If you go, {055b}, the heart of {0563} is sure to waver.
+
+@29.3.15
+A good idea. {0563} can certainly be persuaded.
+
+@29.3.16
+If {0561} does the persuading, the offer will surely be accepted!
+
+@29.3.17
+If {0561} goes, the heart of {0563} is sure to waver.
+
+@29.4.0
+Regrettably, I am not confident I can persuade {0563}.
+
+@29.4.1
+I do not think {0563} will agree. Persuasion there is harder than climbing to heaven.
+
+@29.4.2
+This task is too heavy for me. Please reconsider.
+
+@29.4.3
+It is bound to fail. Better to think of another plan.
+
+@29.4.4
+I am sorry, but persuading {0563} would be hard.
+
+@29.4.5
+I do not think {0563} will agree. Persuasion there is harder than climbing to heaven.
+
+@29.4.6
+It is bound to fail. Better to think of another plan.
+
+@29.4.7
+Regrettably, I am not confident I can persuade {0563}.
+
+@29.4.8
+I do not think {0563} will agree. Persuasion there is harder than climbing to heaven.
+
+@29.4.9
+This task is too heavy for me. Please reconsider.
+
+@29.4.10
+It is bound to fail. Better to think of another plan.
+
+@29.4.11
+I am sorry, but persuading {0563} would be hard.
+
+@29.4.12
+I do not think {0563} will agree. Persuasion there is harder than climbing to heaven.
+
+@29.4.13
+It is bound to fail. Better to think of another plan.
+
+@29.5.0
+{0561} will hardly accept this task!
+
+@29.5.1
+{0561} will not listen to persuasion.
+
+@29.6.0
+We lack the information to judge what {0563} will do.
+
+@29.7.0
+{055b}, I wish to invite {0563} to our army at Wages of {01d7:00000000}.
+
+@29.7.1
+{055b}, I wish to hire {0563} at Wages of {01d7:00000000}.
+
+@29.7.2
+I will do the persuading. It needs {01d7:01000000} gold for expenses.
+
+@29.7.3
+With {01d7:01000000} gold for expenses, I will go and do the persuading.
+
+@29.7.4
+Will {0563} really agree?
+
+@29.7.5
+Tell me frankly whether {0563} will agree.
+
+@29.7.6
+I will set aside {01d7:01000000} gold for expenses and leave the persuading to you.
+
+@29.7.7
+I will set aside {01d7:01000000} gold for expenses and would entrust the persuading to you.
+
+@29.7.8
+Are you confident you can persuade {0563}?
+
+@29.7.9
+Are you willing to go to {0563}?
+
+@29.7.10
+I will set aside {01d7:01000000} gold for expenses and leave the persuading to {0561}.
+
+@29.7.11
+I will set aside {01d7:01000000} gold for expenses and would entrust the persuading to {0561}.
+
+@29.7.12
+Will {0563} really agree?
+
+@29.7.13
+Tell me frankly whether {0563} will agree.
+
+@29.8.0
+{055b}, I wish to invite {0563} over to our army at Wages of {01d7:00000000}.
+
+@29.8.1
+{055b}, I wish to hire {0563} at Wages of {01d7:00000000}.
+
+@29.8.2
+I will set aside {01d7:01000000} gold for expenses, and {01da} as a gift.
+
+@29.8.3
+{01d7:01000000} gold for expenses, and I have also prepared {01da} as a gift.
+
+@29.8.4
+If I do the persuading, will {0563} agree?
+
+@29.8.5
+I wish to go and do the persuading. Will it succeed?
+
+@29.8.6
+I leave the persuading to you. Are you confident you can persuade {0563}?
+
+@29.8.7
+You could surely do the persuading. But are you willing to accept?
+
+@29.8.8
+I wish to leave the persuading to {0561}. Will it succeed?
+
+@29.8.9
+{0561} could surely do the persuading. What do you think?
+
+@29.9.1
+(...{0563} is very likely to agree.)
+
+@29.9.2
+(...{0561} can surely do the persuading.)
+
+@29.9.3
+(...{0563} is very likely to agree.)
+
+@29.10.1
+(...I do not think the heart of {0563} will waver.)
+
+@29.10.3
+(...The heart of {0563} cannot be swayed.)
+
+@29.11.1
+(...Hard to say whether the heart of {0563} can be swayed.)
+
+@29.12.0
+(...I do not think {0561} will listen to persuasion.)
+
+@29.13.1
+(...We lack the information to judge what {0563} will do.)
+
+@29.14.0
+Lord {0152:"N"},{R}what do you say to hiring {00e0:"N"}?{R}Approve{R}Oppose
+
+@29.14.1
+Lord {0152:"N"},{R}what do you say to {00df:"N"} hiring {00e0:"N"}?{R}Approve{R}Oppose
+
+@29.15.0
+I knew you would agree, {055b}. I will go and persuade {0563} at once.
+
+@29.15.1
+I knew you would agree, {055b}. Go and persuade {0563} at once.
+
+@29.16.0
+If you are against it, {055b}, the persuasion cannot go ahead. We can only give up.
+
+@29.16.1
+I see. As you say, {055b}, let us give up this time!
+
+@29.17.0
+Is that so? Then leave this matter to me!
+
+@29.17.2
+Then I will go to {0563} at once and do the persuading.
+
+@29.17.3
+Is that so? Then the matter goes to {0561} as planned.
+
+@29.17.4
+There seem to be no objections. Then {0561} shall be persuaded at once.
+
+@29.18.0
+{055b}, what if we invited {0563} to our army?
+
+@29.18.1
+If it is left to me, I will surely manage the persuasion.
+
+@29.18.2
+{055b}, will you let me hire {0563}?
+
+@29.18.3
+If I go, I can surely sway the heart of {0563}.
+
+@29.18.4
+{055b}, what if we invited {0563} to our army?
+
+@29.18.5
+If it is left to me, I will surely manage the persuasion.
+
+@29.18.6
+{055b}, please give the order for me to hire {0563}.
+
+@29.18.7
+If it is left to me, I will surely bring {0563} here.
+
+@29.18.8
+{055b}, what if we invited {0563} to our army?
+
+@29.18.9
+If you do the persuading, {055b}, even {0563} will agree.
+
+@29.18.10
+If you go, {055b}, even the heart of {0563} will waver.
+
+@29.18.11
+{055b}, what if we invited {0563} to our army?
+
+@29.18.12
+If {0561} does the persuading, the answer will surely be yes.
+
+@29.18.13
+If {0561} does the persuading, that heart can surely be swayed.
+
+@29.18.14
+{055b}, what if we hired {0563} at Wages of {01d7:00000000}?
+
+@29.18.15
+With {01d7:01000000} gold for expenses, I will surely manage the persuasion.
+
+@29.18.16
+Given {01d7:01000000} gold, I will surely manage the persuasion.
+
+@29.18.17
+If you go with {01d7:01000000} gold for expenses, the answer will be yes.
+
+@29.18.18
+Given {01d7:01000000} gold, your persuasion will be accepted.
+
+@29.18.19
+If {0561} does the persuading with {01d7:01000000} gold for expenses, the answer will be yes.
+
+@29.18.20
+If we let {0561} do the persuading, {01d7:01000000} gold will win a yes.
+
+@29.19.0
+{055b}, what if we invited {0563} to our army?
+
+@29.19.1
+If we present my own {01da}...
+
+@29.19.2
+...my persuasion should be heeded.
+
+@29.19.3
+...your persuasion will be accepted, {055b}.
+
+@29.19.4
+...the persuasion of {0561} will be accepted.
+
+@29.19.5
+{055b}, what if we hired {0563} at Wages of {01d7:00000000}?
+
+@29.19.6
+If we present {01d7:01000000} gold and my own {01da}...
+
+@29.19.7
+...my persuasion should be heeded.
+
+@29.19.8
+...your persuasion should be heeded, {055b}.
+
+@29.19.9
+...the persuasion of {0561} should be heeded.
+
+@29.20.0
+A good idea. Leave this matter to me!
+
+@29.20.1
+A good idea. I will persuade {0563} at once.
+
+@29.20.2
+A good idea. I leave it all to you, {055b}.
+
+@29.20.3
+Agreed. I await good news.
+
+@29.20.4
+A good idea. You can surely persuade {0563}.
+
+@29.20.5
+A good idea. I will order {0561} to do the persuading at once.
+
+@29.20.6
+A good idea. {0561} can surely do the persuading.
+
+@29.21.0
+There must be other things to do. I cannot agree to this proposal.
+
+@29.21.1
+It does not interest me much. Let us discuss it another time.
+
+@29.21.2
+There is no need for that now.
+
+@29.22.0
+{055b}, I am confident I can persuade {0563}.
+
+@29.22.1
+In view of my past service, will you let me hire {0563}?
+
+@29.22.2
+{055b}, I have a favor to ask.
+
+@29.22.3
+Will you let me hire {0563}?
+
+@29.23.0
+Since you put it that way, I agree. I await good news.
+
+@29.23.1
+If you insist on doing it, I cannot be unkind. Agreed.
+
+@29.23.2
+Since you put it that way, I agree. I await good news.
+
+@29.23.3
+If you insist on doing it, I cannot be unkind. Let it be agreed!
+
+@29.24.0
+{055b}, {0561} says we should hire {0563}.
+
+@29.24.1
+The plan is to offer Wages of {01d7:00000000} and {01d7:01000000} gold for expenses.
+
+@29.24.2
+Will {0563} really agree to be hired?
+
+@29.24.3
+Please tell me frankly whether {0563} will agree.
+
+@29.25.0
+{055b}, {0561} says we should hire {0563}.
+
+@29.25.1
+Wages of {01d7:00000000}, {01d7:01000000} gold for expenses and {01da} are to be prepared.
+
+@29.25.2
+Will {0563} really agree to be hired?
+
+@29.25.3
+Please tell me frankly whether {0563} will agree.
+
+@29.26.0
+Is that what you think? Then let us leave it to {0561} this time and await the result!
+
+@29.27.0
+A good idea. You can surely persuade {0563}, {055b}.
+
+@29.27.1
+If it is left to you, {055b}, {0563} will be persuaded with ease.
+
+@29.27.2
+If you do the persuading, {055b}, even {0563} will join our side.
+
+@29.28.0
+Swaying the heart of {0563} is harder than climbing to heaven, I think.
+
+@29.28.1
+It is bound to fail. Better to think of another plan!
+
+@29.28.2
+{0563} will not join our side.
+
+@29.28.3
+I am sorry, but persuading {0563} would be hard even for you, {055b}.
+
+@29.29.0
+I have no particular opinion.
+
+@29.29.2
+I have no particular opinion.
+
+@29.29.3
+I have no particular opinion.
+
+@29.30.0
+We lack information. What {0563} will do cannot be foreseen.
+
+@29.30.1
+We lack information! Should we not gather intelligence first...?
+
+@29.31.0
+{055b}, could we not hire {0561} with your help?
+
+@29.31.1
+{055b}, I wish to invite {0561} to our army.
+
+@29.31.2
+May I borrow your strength, {055b}, to persuade {0561}?
+
+@29.31.3
+I wish to leave the persuading to you, {055b}. Will you accept?
+
+@29.31.4
+{055b}, I wish to invite {0561} to our army at Wages of {01d7:00000000}.
+
+@29.31.5
+{055b}, I wish to hire {0561} at Wages of {01d7:00000000}.
+
+@29.31.6
+I will set aside {01d7:01000000} gold for expenses and leave the persuading to you.
+
+@29.31.7
+The expenses will be {01d7:01000000} gold, and the task of persuading goes to you.
+
+@29.31.8
+Are you confident you can persuade {0561}?
+
+@29.31.9
+Can you go to {0561}?
+
+@29.32.0
+{055b}, could we not hire {0561} with your help?
+
+@29.32.1
+To win {0561}, we could even give {01da} as a gift.
+
+@29.32.2
+{055b}, let us hire {0561} with {01da}.
+
+@29.32.3
+I wish to leave the persuading to you, {055b}. Will you accept?
+
+@29.32.4
+{055b}, I wish to invite {0561} to our army at Wages of {01d7:00000000}.
+
+@29.32.6
+I will set aside {01d7:01000000} gold for expenses, and {01da} as a gift.
+
+@29.32.7
+The expenses will be {01d7:01000000} gold, and {01da} is to be given as well.
+
+@29.32.8
+Could {0563} be persuaded with your help?
+
+@29.32.9
+You could do the persuading. Will you accept?
+
+@29.33.0
+Lord {00df:"N"},{R}agree to hire {00e0:"N"}?
+
+@29.34.0
+Understood. I will persuade them without fail.
+
+@29.34.1
+It is time for me to show my skill. I will go at once.
+
+@29.34.3
+Understood. I will be sure to persuade them.
+
+@29.34.4
+It is time for me to show my skill. I will go at once.
+
+@29.34.5
+I accept. Please look forward to good news!
+
+@29.35.0
+I am not confident I can persuade them. Please give it to someone else!
+
+@29.35.2
+The task is too heavy for me. Forgive me, I cannot accept.
+
+@29.35.3
+I have other ideas. I cannot accept this time.
+
+@29.35.4
+I am not confident I can persuade them. I am truly sorry.
+
+@29.35.6
+The task may be too heavy for me. Forgive me, I cannot accept.
+
+@29.35.7
+I have other ideas. I really cannot accept this time.
+
+@29.37.0
+{055b}, I have something to say to you today.
+
+@29.37.1
+{055b}, I have come today to speak of an important matter.
+
+@29.37.2
+{055b}, I am {00df:"N"}.
+
+@29.37.3
+I have an important matter to report today.
+
+@29.37.4
+I have come today to speak of an important matter.
+
+@29.37.5
+{055b}, I have come today on important business.
+
+@29.37.6
+{055b}, I have come today because I have something to say.
+
+@29.38.0
+What do you want of me? You had better not have come for nothing!
+
+@29.38.1
+Come to see me? What wind blew you here?
+
+@29.38.2
+So formal. What is it?
+
+@29.38.3
+No need for ceremony. Please speak plainly.
+
+@29.38.4
+So formal. What might the matter be?
+
+@29.38.5
+No need for ceremony. Please, speak!
+
+@29.38.6
+Whatever it is, just say it. No more suspense.
+
+@29.38.7
+Whatever it is, just say it!
+
+@29.39.0
+Let the past be the past. Will you not serve me?
+
+@29.39.1
+Let the past be the past. Will you not serve me?
+
+@29.39.2
+Would you not put your {01d8:e8030000} to full use under me?
+
+@29.39.3
+Well? Could you serve me?
+
+@29.39.4
+Let the past be the past! Would you not serve my lord {010e:"N"}?
+
+@29.39.5
+Let the past be the past! Will you not serve my lord {010e:"N"}?
+
+@29.39.6
+Would you not put your {01d8:e8030000} to full use under my lord {010e:"N"}?
+
+@29.39.7
+Well? Are you willing to serve my lord {010e:"N"}?
+
+@29.39.8
+If you agree, I promise you {01d7:01000000} gold and Wages of {01d7:00000000}.
+
+@29.39.9
+If you agree, I promise you {01d7:01000000} gold and Wages of {01d7:00000000}.
+
+@29.39.10
+If you agree, I promise you {01d7:01000000} gold and Wages of {01d7:00000000}.
+
+@29.39.11
+If you agree, I promise you {01d7:01000000} gold and Wages of {01d7:00000000}.
+
+@29.39.12
+Hatred gains you nothing. Think it over well!
+
+@29.39.13
+Hatred gains you nothing at all. You must think it over well.
+
+@29.39.14
+Hatred gains nothing at all. Please think it over well.
+
+@29.39.15
+Hatred gains nothing at all. You must think it over well.
+
+@29.39.16
+Hatred gains nothing at all. You must think it over well.
+
+@29.39.17
+Hatred gains nothing at all. You really must think it over well.
+
+@29.39.18
+Sworn brother, what if we fought side by side?
+
+@29.39.19
+What if we fought side by side?
+
+@29.39.20
+Our army cannot grow without your help. I beg you.
+
+@29.39.21
+Will you come with me?
+
+@29.39.22
+Our army cannot grow without your help. I beg you.
+
+@29.39.23
+Will you come with me?
+
+@29.40.0
+Let the past be the past. Will you not serve me?
+
+@29.40.1
+Let the past be the past. Will you not serve me?
+
+@29.40.2
+Would you not put your {01d8:e8030000} to full use under me?
+
+@29.40.3
+Well? Could you serve me?
+
+@29.40.4
+Let the past be the past. Will you not serve my lord {010e:"N"}?
+
+@29.40.5
+Let the past be the past. Will you not serve my lord {010e:"N"}?
+
+@29.40.6
+Let the past be the past. Will you not serve my lord {010e:"N"}?
+
+@29.40.7
+Would you not put your {01d8:e8030000} to full use under my lord {010e:"N"}?
+
+@29.40.8
+Well? Could you serve my lord {010e:"N"}?
+
+@29.40.9
+If you agree, I am ready to give you {01da}.
+
+@29.40.10
+If you agree, I am ready to give you {01da}.
+
+@29.40.11
+If you agree, I am ready to give you {01da}.
+
+@29.40.12
+If you agree, I am ready to hand {01da} over to you.
+
+@29.40.13
+If you agree, I am ready to offer you Wages of {01d7:00000000}.
+
+@29.40.14
+I am also ready to give you {01d7:01000000} gold and {01da}.
+
+@29.40.15
+If you agree, I am ready to offer you Wages of {01d7:00000000}.
+
+@29.40.16
+I am also ready to give you {01d7:01000000} gold and {01da}.
+
+@29.40.17
+If you agree, I am ready to offer you Wages of {01d7:00000000}.
+
+@29.40.18
+I am also ready to give you {01d7:01000000} gold and {01da}.
+
+@29.40.19
+If you agree, I am ready to offer you Wages of {01d7:00000000}.
+
+@29.40.20
+I am also ready to give you {01d7:01000000} gold and {01da}.
+
+@29.40.21
+Hatred gains nothing at all. You must think it over well.
+
+@29.40.22
+Hatred gains nothing at all. You must think it over well.
+
+@29.40.23
+Hatred gains nothing at all. Please think it over well.
+
+@29.40.24
+Hatred gains nothing at all. Think it over well.
+
+@29.40.25
+Hatred gains nothing at all. Think it over well.
+
+@29.40.26
+Hatred gains nothing at all. Please think it over well.
+
+@29.40.27
+Sworn brother, what if we fought side by side?
+
+@29.40.28
+What if we fought side by side?
+
+@29.40.29
+Our army cannot grow without your help. I beg you.
+
+@29.40.30
+Will you come with me?
+
+@29.40.31
+Our army cannot grow without your help. I beg you.
+
+@29.40.32
+Will you come with me?
+
+@29.41.0
+Lord {00e0:"N"},{R}{010f:"N"} offers to hire you.{R}What is your answer?{R}Accept{R}Accept for {01d7:00000000}{R}Accept for {01d7:01000000}{R}Refuse
+
+@29.42.0
+Lord {00e0:"N"},{R}{010f:"N"} offers to hire you.{R}What is your answer?{R}Accept{R}Accept for {01d7:00000000}{R}Refuse
+
+@29.43.0
+Lord {00e0:"N"},{R}{010f:"N"} offers to hire you.{R}What is your answer?{R}Accept{R}Refuse
+
+@29.44.0
+True, hating does no good...
+
+@29.44.1
+Understood. I will forget my hatred, as you say, {055b}!
+
+@29.44.2
+True enough! Hating does no good at all...
+
+@29.44.3
+Understood. I will do as you say, {055b}, and forget my hatred.
+
+@29.44.4
+I was waiting for those words, {055b}. I will go with you at once!
+
+@29.44.5
+How could I refuse your invitation, {055b}? I will gladly help.
+
+@29.44.6
+I was waiting for those words, {055b}. I will go with you right now!
+
+@29.44.7
+How could I refuse your invitation, {055b}? I will help with all my strength.
+
+@29.44.8
+I have long hoped to serve {0561}. I will go at once.
+
+@29.44.9
+How could I refuse the invitation of {0561}? I will help with all my strength.
+
+@29.45.0
+True indeed, hating does no good...
+
+@29.45.1
+Understood. I will forget my hatred, as you say, {055b}!
+
+@29.45.2
+True, even hatred does no good...
+
+@29.45.3
+Understood. As you say, {055b}, I will forget my hatred!
+
+@29.45.4
+I have long waited for those words, {055b}. Let us go at once!
+
+@29.45.5
+How could I refuse your invitation, {055b}? I will gladly help.
+
+@29.45.6
+Understood. I will gladly lend you a hand, {055b}.
+
+@29.45.7
+How could I refuse your invitation, {055b}? I will gladly help.
+
+@29.45.8
+I too am unhappy with my present Wages. I will lend you a hand.
+
+@29.45.9
+I too do not want to end like this. I will gladly serve.
+
+@29.45.10
+I have always hoped that one day I might serve someone like you, {055b}.
+
+@29.45.11
+I am truly glad. Let us go to your place together, {055b}.
+
+@29.45.12
+You, {055b}, are the one I should give my life to serve.
+
+@29.45.13
+My life is yours to command!
+
+@29.45.14
+Only at your side, {055b}, can I truly work for the people of the land!
+
+@29.45.15
+Then I place my life in your hands, {055b}!
+
+@29.45.16
+That you came to see me in person, {055b}, I never expected!
+
+@29.45.17
+I am glad to become your retainer.
+
+@29.45.18
+For the people of the land, I will gladly serve.
+
+@29.45.19
+I too do not want it to end here. I will gladly serve.
+
+@29.45.20
+You are worthy of my service, {055b}. I will lend you a hand.
+
+@29.45.21
+Understood. I will gladly become your retainer, {055b}.
+
+@29.45.22
+Understood. If I will do, command me as you please.
+
+@29.45.23
+I have long waited for those words, {055b}. I will go at once.
+
+@29.45.24
+Understood. I will gladly assist {0561}.
+
+@29.45.25
+How could I refuse the kindness of {0561}? I will gladly help.
+
+@29.45.26
+Understood. I will gladly assist {010e:"N"}.
+
+@29.45.27
+If you urge it, {055b}, it cannot be wrong. I will go with you.
+
+@29.45.28
+I too am unhappy with my present Wages. I will lend a hand.
+
+@29.45.29
+I too do not want to grow old and die like this. I will gladly go.
+
+@29.45.30
+I have always hoped that one day I might serve someone like {010e:"N"}.
+
+@29.45.31
+I am truly glad. Let us go to {010e:"N"} together!
+
+@29.45.32
+General {010e:"N"} is the one I should give my life to serve.
+
+@29.45.33
+Please present me to {010e:"N"}! Thank you!
+
+@29.45.34
+Under {010e:"N"}, I can work for the people of the land.
+
+@29.45.35
+I place my life in the hands of {010e:"N"}.
+
+@29.45.36
+For the people of the land, I will most gladly serve.
+
+@29.45.37
+I too do not want to grow old and die as I am. I will gladly serve.
+
+@29.45.38
+{010e:"N"} is worthy of my service. I will lend a hand.
+
+@29.45.39
+Understood. I will gladly become a retainer of {010e:"N"}.
+
+@29.45.40
+I have long wished to serve {010e:"N"}. I am in your hands.
+
+@29.45.41
+Understood. Please present me to {010e:"N"}.
+
+@29.46.0
+I am sorry, but I cannot betray {0561}. Go back!
+
+@29.46.1
+{0561} and I are friends in life and death. Go back. See our guest out!
+
+@29.46.2
+I cannot betray my sworn brother {0561}. Please go back!
+
+@29.46.3
+{0561} and I are friends in life and death. Please go back. Safe travels!
+
+@29.46.4
+I cannot betray my sworn brother {0561}. Please go back!
+
+@29.47.0
+{0560}, you killed my {0198} {0197}. You have not forgotten, have you?
+
+@29.47.1
+Before long I will have your head. Just you wait.
+
+@29.47.2
+I spare you today. Now get out!!
+
+@29.48.0
+After my {019a} {0199} was killed, do you think I could serve my sworn foe?
+
+@29.48.1
+What folly! Serving {0565} is utterly out of the question.
+
+@29.48.2
+Tell your master that before long I will have that head.
+
+@29.49.0
+Even at your request, {055b}, I cannot comply. Go back! See our guest out!
+
+@29.49.1
+Even at the request of {0561}, I cannot comply. Please go back!
+
+@29.49.2
+Even at your request, {055b}, I cannot comply. Please go back. Safe travels!
+
+@29.49.3
+Even at the request of {0561}, I cannot comply. Please go back. See our guest out!
+
+@29.49.4
+A free and easy life suits me. Please go back. Safe travels.
+
+@29.49.5
+I do not wish to enter anyone's service yet. Please go back!
+
+@29.49.6
+I am still considering whom to serve. Please go back for today!
+
+@29.49.7
+Even at your request, {055b}, I cannot listen. Go back!
+
+@29.49.8
+Even if you ask, {055b}, I do not wish to change my mind. I really cannot accept.
+
+@29.49.9
+Even at the request of {0561}, I cannot comply. Please go back!
+
+@29.49.10
+Even at the request of {0561}, I do not wish to change my mind. I cannot accept.
+
+@29.49.11
+Even at your request, {055b}, I cannot comply. Go back! Safe travels.
+
+@29.49.12
+Even at your request, {055b}, I do not wish to change my mind. I cannot accept. Please go back!
+
+@29.49.13
+Even at the request of {0561}, I cannot listen. Please go back!
+
+@29.49.14
+Even at the request of {0561}, I do not wish to change my mind. I cannot accept. Please go back!
+
+@29.49.15
+I do not wish to serve two masters. Please go back!
+
+@29.49.16
+Do you think I change my mind so easily? Mind whom you say such things to.
+
+@29.49.17
+I have no reason to serve {0561}. I cannot accept. Please go back!
+
+@29.50.0
+A fair offer, but I cannot agree for less than {01d7:00000000}.
+
+@29.50.1
+For {01d7:00000000}, I would not mind agreeing.
+
+@29.50.2
+A fair offer, but I cannot agree for less than {01d7:00000000}.
+
+@29.50.3
+For {01d7:00000000}, I would not mind agreeing.
+
+@29.50.4
+A fair offer, but I have not made up my mind. For {01d7:00000000} I would accept.
+
+@29.50.5
+For {01d7:00000000}, I accept.
+
+@29.51.0
+I trusted you would say so, {055b}.
+
+@29.51.1
+I cannot thank you enough. Now sworn brothers need not shed each other's blood.
+
+@29.51.2
+When you are ready, come to me.
+
+@29.51.3
+I knew you would say so, {055b}.
+
+@29.51.4
+My thanks. From now on sworn brothers need fight no more.
+
+@29.51.5
+{0561} must be waiting eagerly. Let us hurry there together.
+
+@29.51.6
+I trusted you would answer the call of {0561}, {055b}.
+
+@29.51.7
+The tie between you and {0561}, {055b}, seems even stronger than they say.
+
+@29.51.8
+{0561} is waiting. Let us go together at once.
+
+@29.52.0
+I trusted you would say so, {055b}.
+
+@29.52.1
+I cannot thank you enough. From now on let us go forward hand in hand.
+
+@29.52.2
+A fine resolve. This is a crucial decision.
+
+@29.52.3
+Is that so? How good that you grant our request.
+
+@29.52.4
+A fine resolve. This is a crucial decision.
+
+@29.52.5
+Is that so? You seem to know the times well, {055b}.
+
+@29.52.6
+You agree? What courage. I thank you deeply.
+
+@29.52.7
+A fine resolve. With your help, {055b}, our army has hope.
+
+@29.52.8
+When you are ready, come at once.
+
+@29.52.9
+When you are ready, come and see me. I will be waiting.
+
+@29.52.10
+I trusted you would say so, {055b}.
+
+@29.52.11
+I cannot thank you enough. From now on let us go forward hand in hand.
+
+@29.52.12
+A fine resolve. This is a crucial decision.
+
+@29.52.13
+Is that so? You seem to know the times well, {055b}.
+
+@29.52.14
+A fine resolve. This is a crucial decision.
+
+@29.52.15
+Is that so? You seem to know the times well, {055b}.
+
+@29.52.16
+You agree? I thank you deeply.
+
+@29.52.17
+A fine resolve. From now on let us work together and strive as one.
+
+@29.52.18
+Come with me to {0561} at once.
+
+@29.52.19
+{0561} is waiting. Let us go together at once.
+
+@29.53.0
+It cannot be helped. Enough for now. Think it over well.
+
+@29.53.1
+It cannot be helped. {055b}, thinking it over well will do you good.
+
+@29.53.2
+It cannot be helped. Enough for now. Think it over well.
+
+@29.53.3
+It cannot be helped. {055b}, thinking it over well will do you good.
+
+@29.53.4
+You do not even see that you were being rescued. What a fool.
+
+@29.53.5
+Remember these words well.
+
+@29.53.6
+It cannot be helped. {055b}, thinking it over well will do you good.
+
+@29.53.7
+It cannot be helped. Enough for now. Think it over well.
+
+@29.53.8
+It cannot be helped. {055b}, thinking it over well would do you good.
+
+@29.53.9
+It cannot be helped. Enough for now. Think it over well.
+
+@29.53.10
+It cannot be helped. {055b}, thinking it over well will do you good.
+
+@29.53.11
+It cannot be helped. {055b}, later it will be too late for regret.
+
+@29.53.12
+I will report those words to {0561} just as they are.
+
+@29.53.13
+It cannot be helped. {055b}, thinking it over well will do you good.
+
+@29.54.0
+This way sworn brothers would not have to shed each other's blood...
+
+@29.54.1
+If I can, I would rather not fight you...
+
+@29.54.2
+Your mind seems made up, {055b}. Let us leave it for now!
+
+@29.54.3
+This way kinsmen would not have to shed each other's blood...
+
+@29.54.4
+If I can, I would rather not fight you...
+
+@29.54.5
+Your mind seems made up, {055b}. Let us leave it for now!
+
+@29.54.6
+I am sorry. It cannot be helped.
+
+@29.54.7
+Let us leave it for now. If you change your mind, please come at any time.
+
+@29.54.8
+It cannot be helped. Another time, then!
+
+@29.54.9
+It cannot be helped. Let us leave it for now!
+
+@29.55.0
+{00df:"N"},{R}accept the demand of {00e0:"N"}?
+
+@29.56.0
+Understood. If you are willing, {055b}, I will welcome you with {01d7:00000000}.
+
+@29.56.1
+If you come, {055b}, I am willing to offer Wages of {01d7:00000000}.
+
+@29.56.2
+When you are ready, come to me.
+
+@29.56.3
+Understood. If you are willing, {055b}, I will welcome you with {01d7:00000000}.
+
+@29.56.4
+If you come, {055b}, I am willing to offer Wages of {01d7:00000000}.
+
+@29.56.5
+When you are ready, come to me.
+
+@29.56.6
+That is easily granted. I invite you with {01d7:00000000}, {055b}.
+
+@29.56.7
+For you, {055b}, I am willing to offer Wages of {01d7:00000000}.
+
+@29.56.8
+When you are ready, come to me.
+
+@29.56.9
+For you, {055b}, {0561} too will gladly grant Wages of {01d7:00000000}.
+
+@29.56.10
+If you come, {055b}, {0561} will surely offer Wages of {01d7:00000000}.
+
+@29.56.11
+{055b}, let us go to {0561} together at once.
+
+@29.57.0
+Even if it is your wish, {055b}, I cannot grant this demand. Let us leave it for now!
+
+@29.57.1
+These terms are impossible. Let us say this talk never happened.
+
+@29.57.2
+I understand how you feel, but I cannot bring myself to decide. Let us leave it for now!
+
+@29.57.3
+The demand is fair, but it is impossible. Let us leave it for now!
+
+@29.57.4
+I understand how you feel, but I cannot bring myself to decide. Let us leave it for now!
+
+@29.57.5
+The demand is fair, but it is impossible. Let us leave it for now!
+
+@29.57.6
+I am sorry, but I cannot answer at once. Let us leave it for now!
+
+@29.57.7
+I have no authority to answer at once. Let us leave it for now!
+
+@29.57.8
+If you change your mind, please come to our force at any time!
+
+@29.57.9
+If you change your mind, please come to our force at any time!
+
+@29.58.0
+{0561} agreed to be hired.
+
+@29.58.1
+I succeeded in hiring {0561}.
+
+@29.58.2
+{0561} has joined our force.
+
+@29.58.3
+{0561} agreed to be hired.
+
+@29.58.4
+I succeeded in hiring {0561}.
+
+@29.58.5
+{0561} has joined our force.
+
+@29.59.0
+I am very sorry. I could not hire {0561}.
+
+@29.59.1
+I am very sorry. {0561} would not agree to be hired.
+
+@29.59.2
+I am very sorry. I could not hire {0561}.
+
+@29.59.3
+I am very sorry. I could not persuade {0561}.
+
+@29.60.1
+As expected of you, {055b}. I always believed in you.
+
+@29.60.2
+Well done! This deed will be richly rewarded in time.
+
+@29.61.0
+It cannot be helped. The human heart is hard to read.
+
+@29.61.1
+Ah, what were you doing!
+
+@29.61.2
+Hm, I never thought even you would let me down, {055b}.
+
+@29.61.3
+It cannot be helped. The human heart is hard to read.
+
+@29.61.4
+Ah, what were you doing!
+
+@29.61.5
+Hm, I never thought even you would let me down, {055b}.
+
+@29.61.6
+It cannot be helped. Let us think of the next plan!
+
+@29.61.7
+It cannot be helped. You have worked hard.
+
+@29.61.8
+Hm, I never thought my invitation would be refused...
+
+@29.62.0
+Rumor is spreading that {00e0:"N"} of {0120:"N"} met in secret with someone from {010e:"N"}'s force.
+
+@29.63.0
+I have decided to join the force of {0561}.
+
+@29.63.1
+Those who agree, follow me!
+
+@29.63.2
+I have decided to take {0561} as my lord.
+
+@29.63.3
+Those who do not share my aim, leave {0120:"N"} at once!
+
+@29.63.4
+I have decided to join the force of {0561}.
+
+@29.63.5
+Those who agree, come with me!
+
+@29.63.6
+I take {0561} as my lord.
+
+@29.63.7
+Those who do not share my aim, leave {0120:"N"} at once!
+
+@29.64.0
+{00e0:"N"}, commander of {0130:"N"} under {0110:"N"}, went over to {010e:"N"}.
+
+@29.65.0
+{00e0:"N"}, Prefect of {0120:"N"} under {0110:"N"}, went over to {010e:"N"}.
+
+@29.66.0
+{00e0:"N"} of {0120:"N"} under {0110:"N"} went over to {010e:"N"}.
+
+@29.67.0
+Lord {0191},{R}go over to {010e:"N"} together with {00e0:"N"}?
+
+@29.68.0
+{0191}, Prefect of {0192} under {0110:"N"}, went over to {010e:"N"}.
+
+@29.69.0
+{0191}, Prefect of {0192} under {0110:"N"}, did not go over.
+
+@29.70.0
+{0191} of {0192} under {0110:"N"} did not go over to {010e:"N"}.
+
+@29.71.0
+{0191} escaped from {0192} and fled to {01d7:00000000}.
+
+@29.72.0
+{00df:"N"} of {011e:"N"} failed to hire {00e0:"N"}, a retainer of {0110:"N"}.
+
+@29.73.0
+{00e0:"N"}, a worthy of {0120:"N"}, heeded {00df:"N"}'s persuasion and was hired by {010f:"N"}.
+

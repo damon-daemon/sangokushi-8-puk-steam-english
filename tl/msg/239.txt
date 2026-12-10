@@ -1,0 +1,99 @@
+@239.0.1
+{00ce:"N"}, the land is unified at last. Congratulations!
+
+@239.0.2
+Yes. That it was unified so quickly is a great joy.
+
+@239.0.3
+But our work has only just begun.
+
+@239.0.4
+I understand. Your true aim, {00ce:"N"}, is...
+
+@239.0.5
+Fool! Such things are not to be said lightly!
+
+@239.0.6
+If it reaches other ears, our plan will come to nothing.
+
+@239.0.7
+Forgive me!
+
+@239.0.8
+Enough. The question is how to bring {00cf:"N"} down.
+
+@239.0.9
+{00ce:"N"}, I hear that {00cf:"N"} is touring the provinces and is away from the capital at present.
+
+@239.0.10
+Oh? That is the first I have heard of it. It should be a state secret... Where did you learn it?
+
+@239.0.11
+Please do not ask for the details.
+
+@239.0.12
+What matters is that now is the perfect chance to rise up.
+
+@239.0.13
+Then we seize the palace while {00cf:"N"} is away from it. Prepare for battle.
+
+@239.0.14
+Success or failure rests on you. See that nothing goes wrong.
+
+@239.0.15
+I understand. Leave everything to me.
+
+@239.0.16
+While {00cf:"N"} was away from the capital, {00ce:"N"} rose in revolt, and stormed and occupied the palace of {011e:"N"}.
+
+@239.0.17
+{00ce:"N"}, my congratulations.
+
+@239.0.18
+To win the throne so easily... I cannot stop smiling.
+
+@239.0.19
+The merit is yours.
+
+@239.0.20
+What do you wish for? How about becoming my Tactician?
+
+@239.0.21
+No, I am not worthy of it.
+
+@239.0.22
+Free of greed... Hm, very good.
+
+@239.0.23
+That wretch {00cf:"N"} must be in a fine panic by now.
+
+@239.0.24
+Oh? Could it be that you are worried about His Majesty {00cf:"N"}?
+
+@239.0.25
+What did you just say? His Majesty {00cf:"N"}?
+
+@239.0.26
+{00ce:"N"}, you are too naive.
+
+@239.0.27
+His Majesty {00cf:"N"} foresaw your designs long ago.
+
+@239.0.28
+I was waiting for this very moment. {00ce:"N"}, at last you have shown your true nature.
+
+@239.0.29
+To be taken in so easily by my plot... what utter folly!
+
+@239.0.30
+To make the state firm, those who are disloyal and faithless to it must be purged.
+
+@239.0.31
+Men! Seize the rebel {00ce:"N"}!
+
+@239.0.32
+At the command of {00cf:"N"}, the loyal retainers stormed into the palace together.
+
+@239.0.33
+The thousand-year kingdom that the schemer {00ce:"N"} had pictured became the dream of a moment.
+

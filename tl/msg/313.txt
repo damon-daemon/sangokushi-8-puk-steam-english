@@ -1,0 +1,24 @@
+@313.0.0
+It was the summer when {00ce:"N"}'s child {00d0:"N"} was 8.
+
+@313.0.1
+One day around that time...
+
+@313.0.6
+This is the grown-up our child will be.
+
+@313.0.7
+Outlook / Effect of upbringing{R}WAR: {01d7:00000000}{R}INT: {01d7:01000000}
+
+@313.0.8
+Outlook / Effect of upbringing{R}POL: {01d7:02000000}{R}CHA: {01d7:03000000}
+
+@313.0.9
+{00cf:"N"}, this is how {00d0:"N"} looks.
+
+@313.0.10
+When our child comes of age,{s}
+
+@313.0.11
+that is surely the person we will see.
+

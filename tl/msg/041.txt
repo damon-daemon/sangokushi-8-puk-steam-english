@@ -1,0 +1,1776 @@
+@41.0.0
+Lord {00de:"N"},{R}to which city shall the officers of {0125:"N"} flee?
+
+@41.1.0
+{0145:"N"}'s army was defeated and fled to {0125:"N"}.
+
+@41.3.0
+{014d:"N"}'s reinforcements were defeated and fled to {012d:"N"}.
+
+@41.4.0
+{014b:"N"}'s reinforcing units were defeated and fled to {012b:"N"}.
+
+@41.5.0
+The defeated allied units fled to their cities.
+
+@41.6.0
+Waaah!!
+
+@41.7.0
+Lord {00de:"N"},{R}pursue the fleeing enemy?
+
+@41.8.0
+{0114:"N"}'s unit broke off the pursuit.
+
+@41.9.0
+The units from {01d7:00000000} will halt. There is no need to hound them.
+
+@41.9.1
+There is no need to pursue them deep. The units from {01d7:00000000} will halt.
+
+@41.9.2
+We have fought enough. Units from {01d7:00000000}, break off the pursuit!
+
+@41.9.3
+The units from {01d7:00000000} will halt the pursuit and save their strength.
+
+@41.10.0
+{0140:"N"}'s units will halt. There is no need to pursue them deep.
+
+@41.10.1
+There is no need to hound them. {0140:"N"}'s units will halt the pursuit.
+
+@41.10.2
+We have fought enough. The units from {01d7:00000000} will break off the pursuit.
+
+@41.10.3
+The units from {01d7:00000000} will halt the pursuit and save their strength.
+
+@41.11.0
+The enemy is reeling! The units from {01d7:00000000} will join the pursuit!
+
+@41.11.1
+We who marched from {01d7:00000000} will join the pursuit too. All troops, follow me!
+
+@41.11.2
+We who marched from {01d7:00000000} will join the pursuit as well.
+
+@41.11.3
+Now is the time to win merit! We who marched from {01d7:00000000} will pursue as well.
+
+@41.12.0
+Let our own strength make the victory complete. Keep up with {0144:"N"}'s units.
+
+@41.12.1
+The victory must be total! Our army joins the pursuit. Do not fall behind!
+
+@41.12.2
+No need to defer to {0144:"N"}'s units. Our army joins the pursuit too.
+
+@41.12.3
+Do not fall behind {0144:"N"}'s units. Our army will pursue the enemy too.
+
+@41.13.0
+All troops, form up for pursuit! The enemy may be ready for us, so pursue with care.
+
+@41.13.1
+We now begin the pursuit. The enemy may be ready for us. Do not lower your guard.
+
+@41.13.2
+Pursue the enemy. Let not a single soldier escape.
+
+@41.13.3
+Now is the moment to pursue! All troops, after the reeling enemy!
+
+@41.13.4
+Do not let the enemy get away! After them!
+
+@41.14.0
+Lord {00de:"N"},{R}the order is to pursue.{R}Shall your unit join the pursuit as well?
+
+@41.15.0
+The enemy's strength should be cut down whenever it can be. Our unit joins the pursuit too.
+
+@41.15.1
+The commander has given the order. We too will pursue the enemy.
+
+@41.15.2
+Our unit turns to the pursuit as well. Make ready at once.
+
+@41.15.3
+It is the commander's order. We too will pursue the enemy.
+
+@41.15.5
+Our unit will ride this victory onward too. The day is ours!
+
+@41.15.6
+Our unit joins the pursuit as well! After them! After them!
+
+@41.15.7
+The order to pursue has been given. We too go after the enemy!
+
+@41.15.8
+Here is our chance to win merit. Our unit joins the pursuit too!
+
+@41.16.0
+We have done quite enough in this battle. Let the other units handle the pursuit!
+
+@41.16.1
+We have fought enough for now. Our unit will not join the pursuit.
+
+@41.16.2
+There is no need for our unit to join the pursuit. We stand by here.
+
+@41.16.3
+It is enough to send the other units after them. We will not pursue.
+
+@41.16.4
+Do not be greedy for merit. Let the other units pursue. Ours will save its strength!
+
+@41.17.0
+Lord {00de:"N"},{R}{0114:"N"} is going to pursue.{R}Shall we join the pursuit?
+
+@41.18.0
+{0114:"N"}'s unit does not join the pursuit.
+
+@41.19.0
+Lord {00de:"N"},{R}some units have begun the pursuit.{R}Shall our unit join them?
+
+@41.20.0
+We came as reinforcements, so it is our duty to fight to the end. We will pursue too.
+
+@41.20.1
+We reinforcements will join the pursuit too. Everyone, make ready at once!
+
+@41.20.2
+We came as reinforcements, so it is our duty to fight to the end. We too join the pursuit!
+
+@41.20.3
+Being reinforcements is no reason to hold back. We too will pursue the enemy!
+
+@41.21.0
+{00de:"N"}'s unit joins the pursuit of {0145:"N"}'s units.
+
+@41.22.0
+We have fully done our duty as reinforcements. Leave the pursuit to the other units!
+
+@41.22.1
+We reinforcements have no need to take part. We will not pursue.
+
+@41.22.2
+There is no need for even us to join the pursuit. Let the men and horses rest.
+
+@41.22.3
+The other units are enough for the pursuit. We reinforcements should stand by here.
+
+@41.22.4
+Do not be hasty for merit. We reinforcements should save our strength.
+
+@41.23.0
+{00ec:"N"}'s unit joins the pursuit.
+
+@41.24.0
+Lord {00de:"N"},{R}the enemy seems about to pursue us.{R}Volunteer as rear guard?
+
+@41.25.0
+{055b}, I am willing to take on the rear guard.
+
+@41.25.1
+{055b}, I will hold off the enemy's pursuit.
+
+@41.25.2
+{055b}, please give me the order.
+
+@41.25.3
+{055b}, please, you must let me be the rear guard!
+
+@41.25.4
+{055b}, let me be the rear guard!
+
+@41.25.5
+{055b}, let me serve as the rear guard!
+
+@41.26.0
+Lord {0168:"N"},{R}appoint {0188:"N"} as rear guard?
+
+@41.27.0
+With you there, {055b}, I can rest easy. I leave the rest to you.
+
+@41.27.1
+With you there, {055b}, I have faith. Do your utmost to stop the enemy's pursuit!
+
+@41.27.2
+Very well. {055b}, I am counting on you.
+
+@41.27.3
+I appoint you, {055b}. Do not overreach.
+
+@41.27.4
+Forgive me, {055b}. I leave the rest to you.
+
+@41.27.5
+I entrust it to you, {055b}. Withdraw when the moment comes.
+
+@41.28.0
+I will stop the enemy's pursuit without fail!
+
+@41.28.1
+I am sure of it. Not one enemy soldier shall pass!
+
+@41.28.2
+I will drive back these vengeful foes for certain.
+
+@41.28.3
+Do not hesitate. Please withdraw while I hold them.
+
+@41.28.4
+I will hold the enemy even at the cost of my life. Please get away quickly!
+
+@41.28.5
+I am sure of it. Please withdraw while I hold them.
+
+@41.28.6
+I am sure of it. Please hurry and withdraw!
+
+@41.29.0
+No, {055b}, you cannot hold them alone. The whole army withdraws now.
+
+@41.29.1
+I am grateful for the offer, but there will be no rear guard this time. Everyone escapes.
+
+@41.29.2
+It is too heavy a burden for you, {055b}. Let us withdraw now!
+
+@41.29.3
+I cannot flee and leave you behind, {055b}. The whole army withdraws now.
+
+@41.29.4
+No, {055b}, you cannot hold them alone. A life is not to be gambled lightly.
+
+@41.29.5
+I am grateful for your offer to fight, but there will be no rear guard this time. Everyone pulls out.
+
+@41.30.0
+...I thought this was my moment to show my skill. A pity.
+
+@41.30.1
+...I had hoped to give the enemy a shock. A pity.
+
+@41.30.2
+...Is that so? Then I too will withdraw without delay!
+
+@41.30.3
+Understood. We begin the withdrawal at once.
+
+@41.30.4
+Understood.
+
+@41.30.5
+Is that so? Then our unit too will withdraw without delay!
+
+@41.31.0
+Lord {00de:"N"},{R}leave a rear guard?
+
+@41.32.0
+Lord {00de:"N"}, who shall be the rear guard?
+
+@41.33.0
+I have taken on the rear guard. All troops, withdraw quickly!
+
+@41.33.1
+I will stop the enemy's pursuit. The other units, withdraw at once!
+
+@41.33.2
+All troops, withdraw at once! I will stop the enemy's pursuit.
+
+@41.33.3
+All troops, prepare to withdraw. I will take the rear guard.
+
+@41.33.4
+I will take the rear guard. The other units, prepare to withdraw.
+
+@41.33.5
+I will serve as rear guard and cover the other units' withdrawal.
+
+@41.34.0
+{055b}, forgive me! Will you take on the rear guard?
+
+@41.34.1
+Only you, {055b}, are fit to be the rear guard. Will you accept?
+
+@41.34.2
+{055b}, can you take on the rear guard?
+
+@41.34.3
+{055b}, I leave this place to you. Please stop the enemy's pursuit.
+
+@41.34.4
+{055b}, I entrust the rear guard to you.
+
+@41.34.5
+Only you, {055b}, can see the rear guard through. I am counting on you.
+
+@41.34.6
+{055b}, I would give you the rear guard. Will you take it?
+
+@41.34.7
+{055b}, please accept the rear guard.
+
+@41.34.8
+{055b}, can you stop the enemy's pursuit as rear guard?
+
+@41.35.0
+Lord {00de:"N"},{R}accept the rear guard?
+
+@41.36.0
+Leave it to me! I will not betray your trust, {055b}.
+
+@41.36.1
+Understood. I will stop the enemy's pursuit with my own body.
+
+@41.36.2
+Leave it to me! Please withdraw, {055b}, while I hold the enemy!
+
+@41.36.3
+Leave it to me. I will not let a single soldier pass!
+
+@41.36.4
+Leave it to me. I will stop the enemy's pursuit without fail!
+
+@41.36.5
+Leave it to me. I will cut down every last enemy that comes after us.
+
+@41.36.6
+Understood. I will do all I can to see our army safely home.
+
+@41.36.7
+Leave it to me. I will teach the enemy a thing or two.
+
+@41.36.8
+Understood. I will blunt the enemy's edge.
+
+@41.37.0
+That is as good as telling me to die. I will not answer such words.
+
+@41.37.1
+Outmatched as we are, we have no means to hold the enemy. Please allow us to withdraw.
+
+@41.37.2
+I will not take on the rear guard.
+
+@41.37.3
+Forgive me. My unit has not the strength for the rear guard.
+
+@41.37.5
+We are not able to serve as rear guard. You should order the withdrawal at once.
+
+@41.37.6
+I am sorry. I have no confidence in it.
+
+@41.37.7
+I cannot be the rear guard.
+
+@41.37.8
+My men could never hold the enemy back.
+
+@41.38.0
+It cannot be helped. All troops, fall back!
+
+@41.38.1
+There is no other way. Each of you, withdraw with all your might.
+
+@41.38.2
+I cannot force it. No rear guard. We withdraw.
+
+@41.38.3
+If you say so, {055b}, there is no help for it. Each of you, withdraw with all your might.
+
+@41.39.0
+Leave it to me. Not a single soldier gets past me!
+
+@41.39.1
+Leave it to me. I will stop the enemy's pursuit.
+
+@41.39.2
+Leave it to me. I will cut down every enemy that comes after us.
+
+@41.39.3
+Understood. I will do what I can to see our army safely home.
+
+@41.39.4
+Leave it to me. I will give the enemy a shock.
+
+@41.39.5
+Understood. I will blunt the enemy's edge.
+
+@41.40.0
+Where is {0560}? You have nowhere left to run!
+
+@41.40.1
+{00de:"N"} is here! {0560}, the hour of my revenge has come.
+
+@41.40.2
+Now is the hour of revenge. {0560}, leave your head behind!
+
+@41.40.3
+After {0561}! Better by my own hand than by another's...!
+
+@41.40.4
+There is no call to hunt {0561} to the death, but I cannot allow an escape.
+
+@41.40.5
+{055b}, you have nowhere left to run. Surrender quietly!
+
+@41.40.6
+After {0561}! Better by my own hand than by another's...
+
+@41.40.7
+There is no call to hunt {0561} to the death, but I cannot permit an escape.
+
+@41.40.9
+{0560}, do not run! You shame your own name!
+
+@41.40.10
+I will catch {0565} myself! Let none of them escape!
+
+@41.40.11
+{00de:"N"} is here! {0560}, let us settle this once and for all!
+
+@41.40.12
+Next we go after {0565}'s unit. Stay sharp and follow me!
+
+@41.40.13
+Our target is {0565}. There must be no escape!
+
+@41.40.14
+Stop running, {0560}. Surrender quietly!
+
+@41.40.15
+{0560}, surrender at once. You have nowhere left to run!
+
+@41.40.16
+Men! {0565} is hiding over there. Seize our foe!
+
+@41.41.0
+Curses! Was {0565} ready for us too? Do not pursue too deep!
+
+@41.41.1
+As expected of {0565}: no carelessness even in defeat. Men, turn back!
+
+@41.41.2
+Curses! Was {0565} ready for us too? We have pursued far enough. Turn back!
+
+@41.41.3
+The enemy strikes back? This will not do. Halt the pursuit!
+
+@41.41.4
+Ah! The enemy is striking back! I never thought {0565} had so much fight left...!
+
+@41.41.5
+Blast! I never expected an ambush here. I was careless!
+
+@41.42.0
+Splendid! At last {0565} is... Now I can have my revenge!
+
+@41.42.1
+{0565} is caught. How I have longed for this day!
+
+@41.42.2
+What! {0565} has been caught? Bring the prisoner here, and carefully!
+
+@41.42.3
+What! {0565} has been caught? Men, guard the prisoner well!
+
+@41.42.4
+What! {0565} is caught? Bring the prisoner here, and carefully!
+
+@41.42.6
+I, {00de:"N"}, have taken the enemy commander alive... {00e0:"N"}!
+
+@41.42.7
+Good! {0565} is captured. With that, the enemy falls apart for good.
+
+@41.42.8
+I, {00de:"N"}, have taken {00e0:"N"} alive. The enemy is wiped out.
+
+@41.42.9
+{00e0:"N"} is caught. Men, bring the prisoner up!
+
+@41.42.10
+Good! We have caught {00e0:"N"}!
+
+@41.42.11
+{00de:"N"} captured the enemy officer {00e0:"N"} alive!
+
+@41.43.0
+The officers captured by {00e0:"N"} were set free!
+
+@41.44.0
+{0145:"N"}'s units fled all the way to {0125:"N"}.
+
+@41.45.0
+{0144:"N"}'s army captured every officer of {0145:"N"}'s army!
+
+@41.46.0
+All officers of {0145:"N"}'s army were captured.
+
+@41.47.0
+{0149:"N"}'s defeated wandering army disbanded and left the field.
+
+@41.48.0
+{0149:"N"}'s defeated wandering army fled to {0129:"N"}.
+
+@41.49.0
+{014d:"N"}'s army fled to {012d:"N"}.
+
+@41.50.0
+The officers held captive by {014d:"N"}'s army were let go.
+
+@41.51.0
+Lord {010f:"N"},{R}make this place our base?
+
+@41.52.0
+We have decided to go on living as we do now.
+
+@41.52.1
+This place is ill-suited as a base. We will find another chance to rise again!
+
+@41.53.0
+{013f:"N"}'s army did not make the captured castle of {0120:"N"} its base.
+
+@41.54.0
+Lord {00df:"N"},{R}propose making {0120:"N"} the base of {013f:"N"}'s army?
+
+@41.55.0
+{055b}, what if we built our base in the castle of {0120:"N"}?
+
+@41.55.1
+{055b}, I think {0120:"N"} is just right for a new base. What say you?
+
+@41.55.2
+{055b}, is this not the perfect chance to found a state?
+
+@41.55.3
+{055b}, what if we built our base in the castle of {0120:"N"}?
+
+@41.55.4
+{055b}, I think {0120:"N"} is just right for a new base. What do you think?
+
+@41.55.5
+{055b}, now is the perfect chance to found a state. Please decide!
+
+@41.56.0
+I was thinking the same. Let us found our state!
+
+@41.56.1
+I too have been waiting for this day. Proclaim the founding at once!
+
+@41.56.2
+Very well. Let the castle of {0120:"N"} be our new base!
+
+@41.57.0
+I fear the time has not yet come.
+
+@41.57.1
+The time to found a state must be chosen with care. It is too soon.
+
+@41.57.2
+This place is ill-suited as a base. What about somewhere else?
+
+@41.58.0
+No. I fear the time is not yet right.
+
+@41.59.0
+We make {0120:"N"} our base and proclaim our aim to unite the land!
+
+@41.60.0
+People of the castle of {0120:"N"}! From this day on, {0120:"N"} is ruled by {010e:"N"}.
+
+@41.60.1
+I will give my all to end the strife as soon as may be. I ask you all to help us.
+
+@41.60.2
+People of {0120:"N"}, from today this land is ruled by {010e:"N"}.
+
+@41.60.3
+To bring peace to the land by our strength, we still need your help. I count on you!
+
+@41.61.0
+Ah, a state at last. {010e:"N"}, please be our savior.
+
+@41.61.1
+With {010e:"N"} to govern us, we too can live in peace.
+
+@41.61.2
+Ah! Now we too can live in peace. Pray rule us well.
+
+@41.62.0
+{0110:"N"} founded a state in {0120:"N"}.
+
+@41.63.0
+At last we have land to call a base. I owe it to all of you.
+
+@41.63.1
+Thanks to all of you, we finally have a base of our own.
+
+@41.64.0
+{055b}, our fight has only just begun.
+
+@41.64.1
+First we must ready enough fighting strength to defend this ground.
+
+@41.64.2
+First we must build a firm order that can keep the lands around {0121:"N"} safe.
+
+@41.65.0
+I know. I will go on relying on the strength of you all. I count on you.
+
+@41.65.1
+I know. Let us work as one and build a new realm.
+
+@41.66.0
+Leave it to me! I am sure of myself. Give me any order you like!
+
+@41.66.1
+Yes. You need only command me!
+
+@41.66.2
+I understand. Just give the order!
+
+@41.67.0
+{055b}, please decide the fate of the officers captured in the battle of {01d7:00000000}.
+
+@41.68.0
+Lord {00de:"N"}, what shall be done with {0193}?
+
+@41.69.0
+Hmph! To miss my revenge and be taken captive instead... the shame of it...
+
+@41.69.1
+It cannot be helped. This must be the limit of my ability...
+
+@41.69.2
+I have no more ties to hold me. Cut me down!
+
+@41.70.0
+I never thought to meet you like this, {055b}...
+
+@41.70.1
+If it was you who beat me, {055b}, I can accept it.
+
+@41.70.2
+{055b}, you did splendidly this time.
+
+@41.70.3
+I never thought to meet you like this...
+
+@41.70.6
+{0561} is here. Surely {0561} would, for my sake...
+
+@41.70.7
+May I see {0561}? I wish to say my farewell.
+
+@41.70.8
+May I see {0561}? I wish to say goodbye.
+
+@41.71.0
+You have not forgotten our earlier promise, I trust!
+
+@41.71.2
+Surely you have not forgotten the promise we made!
+
+@41.71.3
+Lord {00de:"N"}, as we agreed the other day, please let me serve you.
+
+@41.72.0
+I never thought to meet you this way, {055b}...
+
+@41.72.1
+If it was you who beat me, {055b}, then I can accept it.
+
+@41.72.2
+{055b}, you did splendidly this once.
+
+@41.72.3
+I never thought I would meet you this way, {055b}...
+
+@41.72.5
+{055b}, you did splendidly this time.
+
+@41.72.6
+It cannot end like this...
+
+@41.72.7
+{00ce:"N"}, of all people...
+
+@41.72.8
+That I was caught is no more than my own blunder.
+
+@41.72.9
+This time was only bad luck. Next time will be different.
+
+@41.72.10
+Ah, how did I come to this...
+
+@41.72.11
+These ropes are too tight. Please loosen them a little!
+
+@41.72.13
+So my fortune in war has run out at last...
+
+@41.72.14
+I have made up my mind. There is nothing left to say now.
+
+@41.72.15
+What a blunder. That {00ce:"N"} should be captured...
+
+@41.72.16
+Now that it has come to this, I can only leave myself to fate...
+
+@41.72.17
+At this point, panic would serve no purpose...
+
+@41.72.18
+A beaten general has nothing to say... Do with me as you will.
+
+@41.72.20
+Now that it has come to this, I can only leave it to fate.
+
+@41.72.21
+To be taken captive here... it galls me.
+
+@41.72.22
+Do as you please!
+
+@41.72.23
+By now this old body is of no more use to Lord {00de:"N"} either.
+
+@41.72.24
+I have lived this long, and I have no regrets...
+
+@41.72.25
+A loyal retainer does not serve two masters. My mind is made up.
+
+@41.72.26
+That being so, I ask only for death. I have nothing more to say.
+
+@41.72.28
+That being so, I seek only death. I have nothing more to say.
+
+@41.72.29
+How I regret it...
+
+@41.72.31
+This time was only bad luck. I will not lose to you next time.
+
+@41.72.32
+Hmph. How did I end up here?
+
+@41.72.33
+These ropes are too tight. Loosen them a little!
+
+@41.72.35
+So at last my fortune in war has run out too.
+
+@41.72.36
+My mind is made up. There is nothing more worth saying.
+
+@41.72.37
+What a blunder! I, {00ce:"N"}, a captive...
+
+@41.72.38
+Now that it has come to this, I can only bow to fate.
+
+@41.72.39
+At this point, resentment will change nothing.
+
+@41.72.40
+A beaten general has nothing to say. Do with me as you will.
+
+@41.72.42
+Now that it has come to this, I can only leave myself to fate.
+
+@41.72.43
+To be taken captive here... it is bitter.
+
+@41.73.0
+Very well. I place my life in your hands.
+
+@41.73.1
+If it is you, {055b}, I can serve without a doubt. I am in your care.
+
+@41.73.2
+Good. Let us fight together, as close as brothers of one blood!
+
+@41.73.3
+Very well. I place my life in your hands, {055b}.
+
+@41.73.5
+Good. Let us work as one from now on, like sworn brothers!
+
+@41.73.6
+It was fated. I will submit!
+
+@41.73.7
+I have been spared death. I am content.
+
+@41.73.8
+Perhaps this too is fate. I will gladly serve you.
+
+@41.73.9
+Fighting beside {0561} would be no bad thing. I will gladly serve.
+
+@41.73.10
+It is Heaven's will. That being so, I will submit to you.
+
+@41.73.11
+I have been spared death. Sooner or later, one day...
+
+@41.73.13
+Fighting together with {0561} would be no bad thing. I will gladly serve.
+
+@41.74.0
+I am glad to be your retainer, {055b}.
+
+@41.74.1
+From now on we fight under one banner.
+
+@41.74.3
+From now on we fight under the same banner.
+
+@41.74.4
+If I may serve {00de:"N"}, I will bear the shame and obey.
+
+@41.74.5
+I place myself in the hands of {00de:"N"}.
+
+@41.74.6
+At last I can serve a true leader. I could not be happier.
+
+@41.74.7
+I would give my life in the service of {00de:"N"}.
+
+@41.74.8
+I have been waiting for this day to come.
+
+@41.74.9
+From now on I will give my strength to {00de:"N"}.
+
+@41.75.0
+Understood. I place my life in your hands, {055b}.
+
+@41.75.1
+You are worth serving, {055b}. I am in your care.
+
+@41.75.2
+Good. We are as close as brothers. Let us fight together!
+
+@41.75.4
+You are without doubt worth serving, {055b}. I am in your care.
+
+@41.75.5
+Good. We are like hand and foot. Let us work as one!
+
+@41.75.6
+Battle is not all I long for... I hope to be of use to you.
+
+@41.75.7
+This too is for the peace of the realm. I submit to you.
+
+@41.75.8
+Only the living can serve the realm. I will give my all for you.
+
+@41.75.9
+It is Heaven's will! I submit to you.
+
+@41.75.10
+So long as I can stay alive, sooner or later...
+
+@41.75.11
+If only you spare my life, I can bear anything.
+
+@41.75.12
+You will spare me? Wonderful.
+
+@41.75.13
+This too is fate of a kind. I am in your care.
+
+@41.75.14
+Perhaps this too is Heaven's will. I place my life in your hands, {055b}.
+
+@41.75.15
+Now that it has come to this, I have no choice. I submit!
+
+@41.75.16
+While a man lives, there is hope of rising again. For now, I submit!
+
+@41.75.17
+You think you can tame me? Give it up!
+
+@41.75.18
+I cannot die yet. For now I will bow to you.
+
+@41.75.19
+While I live, there is hope of a comeback. For now, I will surrender.
+
+@41.75.20
+Can you truly keep me in hand, {055b}?
+
+@41.75.21
+I cannot die yet. I submit!
+
+@41.75.22
+Understood. From now on I will help you, {055b}.
+
+@41.75.23
+For now, I will submit to you!
+
+@41.75.24
+I do this only because I must. I ask that you treat me fairly.
+
+@41.76.0
+What kind of joke is this? Do you mean to mock me?
+
+@41.76.1
+Just cut me down. While I draw breath, I will go on opposing you, {055b}.
+
+@41.76.2
+Spare yourself the trouble. Talk me round? Impossible!
+
+@41.77.0
+I cannot live on without shame!
+
+@41.77.1
+You mean to talk me round? Never. Give up the idea!
+
+@41.77.2
+That cannot be.
+
+@41.78.0
+Even at your wish, {055b}, it cannot be.
+
+@41.78.1
+If you were in my place, {055b}, could you agree?
+
+@41.78.2
+If you care for me at all, please let me go!
+
+@41.78.3
+Do not jest. Why should I serve you?
+
+@41.78.4
+What? Serve that one? Who do you think you are talking to?
+
+@41.78.5
+After all this, do you still think I would serve an outsider?
+
+@41.78.6
+I will never surrender. Kill me if you will!
+
+@41.78.7
+I have my own way of living. I will never surrender.
+
+@41.78.8
+Fool though I may be, I know shame. Kill me quickly!
+
+@41.78.9
+I gave up my life the day I raised my troops. Persuasion is useless.
+
+@41.78.10
+If I surrendered, I could not face my retainers.
+
+@41.78.11
+That cannot be.
+
+@41.78.12
+Captured like this, death is all that is left to me!
+
+@41.78.13
+I thank you for the kindness, but it cannot be.
+
+@41.78.14
+You cannot talk me round. Give up the idea!
+
+@41.78.15
+After all this, do you still suppose I would serve an outsider?
+
+@41.78.16
+Even a dog knows to be loyal to its master. Say no more.
+
+@41.78.17
+Say what you will, the answer is no. I cannot betray my lord.
+
+@41.78.18
+Can you trust one who changes lords so lightly?
+
+@41.78.19
+Say what you will, I serve no second master. Be quick and cut me down!
+
+@41.78.20
+Our army has those who hold firm and never yield, but not one weakling!
+
+@41.78.21
+A disloyal retainer leaves no name in history. Kill me quickly!
+
+@41.78.22
+That will not do.
+
+@41.78.23
+I too have a sense of shame. I cannot betray my master.
+
+@41.78.24
+Since I am captured, death is all that is left.
+
+@41.78.25
+I thank you for the kindness, but I cannot. How could I face my fallen brothers?
+
+@41.78.26
+I have no regrets left. If you mean to cut me down, be quick!
+
+@41.78.27
+Ridiculous! Why must I serve you, {055b}?
+
+@41.78.28
+Who would surrender to you?
+
+@41.78.29
+I will never surrender. If you mean to kill me, be quick!
+
+@41.78.30
+I have my own way of living. I will never surrender!
+
+@41.78.31
+Fool though I may be, I know shame. Be quick and cut me down!
+
+@41.78.32
+After all this, do you still suppose I would work for another?
+
+@41.79.0
+Set me free? ...Surely not. Next time I will not lose to you.
+
+@41.79.1
+Fool. You will come to regret this folly!
+
+@41.79.2
+Do not think mercy will make me forget my hatred.
+
+@41.79.3
+Next time I will not lose! Just you wait!
+
+@41.80.0
+I will not forget your kindness. Farewell.
+
+@41.80.1
+Forgive me. Thank you.
+
+@41.80.2
+I owe you a debt of feeling, {055b}.
+
+@41.80.3
+I will never forget this kindness. Goodbye.
+
+@41.80.5
+I owe you a debt, {055b}.
+
+@41.80.6
+This time was only bad luck. Next time I will not lose.
+
+@41.80.7
+Do not think I will be grateful to you for this. Understood?
+
+@41.80.8
+Is that so? Mind you do not regret it.
+
+@41.80.9
+Until we meet again!
+
+@41.80.10
+Mark this: such softness will be the death of you someday.
+
+@41.80.11
+Sooner or later I will make you regret not killing me today.
+
+@41.80.12
+I am obliged, but remember: the battlefield knows no mercy.
+
+@41.80.13
+You mean to set me free? ...Thank you.
+
+@41.80.14
+I hardly deserve such kindness.
+
+@41.80.15
+My thanks.
+
+@41.80.16
+I was careless this time. I will not be beaten again.
+
+@41.80.17
+You mean to set me free? ...I am grateful.
+
+@41.80.19
+Next time I will not return the favor.
+
+@41.81.0
+{01d7:00000000}, I cannot come back to your side.
+
+@41.81.1
+{01d7:00000000}, I go on ahead. Forgive me.
+
+@41.81.2
+{01d7:00000000}, forgive me. I cannot come back to your side.
+
+@41.81.3
+Forgive me, {01d7:00000000}. I go on ahead. Pardon me.
+
+@41.81.4
+Has Heaven let me go at last...
+
+@41.81.5
+If I die, someone will surely kill you.
+
+@41.81.6
+Mark this: this body may die, but the hatred lives on.
+
+@41.81.7
+Fallen into another's hands... what talk of revenge now...
+
+@41.82.0
+{01d7:00000000}, I cannot return to your side...
+
+@41.82.1
+{01d7:00000000}, I go on ahead. Forgive me...
+
+@41.82.2
+{01d7:00000000}, forgive me. I cannot return to your side...
+
+@41.82.3
+Forgive me, {01d7:00000000}. I go on ahead. Pardon me...
+
+@41.82.4
+Please wait! I do not want to die yet!
+
+@41.82.5
+You...
+
+@41.82.6
+Damn it! How did I end up here...
+
+@41.82.7
+There must be some mistake.
+
+@41.82.8
+Wait! I do not want to die yet!
+
+@41.82.9
+I will do anything. Only spare my life.
+
+@41.82.10
+Mm...
+
+@41.82.11
+I ask only to live.
+
+@41.82.12
+This too is the price of having killed so many.
+
+@41.82.13
+Forgive me, all you who followed me...
+
+@41.82.14
+{055b}, build a state where the people can live and work in peace.
+
+@41.82.15
+Does my dream end here? Yet I have no regrets.
+
+@41.82.16
+{055b}, our oath to live and die together went unfulfilled after all.
+
+@41.82.17
+{055b}, I leave what comes after to you.
+
+@41.82.18
+Is this the end? Forgive me, {055b}.
+
+@41.82.19
+{055b}, I leave the rest to you.
+
+@41.82.20
+Forgive me, {055b}. I can serve you no longer.
+
+@41.82.21
+So this is as far as I go. {055b}, forgive me.
+
+@41.82.23
+Forgive me, {055b}. I can serve you no more.
+
+@41.82.24
+So this is as far as I go? {055b}, forgive me.
+
+@41.82.25
+I was able to serve one such as {0561}. I have no regrets.
+
+@41.82.27
+{055b}, please forgive me.
+
+@41.82.28
+So this is my end? Hardly satisfying...
+
+@41.82.29
+Does my destiny end here...?
+
+@41.82.30
+What a hollow thing a life is...
+
+@41.82.31
+Has Heaven cast me aside...?
+
+@41.82.32
+Does this life end here...?
+
+@41.82.33
+My mind is made up.
+
+@41.82.34
+So my fortune in war ends here too...?
+
+@41.82.35
+I fought this far. I have no regrets.
+
+@41.82.36
+Has Heaven forsaken me...?
+
+@41.82.37
+I regret nothing. I am ready for the blade.
+
+@41.83.0
+{055b}, it is good to have revenge on the battlefield. I leave the fate of {0565} to you.
+
+@41.83.1
+{055b}, I leave it to you what is done with {0565}.
+
+@41.84.0
+I have always held you my sworn foe. But that ends here.
+
+@41.84.1
+{055b}, what say you to lending your strength to our cause?
+
+@41.84.2
+You and I are of one blood, {055b}. Let us fight side by side!
+
+@41.84.3
+I could never kill my own flesh and blood. Will you serve me?
+
+@41.84.4
+If I killed you, {0561} would grieve. What say you to surrender?
+
+@41.84.5
+Your kin {0561} is in our camp. What say you to serving me together?
+
+@41.85.0
+I have always seen you as my sworn foe. But that ends here.
+
+@41.85.1
+As we agreed in secret, what say you to using your talents for our cause?
+
+@41.85.2
+I have not forgotten my promise to you, {055b}. Be my retainer!
+
+@41.85.3
+{055b}, I would have you join our camp, as we agreed.
+
+@41.86.0
+I have always seen you as my sworn foe. But the matter ends here.
+
+@41.86.1
+{055b}, what say you to playing your part in our cause?
+
+@41.86.2
+I need your help, {055b}. Will you agree?
+
+@41.86.3
+I do not wish to fight you again. What say you to surrender?
+
+@41.86.4
+You and I are friends sworn to die together, {055b}. Let us fight side by side!
+
+@41.86.5
+Even I admire your valor, {055b}. Will you help me?
+
+@41.86.6
+{055b}, will you not put your valor to use in our camp?
+
+@41.86.7
+I think highly of your wisdom. Will you serve me?
+
+@41.86.8
+{055b}, will you not put your cunning to use in our camp?
+
+@41.86.9
+{055b}, will you let me make use of you?
+
+@41.86.10
+{055b}, will you serve in my camp?
+
+@41.86.11
+{055b}, will you lend me your strength?
+
+@41.86.12
+{055b}, will you not put your talent to use in our camp?
+
+@41.86.13
+I long for fine talents such as you, {055b}. Will you accept?
+
+@41.87.0
+Agree to be hired?
+
+@41.88.0
+{0193} was released.
+
+@41.89.0
+Kin or not, I cannot let you go. I will have my revenge.
+
+@41.89.1
+War leaves no room for private feeling. {055b}, prepare yourself!
+
+@41.89.2
+Flesh and blood or not, I cannot let you go. Prepare yourself!
+
+@41.89.3
+I wrong {0561} by it, but I cannot release you, {055b}. Prepare yourself!
+
+@41.89.4
+Blood kin of {0561} or not, I cannot pardon you. Make your peace.
+
+@41.90.0
+{0560}, even with our turncoat pact, I cannot pardon you.
+
+@41.90.1
+Forgive me my revenge. Since this is your last day, go to it cleanly!
+
+@41.90.2
+{0560}, you knew how things stood with me, and still you dealt with me in secret.
+
+@41.90.3
+You would have done well to understand my hatred.
+
+@41.90.4
+One who so lightly agrees to turn coat is not to be trusted! Prepare yourself!
+
+@41.90.5
+Forget the turncoat pact. Lament your own shallowness in the next life!
+
+@41.91.0
+Forgive me my revenge. This is your last day, but go to it with honor!
+
+@41.91.1
+{0560}, are you resigned? Know the depth of my hatred.
+
+@41.91.2
+At last the day I waited for has come. {0560}, take what you have earned!
+
+@41.91.3
+If I let you go, I could not face {0561}.
+
+@41.91.4
+I will judge you in the place of {0561}. Understood!
+
+@41.91.5
+{0560}, a sworn foe of {0561} cannot be forgiven.
+
+@41.91.6
+On your last day, at least, you may die with honor.
+
+@41.92.0
+I must still have my revenge. On your last day, at least, you may die with honor.
+
+@41.92.1
+{0560}, have you made your peace? Know the depth of my hatred.
+
+@41.92.2
+At last this day has come. {0560}, take what you have earned!
+
+@41.92.3
+If I let you go, I would never know peace. Understand that!
+
+@41.92.4
+What folly it was to make an enemy of me. Lament your own rashness!
+
+@41.92.5
+{0560}, surely even you do not believe you will go home alive!
+
+@41.92.6
+War leaves no room for private feeling. See it clearly.
+
+@41.92.7
+If I let you go here, I could not face my retainers. Give up hope!
+
+@41.92.8
+{055b}, let me be the one to grant you your end...
+
+@41.92.9
+You should know that I have no more use for you.
+
+@41.92.10
+See it clearly: I cannot let you go.
+
+@41.92.11
+{0560}, you had best accept what comes of opposing me.
+
+@41.92.12
+{0560}, surely even you do not expect to go home alive!
+
+@41.92.13
+{0560}, now you know what becomes of those who oppose me!
+
+@41.92.14
+{0560}, take the reward of opposing me!
+
+@41.92.16
+{0560}, you had best understand clearly what becomes of those who oppose me.
+
+@41.92.17
+It is a waste to kill such a one, but there is no undoing it. Carry out the sentence!
+
+@41.92.18
+{055b}, leave a good name behind by your death!
+
+@41.92.19
+War leaves no room for private feeling. You understand, {055b}!
+
+@41.92.20
+Friend though you are, {055b}, I still cannot pardon you. You understand!
+
+@41.92.21
+{055b}, in your last moment, let me be the one to end it!
+
+@41.92.22
+See it clearly: I cannot let you go free.
+
+@41.92.23
+See it clearly: I cannot let you live.
+
+@41.92.24
+This too is the way of a troubled age. Prepare yourself!
+
+@41.93.0
+Beg for your life?
+
+@41.94.0
+The likes of you I can kill whenever I please. Begone and be done with it.
+
+@41.94.1
+...I cannot kill you after all. I will release you this time!
+
+@41.94.2
+...I cannot break my word. I will let you go this time!
+
+@41.94.3
+...I cannot kill you after all. Go free!
+
+@41.94.4
+I cannot bear for kinsmen to slay one another. I will let you go this time.
+
+@41.94.5
+...Very well. You and I are friends, {055b}. I will not kill you.
+
+@41.94.6
+...I cannot bring myself to take your life after all, {055b}. I will let you go this time.
+
+@41.94.7
+How wretched. You loathsome creature, you would be better off dead.
+
+@41.94.8
+If you are not ready to die, never come to the battlefield again.
+
+@41.94.9
+How clumsy. And this passes for a general? Just begone.
+
+@41.95.0
+Disgraceful! I have no reason to forgive you.
+
+@41.95.1
+How pitiful! Atone for your sins in the next life.
+
+@41.95.2
+You shame yourself, {055b}. I do not wish to see that foolish face again.
+
+@41.95.3
+What a pitiable creature you are, {055b}! Death is upon you. Meet it squarely!
+
+@41.95.6
+You shame yourself, {055b}. I never wish to see that foolish face again.
+
+@41.95.7
+See it clearly: I cannot let you stay alive.
+
+@41.95.8
+{0560}, at this late hour? You shame yourself!
+
+@41.95.9
+That cannot be. To spare your life would leave trouble for those who come after.
+
+@41.95.10
+The matter is decided. It will not be changed!
+
+@41.96.0
+W-wait! I ask only for one more chance to fight!
+
+@41.96.1
+W-wait! I will make amends for what is past. Please forgive me.
+
+@41.96.2
+Stay your hand, {055b}. Let me make amends. I ask only that you spare my life.
+
+@41.96.3
+{055b}, please wait. I cannot die yet.
+
+@41.96.4
+{055b}, I know it is shameful, but I beg your pardon.
+
+@41.96.6
+{055b}, I know it is shameful, but I beg you to pardon me.
+
+@41.96.7
+{055b}, I still have things I must do. Please spare my life.
+
+@41.96.8
+{055b}, I know it is shameful, but still I beg you to spare my life.
+
+@41.97.0
+{0193} was hired by {0110:"N"}.
+
+@41.98.0
+{0193} was executed by {0110:"N"}.
+
+@41.99.0
+{0110:"N"} obtained {0193}'s {01d7:00000000}.
+
+@41.100.0
+{0120:"N"} can use {01d7:00000000} again.
+
+@41.101.0
+With {0120:"N"} under control, {0144:"N"}'s force can now use {01d7:00000000}.
+
+@41.102.0
+So you are {0114:"N"}. I shall rely on you from now on.
+
+@41.102.1
+Ah, {0114:"N"}. The fate of the Han rests wholly upon you.
+
+@41.102.2
+Ah, {0114:"N"}. Please restore order to the realm as soon as may be.
+
+@41.103.0
+P-please, I beg you, spare my life.
+
+@41.104.0
+{0114:"N"} banished {01d7:00000000}, and with that the Han dynasty fell.
+
+@41.105.0
+{00de:"N"},{R}{01d7:00000000} {01d7:01000000} was killed.{R}Regard {00e0:"N"} as a sworn foe?
+
+@41.106.0
+In battle, death cannot be avoided. Resentment serves no purpose.
+
+@41.106.1
+Life and death rest with Heaven. Hating {00e0:"N"} will change nothing.
+
+@41.107.0
+You, {0560}! I will avenge {0561} without fail.
+
+@41.107.1
+{0561}... I, {00de:"N"}, will kill {0560} without fail.
+
+@41.108.0
+By killing {01d7:01000000}, {00de:"N"} seems to have earned the hatred of the officer's friends.
+
+@41.109.1
+{0561}... I, {00e0:"N"}, will kill {0560} without fail.
+
+@41.110.0
+Thanks to all of you, we have won. Those who earned merit in this battle are as follows.
+
+@41.110.1
+We now honor merit in battle. Those who distinguished themselves are:
+
+@41.111.0
+1st merit: {01d7:00000000}, merit {01d7:03000000}{R}2nd merit: {01d7:01000000}, merit {01d7:04000000}{R}3rd merit: {01d7:02000000}, merit {01d7:05000000}
+
+@41.112.0
+The first merit is mine. I look forward to great things from you all.
+
+@41.112.1
+The first merit is mine. Next time I hope to see you all outdo me.
+
+@41.113.0
+The first merit goes to {055b}. It was all your outstanding work.
+
+@41.113.1
+The first merit goes to {055b}. This victory was all your doing.
+
+@41.113.2
+The first merit goes to {055b}. Your feats will be told in ages to come.
+
+@41.114.0
+The first merit goes to {0561}. Without the reinforcements, there would have been no victory.
+
+@41.114.1
+The first merit goes to {0561}, who fought outstandingly though only reinforcing us. It deserves praise.
+
+@41.114.2
+That concludes the honors. I look to you all to fight hard in the next battle too.
+
+@41.115.0
+With my strength, that is only natural.
+
+@41.115.1
+It was worth fighting for my life.
+
+@41.115.2
+That I could play a part in this victory is all I could wish.
+
+@41.115.3
+To be of help to you, {055b}, is my greatest joy.
+
+@41.115.4
+A rare stroke of fortune. I must thank the soldiers who fought beside me.
+
+@41.115.5
+That I could play a part in this victory is all I could ask.
+
+@41.115.6
+Fighting for my life was not in vain.
+
+@41.115.7
+I am very glad my efforts in battle were recognized.
+
+@41.116.0
+I am truly glad. Next time we will take the victory even without reinforcements.
+
+@41.116.1
+Next time we will not be reinforcements, and the first merit will be ours.
+
+@41.117.0
+The second merit, it seems, is mine.
+
+@41.117.1
+Next is the second merit. It appears to be mine.
+
+@41.118.0
+The second merit goes to {055b}. Well done!
+
+@41.118.1
+The second merit goes to {055b}. I hope to see you do as well in the next battle.
+
+@41.119.0
+The second merit goes to {0561}. Without the reinforcements, this battle could not have been won.
+
+@41.119.1
+The second merit goes to {0561}, who fought finely though only reinforcing us. It deserves praise.
+
+@41.119.2
+That concludes the honors. I look to you all to vie for the lead in the next battle.
+
+@41.120.0
+From now on I will fight to earn the first merit.
+
+@41.120.1
+Next time I will achieve more than I did this time.
+
+@41.120.2
+From now on I will strive hard for the first merit.
+
+@41.120.4
+To have been of real use is all I could wish.
+
+@41.121.0
+As expected of you, {055b}. As your sworn brother, I share the honor.
+
+@41.121.1
+Your feats are my honor too, {055b}. Next time I will strive for merit as well.
+
+@41.121.2
+{055b}, next time I will take the first merit for certain.
+
+@41.121.3
+{055b}, I fell behind this time. Next time I will not trail you.
+
+@41.121.4
+{055b}, next time I will win the first merit for certain.
+
+@41.121.5
+As your elder, I am overjoyed at your showing, {055b}.
+
+@41.121.6
+That my child could help win the battle fills me with joy.
+
+@41.121.7
+As expected of you, {055b}. I must not fall behind.
+
+@41.121.8
+Your feats are my honor too, {055b}. Next time I will strive for merit again.
+
+@41.121.9
+As expected of you, {055b}. I must not be outdone.
+
+@41.121.10
+Your feats are my glory too, {055b}. Next time I will strive for merit again. As expected of you. I must learn from your example.
+
+@41.121.11
+As expected of you, {055b}! I must train hard as well.
+
+@41.121.12
+As expected of you, {055b}! I too must strive to lead.
+
+@41.121.13
+To fall behind you, {055b}... Next time I will not lose to you.
+
+@41.121.14
+So the first merit is yours, {055b}? Well done indeed!
+
+@41.121.15
+In the next battle I, {00df:"N"}, will take the first merit.
+
+@41.121.16
+{055b}, the first merit? It cannot be.
+
+@41.121.17
+Your showing is beyond anything I can match, {055b}.
+
+@41.121.18
+As expected of you, {055b}. I must not lag behind.
+
+@41.121.19
+{055b}, next time I will do no worse than you.
+
+@41.121.20
+As expected of you, {055b}. I will not be outdone.
+
+@41.122.0
+That concludes the honors. Well fought, all of you.
+
+@41.122.1
+That concludes the honors. Next time, let us work as one again and win once more.
+
+@41.123.0
+Lord {0110:"N"},{R}how shall we treat the wandering army of {0111:"N"}?{R}Soldiers of {0111:"N"}'s units: {01d7:00000000}{R}Welcome them{R}Conscript half
+
+@41.124.0
+There is no harm in taking in {0111:"N"}'s units. Let them stay as they are!
+
+@41.124.1
+They should prove useful. There is no need to interfere!
+
+@41.125.0
+The wandering army of {0111:"N"} stayed in {0121:"N"} as it was.
+
+@41.126.0
+They would be a seed of trouble. Conscript from {0111:"N"}'s army at once.
+
+@41.126.1
+Left alone, they will bring trouble. Conscript from {0111:"N"}'s army to weaken it.
+
+@41.127.0
+{0110:"N"}'s army conscripted {01d7:00000000} soldiers from the wandering army of {0111:"N"}.
+

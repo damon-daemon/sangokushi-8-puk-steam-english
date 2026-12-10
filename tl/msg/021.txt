@@ -1,0 +1,492 @@
+@21.0.0
+Lord {00e0:"N"}, I have come today with news for you.
+
+@21.0.1
+By order of {00de:"N"}, you, Lord {00e0:"N"}, are appointed corps commander of {0130:"N"}.
+
+@21.0.2
+Lord {00e0:"N"}, congratulations.
+
+@21.0.3
+{00de:"N"} has given the order: you, Lord {00e0:"N"}, are appointed corps commander of {0130:"N"}.
+
+@21.1.0
+Lord {00e0:"N"}, I have come today with news for you.
+
+@21.1.1
+By order of {00de:"N"}, {00e0:"N"} is appointed Prefect of {0120:"N"}.
+
+@21.1.2
+Lord {00e0:"N"}, my congratulations.
+
+@21.1.3
+By order of {00de:"N"}, {00e0:"N"} is appointed Prefect of {0120:"N"}.
+
+@21.2.0
+{055b}, will you assist me as Tactician?
+
+@21.2.1
+{055b}, will you accept the post of Tactician of {011e:"N"}?
+
+@21.3.0
+{00e0:"N"}, will you accept the post of {01d7:00000000}?
+
+@21.4.0
+Understood. I accept gladly.
+
+@21.4.1
+Very well. I humbly accept the appointment.
+
+@21.5.0
+I fear I am not equal to so weighty a post. Please withdraw the order.
+
+@21.5.1
+I am not fit for so weighty a post. I cannot accept.
+
+@21.6.0
+Understood. I will report it just so.
+
+@21.7.0
+That is a great pity.
+
+@21.7.1
+It cannot be helped. Let us choose someone else!
+
+@21.7.2
+If that is so, it cannot be helped.
+
+@21.8.0
+{055b}, I appoint you corps commander of {00e0:"N"}.
+
+@21.8.1
+The fortunes of our force rest on you alone. I am counting on you.
+
+@21.8.2
+I look forward to your leadership.
+
+@21.8.3
+Governing the lands around {015e:"N"} depends on your wisdom. I am counting on you.
+
+@21.8.4
+No one but you will do for this post. I am counting on you.
+
+@21.9.0
+{055b}, I appoint you Prefect of {0120:"N"}.
+
+@21.9.1
+The growth of {0120:"N"} depends entirely on your rule. I am counting on you.
+
+@21.9.2
+I have high hopes for your rule.
+
+@21.9.3
+No one but you will do for this post. I am counting on you.
+
+@21.10.0
+{055b}, I appoint you Tactician of this city.
+
+@21.10.1
+Be my eyes and ears and show me the way. I am counting on you.
+
+@21.10.2
+I have great hopes for your insight.
+
+@21.10.3
+With your cunning there is nothing to fear. I am counting on you.
+
+@21.10.4
+No one but you will do for this post. I am counting on you.
+
+@21.11.0
+To repay your trust, {055b}, I pledge my life.
+
+@21.11.1
+I humbly accept, and will give my all to this great task.
+
+@21.11.2
+Leave it to me. I will make {0130:"N"} grow with my own hands.
+
+@21.11.3
+To repay your trust, {055b}, I am resolved to pledge my life.
+
+@21.11.4
+I humbly accept, and will give my all to this great task.
+
+@21.11.5
+Leave it to me! I will make {0130:"N"} grow with my own hands.
+
+@21.11.6
+I will do what little I can to serve in your stead.
+
+@21.12.0
+To live up to your hopes, {055b}, I will do my utmost.
+
+@21.12.1
+I humbly accept. You will see {0120:"N"} prosper.
+
+@21.12.2
+Leave it to me. I will not disgrace the name of Prefect of {0120:"N"}.
+
+@21.12.3
+To live up to your hopes, {055b}, I will give my all.
+
+@21.12.4
+I humbly accept. You will see {0120:"N"} prosper.
+
+@21.12.5
+Leave it to me! I will do what little I can not to disgrace the name of Prefect of {0120:"N"}.
+
+@21.13.0
+To repay your trust, {055b}, I will pledge my very life.
+
+@21.13.1
+I humbly accept, and will give my all to this heavy task.
+
+@21.13.2
+Leave it to me. Whatever the problem, please consult me.
+
+@21.13.3
+To repay your trust, {055b}, I will pledge my very life.
+
+@21.13.4
+I humbly accept, and will give my all to this great task.
+
+@21.13.5
+Leave it to me! I will prove myself and not disgrace the name of Tactician.
+
+@21.13.6
+I will do what little I can to lend you a hand, {055b}.
+
+@21.13.7
+I humbly accept. Should any problem arise, consult me freely.
+
+@21.14.0
+If it is {0561}, {0130:"N"} can be left in such hands.
+
+@21.14.1
+I too think {0561} is the right choice for corps commander. I step down willingly.
+
+@21.14.2
+If it is {0561}, I willingly give up the post of corps commander.
+
+@21.15.0
+What folly... Are you displeased with me?
+
+@21.15.1
+Have I made some grave mistake?
+
+@21.15.2
+Am I to lose the post of corps commander to {0561}?
+
+@21.15.3
+This is hard to be content with, but it cannot be helped.
+
+@21.15.4
+Am I no longer up to the task?
+
+@21.15.5
+If that is your view, {055b}, I can only obey...
+
+@21.16.0
+If it is {0561}, {0120:"N"} can be left in such hands. I step down willingly.
+
+@21.16.1
+I too think {0561} is fit for the post of Prefect. I step down willingly.
+
+@21.16.2
+If it is {0561}, I willingly give up the post of Prefect of {0120:"N"}.
+
+@21.17.0
+What folly... Am I no longer good enough?
+
+@21.17.1
+Have I made some grave mistake?
+
+@21.17.2
+Am I to lose the post of Prefect to {0561}?
+
+@21.17.3
+This is hard to accept, but it cannot be helped.
+
+@21.17.4
+Am I no longer up to the task?
+
+@21.17.5
+If that is your view, {055b}, I can only obey...
+
+@21.18.0
+{0561} will make a better Tactician than I. I step down willingly.
+
+@21.18.1
+I too think {0561} is fit for the post of Tactician. I step down willingly.
+
+@21.18.2
+{0561} will carry out the duties of Tactician very well.
+
+@21.19.0
+What folly... Am I no longer good enough?
+
+@21.19.1
+Have I made some grave mistake?
+
+@21.19.2
+Am I to lose the post of Tactician to {0561}...?
+
+@21.19.3
+This is hard to be content with, but it cannot be helped.
+
+@21.19.4
+Am I no longer up to the task?
+
+@21.19.5
+If that is your view, {055b}, I can only obey.
+
+@21.20.0
+{00e0:"N"} became corps commander of {0130:"N"}.
+
+@21.21.0
+{00e0:"N"} became Prefect of {0120:"N"}.
+
+@21.22.0
+{00e0:"N"} became Tactician of {0120:"N"}.
+
+@21.23.0
+{055b}, I have no need of your services.
+
+@21.23.1
+You are dismissed. Go, and the farther from here the better.
+
+@21.23.2
+{055b}, I do not keep idlers here.
+
+@21.23.3
+You are stripped of your post. Leave this place at once.
+
+@21.23.4
+{055b}, I have no need of your services here.
+
+@21.23.5
+You are stripped of your post. Go, and the farther from here the better.
+
+@21.23.6
+{055b}, I do not keep idlers here.
+
+@21.23.7
+You are stripped of your post. Leave this place at once.
+
+@21.23.8
+{055b}, your ill fame is known to all.
+
+@21.23.9
+I can no longer turn a blind eye. You are dismissed.
+
+@21.23.10
+{055b}, your misdeeds are known to all.
+
+@21.23.11
+I cannot keep you here. Leave at once!
+
+@21.23.12
+{055b}, I can no longer keep you here.
+
+@21.23.13
+Forgive me for relieving you so suddenly. Thank you for all your service.
+
+@21.23.14
+{055b}, you have served me well until now.
+
+@21.23.15
+But I have no need of you here at present. You are relieved of your post.
+
+@21.24.0
+I was just about to ask for my leave. Please grant it.
+
+@21.24.1
+I was about to resign anyway. Farewell.
+
+@21.24.2
+Dismissing me? You have some nerve. Very well, I will go.
+
+@21.24.3
+From tomorrow I am a free man. If fate allows, we will meet again.
+
+@21.24.4
+This is no place for me to linger...
+
+@21.24.5
+How could this be... I was truly blind.
+
+@21.25.0
+...I will not forget this humiliation as long as I live.
+
+@21.25.1
+Treat me like this and I will not let the matter rest.
+
+@21.25.2
+That I should suffer such humiliation...
+
+@21.25.3
+After such heartless treatment, your position will not last forever.
+
+@21.26.0
+I will not stay the underdog forever.
+
+@21.26.1
+I will find my own path. Farewell!
+
+@21.26.2
+...I will not forget this humiliation as long as I live.
+
+@21.26.3
+Treat me like this and I will not let the matter rest.
+
+@21.26.4
+You and I were never well matched, {055b}. Farewell.
+
+@21.26.5
+You and I have chosen different paths, {055b}. Farewell.
+
+@21.26.6
+No! I cannot accept such treatment...
+
+@21.26.7
+This is so sudden. What did I do wrong...?
+
+@21.26.8
+What was all my loyalty for? How bitter...
+
+@21.26.9
+...I gave you blind loyalty, {055b}. I misjudged you.
+
+@21.27.0
+{00e0:"N"} of {0120:"N"} was dismissed.
+
+@21.28.0
+{055b}, I expect great things of you from now on. I grant you {01da}.
+
+@21.28.1
+{055b}, take this {01da}!
+
+@21.28.2
+{055b}, this is a small token of my regard. I give you {01da}.
+
+@21.29.0
+Thank you. You know very well what I wish for.
+
+@21.29.1
+I have long wanted this {01da}. I cannot thank you enough. I accept it.
+
+@21.29.2
+Thank you. I accept it gladly.
+
+@21.29.3
+Thank you. You know very well what I wish for.
+
+@21.29.4
+I have long wanted {01da}. Thank you, I accept it.
+
+@21.29.5
+I have nothing to give in return for so precious a thing.
+
+@21.30.0
+I will give my all so as not to fail your hopes, {055b}.
+
+@21.30.1
+Thank you. I accept your kindness, {055b}.
+
+@21.30.2
+I will give my all, so as not to fail your hopes, {055b}.
+
+@21.30.3
+Thank you. I accept your kindness, {055b}.
+
+@21.30.4
+You trouble yourself so. I hardly deserve it.
+
+@21.30.5
+That you should trouble yourself so for me...
+
+@21.30.6
+Thank you. I will answer your hopes, {055b}, even at the cost of my life.
+
+@21.30.7
+Thank you. For you, {055b}, I will serve like a hound or a horse.
+
+@21.30.8
+You trouble yourself so, {055b}. I have no words to repay you.
+
+@21.30.9
+Thank you. I will repay your kindness, {055b}, though it grind my bones to dust.
+
+@21.30.10
+My thanks. For you, {055b}, I will serve like a hound or a horse.
+
+@21.30.11
+To answer your hopes, {055b}, I will strive to go further still.
+
+@21.30.12
+Thank you. I will be sure to achieve twice as much.
+
+@21.30.13
+To answer your hopes, {055b}, I will strive to go further still.
+
+@21.30.14
+Thank you. You will see what I do from now on.
+
+@21.30.15
+Thank you. I will be more diligent than ever in my duties.
+
+@21.31.0
+{055b}, {01da} does not suit you. I will take it off your hands.
+
+@21.31.1
+{055b}, {01da} does not suit you. I will take it off your hands.
+
+@21.31.2
+{055b}, {01da} does not suit you. I will take it off your hands.
+
+@21.31.3
+{055b}, {01da} does not suit you. I will take it off your hands.
+
+@21.31.4
+You have no need of {01da}, {055b}. Let me keep it!
+
+@21.31.5
+There is no point in your holding {01da}, {055b}. Let me keep it!
+
+@21.32.0
+Is this not going too far? That treasure is so dear to me...
+
+@21.32.1
+To take this precious treasure of mine... Is this not going too far?
+
+@21.32.2
+This is too unjust. That treasure is so dear to me...
+
+@21.32.3
+You know how dearly I treasure {01da}...
+
+@21.33.0
+Now I see at last how you regard me, {055b}.
+
+@21.33.1
+Is this how one who stands above others behaves...?
+
+@21.33.2
+After such loyal service, is this not too much...?
+
+@21.33.3
+Have I done something wrong...?
+
+@21.33.4
+Have I failed in something...?
+
+@21.33.5
+Is this how you feel about me, {055b}...?
+
+@21.33.6
+Have I failed in something...?
+
+@21.33.7
+Have you grown cold toward me, {055b}...?
+

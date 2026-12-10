@@ -1,0 +1,429 @@
+@27.0.0
+Proposer: {00de:"N"}{R}Target: {00e0:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:00000000}{R}Skill: {01d7:01000000}
+
+@27.1.0
+Lord {00ee:"N"}, carry out a discord plot against {00e0:"N"}?
+
+@27.1.1
+Lord {00ee:"N"}, {00df:"N"} wants to carry out a discord plot against {00e0:"N"}. Agree?
+
+@27.1.2
+Lord {00ee:"N"}, order {00df:"N"} to carry out a discord plot against {00e0:"N"}?
+
+@27.2.0
+I have no opinion.
+
+@27.2.1
+I have no comment.
+
+@27.3.0
+A fine idea. It is sure to shake {00e0:"N"}'s loyalty.
+
+@27.3.1
+Agreed. Without a doubt, {00e0:"N"} will come under suspicion.
+
+@27.3.2
+Leave it to me! I am confident I can do it.
+
+@27.3.3
+A fine idea. It is sure to shake {00e0:"N"}'s loyalty badly.
+
+@27.3.5
+I am quite certain it will succeed.
+
+@27.4.0
+I am sorry. I have no confidence I can shake {00e0:"N"}'s loyalty.
+
+@27.4.1
+{00e0:"N"} is a loyal retainer. I do not think it will succeed.
+
+@27.4.2
+It is bound to fail. Better to think of another plan.
+
+@27.4.3
+I am sorry. {00e0:"N"}'s loyalty cannot be shaken.
+
+@27.5.0
+{0561} will hardly accept this task!
+
+@27.5.1
+{0561} cannot possibly accept this plot.
+
+@27.6.0
+We lack information. It is unwise to judge like this.
+
+@27.6.1
+We lack information. Should we not gather intelligence first...?
+
+@27.7.0
+{055b}, I would like to sow discord against {00e0:"N"} of {0120:"N"}.
+
+@27.7.1
+I will handle the work myself. May I ask whether the plot can succeed?
+
+@27.7.2
+{055b}, I would like to spread false reports and shake {00e0:"N"}'s loyalty.
+
+@27.7.4
+{055b}, I would like to spread false reports in {0120:"N"} and unsettle {00e0:"N"}.
+
+@27.7.5
+Are you confident it will succeed?
+
+@27.7.6
+{055b}, I would like to spread false reports and shake {00e0:"N"}'s loyalty.
+
+@27.7.7
+The plan is for you to carry it out. Are you confident?
+
+@27.7.9
+I would like to entrust the plan to {0561}. Will it succeed?
+
+@27.7.11
+{0561} would do it well. What do you say?
+
+@27.8.0
+(...I am confident it will succeed.)
+
+@27.8.1
+(...I am quite certain it will succeed.)
+
+@27.8.2
+(...With {0561}, it is sure to succeed.)
+
+@27.9.0
+(...I have no confidence it will succeed.)
+
+@27.9.1
+(...There is almost no chance of success.)
+
+@27.9.2
+(...I do not think it will succeed.)
+
+@27.10.0
+(...Hard to say whether it will succeed.)
+
+@27.11.0
+(...{0561} will not accept this task.)
+
+@27.12.0
+(...Too little information to judge.)
+
+@27.13.0
+Lord {0152:"N"},{R}what do you say to a discord{R}plot against {00e0:"N"}?{R}Approve{R}Oppose
+
+@27.14.0
+I was sure you would approve, {055b}. Let us carry out the plot at once!
+
+@27.14.1
+I was sure you would approve, {055b}. Carry out the plan at once.
+
+@27.14.2
+I was sure you would approve, {055b}. I will have {0561} carry out the plot at once!
+
+@27.15.0
+If you are against it, {055b}, that cannot be helped. The plan is cancelled.
+
+@27.15.1
+Understood. As you say, {055b}, the plan is cancelled this time.
+
+@27.16.0
+Is that so? Then leave the matter to me!
+
+@27.16.1
+At least you do not oppose it.
+
+@27.16.2
+Then carry out the plot at once.
+
+@27.16.3
+Is that so? Then the matter goes to {0561} as planned.
+
+@27.17.0
+{055b}, I would like to sow discord against {00e0:"N"}.
+
+@27.17.1
+Do you agree?
+
+@27.17.2
+{055b}, if we spread rumors in {0120:"N"}, {00e0:"N"} is sure to waver.
+
+@27.17.4
+{055b}, what if I carry out the discord plot against {00e0:"N"} myself?
+
+@27.17.5
+{055b}, what about a discord plot against {00e0:"N"}?
+
+@27.17.6
+You could shake {00e0:"N"}'s loyalty, {055b}.
+
+@27.17.7
+{055b}, {00e0:"N"} is not an opponent to meet head-on.
+
+@27.17.8
+What if {0561} spreads rumors to cause wavering?
+
+@27.17.9
+{055b}, what if we order {0561} to carry out a discord plot against {00e0:"N"}?
+
+@27.18.0
+That is a fine idea. I will see to it myself!
+
+@27.18.1
+That is a fine idea. I will prepare at once.
+
+@27.18.2
+That is a fine idea. I leave it all to you, {055b}.
+
+@27.18.3
+Agreed. I look forward to good news.
+
+@27.18.4
+That is a fine idea. Make ready at once!
+
+@27.18.5
+That is a fine idea. Order {0561} to carry it out at once.
+
+@27.18.6
+Understood. Give this task to {0561} at once.
+
+@27.18.7
+That is a fine idea. {0561} should be able to carry out this task.
+
+@27.19.0
+There should be other things we can do. I cannot agree to this suggestion.
+
+@27.19.1
+It holds little interest for me. Let us speak of it another time!
+
+@27.19.2
+There is no need for that now.
+
+@27.19.3
+I have other ideas. I cannot agree to this proposal.
+
+@27.20.0
+{055b}, there is one more thing I wish to report.
+
+@27.20.1
+In view of my past service, will you let me carry out a discord plot against {00e0:"N"}?
+
+@27.20.2
+{055b}, I have a favor to ask.
+
+@27.20.3
+Will you let me carry out a discord plot against {00e0:"N"}?
+
+@27.21.0
+Since you go that far, I grant it! I look forward to good news.
+
+@27.21.1
+If you insist on doing it, I cannot be unfeeling. I grant it!
+
+@27.21.2
+Since you put it like that, I grant it! I look forward to good news.
+
+@27.22.0
+{055b}, {0561} suggests a discord plot against {00e0:"N"}.
+
+@27.22.1
+Will you tell us your opinion?
+
+@27.22.2
+Do you think it will succeed?
+
+@27.23.0
+So that is your view? This time let us leave it to {0561} and await good news!
+
+@27.24.0
+A fine idea. It is sure to shake {00e0:"N"}'s loyalty.
+
+@27.24.1
+For you, {055b}, unsettling {00e0:"N"} should take no effort at all!
+
+@27.24.2
+This will set the stage for taking {0120:"N"}. It must be tried.
+
+@27.24.3
+I am quite certain it will succeed.
+
+@27.25.0
+I am very sorry. {00e0:"N"}'s loyalty cannot be shaken.
+
+@27.25.1
+{00e0:"N"} is a loyal retainer. I do not think it will succeed.
+
+@27.25.2
+It is bound to fail. We had better think of another plan.
+
+@27.26.1
+I have no particular advice.
+
+@27.27.0
+We lack information. Judging like this is hard, you know.
+
+@27.27.1
+We lack information. Should we not first gather intelligence...?
+
+@27.28.0
+{055b}, I would like to use a discord plot on {0561} of {0120:"N"}.
+
+@27.28.1
+{055b}, to take {0120:"N"}, I would like to unsettle {00e0:"N"}.
+
+@27.28.2
+May I borrow your strength to carry false reports into {0120:"N"}?
+
+@27.29.0
+Lord {00df:"N"}, accept the discord plot against {00e0:"N"}?
+
+@27.30.0
+Understood. I will succeed without fail.
+
+@27.30.1
+The time has come to show my skill. I will carry it out at once.
+
+@27.30.2
+I accept most willingly. Please await good news.
+
+@27.30.3
+Understood. I will succeed without fail.
+
+@27.31.0
+I have no confidence I can succeed. Give it to someone else!
+
+@27.31.1
+Others are better suited than me. Give it to someone else!
+
+@27.31.2
+The task is too heavy for me. I cannot accept.
+
+@27.31.3
+I have ideas of my own. This time I cannot accept.
+
+@27.31.4
+I have no confidence I can succeed. I must refuse. My sincere apologies.
+
+@27.31.5
+Others are better suited than me. Please give it to someone else!
+
+@27.31.6
+Is the task not too heavy for me? Please forgive my refusal.
+
+@27.31.7
+I have ideas of my own. Please forgive me this time, I cannot accept.
+
+@27.32.0
+That is a great pity.
+
+@27.32.1
+It cannot be helped. Let us think of another plan!
+
+@27.32.2
+Is that so? It really cannot be helped.
+
+@27.33.0
+Word spread that {00e0:"N"} of {0120:"N"} was secretly meeting people of {01d7:00000000}'s force.
+
+@27.34.0
+{00e0:"N"} came under suspicion from those around.
+
+@27.35.0
+Someone who looked like a spy was caught in {0120:"N"}. It seems to be one of {00df:"N"}'s people.
+
+@27.36.0
+{00e0:"N"} seems badly shaken by the rumors I spread.
+
+@27.36.1
+{00e0:"N"} has grown full of suspicion because of the false reports I spread.
+
+@27.36.3
+{00e0:"N"} has grown full of suspicion because of the false reports I spread.
+
+@27.37.0
+Everyone, {00e0:"N"} seems to have been shaken by the rumors I spread.
+
+@27.37.1
+Everyone, {00e0:"N"} seems to be at a loss because of the false reports I spread.
+
+@27.37.2
+{055b}, {00e0:"N"} seems to have been shaken by the rumors I spread.
+
+@27.37.3
+{055b}, {00e0:"N"} seems to be at a loss because of the false reports I spread.
+
+@27.38.0
+Everyone, {00e0:"N"} is uneasy because of the rumors I spread.
+
+@27.38.1
+Everyone, {00e0:"N"} has fallen into unease because of the false reports I spread.
+
+@27.38.2
+{055b}, {00e0:"N"} has grown uneasy because of the rumors I spread.
+
+@27.39.0
+Regrettably, the spy sent to {00e0:"N"} seems to have been caught.
+
+@27.39.1
+Regrettably, {00e0:"N"} seems to have seen through the discord plot.
+
+@27.39.2
+I am sorry. The spy sent to {00e0:"N"} seems to have been caught.
+
+@27.39.3
+I am sorry. The discord plot seems to have been seen through by {00e0:"N"}.
+
+@27.40.0
+{055b}, well done!
+
+@27.40.1
+As expected of you, {055b}. I am impressed.
+
+@27.40.2
+Well done! This deed will be richly rewarded in time.
+
+@27.41.0
+I never thought my plan would fail...
+
+@27.41.1
+It seems my judgment was too hopeful...
+
+@27.41.2
+{055b}, the plot you proposed seems to have failed.
+
+@27.41.3
+How do you mean to answer for this failure!?
+
+@27.41.4
+I do not like to say it, but was this blunder not your own clumsiness?
+
+@27.41.6
+It seems my judgment was too hopeful...
+
+@27.41.7
+{055b}, the plot you proposed has failed.
+
+@27.41.8
+How do you mean to answer for this!?
+
+@27.41.9
+You will make up for this blunder later. Understood!
+
+@27.41.10
+I never thought my plan would fail...
+
+@27.41.11
+It seems my judgment was too hopeful...
+
+@27.41.12
+{055b}, regrettably, the plot you proposed seems to have failed.
+
+@27.41.13
+Propose with more care next time. Do not let this happen again.
+
+@27.41.14
+You must make up properly for this blunder later.
+
+@27.42.0
+The spy sent by {00df:"N"} of {011f:"N"} was caught by {00e0:"N"}.
+

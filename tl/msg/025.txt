@@ -1,0 +1,606 @@
+@25.0.0
+Proposer: {00de:"N"}{R}Target: {00e0:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:00000000}{R}Skill: {01d7:01000000}
+
+@25.1.0
+Lord {00ee:"N"}, ask {00e0:"N"} to become our turncoat?
+
+@25.1.1
+Lord {00ee:"N"}, {00df:"N"} wants to ask {00e0:"N"} to become our turncoat. Agree?
+
+@25.1.2
+Lord {00ee:"N"}, order {00df:"N"} to make {00e0:"N"} our turncoat?
+
+@25.3.0
+A fine idea. I will win {0563} over without fail.
+
+@25.3.1
+{0563} is very likely to agree.
+
+@25.3.2
+Leave it to me. I am confident I can do it.
+
+@25.3.3
+A fine idea. With {0563} as a friend, the advantage is ours.
+
+@25.3.5
+The chances of success are good.
+
+@25.4.0
+Most regrettably, I have no confidence I can persuade {0563}.
+
+@25.4.1
+{0563} will not agree to turn coat. It is asking too much.
+
+@25.4.2
+It is sure to fail. Better to find another plan.
+
+@25.4.3
+Most regrettably, {0563} is hard to persuade.
+
+@25.4.4
+{0563} will not agree to turn coat.
+
+@25.5.0
+{0561} will not accept this task.
+
+@25.5.1
+{0561} will not agree to this plot.
+
+@25.6.0
+We lack information. It is hard to judge from this.
+
+@25.6.1
+We lack information. I think we should gather more intelligence first...
+
+@25.7.0
+{055b}, I would like to ask {0563} of {0120:"N"} to turn coat.
+
+@25.7.1
+Will {0563} agree?
+
+@25.7.2
+{055b}, if {0563} changes sides on the battlefield, taking {0120:"N"} becomes possible.
+
+@25.7.3
+I mean to go and do the persuading myself. Do you think it can succeed?
+
+@25.7.5
+Are you confident it will succeed?
+
+@25.7.7
+I mean to entrust the persuading to you, {055b}.
+
+@25.7.9
+If we send {0561}, the persuasion may well succeed. What do you say?
+
+@25.8.0
+(...I am confident I can persuade.)
+
+@25.8.1
+(...The chances of success are good.)
+
+@25.8.2
+(...If {0561} goes, the persuasion may succeed.)
+
+@25.9.0
+(...I have no confidence I can persuade.)
+
+@25.9.1
+(...There is next to no chance of success.)
+
+@25.9.2
+(...I do not think the persuasion can succeed.)
+
+@25.9.3
+(...There is next to no chance of success.)
+
+@25.10.0
+(...Hard to say whether it will succeed.)
+
+@25.11.0
+(...{0561} will not accept this task.)
+
+@25.12.0
+(Too little information to judge.)
+
+@25.13.0
+Lord {0152:"N"},{R}what do you advise on seeking{R}a turncoat in {00e0:"N"}?{R}Approve{R}Oppose
+
+@25.14.0
+You approve, {055b}? Splendid. I will go and persuade {0563} at once.
+
+@25.14.1
+You approve, {055b}? That settles my mind. Go and persuade {0563} at once.
+
+@25.14.2
+You approve, {055b}? Wonderful, wonderful. I order you to go and persuade {0563} at once.
+
+@25.15.0
+If you are against it, {055b}, it cannot be helped. Let us stop!
+
+@25.15.1
+Very well. As you say, {055b}, we will drop it this time.
+
+@25.16.0
+Is that so? In that case, leave this to me.
+
+@25.16.1
+At least you do not oppose it.
+
+@25.16.2
+In that case, go and persuade {0563} at once.
+
+@25.16.3
+Is that so? In that case, I will order {0561} to go as planned.
+
+@25.17.0
+{055b}, I mean to go and persuade {0563} to turn coat.
+
+@25.17.1
+Do I have your leave?
+
+@25.17.2
+{055b}, I would like to persuade {0563} to change sides on the battlefield.
+
+@25.17.4
+{055b}, I will go myself and persuade {0563} to turn coat. What do you say?
+
+@25.17.5
+{055b}, if the unit of {0563} changes sides on the battlefield, the fight will turn our way.
+
+@25.17.6
+I think that if you go, {055b}, {0563} can be persuaded. What do you say?
+
+@25.17.7
+{055b}, if the unit of {0563} changes sides on the battlefield, the fight will turn our way.
+
+@25.17.8
+I think {0561} could do the persuading if sent. What do you say?
+
+@25.17.9
+{055b}, what if we send {0561} to persuade {0563} to turn coat?
+
+@25.18.0
+A fine idea. I will do the persuading myself.
+
+@25.18.1
+A fine idea. Go and persuade {0563} at once.
+
+@25.18.2
+A fine idea. I entrust it wholly to you, {055b}.
+
+@25.18.3
+Agreed. I await good news.
+
+@25.18.4
+A fine idea. Go and persuade at once.
+
+@25.18.5
+A fine idea. Send {0561} to persuade at once.
+
+@25.18.6
+Very well. Send {0561} to persuade at once.
+
+@25.18.7
+A fine idea. {0561} can carry out this task.
+
+@25.19.0
+There are other things that must be done. I do not agree to this plan.
+
+@25.19.1
+It does not interest me much. Another time.
+
+@25.19.2
+There is no need for that now.
+
+@25.19.3
+I have other ideas. I do not agree to this proposal.
+
+@25.20.0
+{055b}, I have one more thing to report.
+
+@25.20.1
+In view of my past deeds, will you send me to persuade {0563} to turn coat?
+
+@25.20.2
+{055b}, I have a bold request.
+
+@25.20.3
+Allow me to go and persuade {0563} to turn coat.
+
+@25.21.0
+Since you put it that way, I agree. I await your good news.
+
+@25.21.1
+I cannot ignore your bold request. I agree.
+
+@25.21.2
+Since you put it that way, I can only agree. I will wait for your good news.
+
+@25.21.3
+I cannot ignore your bold request. I agree.
+
+@25.22.0
+{055b}, {0561} proposes to go and persuade {0563} to turn coat.
+
+@25.22.1
+May we hear your opinion?
+
+@25.22.2
+Do you think it can succeed?
+
+@25.23.0
+So that is your view, {055b}. This time I will leave it to {0561} and see the result.
+
+@25.24.0
+A fine idea. {0563} will listen to your persuasion, {055b}.
+
+@25.24.1
+With your help, {055b}, persuading {0563} is as easy as turning a hand.
+
+@25.24.2
+It is a move toward taking {0120:"N"}. Worth a try.
+
+@25.25.0
+Most regrettably, {0563} is hard to persuade.
+
+@25.25.1
+Persuading {0563} is harder than hard. It is asking too much.
+
+@25.25.2
+It is sure to fail. Better to find another plan.
+
+@25.26.0
+I have nothing to say.
+
+@25.26.1
+I have nothing in particular to say.
+
+@25.26.3
+I have nothing in particular to add.
+
+@25.27.1
+We lack information. I think we should gather intelligence first...
+
+@25.28.0
+{055b}, I mean to make {0561} of {0120:"N"} our turncoat.
+
+@25.28.1
+{055b}, I mean to have {0561} change sides on the battlefield.
+
+@25.28.2
+May I borrow your strength for the persuading?
+
+@25.29.0
+Lord {00df:"N"}, accept the task of asking {00e0:"N"} to turn coat?
+
+@25.30.0
+I accept. The persuasion is sure to succeed.
+
+@25.30.1
+This is my chance to show my skill. I will go and persuade at once.
+
+@25.30.2
+Gladly accepted. Await good news.
+
+@25.30.3
+Understood. I will persuade them, you will see.
+
+@25.30.4
+This is my chance to show my skill. I will go and persuade at once.
+
+@25.30.5
+Gladly accepted. Please await good news.
+
+@25.31.0
+I have no confidence I can persuade. Please choose someone else.
+
+@25.31.1
+There are better choices than me. Please choose someone else!
+
+@25.31.2
+The burden is too heavy for me. My sincere apologies.
+
+@25.31.3
+I have other ideas. Forgive me, I cannot obey.
+
+@25.31.4
+I have no confidence I can persuade. I can only refuse.
+
+@25.31.5
+Surely there are better choices than me. My sincere apologies.
+
+@25.31.6
+The burden is too heavy for me. I cannot accept.
+
+@25.31.7
+I have other ideas. My sincere apologies.
+
+@25.32.0
+That is a great pity.
+
+@25.32.1
+It cannot be helped. Let us find another plan!
+
+@25.32.2
+Is that so? It cannot be helped, then.
+
+@25.33.0
+{055b}, I have come to see you today on an important matter.
+
+@25.33.1
+{055b}, well met. My name is {00df:"N"}.
+
+@25.33.2
+I have come to see you today on an important matter.
+
+@25.34.0
+What can it be? You are so solemn about it.
+
+@25.34.1
+No need for ceremony. I would hear it all.
+
+@25.34.2
+What can it be? You are so very solemn about it.
+
+@25.34.4
+{055b}, what can it be?
+
+@25.34.5
+Tell me!
+
+@25.35.0
+Under {0110:"N"}, it must be hard to put your {01d8:e8030000} to use!
+
+@25.35.1
+When the next battle comes, will you work with us from within and come over to our army?
+
+@25.35.2
+If you agree, I promise you generous treatment worthy of your {01d8:e8030000}.
+
+@25.35.3
+For someone like you to serve under {0110:"N"} is a waste of your {01d8:e8030000}. A real pity.
+
+@25.35.4
+Only under my banner can your talent truly be put to full use, {055b}.
+
+@25.35.5
+Only under the banner of {0561} can your talent truly be put to full use, {055b}.
+
+@25.36.0
+Lord {00e0:"N"},{R}{00df:"N"} asks you to turn coat.{R}How will you answer?{R}Accept{R}Refuse
+
+@25.37.0
+In truth, I have long been waiting for you to come and ask, {055b}.
+
+@25.37.1
+When you urge me like this, {055b}, how could I refuse?
+
+@25.37.2
+I too have always wished to avoid fighting you, {055b}.
+
+@25.37.3
+In the next battle I will strike them from behind and throw them into disorder.
+
+@25.37.4
+Mm. Just give me the sign and I will come over to your banner at once.
+
+@25.37.5
+I have been waiting for you to come, {055b}.
+
+@25.37.6
+How could I refuse your gracious invitation, {055b}?
+
+@25.37.8
+In the next battle I shall strike them from behind and throw them into disorder.
+
+@25.37.9
+Just give me the sign and I will come over to your side at once.
+
+@25.37.10
+I have been waiting eagerly for the invitation of {0561}.
+
+@25.37.11
+How could I refuse the invitation of {0561}?
+
+@25.37.12
+I too have always wished to avoid fighting {0561}.
+
+@25.37.14
+Just give me the sign and I will come over to the banner of {0561} at once.
+
+@25.38.0
+I have been waiting for your invitation, {055b}.
+
+@25.38.1
+How could I refuse your invitation, {055b}?
+
+@25.38.2
+I too have always wished to avoid fighting you, {055b}.
+
+@25.38.3
+In the next battle, let me strike them from behind and throw them into disorder!
+
+@25.38.4
+Just give me the sign and I will come over to your banner at once, {055b}.
+
+@25.38.6
+I too have long wished to serve you, {055b}.
+
+@25.38.7
+I too think your side has the better prospects. I will be your turncoat.
+
+@25.38.8
+In the next battle I am willing to strike them from behind and throw them into disorder.
+
+@25.38.9
+Just give me the sign and I will come over to your command at once, {055b}.
+
+@25.38.10
+I have been waiting for the gracious invitation of {0561}.
+
+@25.38.11
+I too have long wished to serve {0561}.
+
+@25.38.12
+I too think your side has the brighter future. I will be your turncoat.
+
+@25.39.0
+{0561} and I are friends in life and death. Please leave!
+
+@25.39.1
+I cannot sell out {0561}. Please leave!
+
+@25.40.0
+{0560}, you who killed my {0198} {0197}... you have some nerve to show yourself.
+
+@25.40.1
+I will take your head before long. Wait for it patiently!
+
+@25.40.2
+I will let you go today. Get out of here, and quickly!
+
+@25.41.0
+Do you think I would work for the foe who killed my {019a} {0199}?
+
+@25.41.1
+Nonsense! Serve {0565}? Never.
+
+@25.41.2
+Pass on my word: I will come for that head before long.
+
+@25.42.0
+Your request is not open to discussion, {055b}. Please leave. See the guest out!
+
+@25.42.1
+I cannot break faith and accept your request, {055b}. Please leave!
+
+@25.42.2
+I will never serve two lords. Please leave. See the guest out!
+
+@25.42.3
+Do you think I would change lords so lightly? Please leave. See the guest out!
+
+@25.42.4
+What are you saying? Save such unpleasant talk for the battlefield.
+
+@25.42.5
+Even at your request, {055b}, this is not open to discussion. Please leave!
+
+@25.42.6
+I cannot break faith and accept your request, {055b}. Please leave!
+
+@25.42.8
+Do you think I would change lords so lightly? Please leave. A safe journey to you!
+
+@25.42.9
+What are you saying? Save such laughable talk for the battlefield!
+
+@25.43.0
+I was sure you would say so, {055b}.
+
+@25.43.1
+With you as our ally, {055b}, our army is certain to win.
+
+@25.43.2
+Thank you. Now we sworn brothers need fight each other no more.
+
+@25.43.3
+When the next battle is over, the two of us will drink the wine of victory to our hearts' content.
+
+@25.43.6
+When the next battle is over, we will drink the wine of victory with {0561} to our hearts' content.
+
+@25.44.0
+I can rely on you. I place great hopes in what you do in the next battle.
+
+@25.44.1
+With you as our ally, {055b}, our army is certain to win. I count on you.
+
+@25.44.2
+Many thanks, {055b}. I count on you, truly.
+
+@25.45.0
+I was helping you and you do not even see it. You will regret it too late.
+
+@25.45.1
+Remember these words well. We meet on the battlefield.
+
+@25.45.2
+It cannot be helped. The battlefield will have to decide.
+
+@25.46.0
+Most regrettable, but it cannot be helped. I take my leave.
+
+@25.46.1
+It cannot be helped. If you change your mind, come and find me!
+
+@25.46.2
+It cannot be helped. We will talk again on the battlefield!
+
+@25.46.4
+It cannot be helped. If you change your mind, you may seek out {0561}.
+
+@25.47.0
+{0561} has agreed to turn coat.
+
+@25.47.1
+{0561} may change sides in the next battle.
+
+@25.47.3
+{0561} has agreed to change sides.
+
+@25.48.0
+Most regrettably, {0561} would not agree to change sides.
+
+@25.48.1
+Most regrettably, {0561} would not agree to turn coat.
+
+@25.48.2
+Forgive me. The attempt to turn {0561} failed.
+
+@25.48.3
+Forgive me. {0561} would not agree to turn coat.
+
+@25.49.0
+{055b}, well done.
+
+@25.49.1
+As expected of you, {055b}. You can be relied on.
+
+@25.49.2
+Well done. This deed will be richly rewarded.
+
+@25.50.0
+It cannot be helped. Let us plan the next strategy!
+
+@25.50.1
+Ah... What have you done?
+
+@25.50.2
+Hm. I never thought even you could not be relied on, {055b}.
+
+@25.50.3
+It cannot be helped. Let us plan the next strategy!
+
+@25.50.4
+Ah... What on earth have you done?
+
+@25.50.6
+It cannot be helped. Let us plan the next strategy!
+
+@25.50.7
+It cannot be helped. You did what you could.
+
+@25.50.8
+Hm. I never thought my invitation would be refused...
+
+@25.51.0
+A rumor is spreading in {0120:"N"} that {00e0:"N"} met in secret with people of {010e:"N"}'s force.
+
+@25.52.0
+{00df:"N"} of {011e:"N"} failed to make {00e0:"N"} of {0120:"N"} a turncoat.
+
+@25.53.0
+{00df:"N"} of {011e:"N"} made {00e0:"N"} of {0120:"N"} a turncoat.
+

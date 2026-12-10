@@ -1,0 +1,138 @@
+@287.0.0
+In truth, I have long wished to introduce a certain lady to you, {055b}.
+
+@287.0.1
+I would like to make the introduction today.
+
+@287.0.3
+Would you care to meet?
+
+@287.0.7
+Would you be willing to meet?
+
+@287.0.12
+In truth, I have wished to introduce a certain gentleman to you, {055b}.
+
+@287.0.14
+In truth, I have long wished to introduce a certain gentleman to you, {055b}.
+
+@287.0.15
+How about a meeting?
+
+@287.0.17
+Could you meet?
+
+@287.0.21
+How about meeting?
+
+@287.0.23
+Would you not like to meet?
+
+@287.1.0
+Lord {00df:"N"},{R}will you agree to the meeting?
+
+@287.2.0
+I am sorry, but I do not wish to start a family yet.
+
+@287.2.1
+Forgive me, {055b}, but I do not wish to take a wife yet.
+
+@287.2.2
+I am sorry, but I do not wish to take a wife yet.
+
+@287.2.7
+Forgive me, {055b}, but I do not wish to be wed yet.
+
+@287.2.8
+I am sorry, but I do not wish to be wed yet.
+
+@287.2.9
+Forgive me, {055b}, but I do not wish to marry yet.
+
+@287.3.0
+I am sorry, but urging me is no use. I still do not wish to meet.
+
+@287.3.1
+Forgive me, {055b}.
+
+@287.3.2
+Urging me is no use. I still do not wish to meet.
+
+@287.3.11
+I am sorry, but urging me is no use. I do not wish to be wed yet.
+
+@287.3.12
+Forgive me, {055b}, but urging me is no use. I still do not wish to meet.
+
+@287.3.15
+I am sorry, urging me is no use. I do not wish to be wed yet.
+
+@287.4.0
+Come now, {055b}, will you not agree even to a single meeting?
+
+@287.4.2
+Come now, {055b}, do not be so hasty. How about one meeting?
+
+@287.4.22
+Come now, {055b}, will you not agree even to just one meeting?
+
+@287.5.0
+I see... I thought it a good match. A pity...
+
+@287.5.1
+I see... I thought it a good match. It cannot be helped.
+
+@287.5.2
+...I see. I thought it a happy thing. It cannot be helped...
+
+@287.5.3
+Oh, I see... I thought it was fate. It cannot be helped...
+
+@287.5.4
+I see... I thought it was fate. It cannot be helped.
+
+@287.5.6
+Oh, I see... I thought it a good match. It cannot be helped...
+
+@287.5.7
+I see... I thought it a good match. Well, it cannot be helped.
+
+@287.5.8
+I see... I thought it a happy thing. It cannot be helped.
+
+@287.6.0
+{00df:"N"} declined {00e0:"N"}'s invitation.
+
+@287.7.0
+If you are the one introducing, there can be no mistake. I will meet.
+
+@287.7.1
+Since it is your introduction, {055b},{s}
+
+@287.7.3
+it must be a fine person. I would very much like to meet.
+
+@287.7.6
+I would very much like to meet.
+
+@287.7.7
+Since it is your introduction, {055b}, there can be no mistake. I will meet.
+
+@287.7.14
+Since it is your introduction, {055b}, it must be a fine person. I will meet.
+
+@287.7.17
+it must be a fine person.
+
+@287.7.18
+Since it is your introduction, {055b}, I would very much like to meet.
+
+@287.7.19
+Since it is your introduction, {055b}, it must surely be a fine person. I will meet.
+
+@287.7.22
+it must be a fine person. I leave it in your hands.
+
+@287.7.23
+Since it is your introduction, {055b}, I would like very much to meet.
+

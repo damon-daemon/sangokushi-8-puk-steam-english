@@ -1,0 +1,156 @@
+@209.0.0
+After {00ce:"N"} returned home, an old man in rags came into the room.
+
+@209.0.1
+Oh, you must be {00ce:"N"}. Pardon the intrusion.
+
+@209.0.2
+Excuse me, but who are you?
+
+@209.0.3
+Hm. I am Zuo Ci, styled Yuanfang, an ascetic.
+
+@209.0.4
+An ascetic? What do you want with me, Master Zuo Ci?
+
+@209.0.5
+Nothing much. This old man knows secret arts beyond counting.
+
+@209.0.6
+You look like someone with a future, so I thought I would teach you one.
+
+@209.0.7
+Let me say first: this is a special art that only I can teach.
+
+@209.0.8
+But I cannot teach it for nothing. Do you wish to learn?
+
+@209.0.9
+{00ce:"N"},{R}ask Zuo Ci to teach a skill?{R}Accept the lesson{R}Drive him out
+
+@209.0.10
+I would be most grateful. Please teach me.
+
+@209.0.11
+Heh, you are a forthright one.
+
+@209.0.12
+Very well, let me teach you at leisure!
+
+@209.0.13
+{00ce:"N"} learned the skill "{01d7:01000000}".
+
+@209.0.14
+Now then, pay me my fee!
+
+@209.0.15
+Your house is so wealthy that I will ask 3000!
+
+@209.0.16
+{00ce:"N"} lost 3000 gold.
+
+@209.0.17
+Hm. I will come again when there is a chance. Well, take care.
+
+@209.0.18
+Now then, pay up!
+
+@209.0.19
+Such high aims are rare and precious, so I will take only 2000!
+
+@209.0.20
+{00ce:"N"} lost 2000 gold.
+
+@209.0.21
+Hm. May you keep on improving. Take good care.
+
+@209.0.22
+What a strange fellow. I have no use for secret arts. Be off!
+
+@209.0.23
+Hmph, trouble wasted. Never mind.
+
+@209.0.24
+Still, I must have my travel money for coming here.
+
+@209.0.25
+{00ce:"N"} lost 100 gold.
+
+@209.0.26
+Hey, you should respect your elders. I take my leave.
+
+@209.0.27
+After {00ce:"N"} returned home, an old man who looked familiar came to the room.
+
+@209.0.28
+Hey, {00ce:"N"}. You are looking well.
+
+@209.0.29
+Oh my, if it isn't Master Zuo Ci. What brings you here today?
+
+@209.0.30
+Hm. You are this old man's prize pupil,
+
+@209.0.31
+so I would like to teach you another of my supreme arts.
+
+@209.0.32
+Let me say first: this is a special technique that only I can teach.
+
+@209.0.33
+Of course I cannot teach it for nothing. Well?
+
+@209.0.34
+{00ce:"N"},{R}let Zuo Ci teach a skill?{R}Accept the lesson{R}Drive him out
+
+@209.0.35
+I am sorry to trouble you again and again. Will you teach me?
+
+@209.0.36
+Hm, now, now. No need for ceremony between master and pupil.
+
+@209.0.37
+Let me teach you at leisure.
+
+@209.0.38
+{00ce:"N"} learned the skill "{01d7:01000000}".
+
+@209.0.39
+Master and pupil we may be, but the fee is still due.
+
+@209.0.40
+With a purse as full as yours, 3000 is no trouble, is it!
+
+@209.0.41
+{00ce:"N"} lost 3000 gold.
+
+@209.0.42
+Hm. Money does matter in this world. Well, farewell.
+
+@209.0.43
+Master and pupil we may be, but the fee must still be paid.
+
+@209.0.44
+Considering your purse, I will take a little less this time: only 2000.
+
+@209.0.45
+{00ce:"N"} lost 2000 gold.
+
+@209.0.46
+A master this good is worth treasuring. Farewell, then.
+
+@209.0.47
+I have no need of your secret arts now, Master Zuo Ci. Please go!
+
+@209.0.48
+How heartless. Well, never mind.
+
+@209.0.49
+Pardon me, but I must have my boat fare for coming here.
+
+@209.0.50
+{00ce:"N"} lost 100 gold.
+
+@209.0.51
+Ah, so ends our bond as master and pupil. May you live forever, heh heh.
+

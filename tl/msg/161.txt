@@ -1,0 +1,39 @@
+@161.0.0
+A band calling themselves chiefs of the Yangzhou lake clans came to {00ce:"N"}'s residence in {008e:"N"}.
+
+@161.0.1
+{00ce:"N"}, we are deeply moved to be granted this audience with Your Excellency.
+
+@161.0.2
+Oh? Then... what is it
+
+@161.0.3
+{s}you want of me?
+
+@161.0.4
+{s}you want of me?
+
+@161.0.5
+Yangzhou is now under the wise rule of {00ce:"N"}. The day when villains like us are put to death cannot be far off.
+
+@161.0.6
+So we mean to turn over a new leaf, mend our ways and serve {00ce:"N"}. That is why we have come.
+
+@161.0.7
+It is hardly a proper gift, but we can offer the masterpiece of our shipwrights: the "Tower Ship".
+
+@161.0.8
+Send Tower Ships into battle and you will crush the enemy on the water with overwhelming force.
+
+@161.0.9
+From now on, please use the "Tower Ship" as you see fit!
+
+@161.0.10
+My sincere thanks. Splendid! Our strength on the water has grown!
+
+@161.0.11
+I could ask for nothing better. Splendid! We will fight all the more fiercely on the water!
+
+@161.0.12
+{00ce:"N"}'s force can now use the "Tower Ship".
+

@@ -1,0 +1,231 @@
+@4.1.0
+{00e0:"N"} has died.
+
+@4.2.0
+{0130:"N"} of {0140:"N"}'s army had no officers left and was disbanded.
+
+@4.3.0
+{00e0:"N"} became corps commander of {0130:"N"} in {0140:"N"}'s army.
+
+@4.4.0
+{00e0:"N"} became Prefect of {0120:"N"}.
+
+@4.5.0
+You can carry on {00e0:"N"}'s will and continue the game.{R}Carry on the will?
+
+@4.6.0
+Choose the officer who will carry on {00e0:"N"}'s will.
+
+@4.7.0
+Continue the game as {00e0:"N"}?
+
+@4.8.0
+{055b}, even parted by death, our oath will never change.
+
+@4.8.1
+I will fulfil your wish. Watch over me!
+
+@4.8.2
+{055b}, even in death we shall never be parted.
+
+@4.8.3
+I, {00df:"N"}, will carry on your will. Watch over me!
+
+@4.8.4
+{055b}, leave the rest to me!
+
+@4.8.5
+{055b}, the dream you could not reach, I will fulfil!
+
+@4.8.6
+{055b}, I, {00df:"N"}, will fulfil your will in your place! Watch over me!
+
+@4.8.7
+{055b}, I will fulfil your will in your place. Watch over me!
+
+@4.9.0
+{00e0:"N"}'s wandering army in {0120:"N"} has disbanded.
+
+@4.10.0
+{00e0:"N"} became a Ronin.
+
+@4.11.1
+All who belonged to the wandering army became Ronin.
+
+@4.12.0
+To fulfil the will of {0561}, I, {00e0:"N"}, have resolved to be the heir.
+
+@4.12.1
+I swear to give my all so that what our late lord built does not fall to ruin. I ask for your support.
+
+@4.12.4
+The one best suited to succeed is I, {00e0:"N"}. Surely no one objects!
+
+@4.12.6
+I carry on the will of our late lord {01d7:00000000} and swear to strive for unification. I ask for your full support.
+
+@4.12.7
+Now that I have succeeded, I will make our late lord's great wish come true. Lend me your strength.
+
+@4.12.8
+I shall succeed our late lord {01d7:00000000}. I ask every one of you for your full support.
+
+@4.12.9
+I shall serve as heir to our late lord {01d7:00000000}. You must all lend me your strength.
+
+@4.13.1
+I hope you will all serve as faithfully as you did in our late lord's day. I count on you.
+
+@4.13.3
+I hope you will all serve me as faithfully as you did in our late lord's day.
+
+@4.13.6
+I swear to fulfil our late lord {01d7:00000000}'s dying wish of unification. I ask every one of you for your full support.
+
+@4.13.7
+Now that I have succeeded, I will fulfil our late lord's will. Please lend me your strength.
+
+@4.14.0
+Lord {00e1:"N"}, do you accept {00e0:"N"} as heir to {01d7:00000000}?
+
+@4.15.0
+I too believe that only you are fit to be the heir, {055b}.
+
+@4.15.1
+I, {00e1:"N"}, will assist our new ruler with all my strength.
+
+@4.15.2
+If you are to be the heir, {055b}, I have no objection.
+
+@4.15.3
+I will stand by our new ruler and assist with all my strength.
+
+@4.15.4
+If you become the heir, {055b}, I have no objection.
+
+@4.15.5
+I will stand by you in everything, {055b}.
+
+@4.15.6
+Lord {00e0:"N"} will surely make a fine heir!
+
+@4.15.7
+I will give my all.
+
+@4.15.8
+If only you step forward, {055b}, I believe all will agree!
+
+@4.15.9
+I promise to assist you with all my strength, {055b}.
+
+@4.16.0
+Sworn brothers or not, I cannot accept {0561} as heir.
+
+@4.16.1
+Let me go!
+
+@4.16.2
+Damn it all! The one best suited to succeed should be I, {00e1:"N"}!
+
+@4.16.3
+Rather than take orders from {0561}, I would sooner leave.
+
+@4.16.4
+I cannot accept {0561} as heir. Farewell.
+
+@4.16.5
+Take orders from {0561}? That I cannot do. Farewell.
+
+@4.16.6
+I cannot fathom what {00e0:"N"} thinks, and I truly cannot obey.
+
+@4.16.7
+I do not accept {00e0:"N"} as heir. Those of different paths cannot plan together. Farewell.
+
+@4.16.8
+I do not believe {00e0:"N"} has the talent to rule the realm.
+
+@4.16.9
+I will unify China in my own way.
+
+@4.16.10
+I do not believe {00e0:"N"} is fit to be heir.
+
+@4.16.11
+I will walk my own road.
+
+@4.16.12
+I do not accept this choice. I will go independent and seek another road.
+
+@4.16.13
+I cannot accept {00e0:"N"} as heir. Allow me to take my leave.
+
+@4.17.0
+{00e1:"N"} left {00e0:"N"} and became an independent force.
+
+@4.18.0
+{00e0:"N"} has succeeded {01d7:00000000}.
+
+@4.19.0
+{00e0:"N"} seems to have succeeded {01d7:00000000}.
+
+@4.20.0
+{01dc}, Month {01dd}
+
+@4.21.0
+{00e0:"N"}'s force has fallen.
+
+@4.22.0
+With the fall of {01d7:00000000}'s force, the Coalition against {01d7:00000000} was dissolved.
+
+@4.23.0
+Most forces in the Coalition against {01d7:00000000} have fallen, so it had to be dissolved.
+
+@4.24.0
+With {0110:"N"} gone, the Coalition against {014e:"N"} could not hold together and broke up.
+
+@4.25.0
+{055b}, for the unity of the coalition we need a new leader.
+
+@4.25.1
+So we would ask you to take up the leadership.
+
+@4.25.2
+{055b}, to bring down {014e:"N"} we need a new leader.
+
+@4.25.3
+We hope you will be our leader and form the Coalition against {014e:"N"}.
+
+@4.25.5
+So we would ask you to take up the leadership.
+
+@4.25.8
+{055b}, for the coalition to go on, we cannot be a single day without a leader.
+
+@4.25.9
+So we hope you will be our leader and guide us all to destroy {014e:"N"}.
+
+@4.26.0
+So that the Coalition against {014f:"N"} may go on, I, {0110:"N"}, take up the leadership!
+
+@4.26.1
+To destroy {014f:"N"}, I accept the post of new leader of the Coalition against {014f:"N"}!
+
+@4.27.0
+The Coalition against {014e:"N"} has made {0110:"N"} its new leader.
+
+@4.28.0
+Lord {00df:"N"}, please choose the new Prefect of {0120:"N"}.
+
+@4.29.0
+Lord {00df:"N"}, {00e0:"N"} is the Tactician. Change the post to Prefect?
+
+@4.30.0
+Make {00e0:"N"} corps commander of {0130:"N"}?
+
+@4.31.0
+Lord {00df:"N"}, please choose the new corps commander of {0130:"N"}.
+
+@4.32.0
+{0130:"N"} of {0140:"N"}'s army had no officers left; it was disbanded and merged into the 1st Corps.
+

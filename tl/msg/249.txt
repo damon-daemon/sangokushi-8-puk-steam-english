@@ -1,0 +1,138 @@
+@249.0.2
+{00ce:"N"}, is it true what I hear, that you are setting out on a journey?
+
+@249.0.3
+{055b}, is it true what I hear, that you are setting out on a journey?
+
+@249.0.4
+Yes. I have long been curious about the West.
+
+@249.0.5
+I want to see its culture and way of life for myself.
+
+@249.0.6
+I see. That is just like you, always full of curiosity.
+
+@249.0.7
+I see. That is just like you, {055b}, always full of curiosity.
+
+@249.0.8
+I mean to look for the horse that sweats blood, which we do not have in China.
+
+@249.0.9
+Do you think this horse of legend truly exists?
+
+@249.0.10
+Do you think this horse of legend truly exists?
+
+@249.0.11
+I do not know...
+
+@249.0.12
+But if it does exist, would you not want to see it with your own eyes?
+
+@249.0.13
+I would like to see it too...
+
+@249.0.14
+But will you ever come back to China?
+
+@249.0.15
+I too would like to see it...
+
+@249.0.16
+But will you ever come back to China?
+
+@249.0.18
+Who knows when we shall meet again... It makes me lonely.
+
+@249.0.19
+Let us hold a feast tonight and wish you a safe journey.
+
+@249.0.20
+Who knows when we shall meet again... It makes me lonely.
+
+@249.0.21
+Let us hold a feast tonight and wish you a safe journey, {055b}.
+
+@249.0.22
+My friend, such kindness to someone like me is more than I deserve.
+
+@249.0.23
+{055b}, such kindness to someone like me is more than I deserve.
+
+@249.0.24
+Tonight let the two of us talk and drink until dawn.
+
+@249.0.25
+Tonight you and I shall talk and drink until dawn.
+
+@249.0.26
+Yes!
+
+@249.0.27
+{00ce:"N"} talked the whole night through with a friend of many years.
+
+@249.0.28
+The next morning came a reluctant farewell to the friend; then, pack on back, the familiar place was left behind.
+
+@249.0.29
+Old master, may I ask you something?
+
+@249.0.30
+What is it?
+
+@249.0.31
+Do you know of a horse that sweats blood?
+
+@249.0.32
+Hmm... I have heard of it, but there are none here.
+
+@249.0.33
+There is a great city to the west of here.
+
+@249.0.34
+If you go there, someone may know.
+
+@249.0.35
+I see. Sorry to have troubled you.
+
+@249.0.36
+I am sorry I could not help you.
+
+@249.0.37
+Traveler, I wish you a safe road.
+
+@249.0.38
+That is a fine horse you have.
+
+@249.0.39
+Not at all. You have a good eye, traveler.
+
+@249.0.40
+Excuse me, do you know of a horse that sweats blood?
+
+@249.0.41
+Could you be looking for the blood-sweating horse of legend?
+
+@249.0.42
+What! You know of it?
+
+@249.0.43
+I set out on this long journey to find that very horse.
+
+@249.0.44
+I once heard of an old man who has such a horse.
+
+@249.0.45
+Truly!
+
+@249.0.46
+Then where is that old man now...?
+
+@249.0.47
+To satisfy a thirst for discovery, {00ce:"N"} went on with the endless journey.
+
+@249.0.48
+In search of the horse of legend that no one had seen...
+

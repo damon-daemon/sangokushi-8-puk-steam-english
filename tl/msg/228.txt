@@ -1,0 +1,78 @@
+@228.0.1
+{00ce:"N"}, the war is over and China is at peace.
+
+@228.0.2
+Is there still any need to drill?
+
+@228.0.3
+You do not understand.
+
+@228.0.4
+As long as there are borders, an attack may come at any time.
+
+@228.0.5
+And there may still be malcontents within the land.
+
+@228.0.6
+I want to be ready to fight whenever battle comes.
+
+@228.0.7
+{00ce:"N"}, are these not needless fears?
+
+@228.0.8
+At this rate, will your heart ever be at rest?
+
+@228.0.9
+A heart that cannot rest... such is the fate of those born in an age of chaos, I suppose.
+
+@228.0.10
+In any case, I have no talent for helping with government.
+
+@228.0.11
+But I want to hone my skills, so that I may serve the state with what I can do.
+
+@228.0.12
+I understand. As your retainer, {00ce:"N"}, I will strive too.
+
+@228.0.13
+Good. We shall keep drilling from now on.
+
+@228.0.14
+For when trouble comes, I will be counting on all of you.
+
+@228.0.16
+{055b}, I have called you here for one reason only.
+
+@228.0.17
+We have decided on an expedition to the north.
+
+@228.0.18
+I want you to lead the mobile force.
+
+@228.0.19
+What! I am to command the detached force?
+
+@228.0.20
+Have you not been drilling all this time?
+
+@228.0.21
+You knew all along, {055b}?
+
+@228.0.22
+At last, a chance to show the fruits of our drill.
+
+@228.0.23
+I will win great merit without fail.
+
+@228.0.24
+I look forward to your success, {055b}.
+
+@228.0.26
+{00ce:"N"}'s tireless work was rewarded: he was appointed to command the mobile force of the northern expedition.
+
+@228.0.27
+The soldiers {00ce:"N"} had drilled again and again fought bravely under his command, to the great delight of their ruler {00cf:"N"}.
+
+@228.0.28
+After that, {00ce:"N"} returned in triumph from every battle, and {00cf:"N"} trusted him all the more.
+

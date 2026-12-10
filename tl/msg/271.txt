@@ -1,0 +1,27 @@
+@271.0.0
+The Han dynasty welcomed {00ce:"N"} as the emperor of its restoration, and a new age began.
+
+@271.0.1
+The land, laid waste by endless war, slowly turned into fertile fields under the farming policy of {00ce:"N"}.
+
+@271.0.2
+{00ce:"N"} first put every effort into farming, to reclaim the land laid waste by endless war.
+
+@271.0.3
+The economy was stable and trades flourished everywhere. Han culture spread far and wide, and the capital grew into the greatest city of the East.
+
+@271.0.4
+The economy was stable, but it did not grow, and in the end the Han capital was surrounded by foreign cultures.
+
+@271.0.5
+The economy was slow to recover, yet trades flourished everywhere, and Han culture spread to east and west.
+
+@271.0.6
+The economy was slow to recover and prices rose again and again. The Court's finances were often in danger, but each time an able minister appeared, and there was little disorder.
+
+@271.0.7
+The people sang of an age of peace. The heroic tales of {00ce:"N"} and the officers who served him will be told forever.
+
+@271.0.8
+The names of {00ce:"N"} and his officers are now a part of history, written down in the chronicles.
+

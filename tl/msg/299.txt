@@ -1,0 +1,111 @@
+@299.0.0
+{00d0:"N"}, child of {00ce:"N"}, will soon turn two.
+
+@299.0.1
+One day...
+
+@299.0.2
+How is {00d0:"N"} lately? In good health?
+
+@299.0.3
+I worry the child may have forgotten Father already.
+
+@299.0.5
+I worry the child may have forgotten Father already...
+
+@299.0.7
+Forgotten Mother already, perhaps...
+
+@299.0.8
+Mm, in very good health.
+
+@299.0.9
+Always eating a great deal. Lately I worry our little one is getting too plump.
+
+@299.0.10
+Too fond of those toys, and never listening to a word I say.
+
+@299.0.11
+Very healthy.
+
+@299.0.12
+Always eating a great deal, and lately I worry our little one is getting too plump.
+
+@299.0.14
+Forgive me for leaving you to bear it all alone.
+
+@299.0.15
+When it comes to raising our child, I have failed as a father.
+
+@299.0.16
+Forgive me. The toil always falls on you alone.
+
+@299.0.17
+When it comes to raising our child, I have failed in a father's duty.
+
+@299.0.19
+In these matters, I have failed in a mother's duty.
+
+@299.0.20
+Not at all. You, {00ce:"N"}, bear the heavy duty of keeping the state safe.
+
+@299.0.21
+For this child's sake, please see your own work through.
+
+@299.0.22
+Not at all. {00ce:"N"}, you bear the heavy duty of keeping the state safe.
+
+@299.0.23
+For this child's sake, I hope you will see your own work through.
+
+@299.0.24
+Mm, that is true.
+
+@299.0.25
+Today is a rare chance...
+
+@299.0.26
+Mm.
+
+@299.0.27
+Today is a rare chance...
+
+@299.0.28
+While we have the chance...{R}Read {00d0:"N"} a book{R}Buy {00d0:"N"} clothes{R}Eat with {00d0:"N"}{R}Buy {00d0:"N"} a toy
+
+@299.0.29
+Let me read {00d0:"N"} a book before bedtime!
+
+@299.0.32
+That way, the child will surely be very happy too.
+
+@299.0.33
+Yes, the child will surely be very happy too.
+
+@299.0.34
+A book was read to {00d0:"N"}.
+
+@299.0.35
+Shall we go and buy clothes for {00d0:"N"}?
+
+@299.0.40
+Clothes were bought for {00d0:"N"}.
+
+@299.0.41
+Let us have a meal with {00d0:"N"}!
+
+@299.0.44
+That way, the child will surely be happy too.
+
+@299.0.45
+Yes, the child will surely be happy too.
+
+@299.0.46
+They had a meal together with {00d0:"N"}.
+
+@299.0.47
+Let us go and buy {00d0:"N"} some toys that sharpen the mind!
+
+@299.0.52
+A toy was bought for {00d0:"N"}.
+

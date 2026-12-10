@@ -1,0 +1,741 @@
+@275.0.0
+Cao Cao is born
+
+@275.1.0
+Sun Jian is born
+
+@275.2.0
+Emperor Huan destroys the clan of Liang Ji
+
+@275.3.0
+Liu Bei is born
+
+@275.4.0
+First Disaster of the Partisan Prohibitions
+
+@275.5.0
+Emperor Huan dies; Emperor Ling enthroned
+
+@275.6.0
+Second Disaster of the Partisan Prohibitions
+
+@275.7.0
+Sun Ce and Zhou Yu are born
+
+@275.8.0
+Strange omens seen as signs of the dynasty's fall
+
+@275.9.0
+The sale of offices begins
+
+@275.10.0
+Zhuge Liang is born
+
+@275.11.0
+Sun Quan is born
+
+@275.12.0
+Zhang Jiao starts the Yellow Turban Rebellion
+
+@275.13.0
+Peach Garden Oath of Liu Bei, Guan Yu, Zhang Fei
+
+@275.14.0
+Zhang Jiao dies of illness
+
+@275.15.0
+Cao Pi is born
+
+@275.16.0
+Sun Jian made Marquis of Wucheng for quelling revolts
+
+@275.17.0
+Eight Commandants of the West Garden named
+
+@275.18.0
+Emperor Ling dies; Emperor Shao enthroned
+
+@275.19.0
+He Jin is murdered by the Ten Attendants
+
+@275.20.0
+Yuan Shao and Cao Cao slay the palace eunuchs
+
+@275.21.0
+Dong Zhuo enters Luoyang and seizes the Court
+
+@275.22.0
+Dong Zhuo deposes Shao and enthrones Emperor Xian
+
+@275.23.0
+Cao Cao fails to kill Dong Zhuo and flees
+
+@275.24.0
+Cao Cao raises an army at Chenliu
+
+@275.25.0
+The Coalition against Dong Zhuo forms
+
+@275.26.0
+Dong Zhuo's officer Hua Xiong is slain
+
+@275.27.0
+Battle of Hulao Pass
+
+@275.28.0
+Dong Zhuo moves the capital to Chang'an
+
+@275.29.0
+Sun Jian finds the Imperial Seal in a Luoyang well
+
+@275.30.0
+Yuan Shao takes Jizhou from Han Fu
+
+@275.31.0
+Sun Jian falls fighting Liu Biao at Xiangyang
+
+@275.32.0
+Battle of Jieqiao
+
+@275.33.0
+Wang Yun and Lu Bu kill Dong Zhuo
+
+@275.34.0
+Li Jue takes Chang'an and kills Wang Yun
+
+@275.35.0
+Cao Cao takes in the Qingzhou Yellow Turbans
+
+@275.36.0
+Cao Cao's father Cao Song is killed by Zhang Kai
+
+@275.37.0
+Cao Cao attacks Tao Qian in Xuzhou for revenge
+
+@275.38.0
+Liu Bei and Kong Rong come to Xuzhou's aid
+
+@275.39.0
+Lu Bu attacks Yanzhou in Cao Cao's absence
+
+@275.40.0
+Cao Cao makes peace with Tao Qian to save Yanzhou
+
+@275.41.0
+Tao Qian dies of illness this year
+
+@275.42.0
+Liu Yan dies of illness this year
+
+@275.43.0
+Liu Bei made Governor of Xuzhou by Tao Qian's will
+
+@275.44.0
+Lu Bu defeats Cao Cao at Dingtao
+
+@275.45.0
+Lu Bu takes refuge with Liu Bei in Xuzhou
+
+@275.46.0
+Emperor Xian flees Chang'an for Luoyang
+
+@275.47.0
+Cao Cao takes in Emperor Xian; capital to Xuchang
+
+@275.48.0
+Lu Bu betrays Liu Bei and seizes Xuzhou
+
+@275.49.0
+Sun Ce pawns the Imperial Seal to Yuan Shu for troops
+
+@275.50.0
+Yuan Shu proclaims himself emperor
+
+@275.51.0
+Cao Cao is routed by Zhang Xiu at Wan
+
+@275.52.0
+Cao Cao, Sun Ce, Liu Bei and Lu Bu attack Yuan Shu
+
+@275.53.0
+Cao Cao loses to Zhang Xiu and Liu Biao at Nanyang
+
+@275.54.0
+Lu Bu, Chen Gong and Gao Shun executed at Xiapi
+
+@275.55.0
+Liu Bei meets Emperor Xian; named Left General
+
+@275.56.0
+The hunt at Xutian
+
+@275.57.0
+Dong Cheng receives a secret edict to slay Cao Cao
+
+@275.58.0
+Gongsun Zan, beaten by Yuan Shao at Yijing, kills himself
+
+@275.59.0
+Cao Cao and Liu Bei speak of heroes in the plum garden
+
+@275.60.0
+Liu Bei marches to Xuzhou, claiming to punish Yuan Shu
+
+@275.61.0
+Yuan Shu dies after his defeat by Liu Bei
+
+@275.62.0
+Yuan Shao and Cao Cao face off at Liyang
+
+@275.63.0
+Zhang Xiu submits to Cao Cao on Jia Xu's advice
+
+@275.64.0
+Mi Heng reviles Cao Cao and his men
+
+@275.65.0
+The secret edict is exposed; Dong Cheng is executed
+
+@275.66.0
+Liu Bei, attacked by Cao Cao, flees to Yuan Shao
+
+@275.67.0
+Guan Yu yields to Cao Cao to protect his lord's wives
+
+@275.68.0
+Battle of Baima
+
+@275.69.0
+Guan Yu slays the fierce Yan Liang at Baima
+
+@275.70.0
+Guan Yu leaves Cao Cao
+
+@275.71.0
+Sun Ce dies, leaving all to Sun Quan
+
+@275.72.0
+Liu Bei, Guan Yu and Zhang Fei are reunited
+
+@275.73.0
+Battle of Guandu
+
+@275.74.0
+Cao Cao burns Yuan Shao's food at Wuchao
+
+@275.75.0
+Liu Bei, beaten at Runan, joins Liu Biao in Jingzhou
+
+@275.76.0
+Yuan Shao dies of illness
+
+@275.77.0
+Cao Cao routs Yuan Tan and Yuan Shang at Liyang
+
+@275.78.0
+Cao Cao advances on Jingzhou
+
+@275.79.0
+Sun Quan attacks Huang Zu; Gan Ning shoots Ling Cao
+
+@275.80.0
+Cao Cao pacifies Jizhou
+
+@275.81.0
+Cao Cao slays Yuan Tan and pacifies Qingzhou
+
+@275.82.0
+Yuan Xi and Yuan Shang flee to the Wuhuan
+
+@275.83.0
+Cao Cao beats Gao Gan and pacifies Bingzhou
+
+@275.84.0
+Liu Chan is born
+
+@275.85.0
+Cao Cao subdues the Wuhuan
+
+@275.86.0
+Gongsun Kang sends Cao Cao the heads of Yuan Xi and Shang
+
+@275.87.0
+After three visits, Zhuge Liang becomes Liu Bei's Tactician
+
+@275.88.0
+Cao Cao digs Xuanwu Pool to train a navy
+
+@275.89.0
+Sun Quan slays Huang Zu
+
+@275.90.0
+Liu Qi takes up the defense of Jiangxia
+
+@275.91.0
+Cao Cao becomes Chancellor of the Han
+
+@275.92.0
+Cao Cao begins his southern campaign
+
+@275.93.0
+Liu Biao dies; his heir Liu Cong yields to Cao Cao
+
+@275.94.0
+Battle of Changban
+
+@275.95.0
+Liu Bei sends Zhuge Liang to Wu
+
+@275.96.0
+Sun Quan, won over by Zhuge Liang, chooses war
+
+@275.97.0
+Battle of Chibi
+
+@275.98.0
+Cao Cao returns to Xuchang
+
+@275.99.0
+Liu Bei takes the four southern commanderies of Jingzhou
+
+@275.100.0
+Sun Quan is beaten at Hefei; Taishi Ci falls
+
+@275.101.0
+Liu Bei goes to Wu to wed Sun Quan's sister
+
+@275.102.0
+Liu Bei returns to Jingzhou with his bride
+
+@275.103.0
+The Bronze Sparrow Terrace is completed
+
+@275.104.0
+Zhou Yu dies of illness
+
+@275.105.0
+Ma Teng is executed in Xuchang
+
+@275.106.0
+Ma Chao and Han Sui rise at Chang'an and take Tong Pass
+
+@275.107.0
+Pang Tong becomes Liu Bei's Tactician
+
+@275.108.0
+Ma Chao is defeated and flees to Longxi
+
+@275.109.0
+Liu Bei enters Yizhou, claiming to attack Zhang Lu
+
+@275.110.0
+Lady Sun, Liu Bei's wife, returns to Wu
+
+@275.111.0
+Sun Quan moves his seat to Jianye and builds Shitou
+
+@275.112.0
+Xun Yu opposes Cao Cao as Duke of Wei and dies in anger
+
+@275.113.0
+Liu Bei turns against Liu Zhang
+
+@275.114.0
+Cao Cao becomes Duke of Wei
+
+@275.115.0
+Pang Tong falls at Fallen Phoenix Slope
+
+@275.116.0
+Ma Chao, beaten at Jicheng, joins Zhang Lu
+
+@275.117.0
+Liu Bei enters Chengdu as Governor of Yizhou
+
+@275.118.0
+Lu Su demands Jingzhou at the "lone sword" meeting
+
+@275.119.0
+Cao Cao puts Empress Fu to death
+
+@275.120.0
+Cao Cao's daughter becomes Emperor Xian's empress
+
+@275.121.0
+Cao Cao beats Zhang Lu and pacifies Hanzhong
+
+@275.122.0
+Liu Bei returns three Jingzhou commanderies to Sun Quan
+
+@275.123.0
+Sun Quan attacks Hefei at Liu Bei's request
+
+@275.124.0
+Cao Cao becomes King of Wei
+
+@275.125.0
+Zuo Ci appears in the palace of the King of Wei
+
+@275.126.0
+Cao Pi is named crown prince of Wei
+
+@275.127.0
+Lu Su dies of illness
+
+@275.128.0
+Geng Ji's plot to kill Cao Cao fails
+
+@275.129.0
+Cao Zhang campaigns against the Wuhuan
+
+@275.130.0
+Huang Zhong attacks Mount Dingjun
+
+@275.131.0
+Xiahou Yuan faces Huang Zhong's Shu army
+
+@275.132.0
+Huang Zhong slays Xiahou Yuan at Mount Dingjun
+
+@275.133.0
+Cao Cao withdraws from Hanzhong
+
+@275.134.0
+Liu Bei proclaims himself King of Hanzhong
+
+@275.135.0
+Guan Yu takes Xiangyang and besieges Fancheng
+
+@275.136.0
+Lu Meng, in league with Wei, takes Jiangling
+
+@275.137.0
+Guan Yu flees to Maicheng
+
+@275.138.0
+Sun Quan beheads Guan Yu and Guan Ping
+
+@275.139.0
+The Nine-Rank System is established
+
+@275.140.0
+Lu Meng dies of illness
+
+@275.141.0
+Cao Cao dies; Cao Pi succeeds as king
+
+@275.142.0
+Meng Da defects to Wei
+
+@275.143.0
+Emperor Xian abdicates to Cao Pi; the Later Han ends
+
+@275.144.0
+Liu Bei succeeds to the Han throne
+
+@275.145.0
+Liu Bei raises an army against Wu
+
+@275.146.0
+Zhang Fei is murdered by Fan Jiang and Zhang Da
+
+@275.147.0
+Sun Quan submits to Wei and is made King of Wu
+
+@275.148.0
+Liu Bei surrounds Yiling with a great army
+
+@275.149.0
+Lu Xun defeats the great Shu Han army at Yiling
+
+@275.150.0
+Liu Bei is crushed at Yiling
+
+@275.151.0
+Liu Bei camps at Baidicheng and renames it Yong'an
+
+@275.152.0
+Cao Pi strikes at Wu by three routes
+
+@275.153.0
+Lu Xun drives back the great Wei army
+
+@275.154.0
+Sun Quan sets his own reign title and defies Wei
+
+@275.155.0
+Liu Bei dies; Liu Chan enthroned
+
+@275.156.0
+Deng Zhi secures the alliance with Wu
+
+@275.157.0
+Cao Pi's great attack on Wu withdraws in vain
+
+@275.158.0
+Yong Kai and Meng Huo rebel against Shu
+
+@275.159.0
+Zhuge Liang marches south with Zhao Yun and Wei Yan
+
+@275.160.0
+Zhuge Liang returns to Chengdu from the south
+
+@275.161.0
+Cao Pi dies; Cao Rui enthroned
+
+@275.162.0
+Zhuge Liang presents the Chu Shi Biao
+
+@275.163.0
+Zhuge Liang begins the Northern Campaign
+
+@275.164.0
+Sima Yi slays the rebel Meng Da
+
+@275.165.0
+Ma Su is crushed at Jieting
+
+@275.166.0
+Zhuge Liang executes Ma Su and resigns as Chancellor
+
+@275.167.0
+Zhou Fang feigns surrender to Wei
+
+@275.168.0
+Lu Xun routs Cao Xiu of Wei at Shiting
+
+@275.169.0
+Zhao Yun dies of illness
+
+@275.170.0
+2nd Northern Campaign: attack on Chencang fails
+
+@275.171.0
+3rd Northern Campaign: Wudu and Yinping taken
+
+@275.172.0
+Sun Quan becomes the first emperor of Wu
+
+@275.173.0
+Cao Zhen and Sima Yi invade Hanzhong
+
+@275.174.0
+Zhuge Liang marches to Chenggu to hold Hanzhong
+
+@275.175.0
+Cao Zhen and Sima Yi withdraw in foul weather
+
+@275.176.0
+4th Northern Campaign: advance to Mount Qi
+
+@275.177.0
+Zhuge Liang withdraws for lack of supplies
+
+@275.178.0
+Zhang He falls pursuing the Shu army
+
+@275.179.0
+Chen Shou, author of the Sanguozhi, is born
+
+@275.180.0
+Gongsun Yuan refuses Sun Quan's title King of Yan
+
+@275.181.0
+Cao Rui makes Gongsun Yuan Duke of Lelang
+
+@275.182.0
+5th Northern Campaign: Zhuge Liang at Wuzhang Plains
+
+@275.183.0
+Zhuge Liang dies at Wuzhang Plains
+
+@275.184.0
+Sima Yi learns of the Shu retreat and withdraws
+
+@275.185.0
+Wei Yan dies fighting Yang Yi
+
+@275.186.0
+Zhuge Liang's funeral is held at Mount Dingjun
+
+@275.187.0
+Gongsun Yuan proclaims himself King of Yan
+
+@275.188.0
+Sima Yi executes Gongsun Yuan and his son
+
+@275.189.0
+Queen Himiko of Wa sends tribute to Wei
+
+@275.190.0
+Cao Rui dies; Cao Fang enthroned
+
+@275.191.0
+Cao Shuang takes power in Wei
+
+@275.192.0
+Zhuge Jin dies of illness
+
+@275.193.0
+Fei Yi becomes Grand General of Shu Han
+
+@275.194.0
+Cao Shuang invades Hanzhong and withdraws in vain
+
+@275.195.0
+Lu Xun dies of illness
+
+@275.196.0
+Jiang Wan dies of illness
+
+@275.197.0
+Sima Yi kills Cao Shuang and takes power in Wei
+
+@275.198.0
+Xiahou Ba flees to Shu Han
+
+@275.199.0
+Jiang Wei's 1st Northern Campaign: Mount Niutou
+
+@275.200.0
+Sima Yi dies of illness
+
+@275.201.0
+Sun Quan dies; Sun Liang enthroned
+
+@275.202.0
+Fei Yi is killed by Guo Xun, a defector from Wei
+
+@275.203.0
+Jiang Wei's 2nd campaign: Sima Zhao trapped at Mount Tielong
+
+@275.204.0
+Sun Jun kills Zhuge Ke
+
+@275.205.0
+Sima Shi deposes Cao Fang
+
+@275.206.0
+Sima Shi puts Cao Mao on the throne
+
+@275.207.0
+Wu Qiujian and Wen Qin rebel against the Simas
+
+@275.208.0
+Sima Shi dies of illness
+
+@275.209.0
+Jiang Wei's 3rd Northern Campaign: siege of Didao
+
+@275.210.0
+Jiang Wei's 4th Northern Campaign: rout at Duangu
+
+@275.211.0
+Zhuge Dan rebels against Sima Zhao's tyranny
+
+@275.212.0
+Zhuge Dan falls in battle
+
+@275.213.0
+Jiang Wei's 5th Northern Campaign: attack on Changcheng
+
+@275.214.0
+Sun Chen deposes Sun Liang and enthrones Sun Xiu
+
+@275.215.0
+Jiang Wei's 6th Northern Campaign: attack on Mount Qi
+
+@275.216.0
+Sun Xiu executes Sun Chen
+
+@275.217.0
+Sima Zhao has Jia Chong and Cheng Ji kill Cao Mao
+
+@275.218.0
+Sima Zhao puts Cao Huan on the throne
+
+@275.219.0
+Jiang Wei's 7th Northern Campaign: attack on Mount Qi
+
+@275.220.0
+Jiang Wei's 8th Northern Campaign: Xiahou Ba falls
+
+@275.221.0
+Jiang Wei's 9th Northern Campaign: tuntian at Tazhong
+
+@275.222.0
+The invasion of Shu Han begins
+
+@275.223.0
+Jiang Wei holds Jiange with his best troops
+
+@275.224.0
+Deng Ai advances on Yinping
+
+@275.225.0
+Zhuge Zhan and his son Shang fall at Mianzhu Pass
+
+@275.226.0
+Liu Chan surrenders at Chengdu; Shu Han falls
+
+@275.227.0
+Jiang Wei feigns surrender to Zhong Hui
+
+@275.228.0
+Zhong Hui rebels in Chengdu
+
+@275.229.0
+Zhong Hui, Jiang Wei and Deng Ai die
+
+@275.230.0
+Sima Zhao becomes King of Jin
+
+@275.231.0
+Liu Chan is made Duke of Anle by Wei
+
+@275.232.0
+Sun Xiu dies
+
+@275.233.0
+Sun Hao becomes emperor of Wu
+
+@275.234.0
+Sima Zhao dies; Sima Yan succeeds as king
+
+@275.235.0
+Cao Huan abdicates to Sima Yan; Wei falls
+
+@275.236.0
+Queen Iyo of Wa sends tribute to Jin
+
+@275.237.0
+Lu Kai becomes Left Chancellor
+
+@275.238.0
+Yang Hu becomes Viceroy of Jingzhou
+
+@275.239.0
+Liu Chan dies
+
+@275.240.0
+The Battle of Xiling begins
+
+@275.241.0
+Lu Kang drives back the great Jin army at Xiling
+
+@275.242.0
+Lu Kang dies of illness this year
+
+@275.243.0
+Yang Hu dies
+
+@275.244.0
+Du Yu, recommended by Yang Hu, becomes Viceroy of Jingzhou
+
+@275.245.0
+The invasion of Wu begins
+
+@275.246.0
+Wu falls; Jin unites the land
+

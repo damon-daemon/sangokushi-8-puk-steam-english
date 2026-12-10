@@ -1,0 +1,99 @@
+@157.0.2
+Mm. That we could found a new state is thanks to all of you.
+
+@157.0.5
+No, we merely carried out our duty.
+
+@157.0.7
+That the wars are ended is all we wished for.
+
+@157.0.9
+No, ending the wars is only the first step toward the ideal state I mean to build.
+
+@157.0.10
+From now on we must cast off the old dynasty's bad habit of valuing only form.
+
+@157.0.11
+In its place we should lay down a new order that fits the state and brings it fresh vigor.
+
+@157.0.12
+No, ending the wars is only my first step toward building an ideal state.
+
+@157.0.15
+No, the end of the wars is only my first step toward building an ideal state.
+
+@157.0.19
+From now on we should employ men of talent and insight, whatever their standing or fame.
+
+@157.0.21
+From now on we should employ men of talent and insight, whatever their standing or fame. That will bring in fresh air.
+
+@157.0.22
+In the north and the Western Regions there are still foreign peoples who do not bow to us.
+
+@157.0.23
+If we leave them be, I fear they will threaten the peace we have built with such pains.
+
+@157.0.27
+Better to devote ourselves to domestic affairs for now, and subdue the borders once the state's strength has fully grown!
+
+@157.0.29
+Better to devote ourselves to domestic affairs for now, and put down the borders once the state's strength has fully grown!
+
+@157.0.30
+Mm. Peace in the north and the management of the Western Regions are also vital to the future of {01d7:01000000}.
+
+@157.0.32
+Corps commanders, do not neglect the drill of your corps, so that we are ready when the time comes.
+
+@157.0.35
+All of you, the future of the state hangs on our efforts from now on.
+
+@157.0.36
+Many hardships stand in the way of my goal,
+
+@157.0.37
+but I believe that with your help we will surely overcome them all.
+
+@157.0.43
+Leave everything to us!
+
+@157.0.50
+No, we did no more than carry out our duty.
+
+@157.0.51
+You are too kind, {055b}. We only followed your will.
+
+@157.0.52
+To see the wars ended is all we wished for.
+
+@157.0.54
+No, ending the age of chaos is only the first step toward the ideal state I mean to build.
+
+@157.0.55
+Now we should lay down a new order and restore the state's vigor.
+
+@157.0.56
+No, the end of the age of chaos is only my first step toward building an ideal state.
+
+@157.0.63
+From now on we should employ men of talent and insight, whatever their standing or fame. Only that will bring in fresh air.
+
+@157.0.64
+In the north and the Western Regions there are still foreign peoples who refuse to bow to us.
+
+@157.0.65
+If we leave them be, they will threaten the peace we have built with such pains.
+
+@157.0.69
+Better to devote ourselves to domestic affairs for now and, once the state's strength has fully grown, put down the borders!
+
+@157.0.71
+Better to devote ourselves to domestic affairs for now and, once the state's strength has fully grown, put down the borders.
+
+@157.0.72
+Mm. Peace in the north and the management of the Western Regions are also vital to the future of this state.
+
+@157.0.74
+Corps commanders, do not neglect the drill of your corps, so that we are ready when the time comes.
+

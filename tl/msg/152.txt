@@ -1,0 +1,60 @@
+@152.0.0
+In Month {01dd} of {01dc}, Emperor Ling, twelfth of the Later Han, passed away.
+
+@152.0.1
+Emperor Ling had two sons, Bian and Xie. Prince Bian, son of his favorite Empress He, took the throne as the thirteenth Emperor.
+
+@152.0.2
+Brother, all seems to be going well. This makes you the Emperor's uncle.
+
+@152.0.3
+I, the Emperor's uncle? Haha, truly no one can tell how the world will turn.
+
+@152.0.4
+Prince Xie is no longer a problem, and Empress Dowager Dong has been removed. From now on the land is ours.
+
+@152.0.5
+Brother, I hear there are still many outside the capital who do not bow to the throne.
+
+@152.0.6
+Please destroy them at once, and let the world know that this is Bian's realm.
+
+@152.0.7
+Leave it to me! This whole land belongs to our family.
+
+@152.0.8
+So He Jin became kin to the new Emperor, and his power knew no equal.
+
+@152.0.9
+{00ce:"N"}, you have come at a good time. I was waiting for you.
+
+@152.0.10
+Now that the late Emperor has passed away, we can rely only on you. I entrust His Majesty to you.
+
+@152.0.11
+Leave it to me! As long as I, {00ce:"N"}, am here, no one shall come near the capital.
+
+@152.0.12
+May Your Majesty attend to the affairs of state in peace!
+
+@152.0.13
+I know little of government and have no love of war. Handle everything as you think best.
+
+@152.0.14
+Yes. Your subject will do his utmost not to fail Your Majesty's trust.
+
+@152.1.0
+In Month {01dd} of {01dc},{s}
+
+@152.2.0
+Emperor Ling, twelfth of the Later Han, passed away.
+
+@152.3.0
+Emperor Ling had two sons, Bian and Xie. Prince Bian, son of his favorite Empress He, took the throne as the thirteenth Emperor.
+
+@152.3.1
+He Jin, now kin to the Emperor, secured his position. But the age when the Emperor's authority shaped the land was long over.
+
+@152.6.1
+Yet the Han Emperor could hardly control the land any longer, and the new reign changed the times very little.
+

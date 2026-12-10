@@ -1,0 +1,255 @@
+@108.0.0
+View the situation in 219?
+
+@108.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty that had ruled the land for two centuries was declining day by day amid endless revolts and rising warlords.{R}The Court kept its name but had lost all authority, and the strong fought one another for supremacy and the Central Plains.
+
+@108.0.2
+In the 23rd year of Jian'an (218), Liu Bei of Shu marched on Hanzhong, Cao Cao's westernmost front line.
+
+@108.0.3
+For Liu Bei, Hanzhong was vital ground, needed to guard Shu and to enter the Central Plains.
+
+@108.0.4
+Hanzhong was held for Cao Cao by the fierce generals Xiahou Yuan and Zhang He.
+
+@108.0.5
+For Cao Cao, too, Hanzhong was the key to conquering Shu. Were it lost, Liu Bei's army would threaten the old capital Chang'an.
+
+@108.0.6
+Neither army would yield, and a fierce struggle unfolded in the steep mountains.
+
+@108.0.7
+It was Huang Zhong, the old general of Liu Bei's army, who broke the balance. He defeated Xiahou Yuan at the Battle of Mount Dingjun and put Cao Cao's army to flight.
+
+@108.0.8
+Fearing to lose Hanzhong, Cao Cao came to its aid at the head of a great army.
+
+@108.0.9
+But this time the goddess of victory smiled on Liu Bei's army. Routed at the Battle of Xiegu, Cao Cao barely escaped from Hanzhong.
+
+@108.0.10
+So Liu Bei entered Hanzhong and went on to seize Shangyong. His army, with win after win, was as mighty as the rising sun.
+
+@108.0.11
+In Month 7 of the 24th year of Jian'an (219), Liu Bei declared himself King of Hanzhong and made plain once more his resolve to enter the Central Plains.
+
+@108.0.12
+My friends, you have all fought hard in this war.
+
+@108.0.13
+Now that Hanzhong is ours, checking Cao Cao's ambition is no longer impossible.
+
+@108.0.14
+I ask you all to keep lending me your strength.
+
+@108.0.15
+My lord, with Hanzhong taken, our power has grown at a stroke.
+
+@108.0.16
+But greater power means a longer front line. We should prepare the defense of Hanzhong at once.
+
+@108.0.17
+Hm, quite right. If land won so dearly were taken from us again, the gain would not be worth the cost.
+
+@108.0.18
+Wei Yan shall be Prefect of Hanzhong.
+
+@108.0.19
+As you command! If Cao Cao's army attacks, it will not return alive.
+
+@108.0.20
+My lord, this war has taught Cao Cao that the fortress of Yizhou is not easily taken.
+
+@108.0.21
+So I expect he will attack Jingzhou next.
+
+@108.0.22
+Our General Guan Yu is at Jiangling, armed and awaiting orders.
+
+@108.0.23
+Why not have General Guan Yu attack Xiangyang before Cao Cao strikes?
+
+@108.0.24
+Our army has won battle after battle and morale is high. Now may be a good chance.
+
+@108.0.25
+Guan Yu, can you attack Xiangyang and get ahead of Cao Cao?
+
+@108.0.26
+Leave it to me, brother. All is ready.
+
+@108.0.27
+Not just Xiangyang: I will take all of Jingzhou!
+
+@108.0.28
+Yes, you can surely do it. I leave it all to you!
+
+@108.0.29
+Liu Feng and Meng Da, support Guan Yu from Shangyong and help him take Jingzhou.
+
+@108.0.30
+As you command! I will do my utmost to be worthy of your trust, Father!
+
+@108.0.31
+I will send others to posts across the land as needed. Take care not to lower your guard.
+
+@108.0.32
+As you command!
+
+@108.0.33
+Liu Bei cannot be left alone like this.
+
+@108.0.34
+That man will ride his momentum and attack Chang'an next.
+
+@108.0.35
+If he took the Central Plains, I would lose all face. We must retake Hanzhong at once.
+
+@108.0.36
+{055b}, meeting an enemy in full cry head-on is dangerous.
+
+@108.0.37
+What matters now is to weaken Liu Bei and break his momentum.
+
+@108.0.38
+Then how should we act?
+
+@108.0.39
+Turn Liu Bei's eyes to Jingzhou.
+
+@108.0.40
+If we feign an attack on Jingzhou, Liu Bei must respond, and he will have to leave Hanzhong.
+
+@108.0.41
+I see your point, but if fighting really breaks out in Jingzhou, will it not go against us?
+
+@108.0.42
+Guan Yu holds Jingzhou for Liu Bei, and behind him lies Sun Quan's realm.
+
+@108.0.43
+Sun Quan resents Liu Bei over who owns Jingzhou.
+
+@108.0.44
+Now that Lu Su, the minister who favored Liu Bei, is dead, we can sow discord between them.
+
+@108.0.45
+Hm. Sowing discord between Liu Bei and Sun Quan does seem a good plan.
+
+@108.0.46
+Then besides Cao Ren, I must send to Jingzhou a general who can match Guan Yu.
+
+@108.0.47
+Yu Jin, I give this great task to you. What do you say?
+
+@108.0.48
+Yes, as you command. But if I may, I would ask for another general to go with me.
+
+@108.0.49
+{055b}, I wish to go to Jingzhou with General Yu Jin.
+
+@108.0.50
+Oh, in Hanzhong too I owed my rescue to your valor. Very well, you shall go too!
+
+@108.0.51
+Cao Ren, these two generals join your corps. Make ready for battle.
+
+@108.0.52
+As you command!
+
+@108.0.53
+Pang Hui, is it ready?
+
+@108.0.54
+Yes. As you ordered, I had the carpenter make a coffin.
+
+@108.0.55
+But Father, you are going to war. Why do you need a coffin?
+
+@108.0.56
+I once challenged Cao Cao together with Ma Chao.
+
+@108.0.57
+Since Lord Ma Chao went over to Liu Bei, many suspect that I will defect to Liu Bei too.
+
+@108.0.58
+The coffin is to show that I am resolved to fight to the death for Lord Cao Cao.
+
+@108.0.59
+Father...
+
+@108.0.60
+Having taken the order, I will challenge Guan Yu with all my strength.
+
+@108.0.61
+Either I kill him or I die by his blade. There is no other way.
+
+@108.0.62
+If that is your decision, Father, I will fight to the death beside you.
+
+@108.0.63
+I will follow you to the end!
+
+@108.0.64
+So Pang De and his son set out to reinforce Jingzhou, resolved to die.
+
+@108.0.65
+My friends, Liu Bei has taken Hanzhong and advanced to Shangyong.
+
+@108.0.66
+How will Cao Cao act in this situation?
+
+@108.0.67
+My lord, I hear Cao Cao has sent Yu Jin and Pang De to Jingzhou.
+
+@108.0.68
+As I see it, Cao Cao means to turn Liu Bei's eyes to Jingzhou.
+
+@108.0.69
+Hm. Then the war reaches us as well. How should we respond?
+
+@108.0.70
+For now, Cao Cao's army is after Guan Yu at Jiangling.
+
+@108.0.71
+If we support Guan Yu, we will come to no harm...
+
+@108.0.72
+My lord, wait a moment.
+
+@108.0.73
+Until now we have been allied with Liu Bei to check Cao Cao's great power.
+
+@108.0.74
+But if Liu Bei's power comes to exceed Cao Cao's, it is a threat to us as well.
+
+@108.0.75
+We have already grown apart from Liu Bei. If the alliance goes on, we too may be swallowed up.
+
+@108.0.76
+But Guan Yu is a fierce and skilled fighter. Can we really win?
+
+@108.0.77
+While Liu Bei and Cao Cao fought over Hanzhong, we built up our forces.
+
+@108.0.78
+If Cao Cao also shows signs of moving, Guan Yu will look to the north, and then... we have our chance.
+
+@108.0.79
+Even Guan Yu cannot hold out if he is struck from front and rear!
+
+@108.0.80
+Hm. Come to think of it, Jingzhou was once our land. Liu Bei has simply refused to leave.
+
+@108.0.81
+Now our army can take it back and hold Jingzhou ourselves.
+
+@108.0.82
+Liu Bei can no longer be left to do as he likes.
+
+@108.0.83
+If Guan Yu shows an opening, retake Jingzhou in one stroke. Lu Meng, I leave this to you.
+
+@108.0.84
+As you command!
+

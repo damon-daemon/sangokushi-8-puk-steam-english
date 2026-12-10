@@ -1,0 +1,75 @@
+@195.0.0
+Husband, I have something to tell you.
+
+@195.0.3
+I have something to tell you.
+
+@195.0.4
+Mm, what is it?
+
+@195.0.5
+Do you know the {01d7:02000000} called "{01d7:01000000}", my lord?
+
+@195.0.8
+Do you know the {01d7:02000000} called "{01d7:01000000}"?
+
+@195.0.9
+No, I have never learned it.
+
+@195.0.10
+In truth, my father learned "{01d7:01000000}", so I know it too.
+
+@195.0.11
+If you like, I will teach it to you!
+
+@195.0.12
+In truth, my father learned "{01d7:01000000}", so I know it too.
+
+@195.0.13
+If you like,
+
+@195.0.14
+If you like,
+
+@195.0.15
+{s}I will teach it to you too, {00ce:"N"}!
+
+@195.0.16
+Oh, that would be wonderful. Do teach me!
+
+@195.0.19
+There is something I want to ask you.
+
+@195.0.20
+Go on, what is it?
+
+@195.0.21
+{00ce:"N"}, do you know
+
+@195.0.22
+{00ce:"N"}, do you know
+
+@195.0.23
+{s}the {01d7:02000000} called "{01d7:01000000}"?
+
+@195.0.24
+No, I have never learned it.
+
+@195.0.25
+In truth, my father learned "{01d7:01000000}", so I know it too.
+
+@195.0.26
+If you like,
+
+@195.0.27
+If you like,
+
+@195.0.28
+{s}shall I teach it to you too?
+
+@195.0.29
+Oh, that would be wonderful. Do teach me!
+
+@195.0.30
+Guided by {00cf:"N"}, {00ce:"N"} learned the {01d7:02000000} "{01d7:01000000}".
+

@@ -1,0 +1,105 @@
+@317.0.0
+{00ce:"N"} was about to come of age. One day...
+
+@317.0.1
+{00ce:"N"} spoke to {00cf:"N"} with a respect never shown before.
+
+@317.0.2
+{055b}, I will soon be of age. I want to stand on my own.
+
+@317.0.3
+I will never forget your kindness in raising me.
+
+@317.0.4
+But I have one last bold request, {055b}.
+
+@317.0.5
+Just once, I ask you to spar with me.
+
+@317.0.6
+Please grant me this selfish wish!!
+
+@317.0.7
+I see. So {00ce:"N"} has reached that age.
+
+@317.0.8
+You have grown up.
+
+@317.0.9
+(A real bout... what should I do?)
+
+@317.1.0
+Lord {00df:"N"},{R}spar with {00e0:"N"}?
+
+@317.2.0
+Yes. Once you are of age, we may not have many chances to meet.
+
+@317.2.1
+I will wait for you outside.
+
+@317.3.0
+Even after you come of age, we will still see each other.
+
+@317.3.1
+Let us spar another day.
+
+@317.4.0
+Yes! At last I have beaten you, {055b}!!
+
+@317.4.1
+{00ce:"N"}, you have grown very strong. I am no longer a match for you.
+
+@317.4.2
+I trust you will make good use of your ability from now on.
+
+@317.4.3
+Keep striving.
+
+@317.4.4
+Yes, thank you for the lesson! I will never forget today's teaching!!
+
+@317.4.5
+{00ce:"N"} won the bout against {00cf:"N"}.{R}{00ce:"N"}'s WAR rose by 2.
+
+@317.5.0
+As expected of you, {055b}. With my ability, I still cannot come near you.
+
+@317.5.1
+No, no. Your skill is quite good too, {00ce:"N"}.
+
+@317.5.2
+I trust you will make good use of your ability from now on.
+
+@317.5.3
+Keep striving.
+
+@317.5.4
+Yes, thank you for the lesson! I will never forget today's teaching!!
+
+@317.5.5
+{00cf:"N"} won the bout against {00ce:"N"}.{R}{00cf:"N"}'s WAR rose by 2.
+
+@317.6.0
+As expected of you, {055b}. With my ability, I still cannot come near you.
+
+@317.6.1
+Had we fought a little longer, I might well have lost...
+
+@317.6.2
+No, no. Your skill is truly great, {00ce:"N"}.
+
+@317.6.3
+I trust you will surely make good use of your ability from now on.
+
+@317.6.4
+Keep striving.
+
+@317.6.5
+Yes, thank you! I will never forget today's joy!!
+
+@317.6.6
+The bout between {00cf:"N"} and {00ce:"N"} ended in a draw.
+
+@317.6.7
+{00cf:"N"}'s WAR rose by 1.{R}{00ce:"N"}'s WAR rose by 1.
+

@@ -1,0 +1,153 @@
+@215.0.0
+I have a question. You and Lu Bu, who serves {00d1:"N"}, come from the same town. Is that true?
+
+@215.0.1
+It is. Why?
+
+@215.0.2
+Just so. What of it?
+
+@215.0.3
+With a hero like Lu Bu at his side, {00d1:"N"} will be hard to bring down.
+
+@215.0.4
+Can we find a way to win Lu Bu over to our side?
+
+@215.0.5
+As far as I know, Lu Bu is brave but witless, a man who forgets honor at the sight of gain.
+
+@215.0.6
+If your horse Red Hare were given to Lu Bu,
+
+@215.0.7
+he would surely betray {00d1:"N"} and follow you!
+
+@215.0.8
+As far as I know, Lu Bu is brave but witless, a man who forgets honor at the sight of gain.
+
+@215.0.9
+If your horse Red Hare were given to Lu Bu,
+
+@215.0.10
+he would betray {00d1:"N"} and follow you. What do you say?
+
+@215.0.11
+{00ce:"N"},{R}entrust Red Hare to Li Su to turn Lu Bu?{R}Yes.{R}No.
+
+@215.0.12
+No, that will not do. Red Hare is my treasure. I will never give him up.
+
+@215.0.13
+Think of some other plan!
+
+@215.0.14
+...Is that so.
+
+@215.0.15
+...Ah.
+
+@215.0.16
+{00ce:"N"} gave up on winning over Lu Bu.
+
+@215.0.17
+That is well. To gain Lu Bu, Red Hare is a small price.
+
+@215.0.18
+{055b}, go and persuade Lu Bu at once.
+
+@215.0.19
+Understood. I will go to Lu Bu's house at once.
+
+@215.0.20
+Yes. I go to Lu Bu's house now.
+
+@215.0.21
+Li Su went straight to Lu Bu's house and urged him to cut down {00d1:"N"} and serve {00ce:"N"}.
+
+@215.0.22
+Given Red Hare, the finest steed under heaven, Lu Bu did as {00ce:"N"} asked and rode for the mansion of {00d1:"N"}.
+
+@215.0.23
+One night Li Su, a retainer of {00ce:"N"}, came to Lu Bu's house.
+
+@215.0.24
+Oh, it is you, {055b}. What brings you at this hour?
+
+@215.0.25
+{055b}, I come today as the envoy of my lord {00ce:"N"}.
+
+@215.0.26
+What? Sent by {00ce:"N"}? What for?
+
+@215.0.27
+{00ce:"N"} thinks very highly of your strength.
+
+@215.0.28
+If you will join us, my lord says, the peerless steed Red Hare is yours.
+
+@215.0.29
+Red Hare? The horse that runs a thousand li in a day, given to me?
+
+@215.0.30
+That shows how much {0561} values your strength.
+
+@215.0.31
+Well? Cut down {00d1:"N"} without delay!
+
+@215.0.32
+Then come with me to {00ce:"N"} with that deed to your name!
+
+@215.0.33
+{00d0:"N"},{R}cut down {00d1:"N"} and serve {00ce:"N"}?{R}Serve {00ce:"N"}.{R}Drive Li Su out.
+
+@215.0.34
+Do not take me for a fool. Do you think I would betray my lord for my own greed?
+
+@215.0.35
+Leave now and I will spare you. If you want to live, never show yourself before me again.
+
+@215.0.36
+...Hmph. Do not come to regret it!
+
+@215.0.37
+Lu Bu refused the offer of {00ce:"N"}.
+
+@215.0.38
+Lu Bu's Fame rose by 300.
+
+@215.0.39
+...I have long wished to serve a wise lord who knows my true strength.
+
+@215.0.40
+Good, then it is settled. Wait here a while.
+
+@215.0.41
+Ah, Lu Bu. Why do you come so late at night?
+
+@215.0.42
+...{00d1:"N"}, you have long looked after me. Today that ends.
+
+@215.0.43
+What are you saying? Have you gone mad, Lu Bu!
+
+@215.0.44
+Let me go my own way.
+
+@215.0.45
+{00d1:"N"}, forgive me.
+
+@215.0.46
+Lu Bu cut down {00d1:"N"}, came before {00ce:"N"}, and entered his new lord's service.
+
+@215.0.47
+Dong Zhuo's Fame rose by 100.
+
+@215.0.48
+Lu Bu's Fame and Deeds rose by 1000.
+
+@215.0.49
+Li Su's Fame and Deeds rose by 500.
+
+@215.0.50
+Lu Bu obtained Red Hare.
+

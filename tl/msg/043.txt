@@ -1,0 +1,285 @@
+@43.0.0
+This is a forced march! Our aim is to destroy the enemy as soon as we can! No delays!
+
+@43.0.1
+As the tactic demands, we make a forced march and destroy the enemy in one push. All troops, no delays!
+
+@43.0.2
+All troops, prepare for a forced march! We travel day and night.
+
+@43.0.4
+As the tactic demands, a forced march! We destroy the enemy in one push. All troops, no delays!
+
+@43.1.0
+This is a normal march. Watch where the enemy goes, then advance.
+
+@43.1.1
+All troops, normal march! Let us show the enemy the might of our army!
+
+@43.1.2
+All troops, advance at normal marching pace! Be ready to fight the enemy at any moment!
+
+@43.1.3
+This is a normal march. Watch where the enemy goes, then advance!
+
+@43.1.5
+All troops, advance at normal marching pace! Stay ready to fight the enemy at any moment!
+
+@43.2.0
+This time we move with care, on guard against an enemy counterattack. Do not rush the advance!
+
+@43.2.1
+All troops, watch for traps! Do your utmost to find the enemy's traps!
+
+@43.2.2
+To be caught in a snare before we even meet the enemy would be a waste. Advance and watch for traps!
+
+@43.2.5
+Advance and watch for traps! But do not wear yourselves out watching for traps before the battle.
+
+@43.3.0
+Sortie! Defeat them one by one before the enemy surrounds the castle!
+
+@43.3.1
+Meet the enemy in front of the castle! Tired units rest inside, so that we can keep up the fight!
+
+@43.3.2
+Deploy in front of the gate! Wait for the enemy, worn out by marching and watching for traps, and destroy them in one blow!
+
+@43.3.3
+Sortie! Defeat them one by one before the enemy army surrounds the castle!
+
+@43.3.5
+Deploy in front of the gate! Here we wait for the enemy, worn out by marching and watching for traps!
+
+@43.4.0
+If we can hold the enemy here, it will be a great advantage for our army.
+
+@43.4.1
+We sortie before the castle is surrounded and deal the enemy a blow. All troops, forward!
+
+@43.4.2
+Only a sortie can bring us victory this time. All troops, do not fall behind me!
+
+@43.4.5
+Only a sortie can bring us victory this time. All troops, follow me!
+
+@43.5.0
+This time we hold the castle. Order all troops to guard it well, and never fall for the enemy's tricks!
+
+@43.5.1
+This time we hold the castle! Ready the bows and bar the gate!
+
+@43.5.2
+As the tactic demands, we hold the castle. When the enemy comes to storm it, loose your arrows!
+
+@43.5.3
+This time we hold the castle. Order all troops to guard it well, and do not fall for the enemy's tricks!
+
+@43.5.4
+This time we hold the castle! Ready the bows and strengthen the gate!
+
+@43.5.5
+As the tactic demands, we fight under siege. When the enemy comes to storm the castle, loose your arrows!
+
+@43.6.0
+This time all depends on the mobile units. We decide it in one push! Show them the spirit of our army.
+
+@43.6.1
+This time we use the gale tactic. Sweep over the enemy lines like a gust of wind and destroy them!
+
+@43.6.2
+The art of war says: "Speed is the soul of war." Attack swiftly and give the enemy no time to breathe!
+
+@43.6.3
+This time all depends on the mobile units. We decide it in one push. Show them the spirit of our army.
+
+@43.6.4
+This time we shall use the gale tactic. Sweep over the enemy lines like a gust of wind and destroy them!
+
+@43.6.5
+The art of war says: "Speed is the soul of war." Destroy the enemy in one push!
+
+@43.7.0
+This time we have a strong position! Our defense leaves nothing to worry about. Find the enemy's weak point and destroy them!
+
+@43.7.1
+With a camp as strong as this, the enemy will not want to attack. Strengthen the defense and wait for our moment.
+
+@43.7.2
+As the tactic demands, we take a strong position! The strength of our defense is sure to amaze the enemy!
+
+@43.7.3
+Our plan is to hold the position. Guard every side, wait for the enemy's weak point and destroy them!
+
+@43.7.4
+With a camp as strong as this, the enemy will not attack. Strengthen the defense and wait for our moment.
+
+@43.8.0
+Orders to all troops! Archers, shoot from a distance and wear down the enemy's numbers!
+
+@43.8.1
+Good! We use the long-range tactic. Keep the arrows flying and do not let the enemy come near!
+
+@43.8.2
+Long-range fire! Archers to the front, shoot the enemy down from afar!
+
+@43.8.3
+Orders to all troops! Archers, open fire from a distance and wear down the enemy's numbers!
+
+@43.8.4
+We use the long-range tactic. Keep the arrows flying and do not let the enemy come near!
+
+@43.8.5
+We use the long-range tactic! Archers to the front, shoot the enemy down from afar!
+
+@43.9.0
+This time sight decides everything. We need not fear a surprise attack. Find the enemy early and destroy them!
+
+@43.9.1
+Step up the search for the enemy. Learn their movements early, so that we can surprise them!
+
+@43.9.2
+This time our tactic is scouting! Widen the search, so that the battle goes in our favor.
+
+@43.9.3
+This time sight decides everything. Find the enemy first and strike first!
+
+@43.9.4
+Put the search for the enemy first! Learn their movements early, so that we can set up a surprise attack!
+
+@43.9.5
+This time our tactic is scouting! Widen the search, so that the fighting goes in our favor.
+
+@43.10.0
+This time the enemy's plots should be easy to see through. Advance as you please!
+
+@43.10.1
+With the tactic we have chosen, the enemy's plots are nothing to fear. Advance in one push!
+
+@43.10.2
+With this tactic we can evade the enemy's plots. Give your whole mind to the fighting.
+
+@43.10.3
+With this tactic the enemy's plots are easy to see through. Advance as you please!
+
+@43.10.5
+With this tactic we can evade the enemy's plots. Give your whole mind to the fighting!
+
+@43.11.0
+This tactic makes our plots succeed far more easily. Let each of you put it to good use!
+
+@43.11.1
+A fine scheme indeed. Success comes more easily now. We must put it to good use.
+
+@43.11.2
+Make the fullest use of plots in this battle. Do not let it go to waste!
+
+@43.11.4
+Thanks to this fine scheme, every plot succeeds more easily. Put it to good use.
+
+@43.11.5
+Make the fullest use of plots in the fighting. Do not let it go to waste!
+
+@43.12.0
+Dragon boats move over the water as they please. Surround the enemy with skill and open the attack.
+
+@43.12.1
+A battle on the water, won by the nimble dragon boats: that is how we break the enemy.
+
+@43.12.2
+This time we use dragon boats, made for fighting on the water. Lure the enemy onto the water.
+
+@43.12.3
+Dragon boats move over the water as they please. Surround the enemy and destroy them!
+
+@43.12.4
+A battle on the water, won by the nimble dragon boats: that is how we break the enemy!
+
+@43.12.5
+This time we use dragon boats, made for naval battle. Strike the enemy on the water!
+
+@43.13.0
+The enemy's traps will not work now. All troops may advance freely!
+
+@43.13.1
+We advance and destroy the enemy's traps as we go. All units, destroy every trap you find!
+
+@43.13.2
+There seem to be traps hidden everywhere. Dig them out one by one and destroy them as we advance!
+
+@43.13.3
+The enemy's traps have been destroyed and are useless. All troops may advance freely.
+
+@43.13.4
+We march and destroy the enemy's traps as we go. All units, destroy every trap you find!
+
+@43.13.5
+There seem to be traps hidden everywhere. Dig every one of them out and destroy them as we advance!
+
+@43.14.0
+This time we hold the castle. We have strong walls to defend us. Do not be rash; wait for the chance to win!
+
+@43.14.1
+With walls as strong as these, holding the castle is easy. Let no enemy soldier inside!
+
+@43.14.2
+The walls are strong and easy to defend. The enemy will be helpless when they storm them. Then we strike back!
+
+@43.14.3
+This time we hold the castle. We have strong walls to keep the enemy out. Do not be rash; wait for the chance to win!
+
+@43.15.0
+With {0561} in command of the battle, how am I to show my ability!
+
+@43.15.1
+With {0561} in command, there is nothing to hope for.
+
+@43.15.2
+{0561} as commander... That does not set my mind at ease. I must rely on my own wits.
+
+@43.15.3
+With {0561} in command of the battle, I cannot show my ability.
+
+@43.15.5
+{0561} as commander... That does not set my mind at ease. I must rely on my own wits after all!
+
+@43.16.0
+This battle takes our whole army. {00e0:"N"} is my rival in it: he must not take the first honors.
+
+@43.16.1
+We cannot leave the credit to {00e0:"N"}'s unit. As if we would fall behind them!
+
+@43.16.2
+We must not lose to {00e0:"N"}'s unit. Give it all you have, everyone!
+
+@43.16.3
+This is a battle of great armies. {00e0:"N"} is my rival in it: he must not take the first honors.
+
+@43.16.4
+We cannot give the credit away to {00e0:"N"}'s unit. As if we would fall behind them!
+
+@43.16.5
+We must not lose to {00e0:"N"}'s army. Give it all you have, everyone!
+
+@43.17.0
+With {00e0:"N"}'s unit here, I feel sure of myself. Let us fight with our lives at stake!
+
+@43.17.1
+{055b}! Let us show them what we can do.
+
+@43.17.2
+{055b}! Let us destroy the enemy hand in hand!
+
+@43.17.3
+With {00e0:"N"}'s army here, I feel sure of myself. Let us fight with our lives at stake!
+
+@43.17.4
+{055b}, let us show them what we can do.
+
+@43.17.5
+{055b}, let us destroy the enemy hand in hand!
+
+@43.18.0
+The relations between officers affect the morale of each unit.
+

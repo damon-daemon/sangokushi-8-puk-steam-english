@@ -1,0 +1,117 @@
+@219.0.0
+Officer {00ce:"N"}, afterwards
+
+@219.0.1
+This unification could not have been won without your service, {055b}.
+
+@219.0.2
+I thank you.
+
+@219.0.3
+It is the highest honor to me.
+
+@219.0.4
+The past shows it many times: keeping a state prosperous for long takes far more toil than founding one.
+
+@219.0.5
+Above all, our dealings with foreign lands need more care than ever before.
+
+@219.0.6
+I leave all foreign negotiations to you, {055b}.
+
+@219.0.7
+Only you can carry out this task. I count on you.
+
+@219.0.8
+Yes! However hard the situation, I will find a way through.
+
+@219.0.9
+Then put your talents to work at once, {055b}.
+
+@219.0.10
+While our state puts domestic affairs first, the growth of our arms may suffer.
+
+@219.0.11
+The powers abroad may take that chance to attack us.
+
+@219.0.12
+You must prepare in advance to guard against invasion by our neighbors.
+
+@219.0.13
+Understood. You shall have good news within a few days.
+
+@219.0.14
+Good. I count on you.
+
+@219.0.15
+Master, the neighboring states seem to be preparing for war!
+
+@219.0.16
+What? Was peace not only just won?
+
+@219.0.17
+No, that is... They are not coming to attack us. It seems to be a war among the neighboring states.
+
+@219.0.18
+That too is strange... Their aim should be our state.
+
+@219.0.19
+...Could it be a scheme?
+
+@219.0.20
+I can think of only one man who would use such a scheme.
+
+@219.0.21
+{00ce:"N"}!
+
+@219.0.22
+Indeed. It can be no one else.
+
+@219.0.23
+{055b}, the whole town is talking about you.
+
+@219.0.24
+What method did you use?
+
+@219.0.25
+I made the kings of each state suspect one another and fall to fighting.
+
+@219.0.26
+For the time being, the neighboring states will hold each other in check.
+
+@219.0.27
+So they will have no strength to spare for our state.
+
+@219.0.28
+You truly have a silver tongue, to make them believe it so easily.
+
+@219.0.29
+Not so. I spoke for dear life, so that they would not think it served our state.
+
+@219.0.30
+Oh, admirable. Your cunning is beyond all praise.
+
+@219.0.31
+If I ever made an enemy of you, {055b}, even this state would go to ruin.
+
+@219.0.32
+Never.
+
+@219.0.33
+I am your subject forever, {055b}, and will serve China with all my loyalty!
+
+@219.0.34
+Good. I will rely on you in the days to come as well.
+
+@219.0.36
+Through the scheme of {00ce:"N"}, the surrounding states went to war with one another.
+
+@219.0.37
+China, meanwhile, was of one mind. It strengthened its government and its arms, and its power became firm as rock.
+
+@219.0.38
+{00ce:"N"} went on to make full use of a gift for diplomacy, and several times saved China from peril.
+
+@219.0.39
+The merits and cunning of {00ce:"N"} were known to all, at home and abroad, and later ages still told of them with awe.
+

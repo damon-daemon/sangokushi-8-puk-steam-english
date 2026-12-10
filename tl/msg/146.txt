@@ -1,0 +1,54 @@
+@146.0.0
+{00ce:"N"}, a man who calls himself a representative of the people asks to see you.
+
+@146.0.1
+{00ce:"N"}, I am most grateful that you have granted me this audience.
+
+@146.0.2
+I hear you have urgent business with me. What is it?
+
+@146.0.3
+The truth is, some days ago bandits raided our village and wrecked the farm roads.
+
+@146.0.4
+We need 1000 gold to repair the roads. We beg you to lend us a hand, my lord.
+
+@146.0.5
+The truth is, our old irrigation canal has broken down. We cannot water the dry fields and are at our wits' end.
+
+@146.0.6
+Could you grant us 1000 gold to repair the canal, my lord?
+
+@146.0.7
+The truth is, here in {008e:"N"} there are many orphans who lost their parents to the fighting.
+
+@146.0.8
+They are pitiful indeed, so we wish to build an orphanage for those children.
+
+@146.0.9
+We beg you to lend us a hand, my lord, and grant 1000 gold.
+
+@146.0.10
+Please grant our request, my lord.
+
+@146.0.11
+{00ce:"N"},{R}give them 1000 gold?{R}Agree{R}Refuse
+
+@146.0.12
+Very well. For the people, it is only right.
+
+@146.0.13
+You will help us, my lord? Thank you! Thank you!
+
+@146.0.14
+{00ce:"N"}'s Fame rose by 300.
+
+@146.0.15
+It is not that I fail to understand you. But unluckily, I have no gold to spare for you now.
+
+@146.0.16
+...Is that so? That is a great pity.
+
+@146.0.17
+The people's representative left.
+

@@ -1,0 +1,60 @@
+@132.0.0
+One night a civil official in the service of {00ce:"N"} called at the residence of {00ce:"N"}.
+
+@132.0.1
+You come all this way at such an hour. What is this about?
+
+@132.0.2
+{00ce:"N"} now holds vast lands, and the Imperial Seal as well.
+
+@132.0.3
+Today, when the authority of the Han has waned, {00ce:"N"} would do well to follow Heaven's mandate and take the throne.
+
+@132.0.4
+This is the perfect moment, my lord, to make the land your own.
+
+@132.0.5
+Today, when the Han has perished, {00ce:"N"} would do well to follow Heaven's mandate and take the throne.
+
+@132.0.6
+This is the perfect moment, my lord, to make the land your own.
+
+@132.0.7
+What!? ...But is that not too hasty?
+
+@132.0.8
+After all, so weighty a matter should be decided only after consulting the other senior ministers.
+
+@132.0.9
+No, this is for {00ce:"N"} alone to decide.
+
+@132.0.10
+The other ministers can be consulted afterwards. First, my lord, please decide!
+
+@132.0.11
+{00ce:"N"},{R}take the throne as Emperor?{R}Take the throne{R}Do not
+
+@132.0.12
+Indeed. Now is the time to use the Imperial Seal and show my power.
+
+@132.0.13
+Hold the enthronement at once. The dynasty shall be named "{01d7:01000000}". I will become Emperor.
+
+@132.0.14
+Go and make ready at once!
+
+@132.0.16
+In Month {01dd} of {01dc}, {00ce:"N"} of {008e:"N"} took the title of Emperor.
+
+@132.0.17
+{00ce:"N"} named the dynasty "{01d7:01000000}".
+
+@132.0.18
+{00ce:"N"}'s Fame rose by 1000.
+
+@132.0.19
+No, the time has not yet come.
+
+@132.0.20
+Lest the other ministers misunderstand, do not speak of this again.
+

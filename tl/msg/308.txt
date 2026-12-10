@@ -1,0 +1,90 @@
+@308.0.0
+{00ce:"N"}'s child {00d0:"N"} will soon turn eleven.
+
+@308.0.1
+One day...
+
+@308.0.2
+Oh, {00d0:"N"}, so here you are.
+
+@308.0.5
+Ah, {055b}, you have come at just the right time.
+
+@308.0.6
+I was studying the pine tree.
+
+@308.0.7
+The pine tree? Hmm...
+
+@308.0.8
+This pine does not look unusual in the least...
+
+@308.0.13
+That is true.
+
+@308.0.14
+But I feel that a pine tree stands for human life.
+
+@308.0.15
+That shape of its own...
+
+@308.0.16
+...shows the will to stand bravely against every hardship.
+
+@308.0.21
+Mm. To think so much at the sight of a single pine tree...
+
+@308.0.22
+{00d0:"N"} has grown up.
+
+@308.0.23
+You truly surprise me.
+
+@308.0.24
+Mm. To think so much at the sight of this pine tree...
+
+@308.0.29
+How wonderful.
+
+@308.0.30
+Now, this is a rare chance.
+
+@308.0.33
+Taking this chance...{R}Let us take a walk{R}Let us talk of the future{R}Let us chat about pines{R}Let us talk of pine's uses
+
+@308.0.34
+We have not walked together for a long time. Let us take a stroll.
+
+@308.0.37
+Yes, {055b}.
+
+@308.0.39
+{00ce:"N"} and {00d0:"N"} took a walk together.
+
+@308.0.40
+Let us talk about your future, {00d0:"N"}.
+
+@308.0.45
+{00ce:"N"} and {00d0:"N"} talked freely about the future.
+
+@308.0.46
+Let us chat about pine trees.
+
+@308.0.47
+Pine, bamboo and plum are called the Three Friends of Winter.
+
+@308.0.48
+They stand for sanctity, prosperity and elegance...
+
+@308.0.57
+{00ce:"N"} told {00d0:"N"} the lore of the pine tree.
+
+@308.0.58
+Let us talk about the uses of pine.
+
+@308.0.59
+Pine is a very useful timber...
+
+@308.0.66
+{00ce:"N"} explained the many uses of pine to {00d0:"N"}.
+

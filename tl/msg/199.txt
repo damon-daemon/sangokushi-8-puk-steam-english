@@ -1,0 +1,42 @@
+@199.0.0
+One day {00ce:"N"} called on {00cf:"N"} at the latter's invitation.
+
+@199.0.1
+Welcome, {055b}. I hear you routed the enemy splendidly the other day.
+
+@199.0.2
+Not at all. To be of service to you, {055b}, matters more to me than anything.
+
+@199.0.3
+It was nothing. For me that is no great feat.
+
+@199.0.4
+I am honored by your praise.
+
+@199.0.5
+These days the enemy loses heart before the fight at the mere sound of your name.
+
+@199.0.6
+As long as we have you, {055b}, {01d7:01000000} will be safe.
+
+@199.0.7
+For your deeds, here is a small token of my thanks. Please accept it.
+
+@199.0.8
+{00ce:"N"} received 1000 gold.
+
+@199.0.9
+Thank you. From now on I will fight for you, {055b}, without regard for my life.
+
+@199.0.10
+Mm, I am counting on you.
+
+@199.0.11
+{00ce:"N"}'s Fame rose by 300.
+
+@199.0.12
+{00ce:"N"} learned the skill "Majesty".
+
+@199.0.13
+{00ce:"N"}'s Fame rose by 300.
+

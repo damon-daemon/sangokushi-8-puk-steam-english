@@ -1,0 +1,168 @@
+@91.0.0
+View the situation in 202?
+
+@91.0.2
+In the 5th year of Jian'an (200), Yuan Shao, master of Hebei, marched south in force and challenged Cao Cao, protector of the Emperor.
+
+@91.0.3
+Yuan Shao's army, superior in numbers, held every advantage at the start. But at the "Battle of Guandu" Cao Cao's army raided its food depot, and it suffered a crushing defeat.
+
+@91.0.4
+After the defeat Yuan Shao strove to rebuild his army, until the strain made him ill. He died of sickness in Month 5 of the 7th year of Jian'an (202).
+
+@91.0.5
+On Yuan Shao's sudden death, his third son Yuan Shang became his successor.
+
+@91.0.6
+But the eldest son, Yuan Tan in Qingzhou, would not bow to his younger brother, and the two began to fight over the succession.
+
+@91.0.7
+In Runan, Liu Bei regrouped his followers and set out against the capital Xuchang.
+
+@91.0.8
+But Cao Cao struck first and defeated him. Runan was lost as well, and he took refuge with Liu Biao of Jingzhou.
+
+@91.0.9
+Then Cao Cao began to march north against the divided house of Yuan.
+
+@91.0.10
+Yuan Shang and Yuan Tan quickly broke off their fight, but the rift ran too deep for them to stand together against the enemy.
+
+@91.0.11
+The noble house of Yuan had lost its great ruler Yuan Shao. Under Cao Cao's attack and torn from within, it set out on the road to ruin.
+
+@91.0.12
+{055b}, you come at a good time.
+
+@91.0.13
+{055b}, I cannot thank you enough for taking in a beaten man like me.
+
+@91.0.14
+Not at all. You and I both bear the name Liu.
+
+@91.0.15
+I have long wished to meet you.
+
+@91.0.16
+Now, {055b}, I would have you guard a vital point of my Jingzhou. Will you agree?
+
+@91.0.17
+{055b}, that will not do.
+
+@91.0.18
+To let Liu Bei, a guest officer, guard a vital point is sure to anger your retainers.
+
+@91.0.19
+General Cai Mao is quite right.
+
+@91.0.20
+I think it better to send {0561} to Xinye to guard the north.
+
+@91.0.21
+Mm. If you guard Xinye, {055b}, Jingzhou will be all the more secure.
+
+@91.0.22
+Well then, are you willing to go to Xinye?
+
+@91.0.23
+Give me a place to set my feet, and anywhere will do.
+
+@91.0.24
+We will gladly take up our post in Xinye.
+
+@91.0.25
+Oh, is that so? Then I leave Cao Cao to you.
+
+@91.0.27
+Feng Ji, what did my brother say?
+
+@91.0.28
+Lord Yuan Tan proposes a truce for now, to guard against Cao Cao's march north.
+
+@91.0.29
+Once Cao Cao is driven back, the succession can be discussed again.
+
+@91.0.30
+The fool! What is there still to discuss about the succession!
+
+@91.0.31
+{055b}, why not agree to his demand for now?
+
+@91.0.32
+If we can make Lord Yuan Tan fight Cao Cao, is that not to our gain?
+
+@91.0.33
+Mm, an excellent plan. Good, we will do just that!
+
+@91.0.34
+Qingzhou goes to my brother Yuan Tan. We hold Jizhou and Bingzhou against Cao Cao's army.
+
+@91.0.35
+Gao Gan, Bingzhou is yours. Cao Cao must never break in!
+
+@91.0.37
+As for my brother Yuan Xi, he need only raise soldiers in Youzhou and send them to the front.
+
+@91.0.39
+Just you wait, Cao Cao. Once I, Yuan Shang, have succeeded my father, you will not gloat so!
+
+@91.0.40
+That cursed Yuan Shang! This is an outrage!
+
+@91.0.41
+What does Lord Yuan Shang say?
+
+@91.0.42
+He says he leaves Qingzhou to us, to bar Cao Cao's way north.
+
+@91.0.43
+That wretch already takes himself for the heir of the house of Yuan!
+
+@91.0.44
+Would it not be well to do as he says for now?
+
+@91.0.45
+To face Cao Cao's great army alone would be hard for us.
+
+@91.0.46
+If Lord Yuan Shang goes and fights Cao Cao, both sides will take losses. That suits us perfectly.
+
+@91.0.47
+...Mm, true. Good, we will listen to him for the time being!
+
+@91.0.48
+We too must gather our forces and bar Cao Cao's way north.
+
+@91.0.49
+Cao Cao may attack as soon as tomorrow. Go and ready men and horses!
+
+@91.0.50
+It seems Yuan Shao's worthless sons have stopped fighting each other.
+
+@91.0.51
+So it appears. But Yuan Shang and Yuan Tan will surely never yield to one another.
+
+@91.0.52
+Even if they join hands, they will not truly work together.
+
+@91.0.53
+More worrying than that is Liu Bei, who fled to Jingzhou.
+
+@91.0.54
+They say Liu Biao has ceded Xinye to Liu Bei.
+
+@91.0.55
+Should Liu Bei and Liu Biao join forces, that would be something of a nuisance.
+
+@91.0.56
+Mm. Xiahou Dun, stay in Runan and keep watch on Liu Bei!
+
+@91.0.57
+Yes, as you command.
+
+@91.0.58
+Good! The rest of you, go on preparing for the march north.
+
+@91.0.59
+Yuan Shao is dead and victory is surely ours. Let us take Hebei in one stroke!
+

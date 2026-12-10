@@ -1,0 +1,33 @@
+@312.0.0
+It was the summer when {00ce:"N"}'s child {00d0:"N"} was 4.
+
+@312.0.1
+Then, one day...
+
+@312.0.2
+How is {00d0:"N"}? Doing well?
+
+@312.0.3
+Growing up healthy, and full of life every single day.
+
+@312.0.4
+Ah, growing up healthy. I can feel it so clearly: stronger and healthier with every day.
+
+@312.0.5
+This is what the future will bring.
+
+@312.0.7
+Outlook{R}WAR: {01d7:00000000}{R}INT: {01d7:01000000}
+
+@312.0.8
+Outlook{R}POL: {01d7:02000000}{R}CHA: {01d7:03000000}
+
+@312.0.9
+That is how it looks.
+
+@312.0.10
+That is it.
+
+@312.0.11
+Is that so? I look forward to it very much.
+

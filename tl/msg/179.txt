@@ -1,0 +1,51 @@
+@179.0.0
+One night, a strange merchant came to {00ce:"N"}'s house.
+
+@179.0.1
+{00ce:"N"}, I have a favor to ask. Could you help me?
+
+@179.0.2
+Speak. What is it?
+
+@179.0.3
+A few days ago my son stole tax money and was found out.
+
+@179.0.4
+He is in prison now. {00ce:"N"}, could you find a way to have him released?
+
+@179.0.5
+If it can be done, I will give you 3000 gold in thanks.
+
+@179.0.6
+{00ce:"N"},{R}accept the bribe?{R}Accept the bribe{R}Drive him away
+
+@179.0.7
+Very well. Leave a matter like this to me!
+
+@179.0.8
+Tomorrow I will quietly let him go.
+
+@179.0.9
+As expected of {00ce:"N"}: I judged you rightly. I will repay this kindness.
+
+@179.0.10
+It is little, but please accept this.
+
+@179.0.11
+{00ce:"N"} took 3000 gold and released the merchant's son, who had broken the law.
+
+@179.0.12
+Did you think I would allow such lawbreaking!? Get out at once!
+
+@179.0.13
+Dawdle any longer and I will throw you into prison together with your son.
+
+@179.0.14
+Eek! Please let me off!
+
+@179.0.15
+{00ce:"N"} drove the merchant away.
+
+@179.0.16
+{00ce:"N"}'s Fame rose by 50.
+

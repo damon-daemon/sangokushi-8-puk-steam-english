@@ -1,0 +1,33 @@
+@163.0.0
+A man calling himself a caravan leader came from the far south to {00ce:"N"}'s residence in {008e:"N"}.
+
+@163.0.1
+{00ce:"N"}, congratulations on the pacification of Nanzhong. It is truly a joyous thing.
+
+@163.0.2
+Ha ha, even you say so.
+
+@163.0.3
+{s}I thank you!
+
+@163.0.4
+{s}It is indeed a happy thing.
+
+@163.0.5
+Thanks to you, we people of the south can now pass through these lands to trade without fear.
+
+@163.0.6
+As a token of our thanks, we present you with mounts called "elephants".
+
+@163.0.7
+From now on they can aid Your Excellency in battle as "Elephants".
+
+@163.0.8
+Ah! That is truly wonderful! They will surely add to our might in battle!
+
+@163.0.9
+I could ask for nothing better. Splendid! In battle we shall be unstoppable!
+
+@163.0.10
+{00ce:"N"}'s force can now form "Elephants".
+

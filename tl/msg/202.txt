@@ -1,0 +1,387 @@
+@202.0.0
+{055b}, I am deeply grateful that you have troubled to come when you are so busy.
+
+@202.0.1
+Think nothing of it. Now, Wang Yun, was there not someone you wanted me to meet?
+
+@202.0.2
+Lord Fengxian, it has been a long time.
+
+@202.0.3
+...Diao Chan!? What are you doing here?
+
+@202.0.4
+After you left for the capital, Lord Fengxian, bandits raided our home village, and I could only wander from place to place.
+
+@202.0.5
+It was then that Lord Wang Yun rescued me and took me in.
+
+@202.0.6
+I heard that you and Diao Chan come from the same village and felt you must meet, so I invited you.
+
+@202.0.7
+Ah, so that is it. You have my thanks.
+
+@202.0.8
+Whatever happened, Diao Chan, I am so glad you are safe.
+
+@202.0.9
+I went back to our village some time ago. It had become a desolate place, and I have worried about you ever since.
+
+@202.0.10
+Thank you for saying so, Lord Fengxian... To see how you have risen gives me heart too.
+
+@202.0.11
+But now you belong to the Chancellor's household, Lord Fengxian, and I feel awed even to meet you.
+
+@202.0.12
+What are you saying, Diao Chan? Could rank ever stand between you and me?
+
+@202.0.13
+You have grown even more beautiful. I hardly knew you.
+
+@202.0.14
+I have never seen a woman as beautiful as you.
+
+@202.0.15
+I see you two are fond of each other. What do you say, {055b}? Why not take Diao Chan as your wife?
+
+@202.0.16
+Lord Lu Bu,{R}will you take Diao Chan as your wife?{R}Marry her{R}Decline
+
+@202.0.17
+I could ask for nothing better. But... what does Diao Chan say?
+
+@202.0.18
+If you will have me, Lord Fengxian, I wish to be at your side.
+
+@202.0.19
+Ah... ah, truly?
+
+@202.0.20
+Wang Yun, you brought the two of us together. I thank you once more.
+
+@202.0.21
+It is nothing. If I have been of help to you, {055b}, I am greatly honored.
+
+@202.0.22
+I entrust Diao Chan to you, General.
+
+@202.0.23
+Mm, I understand.
+
+@202.0.24
+Diao Chan, from now on I will protect you. Let us grow old together.
+
+@202.0.25
+Yes. I will always be at your side, Lord Fengxian.
+
+@202.0.26
+So Lu Bu brought Diao Chan home and held a grand wedding.
+
+@202.0.27
+No. I live amid war and may lose my life at any moment.
+
+@202.0.28
+Diao Chan has already lost her family. I could not bear for her to lose a husband as well.
+
+@202.0.29
+Lord Fengxian...
+
+@202.0.30
+Wang Yun, I leave Diao Chan to you. Find her a good husband.
+
+@202.0.31
+I understand. I am sorry to have caused you such concern.
+
+@202.0.32
+Diao Chan, take care of yourself.
+
+@202.0.33
+You too, Lord Fengxian, please take good care. I wish you good fortune, General.
+
+@202.0.34
+Ah, {055b}, welcome.
+
+@202.0.35
+Lord Wang Yun, what is the matter?
+
+@202.0.36
+You said there was someone who wished to see me...
+
+@202.0.37
+Lord Fengxian, it has been a long time.
+
+@202.0.38
+...Diao Chan!? What are you doing here?
+
+@202.0.39
+After you left for the capital, Lord Fengxian, bandits raided our home village, and I could only wander from place to place.
+
+@202.0.40
+It was then that Lord Wang Yun helped me and took me in.
+
+@202.0.41
+I heard that you and Diao Chan come from the same village, so I have brought you together.
+
+@202.0.42
+So that is it. You have my thanks.
+
+@202.0.43
+Whatever happened, I am so glad you are safe, Diao Chan.
+
+@202.0.44
+I went back to our village afterwards. It was desolate everywhere, and I have worried about you ever since.
+
+@202.0.45
+Thank you for saying so... To see how you have risen, Lord Fengxian, gives me heart too.
+
+@202.0.46
+But now you belong to the Chancellor's household, Lord Fengxian, and I feel awed even to meet you like this.
+
+@202.0.47
+What are you saying, Diao Chan? Could rank ever stand between you and me?
+
+@202.0.48
+You have grown even more beautiful. I hardly knew you.
+
+@202.0.49
+I have never seen a woman as beautiful as you.
+
+@202.0.50
+I see you are fond of each other!
+
+@202.0.51
+What do you say, Lord Lu Bu? Why not take Diao Chan as your wife? I will be the matchmaker.
+
+@202.0.52
+Lord Lu Bu,{R}will you take Diao Chan as your wife?{R}Marry her{R}Decline
+
+@202.0.53
+I could ask for nothing better. But... what does Diao Chan say?
+
+@202.0.54
+If you will have me, Lord Fengxian, I wish to be at your side.
+
+@202.0.55
+Ah... ah, truly?
+
+@202.0.56
+Lord Wang Yun, thank you for bringing the two of us together. I will never forget this kindness.
+
+@202.0.57
+Not at all. Only a hero of the realm is worthy of such a beauty.
+
+@202.0.58
+May your deeds grow greater still, General.
+
+@202.0.59
+Good. I, Lu Bu, am yours to command, Lord Wang Yun, with my life.
+
+@202.0.60
+Diao Chan, from now on I will protect you. Let us grow old together.
+
+@202.0.61
+Yes. I too will always be at your side, Lord Fengxian.
+
+@202.0.62
+So, with Wang Yun as matchmaker, Lu Bu brought Diao Chan home and held a grand wedding ceremony.
+
+@202.0.63
+Forgive me. I live by the sword and may lose my life at any moment.
+
+@202.0.64
+Diao Chan has already lost her family. I could not bear for her to lose a husband as well.
+
+@202.0.65
+I thank you for your kindness, and I am sorry.
+
+@202.0.66
+I ask you, Lord Wang Yun, to find Diao Chan a suitable husband.
+
+@202.0.67
+Lord Fengxian...
+
+@202.0.68
+Very well! I understand your mind and will not press you.
+
+@202.0.69
+I will see that Diao Chan is cared for.
+
+@202.0.71
+Diao Chan, I wish you happiness.
+
+@202.0.72
+You too, Lord Fengxian, please take good care. I wish you good fortune, General.
+
+@202.0.73
+Ah, {055b}, forgive me for summoning you.
+
+@202.0.74
+{055b}, what is it? I hear someone wishes to see me...
+
+@202.0.75
+Lord Fengxian, it has been a long time.
+
+@202.0.76
+...Diao Chan!? What are you doing here?
+
+@202.0.77
+After you left for the capital, Lord Fengxian, bandits raided our home village, and I could only wander from place to place.
+
+@202.0.78
+It was then that Lord Wang Yun kindly helped me and took me in.
+
+@202.0.79
+I heard that you and Diao Chan come from the same village, so I arranged for you to meet.
+
+@202.0.80
+I am most grateful. You have my thanks.
+
+@202.0.81
+Whatever happened, I am so glad you are safe, Diao Chan.
+
+@202.0.82
+I went back to our village afterwards. It was desolate everywhere, so I have worried about you ever since.
+
+@202.0.83
+Thank you for saying so... To see how you have risen, Lord Fengxian, gives me heart as well.
+
+@202.0.84
+But now you belong to the Chancellor's household, Lord Fengxian, and even meeting you like this fills me with awe.
+
+@202.0.85
+What are you saying, Diao Chan? Could rank ever stand between you and me?
+
+@202.0.86
+You have grown even more beautiful. I hardly knew you.
+
+@202.0.87
+I have simply never seen a beauty like you.
+
+@202.0.88
+You two are fond of each other!
+
+@202.0.89
+What do you say, {055b}? Why not take Diao Chan as your wife?
+
+@202.0.90
+Lord Lu Bu,{R}will you take Diao Chan as your wife?{R}Marry her{R}Decline
+
+@202.0.91
+I could ask for nothing better. But... what does Diao Chan say?
+
+@202.0.92
+If you will have me, Lord Fengxian, I wish to stay at your side.
+
+@202.0.93
+Ah... ah, truly?
+
+@202.0.94
+I owe all this to you, {055b}. I will never forget this kindness.
+
+@202.0.95
+Diao Chan, from now on I will protect you. Let the two of us grow old together.
+
+@202.0.96
+Yes. I too will always be at your side, Lord Fengxian.
+
+@202.0.97
+So, with Wang Yun as matchmaker, Lu Bu brought Diao Chan home and held a grand wedding ceremony.
+
+@202.0.98
+No. I live amid war and may lose my life at any moment.
+
+@202.0.99
+Diao Chan has already lost her family. I could not bear for her to lose a husband as well.
+
+@202.0.100
+Lord Fengxian...
+
+@202.0.101
+{055b}, I leave Diao Chan in your care. Find her a good husband.
+
+@202.0.103
+Diao Chan, take good care of yourself.
+
+@202.0.104
+You too, Lord Fengxian, please take good care. I wish you good fortune, General.
+
+@202.0.105
+Ah, Lord Lu Bu, forgive me for summoning you.
+
+@202.0.106
+{055b}, what is it? I hear someone wishes to see me?
+
+@202.0.107
+Lord Fengxian, it has been a long time.
+
+@202.0.108
+...Diao Chan!? What are you doing here?
+
+@202.0.109
+After you left for the capital, Lord Fengxian, bandits raided our home village, and I could only wander here and there.
+
+@202.0.110
+It was then that Lord Wang Yun kindly helped me and took me in.
+
+@202.0.111
+I heard that you and Diao Chan come from the same village, so I arranged for you to meet.
+
+@202.0.112
+I am most grateful. You have my thanks.
+
+@202.0.113
+Whatever happened, I am so glad you are safe, Diao Chan.
+
+@202.0.114
+I went back to our village some time ago. It was desolate everywhere, so I have worried about you ever since.
+
+@202.0.115
+Thank you for saying so... To see how you have risen, Lord Fengxian, gives me heart too.
+
+@202.0.116
+Only, now you belong to the Chancellor's household, Lord Fengxian, and even meeting you like this fills me with awe.
+
+@202.0.117
+What are you saying, Diao Chan? Could rank ever stand between you and me?
+
+@202.0.118
+You have grown even more beautiful. I hardly knew you.
+
+@202.0.119
+I have never seen a woman as beautiful as you.
+
+@202.0.120
+It seems you two are fond of each other!
+
+@202.0.121
+What do you say, Lord Lu Bu? Why not take Diao Chan as your wife?
+
+@202.0.122
+I could ask for nothing better. But what does Diao Chan say?
+
+@202.0.123
+If you will have me, Lord Fengxian, I wish to stay at your side.
+
+@202.0.124
+Ah... ah, truly?
+
+@202.0.125
+Then on a lucky day I will have Diao Chan call at your residence.
+
+@202.0.126
+I do not know how to thank you. I shall await that day.
+
+@202.0.127
+Lu Bu and Diao Chan were betrothed.
+
+@202.0.128
+Lu Bu took Diao Chan as his wife.
+
+@202.0.129
+Lu Bu's Fame rose by 100.
+
+@202.0.130
+Lu Bu refused the marriage with Diao Chan.
+

@@ -1,0 +1,54 @@
+@224.0.1
+With China unified, a new age has begun.
+
+@224.0.2
+The cities, too, are entering a new age.
+
+@224.0.3
+Devote yourself to bringing the city to life, and make it a place where people can live and work in peace.
+
+@224.0.4
+I am grateful for your concern, but...
+
+@224.0.5
+My dream was to give what little strength I have for the peace of this land.
+
+@224.0.6
+Now that an age of peace has come, I have nothing left to wish for.
+
+@224.0.7
+You mean to resign?
+
+@224.0.8
+What will you do after you resign?
+
+@224.0.9
+I mean to return home for a while, rest, and think about the future.
+
+@224.0.10
+...I understand. So be it!
+
+@224.0.11
+I am proud to have served under you.
+
+@224.0.12
+Passing my days with books like this is pleasant enough.
+
+@224.0.13
+But knowledge from books alone cannot satisfy a strong curiosity.
+
+@224.0.14
+I want to see this history with my own eyes and feel it for myself.
+
+@224.0.15
+I shall travel. Now that I am a free man, there is no better chance.
+
+@224.0.16
+{00ce:"N"} set out on the second journey of his life, touring the famous sites of every province.
+
+@224.0.17
+His travels over, he returned to the village and told the tales of the road to the people who gathered to hear him.
+
+@224.0.18
+{00ce:"N"} resolved to make it his duty to tell people what he had seen and heard on the way.
+

@@ -1,0 +1,81 @@
+@282.0.0
+Cao Cao marches west
+
+@282.1.0
+Zhuge Liang marches north
+
+@282.2.0
+Lu Xun's wits win Jingzhou
+
+@282.3.0
+The war god returns to great battles
+
+@282.4.0
+Battle of Yangping Pass
+
+@282.5.0
+Battle of Mount Dingjun
+
+@282.6.0
+Battle of Jiameng Pass
+
+@282.7.0
+Battle of the Han River
+
+@282.8.0
+Battle of Jiange
+
+@282.9.0
+Battle of Chang'an
+
+@282.10.0
+Battle of Mount Tiandang
+
+@282.11.0
+Battle of Chengdu
+
+@282.12.0
+Battle of Mount Fengming
+
+@282.13.0
+Battle of Tianshui
+
+@282.14.0
+Battle of Mount Qi
+
+@282.15.0
+Retreat from Hanzhong
+
+@282.16.0
+Battle of Jieting
+
+@282.18.0
+Battle of the Wuzhang Plains
+
+@282.20.0
+Battle of Jingzhou
+
+@282.21.0
+Battle of Shangyong
+
+@282.22.0
+Battle of Maicheng
+
+@282.23.0
+Battle of Xiling
+
+@282.24.0
+Battle of Yiling
+
+@282.25.0
+Battle of Jiangling
+
+@282.26.0
+Battle of Baidi
+
+@282.27.0
+Battle of Fancheng
+
+@282.32.0
+Battle of Hefei
+

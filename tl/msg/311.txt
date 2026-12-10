@@ -1,0 +1,204 @@
+@311.0.0
+{00ce:"N"}'s child {00d0:"N"} will soon turn fourteen.
+
+@311.0.2
+How has {00d0:"N"} been of late? In good health?
+
+@311.0.5
+Mm, in the best of health.
+
+@311.0.6
+{00d0:"N"} will be fifteen next year.
+
+@311.0.7
+Already a fine adult.
+
+@311.0.8
+Mm, in very good health.
+
+@311.0.12
+How time flies.
+
+@311.0.17
+Yes. It feels like only yesterday we had a little child...
+
+@311.0.18
+...and in the blink of an eye, a grown-up stands before us.
+
+@311.0.19
+Mm. It feels like only yesterday we had a little child...
+
+@311.0.21
+There is less and less left that we can teach that child.
+
+@311.0.22
+From here on, the learning must be done alone.
+
+@311.0.27
+Yes...
+
+@311.0.28
+But what path will this child wish to choose?
+
+@311.0.31
+Which path do you think it will be?{R}Surely the path of valor{R}Surely the path of strategy{R}Surely the path of statecraft{R}Surely the path of virtue
+
+@311.0.32
+Which path do you think it will be?{R}The path of valor, surely{R}The path of strategy, surely{R}The path of statecraft, surely{R}The way of virtue, surely
+
+@311.0.33
+This child has loved the martial arts from an early age.
+
+@311.0.34
+So the choice will surely be the path of valor.
+
+@311.0.39
+Mm. Whichever path this child chooses, it will be walked well.
+
+@311.0.40
+Our son is our pride.
+
+@311.0.41
+Our daughter is our pride.
+
+@311.0.45
+Yes, I think so too.
+
+@311.0.46
+Our child will surely become an officer of great prowess.
+
+@311.0.49
+Yes, and this child has a keener mind than most.
+
+@311.0.50
+One day our child will surely be a famed general, versed in tactics and strategy.
+
+@311.0.53
+Yes, and this child seems to take a great interest in politics.
+
+@311.0.54
+One day our child will surely be a person of broad vision, versed in both policy and strategy.
+
+@311.0.56
+One day our child will surely be a person of broad vision, versed in policy and strategy.
+
+@311.0.57
+Yes, and this child is of outstanding character.
+
+@311.0.58
+Our child will surely become a brave general, loyal and true.
+
+@311.0.61
+This child has been quick-witted from an early age.
+
+@311.0.62
+This child will surely become a fine sage.
+
+@311.0.67
+Mm. Whichever path this child chooses will be a good fit.
+
+@311.0.70
+Mm. Whichever path that child chooses will be a good fit.
+
+@311.0.71
+For our son is our pride.
+
+@311.0.72
+For our daughter is our pride.
+
+@311.0.73
+Yes, and besides, this child is strong in the martial arts.
+
+@311.0.77
+Yes, I believe so too.
+
+@311.0.78
+By wit, our child will surely break through every hardship and open a new age.
+
+@311.0.81
+Yes, and this child seems to be very interested in politics.
+
+@311.0.82
+One day our child will surely excel in the art of ordering the realm and aiding the people.
+
+@311.0.86
+I trust that cleverness will be put to use for the people.
+
+@311.0.89
+That child has taken an unusual interest in the affairs of the world from an early age.
+
+@311.0.90
+The path of statecraft is the one that truly fits.
+
+@311.0.95
+Yes. Whichever path is chosen will be a good fit.
+
+@311.0.98
+Yes. Whichever path is chosen, our child will work hard at it.
+
+@311.0.101
+Yes, and that child is skilled in the martial arts.
+
+@311.0.102
+One day our child will surely read the course of a battle with a broad view.
+
+@311.0.106
+One day our child will surely be a great figure, outstanding in politics and wit.
+
+@311.0.108
+One day our child will surely be a great figure, outstanding in statecraft and strategy.
+
+@311.0.109
+Yes, I believe the same.
+
+@311.0.110
+I trust our child can lead the people with political skill.
+
+@311.0.114
+Our child will surely care for the people's happiness and govern them well.
+
+@311.0.115
+Yes, for this child is of outstanding character.
+
+@311.0.116
+Our child will surely care for the people and govern them well.
+
+@311.0.117
+This child has been an excellent child from early on.
+
+@311.0.118
+Our child will surely treat everyone with a benevolent heart.
+
+@311.0.119
+That child has been an excellent child from early on.
+
+@311.0.123
+Yes. Whichever path this child chooses will be a good fit.
+
+@311.0.130
+Our child will surely grow into a brave general, loyal and true.
+
+@311.0.131
+Ah, and that child is skilled in the martial arts.
+
+@311.0.133
+Yes, and that child is full of wisdom.
+
+@311.0.134
+That cleverness will surely be put to use for the people.
+
+@311.0.137
+Yes, and that child has shown a deep interest in politics.
+
+@311.0.142
+Such an excellent child will surely take the people's peace and livelihood as a personal duty.
+
+@311.0.143
+Ah! I think so too.
+
+@311.0.144
+Such a kind child will surely care for the people's happiness one day.
+
+@311.0.145
+Before long, {00d0:"N"} will come of age.
+

@@ -1,0 +1,1161 @@
+@279.0.0
+Though Guan Yu had marched on Fancheng, the defenses he left in Jingzhou were flawless.
+
+@279.0.1
+Beacon towers stood everywhere, and he was ready to turn back at once should anyone invade Jingzhou.
+
+@279.0.2
+Seeing this, Lu Meng had no plan that could take Jingzhou, and shut himself away, claiming illness.
+
+@279.0.3
+But one man saw that the illness was feigned and offered him a plan. That man was Lu Xun.
+
+@279.0.4
+Lu Meng, the cause of your illness is that Guan Yu's defenses are flawless.
+
+@279.0.5
+But his defenses are flawless precisely because he fears the name of Lord Lu Meng.
+
+@279.0.6
+If he learns that I command in your place, he will scorn my youth and lower his guard, and his defenses will slacken.
+
+@279.0.7
+...You are right. I shall play the sick man.
+
+@279.0.8
+Then Jingzhou may fall into our hands with ease.
+
+@279.0.9
+Lu Meng withdrew his troops on the pretext of illness...
+
+@279.0.10
+Before long, word reached Lu Meng that most of Guan Yu's army had moved to Fancheng.
+
+@279.0.11
+Just as we expected, Jingzhou's defenses have weakened. Let us take it in a single stroke.
+
+@279.0.12
+We must not let this chance slip by.
+
+@279.0.13
+Fu Shiren, a man from my home town, now serves in Jingzhou.
+
+@279.0.14
+I hear he was removed from his post in the vanguard for the attack on Fancheng.
+
+@279.0.15
+Perhaps he is on poor terms with Guan Yu...
+
+@279.0.17
+Special defeat conditions{R}- The player's officer is captured or retreats
+
+@279.0.18
+Branch condition{R}- The units of Guan Yu and his men return
+
+@279.1.0
+Hm? Troops I have never seen... It's Wu! It's the army of Wu!!
+
+@279.1.1
+Light the beacon! Warn General Guan Yu!
+
+@279.2.0
+Smoke rose from the beacon towers that Guan Yu had built...
+
+@279.3.0
+Shameless thieves! We will never hand Jingzhou over to you.
+
+@279.3.1
+Crush them utterly!
+
+@279.4.0
+Guan Yu's units returned.{R}The Morale of the Shu army rose by 10.
+
+@279.5.0
+Lord Lu Meng... please give me a little time.
+
+@279.6.0
+Why, if it isn't General Guan. A rare guest indeed. No one calls without a reason: what brings you here, General?
+
+@279.7.0
+Have we not kept good relations all this time, so as to strike at Wei together?
+
+@279.7.1
+This time you have gone too far, stooping to such a sneak thief's trick.
+
+@279.8.0
+As you say, we have not been fair and open. But Jingzhou should have been returned to us in the first place.
+
+@279.8.1
+Since words achieved nothing, taking it back by force was the only way... Hate us if you must.
+
+@279.9.0
+Lu Meng took great care to protect the people of Jingzhou and did them no harm. Seeing this, the men of Guan Yu's army were relieved for their families, but lost all will to fight.
+
+@279.9.1
+The Morale of the Shu units fell by 10.
+
+@279.10.0
+Yu Fan and Fu Shiren had been friends since childhood.
+
+@279.10.1
+Yu Fan proposed to bring Fu Shiren over to Wu.
+
+@279.11.0
+Fu Shiren, it has been a long time.
+
+@279.12.0
+Yu Fan!! It has been so long. How I have missed you.
+
+@279.13.0
+Battlefield or not, it is a joy to see an old friend again.
+
+@279.13.1
+How have you been? I hear you serve under Lord Guan Yu...
+
+@279.13.2
+Is it true that he made you vanguard for the attack on Fancheng?
+
+@279.14.0
+...No. Because of the fire, I am under confinement.
+
+@279.14.1
+I am awaiting Lord Guan's punishment.
+
+@279.15.0
+Is that so... Then your very life is in danger from now on.
+
+@279.15.1
+Even if you go on serving Guan Yu, is it not plain how it will end?
+
+@279.16.0
+...Then what would you have me do!
+
+@279.17.0
+My lord is most generous to his men. He will surely welcome you.
+
+@279.18.0
+I see... You are right. Yu Fan, tell me quickly what I should do.
+
+@279.19.0
+Ah, how glad I am to hear you say so. From this moment, Fu Shiren is one of us.
+
+@279.19.1
+I look forward to seeing you do even better in Wu.
+
+@279.20.0
+Fu Shiren's unit surrendered to Wu.
+
+@279.21.0
+Like Fu Shiren, Mi Fang had committed a fault before Guan Yu marched on Fancheng.
+
+@279.21.1
+Guan Yu was sure to punish him by military law on his return. The very thought weighed heavily on Mi Fang.
+
+@279.21.2
+Fu Shiren came to him to persuade him to surrender.
+
+@279.22.0
+Lord Mi Fang, do you mean to go on with this pointless fight?
+
+@279.23.0
+Lord Fu Shiren, I, Mi Fang, have been bound as retainer to the King of Hanzhong for many years.
+
+@279.23.1
+I will never betray my lord as lightly as you did!
+
+@279.24.0
+Yet you too, Lord Mi, are guilty of that fire at the time of the march on Fancheng.
+
+@279.24.1
+When Lord Guan Yu returns in triumph, he will surely punish you.
+
+@279.24.2
+I have hope for the future of Wu, and so I resolved to serve this state.
+
+@279.24.3
+The army of Wu is already upon you. Surrender or die? Take a good look around you!
+
+@279.25.0
+What...! The army of Wu is already here.
+
+@279.25.1
+Then there is truly nothing more I can do!
+
+@279.25.2
+It cannot be helped... I surrender.
+
+@279.26.0
+Mi Fang's unit surrendered to Wu.
+
+@279.27.0
+Lu Meng seized Jingzhou while Guan Yu was away. Lu Meng and Lu Xun were victorious.
+
+@279.27.1
+Guan Yu, meanwhile, failed at Fancheng as well. He fled to an old castle called Maicheng and waited there for relief from Shu.
+
+@279.28.0
+As soon as word of Jingzhou's peril reached him, Guan Yu hurried back from Fancheng, but he was a step too late: the Wu army had taken Jingzhou.
+
+@279.28.1
+Seeing this, Guan Yu withdrew to Shangyong to restore his army's spirits.
+
+@279.28.2
+Anyone could foresee that Guan Yu would return to Jingzhou at the head of a great army.
+
+@279.29.0
+Guan Yu's march on Fancheng was the chance of a lifetime, yet the Wu army could not take Jingzhou.
+
+@279.29.1
+So Wu not only failed to win Jingzhou, but ruined its relations with Shu beyond repair.
+
+@279.30.0
+The Wu forces of Lu Meng and Lu Xun took Jingzhou with a lightning surprise attack.
+
+@279.30.1
+But Guan Yu would not simply retire to Shu with Jingzhou lost.
+
+@279.30.2
+Without the help of his sworn brothers Liu Bei and Zhang Fei, he rallied his own strength, formed an army, and came to take Jingzhou back.
+
+@279.30.3
+Having lost Jingzhou, Guan Yu feels he cannot face Liu Bei and Kongming.
+
+@279.30.4
+Yes. He has no thought at all of relying on reinforcements from Shu.
+
+@279.30.5
+Guan Yu comes to battle ready to die.
+
+@279.30.6
+If we meet him head-on, a hard fight is unavoidable.
+
+@279.30.7
+Let us avoid facing his whole force head-on as far as we can.
+
+@279.30.8
+Special victory conditions{R}- Make Guan Yu retreat
+
+@279.30.10
+Branch condition{R}- Guan Yu is captured
+
+@279.31.0
+Lord Guan Yu, it has been a long time. I trust you are well.
+
+@279.32.0
+Oh, if it isn't Lord Xu Huang. It has been a long time indeed.
+
+@279.33.0
+Xu Huang and Guan Yu talked warmly of old times.
+
+@279.34.0
+Enough of old times. Come, Guan Yu, prepare yourself!
+
+@279.35.0
+Wh... what! Lord Xu Huang, why so suddenly...?
+
+@279.36.0
+I bear arms by order of the state.
+
+@279.36.1
+I admire you greatly, General, but that, in the end, is a private matter.
+
+@279.37.0
+Xu Huang and Guan Yu fought with all their might, but Guan Yu had lost his former strength.
+
+@279.37.1
+After several bouts Guan Yu saw that things were going badly and left the field of his own accord.
+
+@279.38.0
+Curse it. Xu Huang, you have grown strong. That will do for today.
+
+@279.39.0
+The Morale of the Shu units fell by 5.
+
+@279.40.0
+Meng Da had no wish at all to join this battle. He knew full well that attacking a Jingzhou already held by Wu was sheer recklessness.
+
+@279.40.1
+Another reason was that he thought little of Guan Yu.
+
+@279.40.2
+For Lu Meng, this was just the opening he needed.
+
+@279.41.0
+Lord Meng Da, why have you taken the field?
+
+@279.41.1
+You know very well that this battle is reckless!
+
+@279.41.2
+And even if you win, will it not be Guan Yu, with whom you are on bad terms, who judges your merits?
+
+@279.41.3
+I would not deceive you. Withdraw your troops at once.
+
+@279.42.0
+You are right. Help Guan Yu? Never.
+
+@279.42.1
+Our army withdraws here and now!
+
+@279.43.0
+Meng Da's unit retreated.
+
+@279.44.0
+Liu Feng was Liu Bei's adopted son. Guan Yu, as Liu Bei's sworn brother, was therefore his uncle.
+
+@279.44.1
+But when Liu Bei adopted Liu Feng, Guan Yu had strongly opposed it, and this cast a shadow over Liu Feng's heart.
+
+@279.44.2
+Nor was Liu Feng under Guan Yu's direct command. So Lu Meng set out to win him over.
+
+@279.45.0
+Lord Liu Feng, Lord Guan Yu has always kept you at a distance. Why do you still march to his aid?
+
+@279.45.1
+I cannot understand it. You owe him no loyalty at all!
+
+@279.45.2
+Lord Meng Da has already withdrawn. Now it is time for you to decide.
+
+@279.46.0
+...Tell my uncle I have been taken ill. Our army withdraws!
+
+@279.47.0
+Liu Feng's unit retreated.
+
+@279.48.0
+Curse it, that I, Guan Yunchang, should come to this... Curse it...
+
+@279.48.1
+Brother, Zhang Fei... we swore that, though not born on the same day, we would die on the same day. That can no longer be.
+
+@279.48.2
+You must fulfill the dream of restoring the Han...
+
+@279.49.0
+Guan Yu was captured.
+
+@279.50.0
+Is all truly lost...? As long as I live, I will rise again.
+
+@279.50.1
+Ah! I must leave the recovery of Jingzhou to my brother. Retreat!
+
+@279.51.0
+Guan Yu retreated.
+
+@279.52.0
+Lu Meng captured Guan Yu, the master of Jingzhou, routed the Shu army and won a brilliant victory.
+
+@279.52.1
+On hearing the news, Sun Quan wished to persuade Guan Yu to submit and to make him Prefect of Jingzhou.
+
+@279.52.2
+But nothing could sway Guan Yu, who never forgot the oath he had sworn with Liu Bei and Zhang Fei.
+
+@279.52.3
+Sun Quan gave up and had Guan Yu beheaded. He sent the head to Wei, hoping to escape Liu Bei's revenge.
+
+@279.52.4
+Even so, when word reached Shu that Wu had executed Guan Yu, it was only natural that Liu Bei's hatred of Wu knew no bounds.
+
+@279.53.0
+Lu Meng drove off Guan Yu's army and held Jingzhou for the time being.
+
+@279.53.1
+But Guan Yu, who had escaped to Shu, would surely lead the army of Shu back to retake Jingzhou...
+
+@279.54.0
+The army of Wu could not stop the host of Guan Yu, who was bent on wiping out his disgrace.
+
+@279.54.1
+Jingzhou, taken by a surprise attack, was easily retaken by Guan Yu.
+
+@279.55.0
+Jingzhou was invaded while Guan Yu was away, and there was no great fighting there.
+
+@279.55.1
+Guan Yu's army hurried back, but nearly all its soldiers deserted, and those who remained were surrounded in Maicheng.
+
+@279.55.2
+This victory was hard won.
+
+@279.55.3
+Jingzhou now belongs to Wu, but there will be no peace if Guan Yu gets away.
+
+@279.55.4
+The people obey Wu for now, but should Guan Yu come back with an army,
+
+@279.55.5
+they may well follow Guan Yu again.
+
+@279.55.6
+There are hardly any troops left in the castle.
+
+@279.55.7
+But when all else fails, Guan Yu may still try to slip out of it.
+
+@279.55.8
+And if Shu learns of Guan Yu's peril, it may send reinforcements.
+
+@279.55.9
+So keep a close watch on the enemy's movements.
+
+@279.55.10
+If Shu's reinforcements come swarming in, all our efforts will have been in vain.
+
+@279.55.11
+Having come this far, we must not let Guan Yu escape!
+
+@279.55.12
+Special victory conditions{R}- Guan Yu is captured
+
+@279.55.13
+Special defeat conditions{R}- The player's officer is captured or retreats{R}- Guan Yu escapes
+
+@279.56.0
+Lord Lu Xun, I have just cast a divination for this battle, and the sign is a most curious one.
+
+@279.57.0
+Is that so? What does it say?
+
+@279.58.0
+By the sign, the enemy unit of Liao Hua will flee far away.
+
+@279.58.1
+Could he mean to ask Shu for reinforcements?
+
+@279.59.0
+Then Lord Jiang Qin's men should be sent after Liao Hua's unit.
+
+@279.60.0
+Lord Lu Xun,{R}send Jiang Qin's men after Liao Hua?
+
+@279.61.0
+Lord Jiang Qin, please send half your men after the fleeing unit of Liao Hua and delay the arrival of their reinforcements.
+
+@279.63.0
+Half of Jiang Qin's men went after Liao Hua.
+
+@279.64.0
+No, never mind. There is no need for that.
+
+@279.65.0
+At all costs our side must learn of Lord Guan's plight...
+
+@279.66.0
+Liao Hua retreated.
+
+@279.67.0
+Lord Lu Xun, the reinforcements from Shu will be here at any moment.
+
+@279.68.0
+If possible, I would rather not fight them before Guan Yu is caught...
+
+@279.69.0
+What if Lord Zhou Tai sent men to block them on the shortcut?
+
+@279.69.1
+I think that would delay the reinforcements at least a little.
+
+@279.70.0
+Lord Lu Xun,{R}send Zhou Tai's men to block the shortcut?
+
+@279.71.0
+Lord Zhou Tai, please seal off the shortcut at once and hold back the enemy reinforcements.
+
+@279.73.0
+Half of Zhou Tai's force was sent out.
+
+@279.74.0
+We can finish them before the reinforcements arrive. Zhou Tai need not send men to block the shortcut.
+
+@279.75.0
+Here at last! Quick, save my brother!!
+
+@279.76.0
+Curse it! Curse it all... Brother, Third Brother... forgive me!
+
+@279.77.0
+Lord Lu Xun, Guan Yu seems about to flee the castle.
+
+@279.77.1
+Let us set an ambush on the shortcut and capture him.
+
+@279.78.0
+Let us place half of my men on the shortcut. Then all will be well.
+
+@279.79.0
+Lord Lu Xun,{R}send an ambush to the shortcut?
+
+@279.80.0
+I shall place half of my men on the shortcut. That way we can take Guan Yu alive.
+
+@279.81.0
+Lu Xun's unit was left with half its troops.
+
+@279.82.0
+There should be no need. We can catch Guan Yu before he flees.
+
+@279.82.1
+Lord Lu Fan, I mean to take Maicheng with the force we have now.
+
+@279.83.0
+This is bad. There is no sign of Guan Yu in Maicheng.
+
+@279.83.1
+He may have slipped out of the castle under cover of night.
+
+@279.84.0
+Blast! We should have acted sooner...
+
+@279.85.0
+Guan Yu's unit retreated.
+
+@279.86.0
+The Wu army captured Guan Yu at last. Jingzhou was now wholly in its hands, and the wish of Wu was fulfilled.
+
+@279.86.1
+The captive Guan Yu refused to submit to Wu and was put to death in the end. His head was sent to Wei, where it was buried with honors.
+
+@279.86.2
+Lu Meng, who had done great deeds in taking Jingzhou and capturing Guan Yu, died of illness soon after, and Sun Quan wept long for him.
+
+@279.87.0
+Guan Yu had been driven into Maicheng, yet he could not be caught.
+
+@279.87.1
+Guan Yu escaped the danger and returned to Shu, then led Liu Bei's finest troops to retake Jingzhou.
+
+@279.87.2
+Meanwhile Wei, quietly watching the war between Wu and Shu, was also waiting for its moment to invade Wu in one stroke...
+
+@279.88.0
+Wu had won the Jingzhou it had so long desired, but its former prefect Guan Yu, having escaped to Shu, still eyed it hungrily.
+
+@279.88.1
+Not long afterwards Shu took the field, and its whole army advanced on Wu.
+
+@279.88.2
+We should have caught Guan Yu then and rooted out the trouble.
+
+@279.88.3
+Guan Yu's own units have raised the banner of retaking Jingzhou, and their morale is very high.
+
+@279.88.4
+Liu Bei is the commander, and famous generals such as Zhang Fei and Huang Zhong have joined the battle too.
+
+@279.88.5
+This is hard... Whatever happens, Sun Huan must hold the fort.
+
+@279.88.6
+If this place falls, the enemy may come pouring in.
+
+@279.88.7
+It would shake the morale of the whole army as well. All of you, stand together and protect Sun Huan.
+
+@279.88.8
+We must hold to the death until the reinforcements arrive.
+
+@279.88.11
+Branch conditions{R}- The fort falls{R}- Sun Huan retreats
+
+@279.89.0
+What? The fort has fallen? It will be no easy thing to check the enemy's momentum now.
+
+@279.90.0
+The fort fell.{R}The Morale of the Wu units fell by 5.
+
+@279.91.0
+Curse it, I can fight no more... Retreat!
+
+@279.91.1
+My lord Sun Quan, I have failed your trust. Forgive me...
+
+@279.92.0
+Sun Huan retreated.{R}The Morale of the Wu units fell by 5.
+
+@279.93.0
+I am the man who cut into Wei's host of four hundred thousand with a hundred men.
+
+@279.93.1
+Remember the name of Gan Ning well!
+
+@279.94.0
+And I am Huang Zhong, one of the Five Tiger Generals of Shu. I will never lose to a nameless rat like you.
+
+@279.95.0
+All who were there held their breath and watched the fierce fight between the two.
+
+@279.95.1
+Gan Ning did not miss a single opening to strike.
+
+@279.96.0
+I was careless... To be wounded like this! No help for it. Retreat!
+
+@279.96.1
+I will remember the name of Gan Ning! We shall meet again!
+
+@279.97.0
+Huang Zhong's unit retreated.
+
+@279.98.0
+Is everyone ready? Tonight we raid Guan Yu's camp.
+
+@279.98.1
+We once faced an army of tens of thousands without the least fear.
+
+@279.98.2
+There is no reason now to fear Guan Yu's men, who have lost Jingzhou and are at their last gasp.
+
+@279.99.0
+Gan Ning's men knew no fear. Deep in the night they charged into Guan Yu's camp in one rush.
+
+@279.99.1
+Fires broke out all over Guan Yu's camp, and the soldiers thought only of saving their lives...
+
+@279.100.0
+What is happening! Stay calm, everyone, stay calm!!
+
+@279.101.0
+Guan Yu's unit fell into chaos. Some soldiers were killed, others fled, and nothing could restore order.
+
+@279.101.1
+With this battle, one more feat was added to the tale of Gan Ning's valor.
+
+@279.101.2
+Guan Yu's unit was left with half its troops.
+
+@279.102.0
+Faced with a mighty enemy, Sun Huan did not waver and held the fort firmly. The Shu army had to give up retaking Jingzhou.
+
+@279.102.1
+To secure Wu's rule over Jingzhou, Lu Xun prepared to march on Baidicheng, the gateway to Shu.
+
+@279.103.0
+The Shu army was driven back, but the losses of the Wu army in this battle were not small either.
+
+@279.103.1
+For Shu, however, such losses were no defeat. On the contrary, its resolve to retake Jingzhou grew firmer still.
+
+@279.103.2
+The Shu army no longer forced its attack on Xiling and turned its spearhead toward Jiangling as its next target.
+
+@279.104.0
+The Shu army came to retake Jingzhou, and the Wu army had no strength to resist it.
+
+@279.104.1
+Taking Jingzhou had been the dream ever since the Battle of Chibi. But the dream, realized at such pains, would sooner or later be shattered.
+
+@279.105.0
+Liu Bei was beside himself with rage when he heard that Guan Yu had been killed. As Emperor of Shu he ordered a great army against Wu, and not even Zhuge Liang could calm his anger.
+
+@279.105.1
+Wu offered peace on condition of returning the Jingzhou it had just seized, but Liu Bei would not even listen.
+
+@279.105.2
+At a loss, Sun Quan made Lu Xun commander to meet Liu Bei's army. Lu Xun chose a war of endurance.
+
+@279.105.3
+Because Lu Xun was still young, the famous generals of Wu did not trust his ability and could not act as one.
+
+@279.105.4
+Many of the generals voiced their discontent with his way of fighting.
+
+@279.105.5
+In this battle, rash action is strictly forbidden.
+
+@279.105.6
+No one is to give battle without my order. Is that understood?
+
+@279.105.7
+Can we hold against so great an army? Should we not use some stratagem, and...
+
+@279.105.8
+Listen well. This is my stratagem. Whoever disobeys will be put to death without mercy!
+
+@279.105.9
+All of you, any action without my order is strictly forbidden.
+
+@279.105.10
+Units other than those of Lu Xun and Sun Huan cannot be given any command without Lu Xun's leave.
+
+@279.105.13
+Branch condition{R}- Liu Bei is captured
+
+@279.106.0
+Huang Zhong! Swaying about the battlefield with that white head of yours, you make a fine target!
+
+@279.107.0
+Silence! Today I avenge Lord Guan!
+
+@279.108.0
+Ah... I cannot even dodge the arrows of these youngsters.
+
+@279.108.1
+Have I grown old at last...? How bitter...!
+
+@279.109.0
+Huang Zhong's unit fell back.
+
+@279.110.0
+Lord Lu Xun, the enemy is already close upon us.
+
+@279.110.1
+How long are we to stand by and watch!
+
+@279.111.0
+Lord Han Dang is right. Please let us sortie!
+
+@279.112.0
+I am of the same mind as everyone!
+
+@279.113.0
+So all of you think the same...!
+
+@279.114.0
+Lord Lu Xun,{R}allow the sortie?
+
+@279.115.0
+Very well. I allow our army to sortie.
+
+@279.115.1
+But the enemy's morale is high, and meeting them head-on is too dangerous. Take great care...
+
+@279.116.0
+The restricted units can now act.
+
+@279.116.1
+The Morale of the Wu units rose by 10.
+
+@279.117.0
+I said at the start: do not move without orders.
+
+@279.117.1
+I have a plan, and it will bring us victory. Please bear with me a little longer.
+
+@279.118.0
+Hmph... enough! A wretched bookworm. This is absurd!
+
+@279.119.0
+The Morale of the Wu units fell by 5.
+
+@279.120.0
+The time is ripe. Turn the Shu camp into a sea of fire!
+
+@279.120.1
+Attack!! Give it all the strength you have!
+
+@279.121.0
+Through Lu Xun's stratagem, the Shu army was thrown into utter chaos.
+
+@279.121.1
+The restricted units can now act.
+
+@279.121.2
+The Morale of the Shu units fell by 20.
+
+@279.122.0
+Has it come to this...! We can fight no longer. Withdraw!
+
+@279.123.0
+Huang Quan withdrew.{R}He retired into the territory of Wei.
+
+@279.124.0
+Lay down your spears! Do you mean to go on with a fight you cannot hope to win?
+
+@279.124.1
+Better to surrender to Wu and live in wealth and honor!
+
+@279.125.0
+I am a general of Shu! Rather than surrender to the dogs of Wu, let ten thousand arrows strike me dead!
+
+@279.126.0
+Though you are our enemy, I must admire the spirit of so heroic a death...
+
+@279.127.0
+Halt! By your dress, you must be an officer of the Nanman! Trade a few bouts with me!
+
+@279.128.0
+Good, just what I wanted! Have a good taste of our skill at arms!
+
+@279.129.0
+Mm, the fighting arts of the Nanman were a feast for my eyes!
+
+@279.130.0
+Ah... Guan Yu, Zhang Fei, I can no longer avenge you. Forgive me!
+
+@279.130.1
+Through my blunder, so many of my soldiers have lost their lives... I have wronged... I have wronged you all...
+
+@279.131.0
+Liu Bei was captured.
+
+@279.132.0
+To avenge Guan Yu and Zhang Fei, Liu Bei marched on Wu, but suffered a crushing defeat before Lu Xun.
+
+@279.132.1
+Liu Bei was seized by the Wu army. It seemed that Shu would perish there and then, but...
+
+@279.133.0
+Lord Liu Bei, you have always held that Shu and Wu should join hands against the traitor, the King of Wei!
+
+@279.133.1
+Let the past be the past. Should our two states not stand together?
+
+@279.134.0
+Yes. Restoring the Han has been the aim of my whole life...
+
+@279.134.1
+The deaths of Guan Yu and the others robbed me of my reason, and I forgot the just cause of the Han...
+
+@279.134.2
+(Guan Yu, Zhang Fei... I have not forgotten the wrong done to you.)
+
+@279.134.3
+(But from now on, I must live for the just cause we swore to...)
+
+@279.135.0
+Shu and Wu allied once more and swore to regard Wei as their common enemy.
+
+@279.136.0
+The Shu army that came to avenge Guan Yu and Zhang Fei was driven back by Wu.
+
+@279.136.1
+Lu Xun kept up the pursuit and rode to the walls of Baidicheng.
+
+@279.137.0
+After Lu Meng's death, Sun Quan saw Lu Xun as the pillar of Wu and placed all his hopes in him. But in the end he failed.
+
+@279.137.1
+Word came that Wei would attack a Wu that had run out of plans. Nothing but ruin was now left for Wu.
+
+@279.138.0
+The great army of Guan Yu and his men attacked from Xiling to retake Jingzhou and won some successes.
+
+@279.138.1
+Then, in one drive, they pushed into Jiangling, the heart of Jingzhou. At this, Sun Quan of Wu took the field in person.
+
+@279.138.2
+With Lu Xun as Lu Meng's successor, he went into battle resolved to win.
+
+@279.138.3
+If Shu retakes Jiangling, the late Lu Meng's achievement will come to nothing.
+
+@279.138.4
+This battle must not be lost.
+
+@279.138.5
+After the victory at Chibi, Jingzhou was land that should have been returned to Wu.
+
+@279.138.6
+But Shu broke its word and kept it. It was Lu Meng who won Jingzhou back at such pains.
+
+@279.138.7
+The blood of our men must not be shed in vain. Whatever it takes, we will drive back the Shu army!!
+
+@279.138.8
+Special victory conditions{R}- Destroy all enemies within 30 turns
+
+@279.139.0
+Hear me well! I am Sun Shangxiang, sister of Sun Quan, King of Wu!
+
+@279.139.1
+We will never let the army of Shu set foot on our land. Make ready, all of you!
+
+@279.142.0
+Oh, is that not Shangxiang! Why are you on the battlefield?
+
+@279.143.0
+Ah, it has been a long time. I heard that invaders had entered the land of Wu, so I came to fight.
+
+@279.143.1
+I never thought the enemy would be you. It startled me, but I will show no mercy!
+
+@279.144.0
+Wait. This land was ours to begin with. It was your brother who...
+
+@279.145.0
+Silence! After the Battle of Chibi, Jingzhou should have been returned to Wu.
+
+@279.145.1
+You said you would return it once Yizhou was yours. Spare me your empty excuses!
+
+@279.146.0
+The Morale of the Wu units rose by 5.{R}The Morale of Liu Bei's unit fell by 5.
+
+@279.147.0
+Hey, you there, are you not Sun Quan!
+
+@279.147.1
+You took Jingzhou by a sneak thief's trick. I will show you what comes of rousing my anger!
+
+@279.148.0
+Guan Yu, your anger is without reason.
+
+@279.148.1
+We always honored you and wished for your friendship. It was you who ruined it all.
+
+@279.148.2
+Things have come to this only because you were too stubborn. If you must hate someone, hate yourself.
+
+@279.149.0
+Curse you, what insolence... I will make you give Jingzhou back to us!
+
+@279.150.0
+Give it back to you? That is going too far.
+
+@279.150.1
+Who was it that said Jingzhou would be returned to us once Yizhou was won?
+
+@279.150.2
+Men who do not keep their word should hold their tongues!
+
+@279.151.0
+The general before me must be Lord Guan Yunchang! Let us settle this in a fair and open fight!
+
+@279.152.0
+So you are Lord Gan Xingba? You are worthy to be my opponent. Good, come!
+
+@279.153.0
+Ah, truly the foremost warrior of Wu. This cannot be settled in a single bout!
+
+@279.154.0
+The Wu camp no longer had the strength to resist the Shu army that came to retake Jingzhou.
+
+@279.154.1
+Wu also feared what Wei might do. It had to end the struggle with Shu over Jingzhou and give up holding it.
+
+@279.155.0
+Having routed the Shu army, Wu kept its momentum and set its sights on Baidicheng, the road into Shu.
+
+@279.155.1
+Shu, for its part, sent out famous generals such as Zhuge Liang, Zhao Yun and Ma Chao, and stood ready to defend Baidicheng to the death.
+
+@279.155.2
+If we take this place, we can deal Shu a mortal blow.
+
+@279.155.3
+If we win this time, Shu will never again claim that Jingzhou is theirs.
+
+@279.155.4
+This is the final battle. I hope you will all do your utmost and fight it splendidly.
+
+@279.155.5
+Special victory conditions{R}- Destroy all enemies within 30 turns
+
+@279.156.0
+I, I am Liu Chan, the son of Liu Bei... m-my...
+
+@279.156.1
+My... first battle must be... a victory! Everyone, fight well!
+
+@279.157.0
+
+
+@279.158.0
+
+
+@279.159.0
+Why, if it isn't Liu Chan. I never thought you would come to fight!
+
+@279.159.1
+But I will not go easy on you because it is you. You had better be ready!
+
+@279.160.0
+B-but, Aunt, if you fight in earnest, I cannot possibly stand against you.
+
+@279.160.1
+I beg you, let me slip away quietly...
+
+@279.161.0
+Oh dear! How did Lord Liu Bei come to raise so useless a son?
+
+@279.161.1
+For pity's sake, do not call me aunt. You make me ashamed!
+
+@279.162.0
+On the march to Baidicheng, Lu Xun suddenly felt something strange in the air around him.
+
+@279.163.0
+Around the fort... the air is somehow strange.
+
+@279.163.1
+There may be an ambush. We should scout it.
+
+@279.164.0
+Investigate the area around the fort?
+
+@279.165.0
+Hm... I shall look into it myself when we reach the castle.
+
+@279.166.0
+The air is uncanny. Best not go too near... and yet it will not leave my mind...
+
+@279.167.0
+The Morale of Lu Xun's unit fell by 10.
+
+@279.168.0
+Lu Xun sensed something strange in the air ahead and went to investigate.
+
+@279.169.0
+Only a great many heaped stones. There is nothing special about this place.
+
+@279.169.1
+And yet... something about it feels odd. What can it be...
+
+@279.169.2
+This must be a petty trick of Kongming's, to make us believe there is an ambush.
+
+@279.169.3
+Well then, let us hurry back.
+
+@279.170.0
+But Lu Xun could no longer find the way out, and could not escape from the maze.
+
+@279.170.1
+The Morale of Lu Xun's unit fell by 5.
+
+@279.171.0
+General, you seem to be in some difficulty.
+
+@279.172.0
+Oh, venerable sir, you come at the right moment.
+
+@279.172.1
+You see, I thought the lie of the land here unusual and came to look, and then...
+
+@279.172.2
+This tangled ground has confused me, and I cannot find the way out.
+
+@279.172.3
+If you are a man of these parts, you surely know the way out.
+
+@279.173.0
+This was set up by a man named Zhuge Kongming on his way into Shu.
+
+@279.173.1
+Ever since this stone formation was made, the waters have changed their course and whirlwinds rise on every side.
+
+@279.173.2
+The people here are all afraid of it and never dare set foot inside.
+
+@279.173.3
+I heard that you had gone in and thought you might be in trouble, so I came to help.
+
+@279.173.4
+Follow behind me, and leave by this way.
+
+@279.174.0
+I am truly grateful to you. May I ask your honored name...
+
+@279.175.0
+My name is Huang Chengyan. I am Zhuge Liang's father-in-law, but you must keep this a secret...
+
+@279.176.0
+Kongming's father-in-law... I see. I cannot thank you enough.
+
+@279.177.0
+At last, with great trouble, Lu Xun escaped from the stone formation. He had felt Kongming's power for himself.
+
+@279.177.1
+Lu Xun recovered from his confusion.
+
+@279.178.0
+With great trouble Lu Xun escaped from the stone formation. He had felt Kongming's talent for himself.
+
+@279.178.1
+The wounded of all Wu units recovered.{R}The Morale of all Wu units rose by 10.
+
+@279.179.0
+The army of Wu had meant to attack Baidicheng and deal Shu the final blow, but met with a crushing defeat instead.
+
+@279.179.1
+It had fought to hold the southern half of Jingzhou, but with this defeat it came close to losing even the land it had before.
+
+@279.180.0
+The army of Wu reached a dramatic reconciliation with the Shu army. As the first step of the alliance, they attacked Wei's Fancheng together.
+
+@279.180.1
+This was the place that Guan Yu, even with a flood attack and other means, had once failed to take.
+
+@279.180.2
+For Wu, nothing could be better than this reconciliation with Shu.
+
+@279.180.3
+And since your younger brother is in Shu, it must be a happy thing for you as well.
+
+@279.180.4
+You are right. This time we shall fight side by side with the Shu army.
+
+@279.180.5
+I never dreamed that Wu and Shu would join hands against Wei once more.
+
+@279.180.6
+That we have come to this day is thanks to the efforts of you all. You have my deepest thanks!
+
+@279.180.7
+To bind our two states more firmly still, we must win this battle.
+
+@279.181.0
+You are Zhang Liao! I am Ling Tong, styled Gongji! Here I come!
+
+@279.182.0
+Oh, so you are Ling Tong. I have heard your name, but you are only a green youth. Rely on brute courage alone and you will pay dearly.
+
+@279.183.0
+Curse it, to think that I, Zhang Liao, should be so hard pressed. I scorned his youth and took him too lightly...
+
+@279.184.0
+The Morale of Ling Tong's unit rose by 5.
+
+@279.185.0
+Zhang Liao, enough! You will run wild no longer. Come, take this!
+
+@279.186.0
+Hmph, and I thought you had some skill. You had better run while you can!
+
+@279.187.0
+For a time neither could win. They seemed evenly matched.
+
+@279.187.1
+But an arrow loosed by Ding Feng struck Zhang Liao.
+
+@279.188.0
+Argh, an arrow... This is bad, it seems to have hit a vital spot... Argh...
+
+@279.189.0
+Zhang Liao's unit retreated.{R}The Morale of Ding Feng's unit rose by 5.
+
+@279.190.0
+This weather... and given how Fancheng is built, a flood attack suits it best.
+
+@279.190.1
+Everyone, make ready at once to loose the waters on Fancheng!!
+
+@279.191.0
+A few hours after Lu Xun gave the order...
+
+@279.191.1
+Water began to seep into Fancheng. In the blink of an eye the whole castle was flooded, and the walls crumbled in many places.
+
+@279.191.2
+Fancheng's Defense fell by 100.{R}The Morale of the Wei units fell by 10.
+
+@279.192.0
+Though Wu and Shu attacked Fancheng together, they still could not take the castle.
+
+@279.192.1
+Through this battle, the two states learned once more how great the strength of Wei was.
+
+@279.193.0
+Hey! Is that not Huang Zhong? No one slacken! Go and seize him!!
+
+@279.194.0
+I will take on the enemy general Fu Tong! Agreed!!
+
+@279.195.0
+By that dress, an officer of the Nanman. Interesting. Given the chance, I would test myself against you.
+

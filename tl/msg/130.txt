@@ -1,0 +1,63 @@
+@130.0.0
+{055b}, today I wish to say a word on behalf of all the ministers.
+
+@130.0.1
+{055b}, today I wish to say a word on behalf of all the ministers.
+
+@130.0.2
+{00ce:"N"}, today I wish to say a word on behalf of all the ministers.
+
+@130.0.3
+{055b}, today I wish to say a word on behalf of all the ministers.
+
+@130.0.4
+So solemn! What is this about?
+
+@130.0.5
+The might and virtue of {00ce:"N"} move all the land, and the wars of the realm are nearing their end.
+
+@130.0.6
+Of all subjects past and present, none has achieved so great a work as Lord {00ce:"N"}.
+
+@130.0.7
+Now is the hour for Lord {00ce:"N"} to take the throne as Emperor and show the land the just cause.
+
+@130.0.8
+Your might and virtue, {055b}, move all the land, and the wars of the realm are nearing their end.
+
+@130.0.9
+Of all subjects past and present, none has achieved so great a work as you, {055b}.
+
+@130.0.10
+Now is the hour, {055b}, for you to take the throne as Emperor and show the land the just cause.
+
+@130.0.11
+You mean I should become Emperor?
+
+@130.0.12
+The Han declined long ago. Today all the people of the land long for a new ruler.
+
+@130.0.13
+Please found a new dynasty, my lord, restore order to the state and set the people's hearts at ease!
+
+@130.0.14
+The Han declined long ago. Today all the people of the land long for a new ruler.
+
+@130.0.15
+Please found a new dynasty, my lord, restore order to the state and set the people's hearts at ease!
+
+@130.0.16
+Good. For the great work of uniting the land, I will make myself Emperor!
+
+@130.0.17
+In Month {01dd} of {01dc}, {00ce:"N"} ascended the throne.
+
+@130.0.18
+{00ce:"N"} named the dynasty "{01d7:02000000}".
+
+@130.0.19
+{00ce:"N"} obtained the Imperial Seal.
+
+@130.0.20
+{00ce:"N"}'s Fame rose by 2000.
+

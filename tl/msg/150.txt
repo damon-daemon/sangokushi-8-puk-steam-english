@@ -1,0 +1,24 @@
+@150.0.0
+With the fall of {01d7:00000000}'s force, the rulers of the Coalition against {01d7:00000000} gathered in {008e:"N"}, the seat of the coalition leader {00ce:"N"}.
+
+@150.0.1
+The force of our old enemy {01d7:00000000} has vanished from the land, and your covenant is fulfilled.
+
+@150.0.2
+I believe this is what the unity of all you lords has achieved.
+
+@150.0.3
+Here and now I, {00ce:"N"}, on behalf of the Coalition against {01d7:00000000}, formally declare our victory!
+
+@150.0.4
+To all who joined the coalition: well done!
+
+@150.0.5
+Ooh!
+
+@150.0.6
+In Month {01dd} of {01dc}, the Coalition against {01d7:00000000} was dissolved.
+
+@150.0.7
+The Fame of the rulers who joined the coalition rose by 2000.
+

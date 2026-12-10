@@ -1,0 +1,57 @@
+@128.0.0
+The Court sent an envoy, who came to the residence of {00ce:"N"}.
+
+@128.0.1
+Lord Envoy, you honor me with your visit today.
+
+@128.0.2
+{s}Is there some weighty matter?
+
+@128.0.3
+{s}Is there some weighty matter?
+
+@128.0.4
+His Majesty has lately seen how {01d7:02000000}, who rules {01d7:01000000}, plays the cruel tyrant, and it grieves him deeply.
+
+@128.0.5
+He therefore asks {00ce:"N"} to punish {01d7:02000000} on his behalf and ease his cares.
+
+@128.0.6
+{00ce:"N"},{R}accept the edict "Punish the Traitor"?{R}Accept{R}Refuse
+
+@128.0.7
+{01d7:02000000} is so cruel that I too have long wished to strike.
+
+@128.0.8
+Please tell His Majesty that I will take the head of that dog {01d7:02000000} with my own hand.
+
+@128.0.9
+Oh, by those words you accept, my lord? I thank you in His Majesty's name.
+
+@128.0.10
+Then, {00ce:"N"}, it is all in your hands.
+
+@128.0.11
+"Punish the Traitor" became the force goal of {00ce:"N"}.
+
+@128.0.12
+I am sorry. To punish {01d7:02000000}, this commandery, I fear, has not the
+
+@128.0.13
+{s}strength to spare.
+
+@128.0.14
+{s}strength.
+
+@128.0.15
+Please report to His Majesty and forgive me: there is nothing I can do.
+
+@128.0.16
+What!? I never thought even {00ce:"N"} would fear {01d7:02000000}.
+
+@128.0.17
+Ah, has the Han no loyal subject left who can save His Majesty...
+
+@128.0.18
+{00ce:"N"} refused the edict "Punish the Traitor".
+

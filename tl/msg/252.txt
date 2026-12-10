@@ -1,0 +1,120 @@
+@252.0.0
+Ruler {00ce:"N"}, afterwards
+
+@252.0.1
+The Han is restored at last, and the realm is at peace.
+
+@252.0.2
+To decide our course from here, I must look back on the history of the Han and learn from the wisdom of those before us.
+
+@252.0.3
+I shall take this chance to tour the provinces and see the cities and the people for myself.
+
+@252.0.4
+Well,{s}
+
+@252.0.5
+{055b},{s}
+
+@252.0.6
+how about traveling with me?
+
+@252.0.8
+With the greatest pleasure.
+
+@252.0.9
+With the greatest pleasure.
+
+@252.0.10
+We have reached Hanzhong.
+
+@252.0.11
+So we have reached Hanzhong.
+
+@252.0.12
+Today Hanzhong is{s}
+
+@252.0.13
+the base of the Five Pecks of Rice sect.
+
+@252.0.14
+the base of the Five Pecks of Rice sect, I see.
+
+@252.0.15
+After the fall of Qin, Liu Bang defeated Xiang Yu and was made King of Han.
+
+@252.0.16
+The history of the Han began in this very place...
+
+@252.0.17
+This is Gaixia.
+
+@252.0.18
+So this is Gaixia.
+
+@252.0.19
+Where Liu Bang defeated Xiang Yu and{s}
+
+@252.0.20
+secured his supremacy.
+
+@252.0.21
+secured his supremacy... so this is the place.
+
+@252.0.22
+Xiang Yu once overthrew Qin and enjoyed every glory and splendor.
+
+@252.0.23
+Yet in the end Xiang Yu was defeated by Liu Bang{s}
+
+@252.0.24
+and met a tragic fate.
+
+@252.0.25
+and met such a tragic fate.
+
+@252.0.26
+Rise and fall are the way of the world, they say, yet I wish to build a prosperity for the Han that lasts forever.
+
+@252.0.27
+The long years of war are over at last.
+
+@252.0.28
+The people are overjoyed.
+
+@252.0.29
+The people are overjoyed.
+
+@252.0.30
+In the rule of {00ce:"N"}...{s}
+
+@252.0.31
+In your rule, {055b}...{s}
+
+@252.0.32
+they all seem to place great hopes.
+
+@252.0.33
+Yes. So as not to fail the people's hopes, I must strengthen domestic affairs.
+
+@252.0.34
+If we encourage cultivation and turn scorched earth into fertile land, production will grow quickly.
+
+@252.0.35
+Then the people too will gain...{s}
+
+@252.0.36
+the will to work.
+
+@252.0.37
+the will to work.
+
+@252.0.38
+Yes. Once back in the capital, I must draw up policies at once and proclaim them without delay.
+
+@252.0.39
+With the vision of a Han that would last forever, {00ce:"N"} governed well and widely.
+
+@252.0.40
+{00ce:"N"} set up all manner of institutions, kept the nation strong, and left a name to later ages.
+

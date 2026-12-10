@@ -1,0 +1,213 @@
+@90.0.0
+View the situation in 201?
+
+@90.0.1
+Emperor Xian, fourteenth of the Later Han, sat on the throne. With the new century, the dynasty that ruled the land sank further into decline amid revolt after revolt and the rise of the warlords. The Court was a hollow shell with no authority left, and the warlords vied and fought one another to become the master.
+
+@90.0.2
+In the 5th year of Jian'an (200), Yuan Shao, ruler of Hebei, marched south in force to contest the capital with Cao Cao.
+
+@90.0.3
+Cao Cao, master of the Central Plains, mustered his troops in turn, and the two armies clashed at Baima.
+
+@90.0.4
+Yuan Shao's vanguard, the fierce Yan Liang, mauled Cao Cao's army, but in the end he was cut down by Guan Yu, a guest officer in Cao Cao's ranks.
+
+@90.0.5
+Then Wen Chou, Yan Liang's equal in fame, fell to Guan Yu as well. Yet Yuan Shao's host did not halt its advance and drove Cao Cao's army back to Guandu.
+
+@90.0.6
+Yuan Shao still held the upper hand. But his adviser Xu You went over to Cao Cao and revealed where the food depot lay, and the tide turned.
+
+@90.0.7
+Cao Cao raided the depot at once, burned Yuan Shao's food to ashes and used the moment to fall upon his main camp.
+
+@90.0.8
+Yuan Shao's army collapsed along the whole line, and the famous "Battle of Guandu" ended in victory for Cao Cao.
+
+@90.0.9
+Yet Yuan Shao still had the larger forces, and the war between Cao Cao and Yuan Shao was not over.
+
+@90.0.10
+During this time Liu Bei had stayed with Yuan Shao for a while. Once reunited with Guan Yu and Zhang Fei, he fled to Runan to threaten Cao Cao's rear.
+
+@90.0.11
+Sun Ce of Jiangdong had also joined hands with Yuan Shao and prepared to strike the weakly held capital Xuchang while Cao Cao campaigned in the north.
+
+@90.0.12
+But just before he marched, three masterless men attacked him, and he died young, only 26 years old.
+
+@90.0.13
+Sun Quan, who took up Sun Ce's work, ended the pact with Yuan Shao and devoted himself to ruling Jiangdong.
+
+@90.0.14
+Yuan Shao was routed and Sun Ce was dead. Things favored Cao Cao, but the fate of the realm was still undecided.
+
+@90.0.15
+Curse that Cao Cao! One more step and I would have had him cornered.
+
+@90.0.16
+Cao Cao is sure to ride his victory north now. We must find an answer.
+
+@90.0.17
+Liu Bei's troops are in Runan. Cao Cao should have his hands full with them.
+
+@90.0.18
+Let us withdraw north first and rebuild the army!
+
+@90.0.19
+No. We have lost only one round.
+
+@90.0.20
+We lost Yan Liang and Wen Chou, but our army still has many officers and men.
+
+@90.0.21
+So why not work with Liu Bei in Runan and attack Cao Cao from front and rear?
+
+@90.0.22
+Mm. Yuan Shang's plan is excellent.
+
+@90.0.23
+Yuan Shang, with Shen Pei and Feng Ji, stays here to assist me.
+
+@90.0.25
+Yuan Tan goes to Qingzhou and, with Guo Tu and Xin Ping, bars Cao Cao's way north.
+
+@90.0.26
+...As you command.
+
+@90.0.27
+Gao Gan goes to Bingzhou and Yuan Xi to Youzhou. Raise as many troops as you can.
+
+@90.0.28
+Yes. We leave at once.
+
+@90.0.29
+One of you brothers must carry on my work some day.
+
+@90.0.30
+Go and do your best! Never disgrace the name of the house of Yuan.
+
+@90.0.31
+You have all done well. That we beat Yuan Shao's great host this time is thanks to your efforts.
+
+@90.0.32
+Yan Liang and Wen Chou are dead, the advisers Tian Feng and Ju Shou have been put to death, and Zhang He and Gao Lan have come over to us.
+
+@90.0.33
+But Yuan Shao's army still has many men. We must not grow careless.
+
+@90.0.34
+Nor can we overlook Liu Bei in Runan.
+
+@90.0.35
+Why not destroy him first, before the final battle with Yuan Shao?
+
+@90.0.36
+Mm. If the capital stands empty, Liu Bei is sure to slip in.
+
+@90.0.37
+Xiahou Dun, return to Xuchang and destroy Liu Bei in Runan. Xiahou Yuan and Zhang Miao go with you.
+
+@90.0.38
+Yes. Watch how easily I take Liu Bei.
+
+@90.0.39
+With Liu Bei gone, none could take my capital. But there are still the likes of Liu Biao and Sun Quan.
+
+@90.0.40
+We must pacify Hebei so that they get no chance to march north.
+
+@90.0.41
+All but the force sent against Liu Bei, make ready to pursue Yuan Shao as he flees north!
+
+@90.0.42
+Oh! Zhou Yu, you come at a good time!
+
+@90.0.43
+My brother left these last words: when home affairs cannot be decided, ask Zhang Zhao;
+
+@90.0.44
+when outside affairs cannot be decided, ask you. Will you help me?
+
+@90.0.45
+Lord Sun Ce and I were sworn brothers, and I always enjoyed his favor.
+
+@90.0.46
+To repay a true friend, I will give my very life to assist you, Lord Sun Quan.
+
+@90.0.47
+Mm. With you here, I can be at ease.
+
+@90.0.48
+In war I am far from my brother's equal. There I rely on you entirely.
+
+@90.0.49
+I, Zhou Yu, have made up my mind: the land of Jiangdong that Lord Sun Ce left will never be yielded to another.
+
+@90.0.50
+Yet to carry on the great work of your father and brother, Lord Sun Quan, my strength alone is not enough.
+
+@90.0.51
+I wish to recommend two men to assist my lord.
+
+@90.0.52
+Oh? Tell me their names at once!
+
+@90.0.53
+I greet you, my lord. I am Lu Su, styled Zijing.
+
+@90.0.54
+I am Zhuge Jin, styled Ziyu.
+
+@90.0.55
+Both are men of wide learning and many talents. I am sure they will please you, {055b}.
+
+@90.0.56
+Besides these two, we should do all we can to win any men of talent and worth in Jiangdong.
+
+@90.0.57
+To achieve great things, a firm foundation must come first.
+
+@90.0.58
+Good. Then let us first devote ourselves to domestic affairs and build up Jiangdong's strength!
+
+@90.0.59
+Wonderful! Thank heaven you are all safe and sound.
+
+@90.0.60
+I never dreamed we would meet again this day.
+
+@90.0.61
+Everyone here admires you, Brother.
+
+@90.0.62
+Once we know where you are, we will hurry to you at any time.
+
+@90.0.63
+Right. As long as you are here, Brother, Liu Bei's army will never die.
+
+@90.0.64
+Until now I have served Lord Gongsun Zan.
+
+@90.0.65
+From now on I will go through fire and water for Lord Liu Bei without a second thought.
+
+@90.0.66
+I too, together with my father, will give my life for my lord.
+
+@90.0.67
+Mm. I do not know how to thank you all for your loyalty.
+
+@90.0.68
+Brother, you are too formal. By the way, is now not the best time to attack Xuchang?
+
+@90.0.69
+Men and horses have long been ready. We await only the order to march.
+
+@90.0.70
+Mm. While Cao Cao and Yuan Shao are at war, it is indeed a perfect time to attack Xuchang.
+
+@90.0.71
+But Cao Cao has surely left troops behind and prepared well. We must not grow careless.
+

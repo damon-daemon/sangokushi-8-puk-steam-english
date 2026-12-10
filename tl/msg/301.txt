@@ -1,0 +1,114 @@
+@301.0.0
+{00d0:"N"}, child of {00ce:"N"}, will soon turn four.
+
+@301.0.1
+One day...
+
+@301.0.2
+Oh, {00d0:"N"}, so this is where you were.
+
+@301.0.3
+All by yourself today? Where is your mother?
+
+@301.0.6
+Ah, {00d0:"N"}, so this is where you were.
+
+@301.0.7
+All by yourself today? Where is your father?
+
+@301.0.8
+Mm, gone shopping.
+
+@301.0.9
+Mm, gone out.
+
+@301.0.10
+I see.
+
+@301.0.11
+Have you been minding your mother?
+
+@301.0.15
+Have you been minding your father properly?
+
+@301.0.16
+Mm!
+
+@301.0.17
+Oh, is that so. What a good child.
+
+@301.0.18
+Today is a rare chance...
+
+@301.0.19
+Good, good. What a good child.
+
+@301.0.21
+Mm, what a lively, well-behaved child you are.
+
+@301.0.22
+So today, while we have the chance...
+
+@301.0.23
+Today...{R}Practice swordplay together{R}Read you a book{R}Go and see the town{R}Buy you clothes
+
+@301.0.24
+Today...{R}Play kickball together{R}Read you a book{R}Go and see the town{R}Buy a pretty hair ornament
+
+@301.0.25
+Let us practice swordplay together.
+
+@301.0.26
+Let us play kickball together!
+
+@301.0.27
+Let us practice swordplay together!
+
+@301.0.32
+All right!
+
+@301.0.33
+{00ce:"N"} and {00d0:"N"} practiced swordplay together, just the two of them.
+
+@301.0.34
+{00ce:"N"} and {00d0:"N"} played kickball together, just the two of them.
+
+@301.0.35
+Shall we read a book, you and your father?
+
+@301.0.36
+Let your father read you a book.
+
+@301.0.37
+Let your mother read you a book.
+
+@301.0.40
+{00ce:"N"} read a book to {00d0:"N"}.
+
+@301.0.41
+Let us go into town, you and your father.
+
+@301.0.43
+Shall we go into town, you and your mother?
+
+@301.0.46
+{00ce:"N"} and {00d0:"N"} went into town together.
+
+@301.0.47
+Let us go and buy clothes!
+
+@301.0.48
+Let us go and buy a pretty hair ornament!
+
+@301.0.51
+Shall we go and buy clothes?
+
+@301.0.52
+Shall we go and buy a pretty hair ornament?
+
+@301.0.55
+{00ce:"N"} and {00d0:"N"} went to buy clothes, just the two of them.
+
+@301.0.56
+{00ce:"N"} and {00d0:"N"} went to buy a pretty hair ornament, just the two of them.
+

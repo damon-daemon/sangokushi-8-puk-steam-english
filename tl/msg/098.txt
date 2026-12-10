@@ -1,0 +1,144 @@
+@98.0.0
+View the situation in 209?
+
+@98.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty had ruled the land for two centuries, but constant revolts and the rise of the warlords wore it down day by day.{R}The Court held power in name only, and the strong fought one another for supremacy.
+
+@98.0.2
+In the 13th year of Jian'an (208), having united the north, Cao Cao led a great army into the south and soon swallowed up Jingzhou.
+
+@98.0.3
+Cao Cao meant to rule all China. His next aim was to conquer Sun Quan of Wu, lord of Jiangdong.
+
+@98.0.4
+Against this Sun Quan gave Zhou Yu command of the army of Wu, which joined hands with Liu Bei's army, driven out of Jingzhou, to meet Cao Cao.
+
+@98.0.5
+Cao Cao had over 200,000 men, the allies Sun Quan and Liu Bei 50,000. By numbers the allies had no prospect of victory.
+
+@98.0.6
+Judging that a land battle could hardly be won, Zhou Yu drew Cao Cao's army into the water battle he excelled at and began to toy with it by stratagem.
+
+@98.0.7
+First he advanced and fell back by turns. Then, one night when the southeast wind rose, his fleet went up the Yangtze, fell on Cao Cao's great fleet and destroyed the chained ships with fire.
+
+@98.0.8
+Cao Cao's army suffered a crushing blow, and Cao Cao himself barely escaped with his life. This is the famous "Battle of Chibi".
+
+@98.0.9
+Cao Cao's losses were immense, and his ambition to unite the realm was checked for a time.
+
+@98.0.10
+Liu Bei, for his part, had lost his base to Cao Cao's attack, but with Sun Quan's help he succeeded in founding a new one in southern Jingzhou.
+
+@98.0.11
+Then, sweeping all before him, he took Lingling, Guiyang, Wuling and Changsha, the four commanderies of southern Jingzhou, one after another, and his power grew step by step.
+
+@98.0.12
+...What are Sun Quan's latest movements?
+
+@98.0.13
+It seems he has put Zhou Yu in charge of Jingzhou, while Sun Quan himself guards the Huainan front from Jiangdong.
+
+@98.0.14
+Hm. And what of Liu Bei?
+
+@98.0.15
+They say Liu Bei has moved his base to southern Jingzhou and holds the four commanderies of Lingling, Guiyang, Wuling and Changsha.
+
+@98.0.16
+Hm. No doubt Sun Quan and his men will ride their fresh victory and keep coming north.
+
+@98.0.17
+The defenses of Jingzhou and Huainan must be strengthened at once.
+
+@98.0.18
+Cao Ren, Xiahou Dun!
+
+@98.0.19
+Here!
+
+@98.0.20
+You two hasten to Jingzhou and guard against Zhou Yu coming north.
+
+@98.0.21
+As you command. Leave it to us!
+
+@98.0.22
+Zhang Liao shall have charge of Huainan and strengthen its defenses together with Yue Jin and Li Dian.
+
+@98.0.23
+Yes, understood.
+
+@98.0.24
+We were beaten at Chibi, but the course of the realm has not changed.
+
+@98.0.25
+We will beat Sun Quan and Liu Bei and take the realm! The fight begins anew!
+
+@98.0.26
+Well done, Zhou Yu. The fire attack at Chibi was superb, truly superb!
+
+@98.0.27
+Ha ha, with you here, our Wu is safe.
+
+@98.0.28
+Ah, you praise me too highly. I do not deserve it.
+
+@98.0.29
+But my lord, it is too soon to rest content with this victory.
+
+@98.0.30
+Once Cao Cao has regained his strength, he will come south again. We should find a way to cut his power down.
+
+@98.0.31
+And they say that Liu Bei now rules the four commanderies of southern Jingzhou.
+
+@98.0.32
+He has Zhuge Kongming's uncanny schemes as well. If we dawdle... Jingzhou will be taken from us sooner or later.
+
+@98.0.33
+Then Zhou Yu shall lead the army in Jingzhou.
+
+@98.0.34
+I will make ready in Jiangdong to go north into Huainan.
+
+@98.0.35
+The make-up of the corps will be announced later. I ask you all to make ready.
+
+@98.0.36
+As you command!
+
+@98.0.37
+After the Battle of Chibi we have taken the four commanderies of Jingzhou as well. You have all worked hard.
+
+@98.0.38
+It is thanks to you all that I too have a base of my own at last.
+
+@98.0.39
+My lord, these four commanderies are only a foothold for dividing the realm in three.
+
+@98.0.40
+We must take Jingzhou and occupy Shu in the west before we can match Cao Cao.
+
+@98.0.41
+Brother, Sun Quan means to take Jingzhou too!
+
+@98.0.42
+If we want Jingzhou, we should act as soon as we can.
+
+@98.0.43
+Brother is quite right. We can attack Cao Cao now, while we have the chance!
+
+@98.0.44
+Lord Zhang Fei, Cao Cao's army was beaten at Chibi, but it is still mighty.
+
+@98.0.45
+If we wait until Sun Quan's army and Cao Cao's clash and Cao Cao's is worn down, our attack cannot fail.
+
+@98.0.46
+Hm. The quick strike Zhang Fei speaks of has its merits, but Zhao Yun is right as well.
+
+@98.0.47
+For now we must watch closely what Cao Cao and Sun Quan do, and then decide our course.
+

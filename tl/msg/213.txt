@@ -1,0 +1,60 @@
+@213.0.0
+My lord, today I have come to recommend a great sage who lives nearby.
+
+@213.0.1
+A great sage? What is his name?
+
+@213.0.2
+His surname is Zhuge, his name Liang, his style Kongming. People call him "Master Sleeping Dragon".
+
+@213.0.3
+To escape the wars, he now lives in a hut at Longzhong, west of Xiangyang.
+
+@213.0.4
+Oh, I too have heard the name "Sleeping Dragon".
+
+@213.0.5
+Then how great are his gifts?
+
+@213.0.6
+He himself compares his gifts to those of Guan Zhong and Yue Yi, the famed ministers of old.
+
+@213.0.7
+I think neither is his equal. No one living can compare.
+
+@213.0.8
+If even you praise him so, he must be no ordinary man.
+
+@213.0.9
+Then go to him at once and ask him to come here!
+
+@213.0.10
+He too is waiting for a worthy lord to serve, one under whom he can use his gifts.
+
+@213.0.11
+So I ask you to call on him in person, my lord.
+
+@213.0.12
+{00ce:"N"},{R}go to Longzhong in person to hire Zhuge Liang?{R}Go{R}Give up
+
+@213.0.13
+I understand. Then I will visit Longzhong next month.
+
+@213.0.14
+Just so. You, my lord, can surely wake the sleeping dragon!
+
+@213.0.15
+{00ce:"N"}'s Fame and Deeds rose by 300.
+
+@213.0.16
+I value your recommendation, but I have no time to go to Longzhong now.
+
+@213.0.17
+For me, having you is enough. I ask for nothing more.
+
+@213.0.18
+What... I never thought you held me so dear.
+
+@213.0.19
+I, Xu Shu, will give my all to be worthy of your trust, my lord.
+

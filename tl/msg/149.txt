@@ -1,0 +1,33 @@
+@149.0.0
+In Month {01dd} of {01dc}, Emperor Shao, thirteenth of the Later Han, passed away.
+
+@149.0.1
+As Emperor Shao had no son, Liu Xie, Prince of Chenliu, took the throne as Emperor Xian.
+
+@149.0.2
+{00ce:"N"}, you have come at a good time.
+
+@149.0.3
+The Court no longer has the strength to rule the land. I cannot do without your help.
+
+@149.0.4
+I hope you will go on serving the Court, as you did under the late Emperor!
+
+@149.0.5
+Your subject obeys. My ability is slight, but I will give my all until my dying day.
+
+@149.0.6
+Mm, all depends on you. I hope you will soon quell the fires of war and secure our House of Han.
+
+@149.0.7
+For my sovereign above and the people below, I swear to give my all.
+
+@149.1.0
+In Month {01dd} of {01dc},{s}
+
+@149.2.0
+Emperor Shao, thirteenth of the Later Han, passed away.
+
+@149.3.1
+But the Han Emperor could hardly control events any longer, and the new reign changed very little.
+

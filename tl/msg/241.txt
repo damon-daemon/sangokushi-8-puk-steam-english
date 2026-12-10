@@ -1,0 +1,78 @@
+@241.0.0
+Tactician {00ce:"N"}, afterwards
+
+@241.0.1
+Oh? Are you displeased with your new post?
+
+@241.0.2
+I would not dare, Your Majesty. Yet there is something I must tell you.
+
+@241.0.3
+The realm is at peace now, and my task as an official is done.
+
+@241.0.4
+I wish to resign my post and spend the rest of my days among books.
+
+@241.0.5
+Hmm... You have the talent to govern the realm and aid the people.
+
+@241.0.6
+Besides, I have been meaning to reward you for all your hard service.
+
+@241.0.7
+Then, as a great undertaking of the state, I ask you to record the history of the land's unification up to this day.
+
+@241.0.8
+Let it be handed down to later generations.
+
+@241.0.9
+Yes. I will take it to heart.
+
+@241.0.10
+I will devote my whole life to compiling the history.
+
+@241.0.11
+Why not rest a while? Too much toil is bad for your health.
+
+@241.0.12
+Hm, I am indeed a little tired. Let us rest a while.
+
+@241.0.13
+But I must not take it too easy.
+
+@241.0.14
+But it will not do to be too idle.
+
+@241.0.15
+The work that must be done is piled up like a mountain.
+
+@241.0.16
+Even so, this is a long labor.
+
+@241.0.17
+I admire you from the bottom of my heart, {00ce:"N"}.
+
+@241.0.18
+I write so that the people of later ages may look back on history, take it as a mirror, and not repeat the same mistakes.
+
+@241.0.19
+I want to write the rise and fall of the Later Han and hand it down to posterity.
+
+@241.0.20
+At last I understand why you spare yourself no pains, {00ce:"N"}.
+
+@241.0.21
+I too will work tirelessly to help you, {00ce:"N"}.
+
+@241.0.22
+Good. Then that is enough rest. Back to work.
+
+@241.0.23
+{00ce:"N"} threw himself into the writing, forgetting food and sleep.
+
+@241.0.24
+It surveyed the notable people and events of the Later Han, and even took in its culture and geography.
+
+@241.0.25
+The history that {00ce:"N"} spent a lifetime writing was handed down forever as a precious record of the land's past.
+

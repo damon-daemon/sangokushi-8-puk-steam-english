@@ -1,0 +1,267 @@
+@80.0.0
+View the situation in 191?
+
+@80.0.1
+It was the time of Emperor Shao, thirteenth of the Later Han, and Emperor Xian, the fourteenth. The Han dynasty, 160 years after Emperor Guangwu restored it, lived on in name only. Without strong lords behind him, the Emperor could barely hold the capital. As the dynasty fell apart, the lords carved up the land, and an age of war and slaughter began.
+
+@80.0.2
+In the 8th month of the 6th year of Zhongping (189), Grand General He Jin, who held great power, was murdered by the eunuchs known as "the Ten Attendants".
+
+@80.0.3
+The Ten Attendants were purged in turn by He Jin's men Yuan Shao, Yuan Shu and Cao Cao. In the confusion, Dong Zhuo of Xiliang marched in and seized the capital.
+
+@80.0.4
+Having usurped power, Dong Zhuo forced Emperor Shao from the throne and set up Emperor Xian to show his might.
+
+@80.0.5
+Against this outrage, Cao Cao returned home to Chenliu in the 12th month and issued a call to arms, urging the lords to bring down Dong Zhuo.
+
+@80.0.6
+The lords answered the call and rose one after another. They formed the "Coalition against Dong Zhuo" with Yuan Shao of Bohai as its leader and faced Dong Zhuo openly.
+
+@80.0.7
+The two armies met at Hulao Pass before Luoyang and fought fiercely. Losing ground, Dong Zhuo set fire to Luoyang and fled to Chang'an.
+
+@80.0.8
+But within the coalition, a quarrel arose between Yuan Shao and Sun Jian, who had found the Imperial Seal when Luoyang fell.
+
+@80.0.9
+Sun Jian left the coalition. On his way home he was attacked by the armies of Yuan Shao and Liu Biao and suffered heavy losses.
+
+@80.0.10
+From then on the coalition came apart, and the lords withdrew to their lands. Some who had been comrades now fought each other for territory.
+
+@80.0.11
+Yuan Shao used the name of his fellow member Gongsun Zan to threaten Han Fu of Jizhou, and took Jizhou from him.
+
+@80.0.12
+Furious at having been used, Gongsun Zan marched to call Yuan Shao to account, and Liu Bei sent troops to help him.
+
+@80.0.13
+In the south, Sun Jian attacked Jingzhou to take revenge on Liu Biao. Yuan Shu, Liu Biao's enemy, sent troops to aid Sun Jian.
+
+@80.0.14
+So the lords, each with his own ambition, went to war on one another, struggling to enlarge their lands.
+
+@80.0.15
+The just cause of defeating Dong Zhuo and restoring the Court was lost, and the Central Plains again fell to rival warlords.
+
+@80.0.16
+Oh! {055b}, you have come at just the right time. Please, rise.
+
+@80.0.17
+Why such ceremony with me? We were schoolmates, after all!
+
+@80.0.18
+Besides, I owe my post in Pingyuan to the good word you once put in for me, {055b}.
+
+@80.0.19
+It is only right that I help you out of trouble, {055b}.
+
+@80.0.20
+I am truly grateful. In a few days, when my army faces Yuan Shao, I beg you to lend me your full strength.
+
+@80.0.21
+{055b}, before the battle, why not send an envoy to Yuan Shao?
+
+@80.0.22
+Lord Yuan Shao, you, {055b}, and I were all members of the "Coalition against Dong Zhuo". Why not talk of peace?
+
+@80.0.23
+My brother is right. We swore to bring down Dong Zhuo, and now we fight each other for land.
+
+@80.0.24
+At this rate, the just cause of removing the traitor and restoring the rightful order will ring hollow.
+
+@80.0.25
+{055b}, let me go and speak with Yuan Shao this time.
+
+@80.0.26
+No. The thought is a good one, {055b}, but Yuan Shao is not a man to be trusted.
+
+@80.0.27
+We may talk, but we must not lower our guard.
+
+@80.0.28
+In any case, when I do battle with Yuan Shao, please come to my aid.
+
+@80.0.29
+Very well. Since you ask it, I will make my men ready.
+
+@80.0.30
+What!? Liu Bei of Pingyuan has joined hands with Gongsun Zan?
+
+@80.0.31
+Gongsun Zan and Liu Bei are old friends. That they stand together is no surprise.
+
+@80.0.32
+Liu Bei's force is small, but he has Guan Yu, Zhang Fei and others under him. He is not to be taken lightly.
+
+@80.0.33
+Oh? The band that slew Hua Xiong, Dong Zhuo's brave general, and fought Lu Bu to a draw?
+
+@80.0.34
+{055b}, do not worry. Does our army not have me, Yan Liang, and General Wen Chou?
+
+@80.0.35
+General Yan Liang is right. Let Guan Yu and his like show themselves, and we will bring you their heads at once.
+
+@80.0.36
+Oh, splendid. Once those fellows are dead, Gongsun Zan is nothing to fear.
+
+@80.0.37
+Ye is the heart of Jizhou and the stronghold that commands the north. How could I give it up lightly?
+
+@80.0.38
+Now that it has come to this, I will destroy Gongsun Zan, take Jizhou and then the north, and aim for the realm.
+
+@80.0.39
+To return the realm to its rightful order is the mission Heaven has given me, heir of the noble house of Yuan!
+
+@80.0.40
+{055b}, why does Lord Yuan Shu suddenly propose an alliance?
+
+@80.0.41
+Our lord Yuan Shu lately refused to aid Yuan Shao and Liu Biao, and the rift between them has deepened.
+
+@80.0.42
+As all know, Lord Sun Jian and Liu Biao are like fire and water, and you bear a grudge against Yuan Shao as well.
+
+@80.0.43
+The enemy of my enemy is my friend. Let us join forces and attack Liu Biao together!
+
+@80.0.44
+...Very well. I accept the alliance.
+
+@80.0.45
+{055b}, wait a moment.
+
+@80.0.46
+The campaign against Dong Zhuo was fought for justice. This war is only a private grudge.
+
+@80.0.47
+Please think twice before you ally and raise an army.
+
+@80.0.48
+What did you say, Sun Jing?
+
+@80.0.49
+To avenge my men who died at the hands of Yuan Shao and Liu Biao is my duty as their lord.
+
+@80.0.50
+Even without this alliance, I would not let Liu Biao go.
+
+@80.0.51
+And now an ally offers his help. Heaven is with me! There could be no better chance.
+
+@80.0.52
+Father, to avenge our comrades killed by Liu Biao is what we all wish.
+
+@80.0.53
+Let me, Sun Ce, lead the vanguard!
+
+@80.0.54
+Well said, Sun Ce! Truly the son of Sun Jian, the "Tiger of Jiangdong".
+
+@80.0.55
+Does anyone else object?
+
+@80.0.56
+As you see, {055b}, we accept the alliance and will march on Liu Biao together.
+
+@80.0.57
+But understand this: even without Lord Yuan Shu's help, my army can defeat Liu Biao.
+
+@80.0.58
+Of course. Then let me wish you swift victory, {055b}.
+
+@80.0.59
+What? Yuan Shao and Gongsun Zan have fallen out over Jizhou?
+
+@80.0.60
+Had they not only just joined in a coalition to make trouble for me?
+
+@80.0.61
+The scouts report that Yuan Shao first agreed with Gongsun Zan to take half of Jizhou each.
+
+@80.0.62
+But Yuan Shao broke the pact and kept all of Jizhou, and so they became enemies.
+
+@80.0.63
+The fools! Was Han Fu, whom they robbed of Jizhou, not a member of their coalition as well?
+
+@80.0.64
+Now their greed is laid bare and they squabble over land. So much for their pact. I could die laughing.
+
+@80.0.65
+They say Yuan Shu of Nanyang is also at odds with Yuan Shao, and Sun Jian of Changsha is attacking Liu Biao of Jingzhou.
+
+@80.0.66
+Leave them be, and they will wear each other down and destroy themselves!
+
+@80.0.67
+Good! While those dogs fight each other, we can rebuild our army.
+
+@80.0.68
+Hmph. Cowardly rats, who can do nothing unless they band together.
+
+@80.0.69
+When my troops are ready, your hour of death will have come!
+
+@80.0.70
+With the collapse of the "Coalition against Dong Zhuo", Dong Zhuo's power grew by the day, and the Emperor became more of a figurehead than ever.
+
+@80.0.71
+The old ministers of the Han could only sigh. None had the strength to strike at Dong Zhuo, and most simply stood by.
+
+@80.0.72
+Yet one minister still had both a plan and the spirit to remove Dong Zhuo: Wang Yun, Minister of the Masses.
+
+@80.0.73
+Diao Chan, how old are you?
+
+@80.0.74
+I am sixteen, my lord.
+
+@80.0.75
+Oh? Then it must be 10 years since I took you in!
+
+@80.0.76
+You are in the bloom of youth now. It is time to think of your marriage.
+
+@80.0.77
+By the way, I hear you and General Lu Bu come from the same place?
+
+@80.0.78
+Yes. I knew Lord Fengxian well before I came here.
+
+@80.0.79
+Oh? So you already know each other well.
+
+@80.0.80
+That makes it simple. I will speak to General Lu Bu soon and have him choose a day to take you as his bride.
+
+@80.0.81
+I would not dare hope for it. Lord Fengxian must have someone who suits him better than I.
+
+@80.0.82
+I wish only to serve you all my life, my lord.
+
+@80.0.83
+No, no. What parent would be glad to keep a lovely daughter shut up at home?
+
+@80.0.84
+And married to a hero without equal in the realm, you are sure to be happy.
+
+@80.0.85
+If this match is made, nothing could please me more. Well? Are you unwilling?
+
+@80.0.86
+...If it is your wish, my lord, I will agree...
+
+@80.0.87
+Oh? Wonderful. Then I will invite Lord Lu Bu here next month.
+
+@80.0.88
+(...Forgive me, Diao Chan. This too is for the country...)
+

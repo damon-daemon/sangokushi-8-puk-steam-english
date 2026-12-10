@@ -1,0 +1,87 @@
+@203.0.0
+{055b}, how do you find tonight's banquet?
+
+@203.0.1
+Wang Yun, even I have never seen a banquet so lavish.
+
+@203.0.2
+As expected of a great minister of the Court. Even your way of entertaining is different.
+
+@203.0.3
+Wang Yun, is that not the girl who danced just now, standing over there?
+
+@203.0.4
+I forgot to introduce her. That is my beloved daughter.
+
+@203.0.5
+Oh, your daughter? What is her name?
+
+@203.0.6
+Her name is Diao Chan. She is both awed and overjoyed to behold you, Lord Dong Zhuo.
+
+@203.0.7
+Mm, she danced well just now, and up close she is an even lovelier girl.
+
+@203.0.8
+What do you say, Wang Yun? Give this girl to me. I will raise you high.
+
+@203.0.9
+...B-but... I am already...
+
+@203.0.10
+We are most grateful. Come, thank Lord Dong Zhuo at once!
+
+@203.0.11
+Th-this...
+
+@203.0.12
+Diao Chan, Lord Dong Zhuo has singled you out for his favor. Others beg for this in vain.
+
+@203.0.13
+If you are willing to serve Lord Dong Zhuo, you and I will enjoy endless wealth and honor. Do you understand?
+
+@203.0.14
+...Since you say so, Lord Wang Yun, your daughter will obey...
+
+@203.0.15
+Lord Dong Zhuo, you have heard her. I will send her to you tomorrow.
+
+@203.0.16
+Is that so? Truly? Then I shall be waiting.
+
+@203.0.17
+(Lord Fengxian...)
+
+@203.0.18
+So Diao Chan went to serve Dong Zhuo, and word of it soon reached Lu Bu's ears.
+
+@203.0.19
+Lord Wang Yun, what is the meaning of this? Why did you give Diao Chan to Dong Zhuo...?
+
+@203.0.20
+I am truly sorry, Lord Lu Bu. I told him that my daughter was betrothed to you,
+
+@203.0.21
+but Lord Dong Zhuo would not listen and insisted on having Diao Chan. That is how it came to this.
+
+@203.0.22
+What!? He knew she was promised to me, and still took her by force!
+
+@203.0.23
+I do not know how I can ever apologize to you, Lord Lu Bu.
+
+@203.0.24
+...This insult goes too far!
+
+@203.0.25
+Lord Lu Bu, bear it for now!
+
+@203.0.26
+If we make trouble now, not only our lives but Diao Chan's too will be forfeit.
+
+@203.0.27
+At the next audience I will explain matters to Lord Dong Zhuo. Please bear it for now!
+
+@203.0.28
+...Very well. Lord Wang Yun, I leave it in your hands.
+

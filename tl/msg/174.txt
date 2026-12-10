@@ -1,0 +1,69 @@
+@174.0.0
+Chancellor, the revolt in Nanzhong is put down at last, and peace has returned to Yizhou.
+
+@174.0.1
+It is all owed to Your Majesty's virtue!
+
+@174.0.2
+From now on we must govern Nanzhong well and strive that no revolt arises again.
+
+@174.0.3
+Yes. Do all you can!
+
+@174.0.4
+Your Majesty, with Nanzhong pacified and the Central Plains entered, we have no more worries at our back.
+
+@174.0.5
+That being so, we must press ahead quickly with preparations for the Northern Campaign.
+
+@174.0.6
+Have we not only just ended the southern campaign? There is no need for such haste.
+
+@174.0.7
+Your Majesty, to restore the Central Plains was the late Emperor's dying wish, and the security of Shu cannot do without it.
+
+@174.0.8
+This must not be forgotten.
+
+@174.0.9
+Yes, I understand.
+
+@174.0.10
+It is hard on you all, but now give your minds to the army and prepare for the Northern Campaign.
+
+@174.0.11
+In Month {01dd} of {01dc}, Shu put down the revolt in Nanzhong.
+
+@174.0.12
+The Fame of {00ce:"N"} and retainers rose.
+
+@174.0.13
+The Loyalty of {00ce:"N"}'s retainers rose.
+
+@174.0.14
+The Fame of {00ce:"N"} and retainers rose.
+
+@174.0.15
+I had heard the Central Plains were full of brave men. Now that I see them, they are nothing but a rabble.
+
+@174.0.16
+Such old, weak and broken soldiers cannot withstand a single blow from our army.
+
+@174.0.17
+That being so, let us conquer the whole land in one stroke!
+
+@174.0.18
+Yes. Gentlemen, this battle is over, and all went just as we foresaw!
+
+@174.0.19
+In Month {01dd} of {01dc}, {00ce:"N"} conquered Nanzhong, took Chengdu and affirmed anew the will to march into the Central Plains.
+
+@174.0.20
+The Fame of {00ce:"N"} and retainers rose.
+
+@174.0.21
+The Loyalty of {00ce:"N"}'s retainers rose.
+
+@174.0.22
+The Fame of {00ce:"N"} and retainers rose.
+

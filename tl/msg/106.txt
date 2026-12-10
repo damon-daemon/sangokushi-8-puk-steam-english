@@ -1,0 +1,168 @@
+@106.0.0
+View the situation in 217?
+
+@106.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty that had ruled the land for two centuries was declining day by day amid endless revolts and rising warlords.{R}The Court kept its name but had lost all authority, and the strong fought one another again and again for the Central Plains and supremacy.
+
+@106.0.2
+In the 20th year of Jian'an (215), Cao Cao attacked Hanzhong, the gateway to Shu, in order to strike at Liu Bei.
+
+@106.0.3
+To escape Cao Cao's onslaught, Liu Bei ceded the eastern half of Jingzhou to Sun Quan and in return asked him to attack Shouchun, Cao Cao's eastern stronghold.
+
+@106.0.4
+Sun Quan agreed. As soon as Jingzhou was returned, he marched from Ruxukou against Shouchun.
+
+@106.0.5
+Zhang Liao, who held Shouchun, used a secret plan left by Cao Cao: a bold surprise attack that drove Sun Quan's army back.
+
+@106.0.6
+The first battle ended in victory for Cao Cao's army, but Sun Quan gathered his forces at Ruxukou and stood ready.
+
+@106.0.7
+Cao Cao gave up the attack on Shu and led a great army to reinforce Zhang Liao. So began the first great clash of the two armies since the Battle of Chibi.
+
+@106.0.8
+The two armies fought a decisive battle. Both suffered heavy losses, but neither won.
+
+@106.0.9
+In the end Sun Quan, the weaker of the two, sought peace by bowing to Cao Cao as a vassal.
+
+@106.0.10
+So the fighting at Ruxukou ended with no land taken by either side, only men lost.
+
+@106.0.11
+Back from the Battle of Ruxukou, Cao Cao heard of the famed diviner Guan Lu and summoned him to the palace to divine what lay ahead.
+
+@106.0.12
+Guan Lu, what do the signs say of Wu and Shu?
+
+@106.0.13
+Then I will speak plainly. First, Wu will lose a chief minister.
+
+@106.0.14
+Hm. Sun Quan already submitted at the Battle of Ruxukou.
+
+@106.0.15
+If he now loses a chief minister as well, he will not move for some time.
+
+@106.0.16
+And what of Shu?
+
+@106.0.17
+Shu's fortune is strong. It will send troops to seize your lands, Lord Cao Cao.
+
+@106.0.18
+{055b}, Liu Bei is gathering troops to advance on Hanzhong.
+
+@106.0.19
+Then the divination is right: Liu Bei means to attack Hanzhong.
+
+@106.0.20
+Hm. Xiahou Yuan and Zhang He already hold Hanzhong, but to be safe I will send reinforcements.
+
+@106.0.21
+Cao Hong, hurry to Hanzhong and reinforce Xiahou Yuan.
+
+@106.0.22
+As you command. I leave at once.
+
+@106.0.23
+Xiahou Yuan, Hanzhong is our greatest road to the west.
+
+@106.0.24
+If Hanzhong is lost, we can forget marching on Shu: even Chang'an will be in danger.
+
+@106.0.25
+We must not fail!
+
+@106.0.26
+As you command!
+
+@106.0.27
+Soon after, Lu Su of Wu died of illness. Word also came that Zhang Fei and Ma Chao of Shu were preparing to advance on Hanzhong.
+
+@106.0.28
+Cao Cao wished to give Guan Lu high office, but Guan Lu politely declined and left the palace.
+
+@106.0.29
+Sun Quan had lost many officers and men in the Battle of Ruxukou, and now more sad news arrived.
+
+@106.0.30
+Lu Su, who had succeeded Zhou Yu in command of the Jingzhou army, had passed away.
+
+@106.0.31
+Lu Meng, Lu Su entrusted what comes after to you.
+
+@106.0.32
+I too know your ability well. Will you take up the post in Jingzhou?
+
+@106.0.33
+I humbly accept. The charge is too great for me, but I will give it my all.
+
+@106.0.34
+Good. With your consent, Jingzhou should be safe.
+
+@106.0.35
+In this battle Chen Wu, Dong Xi and others fell, and we lost many officers and men.
+
+@106.0.36
+How do you think we can get out of this crisis?
+
+@106.0.37
+Liu Bei seems set on attacking Hanzhong.
+
+@106.0.38
+If Liu Bei marches on Hanzhong, Cao Cao must send troops west to meet him.
+
+@106.0.39
+While the two armies fight over Hanzhong, I think we should rebuild our forces.
+
+@106.0.40
+Oh, well said!
+
+@106.0.41
+Then guard the front line closely and work to build up our strength.
+
+@106.0.42
+I leave Jingzhou to Lu Meng. All of you, stand together and see us through this crisis.
+
+@106.0.43
+As you command!
+
+@106.0.44
+Brother, I hear the Battle of Ruxukou is over.
+
+@106.0.45
+When do we move?
+
+@106.0.46
+The troops are ready, and there are skirmishes at the front.
+
+@106.0.47
+Give the order and we can march on Hanzhong at once.
+
+@106.0.48
+Hm. Kongming, Fa Zheng, what do you think?
+
+@106.0.49
+The scouts report that Cao Cao has sent Cao Hong to Hanzhong.
+
+@106.0.50
+The clouds of war have moved from east to west. Now is the time for the decisive battle!
+
+@106.0.51
+I agree as well. Wu lost officers and men at Ruxukou,
+
+@106.0.52
+and now it has lost Lu Su, who commanded Jingzhou.
+
+@106.0.53
+Wu cannot move for a while. Now is our chance to attack Hanzhong.
+
+@106.0.54
+Understood. Then prepare at once to attack Hanzhong.
+
+@106.0.55
+Hanzhong is the vital road that guards Shu. We must take it at any cost!
+

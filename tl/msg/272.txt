@@ -1,0 +1,30 @@
+@272.0.0
+Under the rule of Emperor {00ce:"N"}, {01d7:01000000} opened a new age as the dynasty of a united land.
+
+@272.0.1
+{00ce:"N"} sought harmony abroad and tended to government at home. The results were great, and the nation's strength grew by leaps.
+
+@272.0.2
+{00ce:"N"} sought harmony abroad and tended to government at home, but the land had lain waste too long, and reclaiming it was very hard.
+
+@272.0.3
+Once its strength had returned, {01d7:01000000} turned to foreign trade and opened routes by sea and land, bringing a rich exchange of cultures.
+
+@272.0.4
+The culture of {01d7:01000000} reached every part of the world, and the capital, seen as its source, prospered all the more.
+
+@272.0.5
+Once its strength had returned, {01d7:01000000} turned to foreign trade and opened routes by sea and land, bringing a rich exchange of cultures.
+
+@272.0.6
+The capital of {01d7:01000000} became a crossroads of the world's cultures, an international city colored by all of them.
+
+@272.0.7
+Once its strength had returned, {01d7:01000000} turned to foreign trade and opened routes by sea and land, bringing a rich exchange of cultures.
+
+@272.0.8
+The slow recovery of the economy gathered speed, and the capital of {01d7:01000000} became an international city colored by many cultures.
+
+@272.0.9
+The people sang of an age of peace. The heroic tales of {00ce:"N"} and the officers who served him will be told forever.
+

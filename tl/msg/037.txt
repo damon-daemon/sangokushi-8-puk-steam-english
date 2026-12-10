@@ -1,0 +1,174 @@
+@37.0.0
+End the game?
+
+@37.1.0
+Select a unit.
+
+@37.2.0
+Watch the battle?
+
+@37.3.0
+How the war council proceeds can also be looked up at any time in the guide.
+
+@37.3.1
+Hear the explanation of the war council?
+
+@37.4.0
+The war council is about to begin. Before it starts, let me explain how it works.
+
+@37.4.1
+In the war council you review the state of the war, choose a tactic and the stratagems to use, and may also set traps.
+
+@37.4.2
+What you can do, however, depends on your position.
+
+@37.4.3
+An ordinary officer only reviews the situation, the Adviser proposes the overall plan such as the tactic, and the commander decides everything.
+
+@37.4.4
+Also, without an Adviser, stratagems can neither be chosen in the war council nor used in battle.
+
+@37.4.5
+Traps can be set only when the Defender has an Adviser.
+
+@37.4.6
+When you march as commander and find it hard to settle on a tactic...
+
+@37.4.7
+...you can hear a forecast of the enemy's tactic while reviewing the situation,
+
+@37.4.8
+or use the "Advice" button to ask each officer's opinion on the tactic.
+
+@37.4.9
+Note that a tactic affects only the Main army.
+
+@37.4.10
+That is all about the war council.
+
+@37.5.0
+This time you march as {01d7:00000000}.
+
+@37.5.1
+How a battle proceeds can be looked up in the guide.
+
+@37.5.2
+Hear the explanation of battle?
+
+@37.6.0
+The battle is about to begin. Before it starts, let me explain how a battle proceeds!
+
+@37.6.1
+In battle, the line of advance and the place of the main battlefield change with the tactic chosen in the war council.
+
+@37.6.2
+Move your units as the situation demands and use Tactics to strike at enemy units or the castle.
+
+@37.6.3
+However, crossing the supply line, which runs near the forts, will cost you soldiers or Morale.
+
+@37.6.4
+So it is usually best to capture the forts outside the castle first.
+
+@37.6.5
+Each unit's movement range and way of attacking differ by unit type.
+
+@37.6.6
+The success rate of Tactics is also affected by terrain and the like.
+
+@37.6.7
+With stratagems and plots you can halt the enemy's movements, weaken their defense and so on.
+
+@37.6.8
+Using each command to suit the situation in this way brings out its full power.
+
+@37.6.9
+Lastly, you win when the enemy's Main army is wiped out or the castle's Defense falls to 0.
+
+@37.6.10
+That is all about battle. Now, to battle!
+
+@37.7.0
+The battle is about to begin. Before it starts, let me explain how a battle proceeds!
+
+@37.7.2
+Move your units as the situation demands and use attacks and Tactics to damage enemy units.
+
+@37.7.3
+The enemy will either capture the forts outside the castle first or march straight on the castle.
+
+@37.7.4
+If the Attacker crosses the supply line, which runs near the forts, it will lose soldiers or Morale.
+
+@37.7.5
+If you manage to lure them in, you can defeat them one by one.
+
+@37.7.6
+Each unit's movement range and way of advancing differ by unit type.
+
+@37.7.7
+The success rate of Tactics is also affected by terrain.
+
+@37.7.10
+Lastly, you win when the enemy's Main army is wiped out or you hold out for 30 turns.
+
+@37.7.11
+That is all about battle. Now, to battle!
+
+@37.8.0
+We have reached the battlefield at last. First, let me explain how a battle proceeds!
+
+@37.8.1
+When you march as reinforcements, several turns have already passed,
+
+@37.8.2
+so you must get a clear view of the battle and then come to the Main army's aid.
+
+@37.8.3
+Use attacks and Tactics to damage the enemy's army or the castle.
+
+@37.8.4
+Each unit's movement range and way of advancing vary by unit type.
+
+@37.8.5
+The success rate of Tactics is also affected by terrain.
+
+@37.8.6
+Use plots to suit each situation and make them the footholds of your attack.
+
+@37.8.7
+Lastly, you win when the enemy's Main army is wiped out or the castle's Defense falls to 0.
+
+@37.8.8
+That is all about battle.
+
+@37.9.0
+We have arrived at the battlefield at last. First, I will explain how a battle proceeds.
+
+@37.9.1
+When you march as reinforcements, several turns have already gone by,
+
+@37.9.2
+so you must get a clear view of the battle and then aid the Main army.
+
+@37.9.3
+Use attacks and Tactics to inflict losses on enemy units.
+
+@37.9.4
+Each unit's movement range and way of attacking vary by unit type.
+
+@37.9.5
+The success rate of Tactics is also affected by the terrain.
+
+@37.9.6
+Use plots to suit each situation and make them the footholds of your advance.
+
+@37.9.7
+Lastly, you win when the enemy's Main army is wiped out or you hold out for 30 turns.
+
+@37.9.8
+That is all about battle.
+
+@37.10.0
+The Morale of {00de:"N"}'s unit rose by 1.
+

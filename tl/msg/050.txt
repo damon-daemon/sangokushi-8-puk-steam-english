@@ -1,0 +1,1527 @@
+@50.pre.0
+Lu Bu of Wuyuan
+
+@50.pre.2
+Zhang Fei of Yan
+
+@50.pre.4
+Guan Yu of Hedong
+
+@50.pre.6
+Zhao Yun of Changshan
+
+@50.pre.8
+Ma Chao of Xiliang
+
+@50.pre.10
+Huang Zhong of Nanyang
+
+@50.pre.12
+Jiang Wei of Tianshui
+
+@50.pre.14
+Ma Dai of Xiliang
+
+@50.pre.16
+Wei Yan of Yiyang
+
+@50.pre.18
+Wang Fu of Guanghan
+
+@50.pre.20
+Wang Ping of Baxi
+
+@50.pre.22
+Zhang Yi of Qianwei
+
+@50.pre.24
+Zhang Yi of Ba
+
+@50.pre.26
+Meng Da of Fufeng
+
+@50.pre.28
+Ma Zhong of Baxi
+
+@50.pre.30
+Wu Yi of Chenliu
+
+@50.pre.32
+Li Yan of Nanyang
+
+@50.pre.34
+Liao Hua of Xiangyang
+
+@50.pre.36
+Xu Shu of Yingchuan
+
+@50.pre.38
+Cao Cao of Qiao
+
+@50.pre.40
+Wang Jun of Hongnong
+
+@50.pre.42
+Xiahou Dun of Qiao
+
+@50.pre.44
+Xiahou Yuan of Qiao
+
+@50.pre.46
+Cao Chun of Qiao
+
+@50.pre.48
+Cao Hong of Qiao
+
+@50.pre.50
+Cao Ren of Qiao
+
+@50.pre.52
+Cao Zhen of Qiao
+
+@50.pre.54
+Cao Xiu of Qiao
+
+@50.pre.56
+Guo Huai of Taiyuan
+
+@50.pre.58
+Li Dian of Shanyang
+
+@50.pre.60
+Xu Chu of Qiao
+
+@50.pre.62
+Yu Jin of Taishan
+
+@50.pre.64
+Yang Hu of Taishan
+
+@50.pre.66
+Yue Jin of Yangping
+
+@50.pre.68
+Zhuge Dan of Langya
+
+@50.pre.70
+Wu Qiujian of Hedong
+
+@50.pre.72
+Gongsun Yuan of Liaodong
+
+@50.pre.74
+Chen Tai of Yingchuan
+
+@50.pre.76
+Du Yu of Jingzhao
+
+@50.pre.78
+Dian Wei of Chenliu
+
+@50.pre.80
+Zhang Liao of Yanmen
+
+@50.pre.82
+Zhang He of Hejian
+
+@50.pre.84
+Xu Huang of Hedong
+
+@50.pre.86
+Pang De of Nan'an
+
+@50.pre.88
+Hao Zhao of Taiyuan
+
+@50.pre.90
+Zhong Hui of Yingchuan
+
+@50.pre.92
+Deng Ai of Yiyang
+
+@50.pre.94
+Sun Jian of Jiangdong
+
+@50.pre.96
+Cheng Pu of Beiping
+
+@50.pre.98
+Han Dang of Liaoxi
+
+@50.pre.100
+Sun Ce of Jiangdong
+
+@50.pre.102
+Jiang Qin of Jiujiang
+
+@50.pre.104
+Lu Meng of Runan
+
+@50.pre.106
+Gan Ning of Ba
+
+@50.pre.108
+Taishi Ci of Donglai
+
+@50.pre.110
+Huang Gai of Lingling
+
+@50.pre.112
+Zhou Tai of Jiujiang
+
+@50.pre.114
+Pan Zhang of Dongjun
+
+@50.pre.116
+Ling Cao of Wu
+
+@50.pre.118
+Ling Tong of Wu
+
+@50.pre.120
+Chen Wu of Lujiang
+
+@50.pre.122
+Ding Feng of Lujiang
+
+@50.pre.124
+Xu Sheng of Langya
+
+@50.pre.126
+Quan Cong of Wu
+
+@50.pre.128
+Zhu Huan of Wu
+
+@50.pre.130
+Lu Xun of Wu
+
+@50.pre.132
+Lu Kang of Wu
+
+@50.pre.134
+Zhou Yu of Lujiang
+
+@50.pre.136
+Dong Zhuo of Longxi
+
+@50.pre.138
+He Jin of Nanyang
+
+@50.pre.140
+Yuan Shao of Runan
+
+@50.pre.142
+Yuan Shu of Runan
+
+@50.pre.144
+Ma Teng of Fufeng
+
+@50.pre.146
+Liu Biao of Shanyang
+
+@50.pre.148
+Gongsun Zan of Liaoxi
+
+@50.pre.150
+Meng Huo, King of the Nanman
+
+@50.0.0
+I will never forgive villains who harm the people!
+
+@50.0.1
+I will never forgive what you have done!
+
+@50.0.2
+A chance to cross blades with you is rare indeed, {055b}. Come, let us settle this!
+
+@50.0.3
+{055b}, I have come today to learn from you!
+
+@50.0.4
+I can no longer recall when I first crossed blades with you, {055b}.
+
+@50.0.6
+Let us fight a good fight, worthy of the blood we share!
+
+@50.0.7
+Show me what you can do, {055b}!
+
+@50.0.8
+{055b}, do not hold back!
+
+@50.0.9
+I will not lose to you, {055b}. Take this!
+
+@50.0.11
+{055b}, show me your true skill!
+
+@50.0.12
+Show me your true skill, {055b}!
+
+@50.0.13
+{055b}, please go easy on me!
+
+@50.0.15
+Show me your real ability, {055b}!
+
+@50.0.16
+{055b}, are you ready?!
+
+@50.0.17
+{055b}, take this!!
+
+@50.0.20
+{055b}, treat this as a real duel. No need to yield to me!
+
+@50.0.22
+Let me see how much you have grown, {055b}!
+
+@50.0.23
+{055b}, do not hold back. Fight me in earnest!
+
+@50.0.24
+{055b}, fight me in earnest!
+
+@50.0.25
+Let me see your true skill, {055b}!
+
+@50.0.26
+{055b}, come at me with all you have!!
+
+@50.0.27
+{055b}, let us fight as if this were the battlefield!
+
+@50.0.28
+Do not waste this rare chance!
+
+@50.0.29
+This is a fine chance to test each other. Let us give it our all!
+
+@50.0.30
+This is a fine chance to train as well. Do not waste it!
+
+@50.0.31
+At last I have found you, {0560}! I have come to avenge my {0198}!
+
+@50.0.32
+This is my chance for revenge. Prepare yourself!
+
+@50.0.33
+Heaven aids my revenge!
+
+@50.0.34
+So we meet on a narrow road. Today is the day I avenge my {0198}!
+
+@50.0.35
+I will not lose to you so easily. Fight me in earnest!
+
+@50.0.36
+We are father and son, yet we are enemies too. Come, let us settle this!!
+
+@50.0.37
+For the victory of our army! {055b}, come, let us settle this!
+
+@50.0.38
+{055b}, see my true skill!
+
+@50.0.39
+You are my enemy now, {055b}. Come, let us settle this!
+
+@50.0.40
+Show me your true skill now, {055b}!
+
+@50.0.41
+{055b}, do not hold back!!
+
+@50.0.43
+{055b}, take a good look at our strength!
+
+@50.0.44
+{055b}, do not hold back.
+
+@50.0.45
+We are sworn brothers, but now we are enemies. Do not hold back!
+
+@50.0.46
+I never thought to meet you like this, {055b}...
+
+@50.0.48
+We are sworn brothers, but now we are enemies. Please do not hold back!
+
+@50.0.49
+{055b}, it is not too late to withdraw!
+
+@50.0.51
+Facing me, you had better know your limits and withdraw!
+
+@50.0.52
+You are no match for me!!
+
+@50.0.53
+I will show you how fearsome I am!
+
+@50.0.54
+I will strike you down and make my name known!
+
+@50.0.55
+With you destroyed, our army will be close to victory. Come, let us settle this!
+
+@50.0.56
+Take me lightly and you will pay dearly.
+
+@50.0.57
+I am Zhang Fei of Yan! Do you hear me?!
+
+@50.0.58
+For the victory of our army, I must win this fight!
+
+@50.0.59
+I am{s}
+
+@50.0.60
+! Come, let us settle this!
+
+@50.0.61
+{s}is here! Enemy officers, come forward at once!
+
+@50.0.62
+{s}is here! Come, let us settle this!
+
+@50.1.0
+At last, my chance to destroy you has come!
+
+@50.1.1
+At last, my chance to avenge the late {0197}! Old grudges and new, let us settle them today!
+
+@50.2.0
+I will not let them violate our home castle. Let me drive them back!
+
+@50.2.1
+Let us show them how fearsome we are!
+
+@50.2.4
+No need to hold back. Give it everything you have!
+
+@50.2.5
+{055b}, do not be polite!
+
+@50.2.6
+I could ask for nothing better. Come, {055b}!
+
+@50.2.7
+Bring out everything you have, {055b}!
+
+@50.2.8
+Fight with all your strength. Come, let us settle this!
+
+@50.2.9
+I take no joy in this, but it cannot be helped. Let us not drag it out!
+
+@50.2.10
+I can only win. I must not lose!
+
+@50.2.11
+Come at me as you please, {055b}!
+
+@50.2.12
+I cannot show weakness in front of everyone. Come, let us settle this!
+
+@50.2.13
+Very well. Come at me without restraint, {055b}!
+
+@50.2.14
+I want to test your true skill, {055b}!
+
+@50.2.15
+{055b}, do not be polite and yield to me!
+
+@50.2.16
+{055b}, here I come!!
+
+@50.2.17
+Bring out everything you have, then, {055b}!
+
+@50.2.18
+I will show you my true skill.
+
+@50.2.19
+Good. Come!
+
+@50.2.20
+For now we are opponents. No need to hold back.
+
+@50.2.21
+I could ask for nothing better. Come!
+
+@50.2.22
+I will not lose. Come!
+
+@50.2.23
+You are truly worthy to be my opponent, {055b}. Come, let us settle this!
+
+@50.2.24
+I want to see how much you have grown, {055b}.
+
+@50.2.25
+I could ask for nothing better. Let us settle this in earnest.
+
+@50.2.26
+I could ask for nothing better either. Do not be polite. Come!
+
+@50.2.27
+Very well. Come at me!
+
+@50.2.28
+I will not let this chance slip! We will have a winner!
+
+@50.2.29
+You come at a good time. I will not rest until I take revenge with my own hands!
+
+@50.2.30
+I do not dare hope for revenge now, but this contest I must win!
+
+@50.2.31
+Do not run! Old grudges and new, we settle them today!
+
+@50.2.32
+What a clever tongue. Do you dare come at me?!
+
+@50.2.33
+If you think it will be that easy, you are badly mistaken. I would sooner drag you to hell with me!
+
+@50.2.34
+I will not lose. Here I come, {055b}!
+
+@50.2.35
+So you have come at last. Come on, have at me!
+
+@50.2.36
+{055b}, do not hold back. Have at me!
+
+@50.2.37
+Show me what you can do, {055b}!
+
+@50.2.38
+No need to hold back. Come!
+
+@50.2.39
+We will have a winner. Take this!
+
+@50.2.40
+If it must be so, we can only fight to the death. Take this!
+
+@50.2.41
+I must not fall back. Come, a fight to the death!
+
+@50.2.42
+That we fight here is the will of Heaven. It cannot be helped.
+
+@50.2.43
+I too am a general of an army. I will never fall back.
+
+@50.2.44
+Whoever falls from the saddle must bear no grudge!
+
+@50.2.45
+There is no reason to fall back. {055b}, let us settle this!
+
+@50.2.46
+Listen well. I will not let you win!
+
+@50.2.47
+You were fated to choose the wrong lord, {055b}. Take this!
+
+@50.2.48
+I too am a general of an army. I cannot lose face before the soldiers!
+
+@50.2.49
+I would rather not be your enemy, {055b}, but now I must fight without mercy.
+
+@50.2.50
+Do you truly think you can destroy me?!
+
+@50.2.51
+Dream on!!
+
+@50.2.52
+Stop your wild dreaming!
+
+@50.2.53
+I will show you how fearsome I am. Have at me!
+
+@50.2.54
+If you think nerve alone will beat me, you are badly mistaken!
+
+@50.2.55
+Facing me, you had best know your limits and withdraw!
+
+@50.2.56
+Save that nonsense for when I have fallen from my horse!
+
+@50.2.57
+With you destroyed, our army will be close to victory. Take this!
+
+@50.2.58
+The outcome is far from certain. Come, a fight to the death!
+
+@50.2.59
+And I am{s}
+
+@50.2.60
+, the very opponent you seek.
+
+@50.2.61
+With a strong opponent, I will have no regrets.
+
+@50.2.62
+I accept!
+
+@50.2.64
+And I am {019c}.
+
+@50.2.65
+I accept your challenge!
+
+@50.2.67
+I am {019c}. I accept your challenge!
+
+@50.2.68
+For the final outcome, I must win!
+
+@50.3.0
+Stay calm. The enemy is trying to provoke you.
+
+@50.3.1
+Keep a cool head, or you will fall for the enemy's provocation.
+
+@50.3.2
+The temper has snapped at last. This is dangerous.
+
+@50.4.0
+This is dangerous. Go on like this and you will fall into the opponent's scheme.
+
+@50.4.1
+Be overawed any further and there will be no winning. Steady your mind.
+
+@50.5.0
+If I can dodge it, I had better dodge!
+
+@50.5.1
+Give up this attack?
+
+@50.5.2
+No! No! I can only attack!
+
+@50.5.3
+Yah!
+
+@50.5.4
+What is happening?!
+
+@50.5.5
+Brute force alone will not decide this!
+
+@50.5.6
+Have you lost your nerve?!
+
+@50.5.7
+The fight has only begun!
+
+@50.5.8
+With all my might! Charge! Kill!
+
+@50.5.9
+This is only the beginning!
+
+@50.5.10
+If I can dodge it, I will dodge!
+
+@50.5.12
+No! No! I must attack!
+
+@50.5.13
+I have to attack!
+
+@50.5.21
+Should I give up this attack?
+
+@50.5.22
+No! No!
+
+@50.5.23
+Cut down the one in armor!
+
+@50.5.24
+I can only attack, or my spirit will drain away!
+
+@50.5.25
+Too weak! Hold your tongue!
+
+@50.5.26
+No! Have you lost your nerve?!
+
+@50.5.28
+Taste my spear!
+
+@50.5.29
+Not even close!
+
+@50.5.30
+I have found your opening. Now I take your life!
+
+@50.5.31
+Take this!
+
+@50.5.32
+Not even close! Taste my spear!
+
+@50.5.33
+You are full of openings! Take this, and this!
+
+@50.6.0
+Even against you, {055b}, I will not hold back!
+
+@50.6.1
+This is my true skill!
+
+@50.6.2
+Even against you, {055b}, I will show no mercy!
+
+@50.6.3
+This is my real ability!
+
+@50.6.4
+Here is my finest move. See if you can dodge this!
+
+@50.6.5
+Take my attack at full strength!
+
+@50.6.6
+This is my true ability!
+
+@50.7.0
+You call that a move?
+
+@50.7.1
+Taking a blow like that is nothing.
+
+@50.7.2
+Now is the moment that decides it. Hold on!
+
+@50.7.3
+I have seen through your attacks, {055b}!
+
+@50.7.4
+A move like that does not even sting!
+
+@50.7.5
+Stop you? Nothing to it!
+
+@50.7.6
+Now is the key moment of the fight. Hold on!
+
+@50.7.7
+Strike with all your strength if you like. It is all in vain.
+
+@50.7.8
+Is that all you have?!
+
+@50.7.9
+I can handle that with room to spare.
+
+@50.7.10
+What is a move like that worth?!
+
+@50.7.11
+Taking a blow like that is nothing!
+
+@50.7.12
+Now is the time to decide this. Hold on!
+
+@50.7.13
+I have seen through your attack, {055b}!
+
+@50.7.14
+Is that all? It does not even sting!
+
+@50.7.15
+Stopping you is all too simple!
+
+@50.7.16
+Now is when victory is decided. Hold on!
+
+@50.7.17
+Striking with all your strength can only be in vain.
+
+@50.7.18
+Is that all you have? Eh?
+
+@50.7.19
+I can handle that with plenty to spare.
+
+@50.7.20
+What does a move like that amount to?!
+
+@50.7.21
+What use is a move like that?
+
+@50.7.22
+Now is the time that decides the fight. Hold on!
+
+@50.7.23
+A move like that? Taking it is nothing!
+
+@50.7.24
+A move like that does not even sting, you know!
+
+@50.7.25
+Stopping you is far too easy!
+
+@50.7.26
+Now is the time to decide this. Hold firm!
+
+@50.7.27
+Strike with all your strength if you like. It can only be in vain.
+
+@50.7.28
+Is that all you have?!
+
+@50.7.29
+A move like that is not even worth a fight.
+
+@50.8.0
+I have that move figured out! Taste my spear!
+
+@50.8.1
+Well struck! Now taste mine!
+
+@50.8.2
+I have seen through that move! Taste my spear!
+
+@50.8.3
+Well struck! Now you taste mine!
+
+@50.8.4
+I see it! Take this!
+
+@50.8.5
+I expected a move like that long ago. Taste my spear!
+
+@50.8.6
+Did you think a move like that would work?
+
+@50.9.0
+What?! I saw that coming...
+
+@50.9.1
+Ngh, dodged!!
+
+@50.9.2
+It is over, all over!
+
+@50.10.0
+Shall we call a truce for now?
+
+@50.10.1
+Let me take a good rest first and recover my strength.
+
+@50.10.2
+It is not yet time to end this. Saving my strength is the wise course.
+
+@50.11.0
+Very well, let us settle this!
+
+@50.11.1
+There, my strength is nearly back.
+
+@50.11.2
+Now I can fight again.
+
+@50.12.0
+Flight is a stratagem too. I will stay clear of that blade for now.
+
+@50.12.1
+Today I had better keep clear of that blade!
+
+@50.12.2
+Too strong... I cannot hold out much longer.
+
+@50.13.0
+Fleeing on the battlefield... What a disgrace...
+
+@50.13.1
+Before it was even settled...
+
+@50.13.2
+Ran away? Then let it be.
+
+@50.13.4
+No backbone at all. To think I had such an opponent.
+
+@50.13.5
+Quick on the heels, that one. Next time we meet, there will be no slipping away.
+
+@50.13.6
+Scurrying off faster than a rat! Utterly shameless!
+
+@50.14.0
+Hmph, you will not get away that easily...
+
+@50.14.1
+Curses, I have been seen through.
+
+@50.14.2
+Hmph, looking for a gap? Not so easy. You will not get away.
+
+@50.15.0
+I will not run so easily.
+
+@50.15.1
+It is no use. I will not slip away until this is settled.
+
+@50.16.0
+With skill like that, I have lost all wish to treat you as an opponent.
+
+@50.16.1
+With skill like that, this was decided from the start!
+
+@50.16.2
+With skill like that you would duel me? You overreach yourself. Send someone else, will you?
+
+@50.17.0
+You! You had better listen to me!
+
+@50.17.1
+What?! If that is so, I cannot hold my tongue!
+
+@50.17.2
+You! Do you mean to make a fool of me?!
+
+@50.17.3
+What?! You mock me!
+
+@50.17.4
+Listen to you...? Not a chance!
+
+@50.17.5
+I will give you a taste of my strength!
+
+@50.18.0
+How amusing. You do have a clever tongue.
+
+@50.18.1
+Do not just move your mouth. Move your hands!
+
+@50.18.2
+What are you saying? How laughable!
+
+@50.19.0
+You think to beat me with skill like that?!
+
+@50.19.1
+If you value your little life, you had best crawl back!
+
+@50.19.2
+If you want to match me, go back and train ten more years!
+
+@50.20.0
+Hmph! Such arrogance...
+
+@50.20.1
+Ah, I cannot stop shaking...
+
+@50.20.2
+No, I cannot bear such an insult...
+
+@50.21.0
+After hearing that, are you thinking of slipping away?!
+
+@50.21.1
+I see through you. You want to run, do you not?!
+
+@50.21.2
+Utter nonsense. How laughable!
+
+@50.22.0
+Laughable, laughable. I had not even begun.
+
+@50.22.1
+Not worth a mention. Guards, seize this one!
+
+@50.22.2
+I have won! Well? Now stay put and behave!
+
+@50.22.3
+Dealt with at last. Now there should be peace for a while.
+
+@50.22.4
+I have caught the notorious villain. A fine fighter, as I heard.
+
+@50.22.5
+I never thought to find such a master among the bandits.
+
+@50.22.6
+You will beat me the day the sun rises in the west!
+
+@50.22.7
+A trifle. So that is all the strength your lot has!
+
+@50.22.8
+You thought to beat me with skill like that?!
+
+@50.22.9
+You fall far too short! Send someone else!
+
+@50.22.10
+Were you my equal, it might have been a fight.
+
+@50.22.11
+Fine bladework, but I do not lose.
+
+@50.22.12
+Still not good enough. Go back and train, or you will die on the battlefield.
+
+@50.22.13
+So that was all... I thought you might give me some excitement...
+
+@50.22.14
+With skill like yours, the opponent has already taken your measure.
+
+@50.22.15
+{055b}, are you all right? You seem a little tired.
+
+@50.22.16
+That one is far below me.
+
+@50.22.17
+With so little skill, I would win with ease however often we fought.
+
+@50.22.18
+Not yet fit to charge the enemy lines.
+
+@50.22.19
+To this day I have not found one who would be of use on the battlefield.
+
+@50.22.20
+Well done. I will be counting on you from now on.
+
+@50.22.21
+With a little more training now, you will be able to win.
+
+@50.22.22
+Train hard. On the battlefield everyone vies for merit.
+
+@50.22.23
+Fine skill. I will be counting on you on the battlefield.
+
+@50.22.24
+A satisfying bout. Let us cross blades again when we have the chance!
+
+@50.22.25
+Well fought. Let us fight again another day!
+
+@50.22.26
+Well fought. That was a pleasure!
+
+@50.22.27
+I never thought you would be so useless!
+
+@50.22.28
+You are no match for me yet. Best keep quiet.
+
+@50.22.29
+You have courage to spare and too little strength. Take your revenge when the seas turn to mulberry fields!
+
+@50.22.30
+A clever tongue, but you need real skill as well.
+
+@50.22.31
+Still too green. Go back and train some more.
+
+@50.22.32
+{055b}, keep striving bravely and you will become strong.
+
+@50.22.33
+And with skill like that you thought to beat me.
+
+@50.22.34
+...Guards, take this one away.
+
+@50.22.35
+Such is the way of troubled times. Forgive me.
+
+@50.22.36
+You leave a poor impression, {055b}.
+
+@50.22.37
+I will not lose to you.
+
+@50.22.38
+{055b}, let us speak of it another time!
+
+@50.22.39
+Skill like that cannot beat me.
+
+@50.22.40
+I was too careless. The battlefield knows no elder or younger.
+
+@50.22.41
+Such is the way of troubled times, yet it leaves a bitter taste.
+
+@50.22.42
+Skill like that cannot beat me.
+
+@50.22.43
+{055b}, you fall far too short!
+
+@50.22.45
+Skill like that cannot beat me.
+
+@50.22.46
+{055b}, you do not seem to be in good shape.
+
+@50.22.47
+In troubled times it cannot be otherwise. Do not take it so hard.
+
+@50.22.48
+Skill like that will never beat me.
+
+@50.22.49
+Victory and defeat are a soldier's lot. Do not take it so hard.
+
+@50.22.50
+Victory and defeat depend on fortune. Leave it to Heaven.
+
+@50.22.51
+No, I saw how this would end from the start.
+
+@50.22.52
+That will not do. Is there no one fit to be my opponent?!
+
+@50.22.53
+That was no opponent! Is there no one stronger?!
+
+@50.22.54
+Are these the only men in your army?!
+
+@50.22.55
+It is done! {019d} has struck down the enemy officer {019e}!
+
+@50.22.56
+Now you have learned how fearsome {019d} is!
+
+@50.22.57
+No good. Carelessness has brought defeat!
+
+@50.22.58
+An opponent like that is no enemy for me.
+
+@50.22.60
+{019d} has struck down the enemy officer {019e}.
+
+@50.22.61
+Well done! Vengeance is mine at last!
+
+@50.22.62
+How is that, {0560}?! Now you know my strength!
+
+@50.22.63
+Heaven has blessed me with a swift victory.
+
+@50.22.64
+I am not so easily beaten!
+
+@50.22.65
+You do have a clever tongue. Go back and learn some real skill!
+
+@50.22.66
+I will not be beaten by the likes of you!
+
+@50.22.67
+{055b}, I will not lose to you.
+
+@50.22.68
+{055b}, do not take it so hard. Such is the way of troubled times!
+
+@50.22.69
+{055b}... Ah, I wish I could have put more heart into this!
+
+@50.22.70
+Guards, seize this one! And see to it the treatment is good!
+
+@50.22.71
+{055b}, do not take it so hard. Such is the way of troubled times.
+
+@50.22.72
+{055b}, behave yourself now!
+
+@50.22.73
+You have improved somewhat, but you still cannot beat me.
+
+@50.22.74
+Forgive me, but I cannot afford to lose.
+
+@50.22.75
+You are still far from being my match.
+
+@50.22.76
+Guards, seize this one! But mind you treat the prisoner well!
+
+@50.22.77
+{055b}, do not take it so hard. Such is the way of troubled times.
+
+@50.22.78
+{055b}, leave it to Heaven!
+
+@50.22.79
+You have improved somewhat, but still you cannot beat me.
+
+@50.22.81
+You are still far from my match!
+
+@50.22.82
+{055b}, do not take it so hard. In troubled times it cannot be otherwise.
+
+@50.22.84
+{055b}, if it were possible, I would truly like to fight at your side.
+
+@50.22.85
+Well fought. But as you are now, you still cannot beat me.
+
+@50.22.86
+To challenge me with the skill you have now... You do not know your place.
+
+@50.22.87
+You have improved, but you are still no match for me.
+
+@50.22.88
+I thought I had a chance of winning. I do have that much in me.
+
+@50.22.89
+Do you regret challenging me so rashly?
+
+@50.22.90
+Good, I have won!
+
+@50.22.91
+Guards, seize this one! You will never get away.
+
+@50.22.92
+No good. Carelessness is what led to this defeat.
+
+@50.22.93
+All right, lock this one up! Who is next?
+
+@50.22.94
+The duel is decided. I have won!
+
+@50.22.95
+With this, our army's victory is decided.
+
+@50.22.96
+Now you know my strength, do you not?!
+
+@50.22.97
+Good! With Heaven's blessing, vengeance is mine at last!
+
+@50.22.98
+{0560}! Are you ready for the end? Ha!
+
+@50.22.99
+Well done! Do you know my bitterness now?!
+
+@50.22.100
+Hmph, that was close. You were right about that.
+
+@50.22.101
+Ah... Such tenacity is truly frightening...
+
+@50.22.102
+Whether a name is made or not hangs on a single instant.
+
+@50.22.103
+{055b}, fine skill.
+
+@50.22.104
+You have come a long way. Next time I may well lose to you...
+
+@50.22.105
+{055b}, I came within a hair of handing you the victory.
+
+@50.22.106
+In that tight spot, I have you to thank, {055b}.
+
+@50.22.107
+{055b}, winning from such a tight spot was my good luck.
+
+@50.22.108
+I have you to thank, {055b}. Remarkable.
+
+@50.22.109
+You have come a long way, but you still have many openings.
+
+@50.22.110
+In that tight spot, you put fresh heart into me!
+
+@50.22.111
+{055b}, finely done.
+
+@50.22.112
+In that tight spot, I had you to thank, {055b}!
+
+@50.22.113
+Ah... I have you to thank, {055b}. Splendidly done!
+
+@50.22.114
+As expected of you, {055b}. Fine skill.
+
+@50.22.116
+That was close. Next time we fight, I may well lose to you!
+
+@50.22.117
+{055b}, splendidly done.
+
+@50.22.118
+That was close. I have you to thank, {055b}!
+
+@50.22.119
+As expected of you, {055b}. Finely done.
+
+@50.22.120
+As expected of you, {055b}. Fine ability.
+
+@50.22.121
+The outcome hung on an instant. Fate was on my side.
+
+@50.22.122
+As expected of you, {055b}. You nearly turned the tide.
+
+@50.22.123
+I was careless. I never thought it would come to this.
+
+@50.22.124
+I thought I would win with ease... It seems I was too hopeful.
+
+@50.22.125
+To push me to such straits... Still, in the end I won.
+
+@50.22.126
+Our army's morale has risen too. Victory is within reach!
+
+@50.22.127
+Now you know! This is my strength!
+
+@50.22.128
+Taking the enemy lightly brought me to this. I must remember the lesson!
+
+@50.22.129
+I have won! Our army's morale has risen too.
+
+@50.22.130
+Well done. Come, the battle is still ahead!
+
+@50.22.131
+{019d} has struck down the enemy officer {019e}!
+
+@50.22.132
+In this duel, I am the victor!
+
+@50.23.0
+Whew, I was nearly in trouble!
+
+@50.23.1
+Whew, I never thought to end up in such an awkward spot!
+
+@50.23.2
+I have met a strong rival... I will withdraw for today.
+
+@50.23.3
+The enemy is not to be taken lightly. I will withdraw for today and save my strength.
+
+@50.23.4
+Oh... we are to face each other? I have long awaited the moment to settle this.
+
+@50.23.5
+That is all for today. We fight again another day!
+
+@50.23.6
+Today there is no winner. Let us fight again another day!
+
+@50.23.7
+The enemy is not to be taken lightly. It will take all I have.
+
+@50.23.8
+You have shown how fearsome you are, {055b}. Truly fine skill.
+
+@50.23.9
+We are evenly matched. Let us stop here!
+
+@50.23.10
+Ha, ha, we truly are evenly matched.
+
+@50.23.11
+We will meet again. Let us settle it then!
+
+@50.23.12
+Very well, that is all for now. We settle this another day.
+
+@50.23.13
+So we are to face each other... We will speak of victory and defeat then.
+
+@50.23.14
+Good, that is enough. I will withdraw for today.
+
+@50.24.0
+Whew, I was nearly in real trouble!
+
+@50.24.1
+Whew, I never thought to land in such an awkward spot!
+
+@50.24.2
+We are evenly matched... I will withdraw for today.
+
+@50.24.3
+The enemy is not to be taken lightly. I will withdraw for today.
+
+@50.24.4
+I very nearly... Next time we settle this for certain.
+
+@50.24.5
+I never thought it would come to this. Let it be a warning for next time!
+
+@50.24.6
+What a surprise. For every master there is a greater one!
+
+@50.24.7
+I never thought there was an opponent I could not beat...
+
+@50.24.8
+Both of us are spent and nothing is decided, so I will withdraw for today.
+
+@50.24.9
+My horse and I are both worn out. Let us leave it for today!
+
+@50.24.10
+Hm, I took the enemy lightly. That was truly close!
+
+@50.24.11
+Remember this. Next time we will have a winner.
+
+@50.24.12
+A blunder. I was too careless in the last exchange.
+
+@50.25.0
+Curses! My sworn foe right before me, and I wasted so much time. Truly...
+
+@50.25.1
+Ah, I never thought to land in such an awkward spot!
+
+@50.25.2
+Just so. Let us withdraw for today!
+
+@50.25.3
+The enemy is not to be taken lightly. I will withdraw for now.
+
+@50.25.4
+The sun is setting in the west. We settle this another day!
+
+@50.25.5
+It is growing dark all around. Is this all for today, then...?
+
+@50.25.6
+It took a while, but against you it worked very well, {055b}.
+
+@50.25.7
+There is no time left, but I have truly learned your strength.
+
+@50.25.8
+Fighting on will decide nothing. Let us stop here for now!
+
+@50.25.9
+I lost track of the time. Let us stop here for today!
+
+@50.25.10
+A good chance. Today we tested each other well.
+
+@50.25.11
+That is all for today. Until we meet again!
+
+@50.25.12
+We managed a draw at least. Next time we settle it!
+
+@50.25.13
+Curses! Time has run out... We settle this another day!
+
+@50.25.14
+There is not enough time... We settle this another day!
+
+@50.26.0
+Curses! My sworn foe right before me, and I took so much time...
+
+@50.26.1
+Whew, I never thought to land in such an awkward spot.
+
+@50.26.2
+You speak sense. I will withdraw for today.
+
+@50.26.4
+I withdraw for today. Next time I will not spare you!
+
+@50.26.5
+I am not feeling well today. We settle this next time!
+
+@50.26.6
+Astonishing... The strong truly are as many as trees in a forest!
+
+@50.26.7
+It cannot be helped. I gave it all I had.
+
+@50.26.8
+Well fought. We will test each other again.
+
+@50.26.9
+You will always be my rival, {055b}.
+
+@50.26.10
+Do not forget. You and I will settle this one day.
+
+@50.26.11
+It cannot be helped. Next time we settle this for certain.
+
+@50.27.0
+Heh, is that all you have?!
+
+@50.27.1
+Heh, here it comes!
+
+@50.27.3
+Ah, a fierce move...
+
+@50.27.4
+Ah, what strength...
+
+@50.27.5
+Ah, a blunder...
+
+@50.27.9
+Ah, a fierce move...
+
+@50.27.10
+Ah, there is real strength in that...
+
+@50.27.13
+Heh, courtesy demands a return. Have one back!
+
+@50.27.14
+Heh, courtesy demands a return. Here, have one back!
+
+@50.27.15
+Heh, I am not done yet!
+
+@50.27.17
+Whoa, this one is not to be taken lightly...
+
+@50.27.18
+Ah, this one is not to be taken lightly...
+

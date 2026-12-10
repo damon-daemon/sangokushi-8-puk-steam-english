@@ -1,0 +1,105 @@
+@300.0.0
+{00d0:"N"}, child of {00ce:"N"}, will soon turn three.
+
+@300.0.1
+One day...
+
+@300.0.2
+Oh, {00cf:"N"}, so this is where you were.
+
+@300.0.3
+Well, is {00d0:"N"} in good health?
+
+@300.0.5
+How is {00d0:"N"}? In good health?
+
+@300.0.6
+{00cf:"N"}, so this is where you were.
+
+@300.0.8
+Very well.
+
+@300.0.9
+Lately I take our little one out for a walk whenever the weather is fine. In the best of health.
+
+@300.0.10
+Usually busy with toys and never listening to a word I say.
+
+@300.0.11
+Lately our little one seems to be taking an interest in a great many things.
+
+@300.0.12
+Very healthy.
+
+@300.0.13
+Lately quite taken with kickball.
+
+@300.0.14
+Busy with toys every day and never listening to a word I say.
+
+@300.0.15
+Lately starting to take an interest in a great many things, it seems.
+
+@300.0.16
+Oh, {00d0:"N"}, you have grown again.
+
+@300.0.17
+Have you been doing as Mother says?
+
+@300.0.18
+Oh, {00d0:"N"}, you have grown again.
+
+@300.0.21
+Have you been doing as Father says?
+
+@300.0.22
+Yes!
+
+@300.0.23
+Mm, good, good. What a good child.
+
+@300.0.24
+Today is a rare chance...
+
+@300.0.25
+Good, good. What a good child.
+
+@300.0.27
+Mm, full of spirit, I see.
+
+@300.0.29
+While we have the chance...{R}Take a walk together{R}Eat together{R}Buy Mother a mirror
+
+@300.0.30
+While we have the chance...{R}Take a walk together{R}Eat together{R}Go shopping together
+
+@300.0.31
+Let us have a meal together!
+
+@300.0.34
+Mm, a fine idea. Let us be off.
+
+@300.0.35
+A very good idea. Let us be off.
+
+@300.0.36
+Everyone had a meal together.
+
+@300.0.37
+Let us go for a walk together!
+
+@300.0.42
+Everyone went for a walk together.
+
+@300.0.43
+Let us go and buy Mother a mirror together!
+
+@300.0.45
+Let us go shopping together!
+
+@300.0.47
+A very good idea. Let us be off at once.
+
+@300.0.48
+Everyone went shopping together.
+

@@ -1,0 +1,387 @@
+@24.0.0
+Proposer: {00de:"N"}{R}Target: {00e0:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:00000000}{R}Skill: {01d7:01000000}
+
+@24.1.0
+Lord {00ee:"N"}, carry out an Ambush plot against {00e0:"N"} of {0120:"N"}?
+
+@24.1.1
+Lord {00ee:"N"}, allow {00df:"N"} to carry out an Ambush plot against {00e0:"N"}?
+
+@24.1.2
+Lord {00ee:"N"}, order {00df:"N"} to carry out an Ambush plot against {00e0:"N"}?
+
+@24.2.0
+I have nothing to say.
+
+@24.2.1
+I have no comment.
+
+@24.3.0
+A fine idea. We must get a spy in there.
+
+@24.3.1
+It is a move toward taking {0120:"N"}. Worth a try.
+
+@24.3.2
+Leave it to me. I am confident I can do it.
+
+@24.3.3
+A fine idea. If it works, it will help our strategy later on.
+
+@24.3.5
+The chances of success are excellent.
+
+@24.4.0
+Regrettably, I have no confidence in planting a spy on {0563}.
+
+@24.4.1
+{0120:"N"} is tightly guarded. It would be hard to carry out.
+
+@24.4.2
+It is sure to fail. Better to think of another plan.
+
+@24.4.3
+Regrettably, planting a spy on {0563} will not work.
+
+@24.5.0
+{0561} will hardly accept this task!
+
+@24.5.1
+{0561} will not accept this plot.
+
+@24.6.0
+We lack information. It is hard to judge from this.
+
+@24.6.1
+We lack information. I think we should gather intelligence first...
+
+@24.7.0
+{055b}, to take {0120:"N"}, I mean to plant a spy on {0563}.
+
+@24.7.1
+I have already worked out the details. Do you think it can succeed?
+
+@24.7.3
+I have already worked out the details. Can it succeed?
+
+@24.7.5
+Are you confident it will succeed?
+
+@24.7.7
+In fact, I mean to send you, {055b}. Will you accept?
+
+@24.7.8
+{055b}, I mean to plant a spy on {0563} in {0120:"N"}.
+
+@24.7.9
+In fact, I mean to send {0561}. Can it succeed?
+
+@24.7.10
+{055b}, to take {0120:"N"} I mean to plant a spy on {0563}.
+
+@24.7.11
+In fact, I am planning to send {0561}. Can it succeed?
+
+@24.8.0
+(...I am confident it will succeed.)
+
+@24.8.1
+(...The chances of success are good.)
+
+@24.8.2
+(...If it is left to {0561}, it can succeed.)
+
+@24.9.0
+(...I have no confidence it will succeed.)
+
+@24.9.1
+(...There is next to no hope of success.)
+
+@24.9.2
+(...I do not think it can succeed.)
+
+@24.10.0
+(...Hard to say whether it will succeed.)
+
+@24.11.0
+(...{0561} will not accept this task.)
+
+@24.12.0
+(...Too little information to judge.)
+
+@24.13.0
+Lord {0152:"N"},{R}what do you advise on the plan{R}to plant a spy on {00e0:"N"}?{R}Approve{R}Oppose
+
+@24.14.0
+You approve, {055b}? Splendid. Let us set the plan in motion at once!
+
+@24.14.1
+You approve, {055b}? Excellent indeed. Set the plan in motion at once!
+
+@24.14.2
+You approve, {055b}? Wonderful, wonderful. I will have {0561} set to work at once.
+
+@24.15.0
+If you are against it, {055b}, it cannot be helped. Let us call it off!
+
+@24.15.1
+Very well. As you say, {055b}, we will call it off this time.
+
+@24.16.0
+In that case, leave this to me.
+
+@24.16.1
+At least you do not oppose it.
+
+@24.16.2
+Please prepare the plot as soon as you can.
+
+@24.16.3
+Is that so? In that case, I will send {0561} as planned.
+
+@24.17.0
+{055b}, I would like to use Ambush on {0563}.
+
+@24.17.1
+Will you agree?
+
+@24.17.2
+{055b}, I mean to plant a spy on {0563} in {0120:"N"}.
+
+@24.17.4
+{055b}, I will go myself and plant a spy on {0563}. What do you say?
+
+@24.17.5
+{055b}, if only the unit of {0563} falls into confusion on the battlefield, the fight will turn our way.
+
+@24.17.6
+I think you could handle the spy work, {055b}. Will you?
+
+@24.17.8
+I think {0561} could handle the spy work. What do you say?
+
+@24.17.9
+{055b}, shall we order {0561} to use Ambush on {0563}?
+
+@24.18.0
+A fine idea. I will see to it myself.
+
+@24.18.1
+A fine idea. Prepare at once.
+
+@24.18.2
+A fine idea. I leave it all to you, {055b}.
+
+@24.18.3
+Give the order. I await good news.
+
+@24.18.5
+A fine idea. Have {0561} carry it out at once.
+
+@24.18.6
+Very well. Give {0561} the task at once.
+
+@24.18.7
+A fine idea. {0561} can carry out the task.
+
+@24.19.0
+There are other things that must be done. I do not agree to this proposal.
+
+@24.19.1
+It does not interest me much. Let us discuss it another time!
+
+@24.19.2
+There is no need for it at present.
+
+@24.19.3
+I have other ideas. I do not agree to this proposal.
+
+@24.20.0
+{055b}, I have one more thing to report.
+
+@24.20.1
+In view of my past deeds, will you let me carry out the Ambush plot against {0563}?
+
+@24.20.2
+{055b}, I have a bold request.
+
+@24.20.3
+Will you agree to an Ambush plot against {0563}?
+
+@24.21.0
+Since you put it that way, I agree. I await good news.
+
+@24.21.1
+Since it is your bold request, I cannot refuse. Permission granted.
+
+@24.21.2
+Since you put it that way, I permit it. I await good news.
+
+@24.22.0
+{055b}, {0561} proposes an Ambush plot against {0563}.
+
+@24.22.1
+May we hear your opinion?
+
+@24.22.2
+Do you think it can succeed?
+
+@24.23.0
+So that is your view, {055b}? This time I will entrust the task to {0561} and see how it goes.
+
+@24.24.0
+A fine idea. The spy sent to {0563} is sure to succeed.
+
+@24.24.1
+If you go as the spy against {0563}, {055b}, there will be no trouble at all.
+
+@24.24.2
+It is a move toward taking {0120:"N"}. Worth a try.
+
+@24.24.3
+The chances of success are good.
+
+@24.25.0
+Regrettably, we cannot plant a spy on {0563}.
+
+@24.25.1
+Getting close to {0563} is very hard. It cannot be done.
+
+@24.25.2
+It is sure to fail. Better to think of another plan.
+
+@24.26.1
+I have nothing in particular to say.
+
+@24.26.2
+I have nothing to add.
+
+@24.27.0
+We lack information. It is hard to judge from this alone.
+
+@24.27.1
+We lack information. First we must gather more intelligence.
+
+@24.28.0
+{055b}, I mean to try an Ambush on {0561} in {0120:"N"}.
+
+@24.28.1
+{055b}, when we attack {0120:"N"}, I mean to tie the hands of {0561}.
+
+@24.28.2
+May I use your strength to send in a spy?
+
+@24.29.0
+Lord {00df:"N"}, accept the Ambush plot against {00e0:"N"}?
+
+@24.30.0
+I accept. It is sure to succeed.
+
+@24.30.1
+Time to show what I can do. I will carry it out at once.
+
+@24.30.2
+Gladly accepted. Await good news.
+
+@24.30.3
+Understood. I will succeed, you will see.
+
+@24.31.0
+I have no confidence I can succeed. Send someone else!
+
+@24.31.1
+There are better choices than me. Send someone else!
+
+@24.31.2
+The burden is too heavy for me. I ask to be excused.
+
+@24.31.3
+I have other ideas. Forgive me, I cannot accept.
+
+@24.31.4
+I have no confidence I can succeed. I must refuse.
+
+@24.31.5
+There are better choices than me. Send someone else!
+
+@24.31.6
+The burden is too heavy for me. Forgive me, I cannot obey.
+
+@24.31.7
+I have other ideas. My apologies.
+
+@24.32.0
+That is a great pity.
+
+@24.32.1
+It cannot be helped. We will find another plan.
+
+@24.32.2
+So that is how it is. It cannot be helped.
+
+@24.33.0
+A suspected spy was arrested in {0120:"N"}. It seems to be one of {00df:"N"}'s people.
+
+@24.34.0
+{00e0:"N"} does not seem to have noticed the spy I sent.
+
+@24.34.1
+The spy we sent was not noticed by {00e0:"N"}.
+
+@24.35.0
+Most regrettably, the spy sent to {00e0:"N"} was arrested.
+
+@24.35.1
+Most regrettably, the Ambush plot against {00e0:"N"} was exposed.
+
+@24.35.2
+Forgive me. The spy sent to {00e0:"N"} was arrested.
+
+@24.35.3
+Forgive me. The Ambush plot against {00e0:"N"} was exposed.
+
+@24.36.0
+{055b}, well done.
+
+@24.36.1
+As expected of you, {055b}. You can be relied on.
+
+@24.36.2
+Well done. This deed will be richly rewarded!
+
+@24.37.0
+Can it be that my plan has failed...
+
+@24.37.1
+It seems my judgment was rash...
+
+@24.37.2
+{055b}, your proposal has gone against our hopes.
+
+@24.37.3
+How will you answer for this?
+
+@24.37.4
+Sooner or later you will make up for this blunder with a deed. Understood?
+
+@24.37.8
+You. How will you answer for this failure?
+
+@24.37.9
+Sooner or later you will make up for this blunder. Understood?
+
+@24.37.12
+{055b}, most regrettably, your proposal has gone against our hopes.
+
+@24.37.13
+Do not let this happen again. Think it through before you propose!
+
+@24.37.14
+A blunder like this must be put right.
+
+@24.38.0
+The spy sent by {00df:"N"} of {011f:"N"} was arrested by {00e0:"N"}.
+
+@24.39.0
+{00df:"N"} of {011e:"N"} planted a spy on {00e0:"N"} of {0120:"N"}.
+

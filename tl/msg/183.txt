@@ -1,0 +1,90 @@
+@183.0.0
+One day, on the way home, {00ce:"N"} was hailed by a stranger.
+
+@183.0.1
+Pardon me, but are you {00ce:"N"}, the master of this house?
+
+@183.0.2
+I am. And you?
+
+@183.0.3
+My name is Shan Fu. I have made some small study of the Book of Changes.
+
+@183.0.4
+I see ill omens in this house of yours.
+
+@183.0.5
+I wished to warn you, so I called out to you.
+
+@183.0.6
+What!? How can the ill be turned to good? Is there a remedy?
+
+@183.0.7
+There is one. Before the bloodshed comes, give this house to someone else.
+
+@183.0.8
+Once the calamity has fallen on that person, take the house back, and the curse is lifted.
+
+@183.0.9
+{00ce:"N"},{R}follow Shan Fu's advice?{R}Follow it{R}Do not follow it
+
+@183.0.10
+That sounds reasonable. I will do as you say!
+
+@183.0.11
+Master Shan Fu, I am most grateful.
+
+@183.0.12
+No, no, it is nothing.
+
+@183.0.13
+A pity for the scapegoat, but it cannot be helped.
+
+@183.0.14
+Then I take my leave.
+
+@183.0.15
+Shan Fu left.
+
+@183.0.16
+Shan Fu was a false name. His real name, it seems, was Xu Shu...
+
+@183.0.17
+Thank you for the warning, Master. But I cannot push a bloody calamity onto someone else.
+
+@183.0.18
+I will pull this house down to avert the disaster.
+
+@183.0.19
+As expected of {00ce:"N"}. Master Shuijing spoke true: you are indeed a lord of benevolence and honor.
+
+@183.0.20
+Master Shuijing? You are a friend of Master Sima Hui?
+
+@183.0.21
+I am. Shan Fu is a false name. My real name is Xu Shu, styled Yuanzhi.
+
+@183.0.22
+I have traveled the land in search of a true lord, and now Master Shuijing has recommended you to me.
+
+@183.0.23
+I am truly sorry. Just now I was testing your character, {00ce:"N"}.
+
+@183.0.24
+Ah, so that was it.
+
+@183.0.25
+{00ce:"N"}, I have some rough knowledge of the art of war, and I wish to help you.
+
+@183.0.26
+Will you take me on?
+
+@183.0.27
+I could ask for nothing better. Welcome, welcome.
+
+@183.0.28
+The Ronin Xu Shu became a retainer of {00ce:"N"}.
+
+@183.0.29
+The Fame of {00ce:"N"} and Xu Shu rose by 100.
+

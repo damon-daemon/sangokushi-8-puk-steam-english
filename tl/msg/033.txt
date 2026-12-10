@@ -1,0 +1,1173 @@
+@33.0.0
+Proposer: {00de:"N"}{R}From: {0122:"N"}{R}Target: {0123:"N"}{01d7:00000000}{R}{01d7:01000000}{R}{01d7:02000000}
+
+@33.1.0
+{055b}, the troops are ready. Give the order to march on {0123:"N"}!
+
+@33.1.1
+{055b}, {0123:"N"} could be taken with ease right now. What do you say?
+
+@33.1.3
+{055b}, {0123:"N"} could be taken with ease right now. Please give the order to march.
+
+@33.1.5
+{055b}, I believe now is a good chance to take {0123:"N"}. What do you say?
+
+@33.1.6
+{055b}, we must not let this chance slip. Give the order to march on {0123:"N"}!
+
+@33.1.7
+{055b}, the troops are ready. Do give the order to march on {0123:"N"}!
+
+@33.1.8
+{055b}, now is a fine chance. Give the order to march on {0123:"N"}!
+
+@33.2.0
+A good idea. Send the army to {0123:"N"} at once!
+
+@33.2.1
+Understood. Send the army to {0123:"N"} immediately!
+
+@33.2.2
+I think so too. Draw up a plan to take {0123:"N"} at once.
+
+@33.2.4
+I was thinking of taking {0123:"N"} myself. Let us give the order to march at once!
+
+@33.2.5
+Well said! We capture {0123:"N"} at once!
+
+@33.3.0
+There must be other things to do. I cannot agree to this proposal.
+
+@33.3.1
+It does not interest me much. We shall discuss it another time.
+
+@33.3.2
+It is still too early. Let it rest this time!
+
+@33.3.3
+Troops are not to be sent out lightly. Let it rest this time!
+
+@33.3.4
+I have other ideas. I cannot agree to this proposal.
+
+@33.4.0
+{055b}, there is one more matter to report.
+
+@33.4.1
+As I see it, now is a good chance to take {0123:"N"}. Please give the order to march!
+
+@33.4.2
+{055b}, now is a good chance to take {0123:"N"}.
+
+@33.4.3
+In view of my past service, could you appoint me to attack {0123:"N"}?
+
+@33.4.5
+As I see it, now is a good chance to take {0123:"N"}. Please give the order to march.
+
+@33.4.7
+Please give the order to march on {0123:"N"}. I beg of you!
+
+@33.5.0
+Since you put it that way, let us attack!
+
+@33.5.1
+If you insist, I cannot refuse you. Very well... march!
+
+@33.5.2
+Understood. I trust you. Attack!
+
+@33.5.3
+Since you have gone so far as to say that, let us attack!
+
+@33.5.4
+If you insist, I cannot turn you down. March!
+
+@33.5.5
+Understood. I trust you. Make it a good attack!
+
+@33.6.0
+Lord {00ee:"N"},{R}send an army to take {0123:"N"}?
+
+@33.7.0
+Propose the attack on {0123:"N"} without choosing an Adviser?
+
+@33.8.0
+March on {0123:"N"} without choosing an Adviser?
+
+@33.9.0
+Propose a march on {0123:"N"}?
+
+@33.10.0
+March on {0123:"N"}?
+
+@33.11.0
+{055b}, you shall be commander for the capture of {0123:"N"}.
+
+@33.11.1
+{055b} shall be commander and lead the capture of {0123:"N"}.
+
+@33.11.2
+{055b}, will you serve as commander of this expedition to {0123:"N"}?
+
+@33.11.3
+{055b}, will you serve as commander and lead the capture of {0123:"N"}?
+
+@33.11.4
+{055b}, will you serve as commander for the capture of {0123:"N"}?
+
+@33.12.0
+{055b}, I leave the post of Adviser for the capture of {0123:"N"} to you.
+
+@33.12.1
+{055b} shall join the capture of {0123:"N"} as Adviser.
+
+@33.12.2
+{055b}, could you join the capture of {0123:"N"} as Adviser?
+
+@33.12.3
+{055b}, will you serve as Adviser of this expedition to {0123:"N"}?
+
+@33.12.4
+{055b}, could you serve as Adviser when we attack {0123:"N"}?
+
+@33.13.0
+{055b}, naturally I want you in the capture of {0123:"N"} as well.
+
+@33.13.1
+{055b} shall join the capture of {0123:"N"} as a unit leader.
+
+@33.13.2
+{055b}, you too shall take part in this battle for {0123:"N"}.
+
+@33.13.3
+{055b}, lend me your {01d8:00000000} for this capture of {0123:"N"}!
+
+@33.13.4
+{055b}, I want you to lead a unit in the capture of {0123:"N"}.
+
+@33.13.5
+{055b}, the capture of {0123:"N"} depends on how you fight. Lead a unit into the battle!
+
+@33.14.0
+Lord {00e2:"N"},{R}join the expedition to {0123:"N"} as commander?
+
+@33.15.0
+Lord {00e2:"N"},{R}join the expedition to {0123:"N"} as Adviser?
+
+@33.16.0
+Lord {00e2:"N"},{R}join the expedition to {0123:"N"}?
+
+@33.17.0
+Splendid! Let me strike {0123:"N"} with all I have!
+
+@33.17.1
+Leave it to me! I will take {0123:"N"} without fail.
+
+@33.17.2
+My chance has come. They shall learn that {010e:"N"}'s army has {00e2:"N"}.
+
+@33.17.3
+Understood. I will prepare the attack on {0123:"N"} at once!
+
+@33.17.4
+{0123:"N"} is as good as ours. Wait for the good news!
+
+@33.17.5
+I gladly accept! Please leave the attack on {0123:"N"} to me!
+
+@33.17.6
+Please leave it to me! I will take {0123:"N"} without fail.
+
+@33.17.8
+Understood! I will prepare the assault on {0123:"N"} at once.
+
+@33.17.9
+{0123:"N"} is as good as ours. I will send back news of victory!
+
+@33.18.0
+Leave it to me! My wits will destroy the enemy!
+
+@33.18.1
+I accept! We will take {0123:"N"} and hit it hard.
+
+@33.18.2
+My chance has come! They shall learn that {010e:"N"}'s army has {00e2:"N"}.
+
+@33.18.3
+Understood. We will send the enemy fleeing in disorder!
+
+@33.18.4
+Please leave it to me! I will destroy the enemy with my wits!
+
+@33.18.5
+Please leave it to me. We will take {0123:"N"} with valor.
+
+@33.18.7
+Of course I accept! I will lead our army to a great victory and a triumphant return.
+
+@33.19.0
+My turn to fight at last. I will smash the enemy to pieces.
+
+@33.19.2
+I have longed for this day.
+
+@33.19.3
+My turn to fight at last. I will cut the enemy down without mercy.
+
+@33.19.5
+Leave it to me! I will take the life of the enemy commander.
+
+@33.19.6
+Yes, the day I longed for has come at last.
+
+@33.19.7
+How I wish to take the head of the enemy commander.
+
+@33.19.8
+Understood! I will lead with all my might and win us a glorious victory.
+
+@33.19.9
+Leave it to me! I will not fail your trust.
+
+@33.19.10
+Understood! I will join the army bound for {0123:"N"} at once.
+
+@33.19.11
+My turn to fight at last. I will beat the enemy to a pulp.
+
+@33.19.12
+My chance has come! They shall learn that {010e:"N"}'s army has a man called {00e2:"N"}.
+
+@33.19.13
+Good! I have waited long for this day.
+
+@33.19.14
+My turn to fight. I will beat the enemy until they cannot lift their heads.
+
+@33.19.15
+My chance has come. They shall learn that {010e:"N"}'s army has a man called {00e2:"N"}.
+
+@33.19.16
+Please leave it to me! I will take the head of the enemy commander.
+
+@33.19.17
+I have longed for this day to come.
+
+@33.19.18
+I will make the enemy tremble and beg for mercy.
+
+@33.19.19
+Understood! I will lead with all my might, and this time we win big.
+
+@33.19.20
+Please leave it to me! I will win shining honors in battle.
+
+@33.19.21
+Understood. I will gather the lads for the attack on {0123:"N"} at once.
+
+@33.20.0
+I might only be a burden there. Forgive me, but I must decline.
+
+@33.20.1
+I am hardly the one to send into battle! Please forgive me.
+
+@33.20.2
+I would only be a burden there. I cannot accept. I am sorry.
+
+@33.20.3
+It is hardly my turn to fight! So sorry, do forgive me.
+
+@33.21.0
+Only you are fit to be commander. Let us call off the expedition!
+
+@33.21.1
+Unless you are commander, I cannot be sure of victory. Let us call off the march!
+
+@33.21.2
+We cannot fight without a commander. Let us call off the march!
+
+@33.22.0
+It cannot be helped. You shall guard {0122:"N"}, then.
+
+@33.22.1
+Is that so? I will not force you. Another time, then!
+
+@33.22.2
+That is a great pity.
+
+@33.22.3
+With you there, victory would have been in sight...
+
+@33.23.0
+Commander {0165:"N"} refused to march, so the expedition to {0123:"N"} was called off.
+
+@33.24.0
+{0112:"N"}'s army from {0122:"N"} invaded {0123:"N"}.
+
+@33.25.0
+An envoy was sent to {00f6:"N"} in {0126:"N"} to ask for reinforcements.
+
+@33.26.0
+An envoy was sent to {0118:"N"} in {0128:"N"} to ask for reinforcements.
+
+@33.26.1
+An envoy was sent to {0118:"N"} to ask for reinforcements from {0128:"N"}.
+
+@33.27.0
+Envoys were sent to the coalition forces to ask for a joint battle.
+
+@33.28.0
+{00f6:"N"}, our army under {00ee:"N"} has now marched on {0123:"N"}.
+
+@33.28.1
+To take {0123:"N"}, we cannot do without your reinforcements, {00f6:"N"}. Please march!
+
+@33.28.2
+{00f6:"N"}, our army under {00ee:"N"} is attacking {0123:"N"}.
+
+@33.28.3
+{00f6:"N"}, please send reinforcements.
+
+@33.29.0
+Lord {00f6:"N"},{R}send reinforcements to {0123:"N"}?
+
+@33.30.0
+{055b}, {0561} asks for our help in attacking {0123:"N"}.
+
+@33.30.1
+{055b}, I am granting the request of {0561} and sending reinforcements to {0123:"N"}.
+
+@33.30.2
+Could you too join as one of the reinforcements?
+
+@33.30.3
+Could you too go to {0123:"N"} as one of the reinforcements?
+
+@33.31.0
+Lord {00e6:"N"},{R}join the reinforcements for {0123:"N"}?
+
+@33.32.0
+My turn to fight at last. I will leave the enemy bruised and bloodied.
+
+@33.32.1
+My chance has come. They shall learn that {010e:"N"}'s army has a man called {00e6:"N"}.
+
+@33.32.2
+I have been waiting for this moment.
+
+@33.32.3
+My turn to fight. I will crush the enemy.
+
+@33.32.4
+My chance has come at last! They shall learn that {010e:"N"}'s army has a man called {00e6:"N"}.
+
+@33.32.5
+Leave it to me! I will have the life of the enemy commander.
+
+@33.32.6
+I have longed for this day, you know.
+
+@33.32.7
+I will send the enemy scurrying with their tails between their legs.
+
+@33.32.8
+Understood! I will lead with all my might and win us the victory.
+
+@33.32.10
+Understood. I will join the force attacking {0123:"N"} at once.
+
+@33.32.11
+My turn to fight at last. It has been long since I won big.
+
+@33.32.12
+My chance has come. They shall learn that {010e:"N"}'s army has someone called {00e6:"N"}.
+
+@33.32.13
+I have waited long for this day. My bones were about to rust!
+
+@33.32.14
+My turn to fight. Will the enemy flee at the mere sight of us, I wonder?
+
+@33.32.15
+My chance has come. They shall learn that {010e:"N"}'s army has {00e6:"N"}.
+
+@33.32.16
+Please leave it to me! I will have the life of the enemy commander!
+
+@33.32.17
+I have waited too long for this day. My bones have gone rusty!
+
+@33.32.18
+Will the enemy be scared out of their wits, I wonder?
+
+@33.32.19
+Understood. I will lead with all my might and win the victory.
+
+@33.32.20
+Please leave it to me! I will show everyone what deeds I can do!
+
+@33.32.21
+Understood. I will join the army attacking {0123:"N"} at once.
+
+@33.33.0
+I may only be a burden there. Forgive me, I dare not accept.
+
+@33.33.1
+I am hardly the one to send into battle! I truly cannot obey.
+
+@33.33.2
+I would only be a burden there! I do not want to drag everyone down.
+
+@33.33.3
+It is hardly my turn to fight! If I went, everything might fall into chaos!
+
+@33.34.1
+Oh, that is a great pity.
+
+@33.34.2
+With you there, victory would be in our grasp...
+
+@33.35.0
+Understood! I will send the army at once, and we will win.
+
+@33.35.1
+Understood! Tell your lord that {0123:"N"} is as good as in our hands.
+
+@33.35.2
+Understood! I will form the reinforcements at once and strike the enemy's flank.
+
+@33.36.0
+Lord {00f6:"N"},{R}refuse to send reinforcements?
+
+@33.37.0
+I am sorry. Please tell your lord that we cannot spare reinforcements.
+
+@33.37.1
+We truly have no troops to spare. Please tell your lord I wish him victory.
+
+@33.37.2
+I am sorry. We truly have no troops to spare. Please give up on us!
+
+@33.37.4
+We have no troops to spare. Please tell your lord I wish him a swift victory.
+
+@33.37.5
+I am sorry. I would not leave you to your fate, but we truly have no troops to spare.
+
+@33.38.0
+{0118:"N"}, I come on behalf of my lord {00ee:"N"}.
+
+@33.38.1
+Our army under {00ee:"N"} has decided to march from {0122:"N"} against {0123:"N"}.
+
+@33.38.2
+Our army under {00ee:"N"} has attacked {0123:"N"} from {0122:"N"}.
+
+@33.38.3
+So I have come to ask you too, {0118:"N"}, for your full support.
+
+@33.38.4
+With your help, {0118:"N"}, we cannot lose. Please march!
+
+@33.38.5
+So I ask you, {0118:"N"}, to send reinforcements from {0128:"N"}.
+
+@33.38.6
+With your help, {0118:"N"}, we cannot lose. Please march from {0128:"N"}.
+
+@33.39.0
+Lord {0118:"N"},{R}send reinforcements to {0123:"N"}?
+
+@33.39.1
+Lord {0118:"N"},{R}send reinforcements from {0128:"N"} to {0123:"N"}?
+
+@33.40.0
+You are allied with {0113:"N"}'s army. Sending reinforcements will end the alliance. Is that all right?
+
+@33.41.0
+{0113:"N"}'s army is in the same coalition. Sending reinforcements will get you expelled from it. Is that all right?
+
+@33.42.0
+Understood. I will send the army at once, and we will win a great victory.
+
+@33.42.1
+With our help, {0123:"N"} is as good as taken. Tell your lord that we are glad to assist.
+
+@33.42.2
+Understood. I will form the reinforcements at once and go round to strike the enemy's flank.
+
+@33.43.0
+{055b}, our ally, {0112:"N"}'s army, asks us for reinforcements against {0123:"N"}.
+
+@33.43.1
+Form the reinforcements at once and advance on {0123:"N"}.
+
+@33.43.2
+{055b}, {0112:"N"}'s army, now advancing on {0123:"N"}, has asked for reinforcements.
+
+@33.43.3
+I leave the forming of the reinforcements to you. March at once!
+
+@33.44.0
+Understood. I will form the reinforcements at once and hurry to the field.
+
+@33.44.1
+Understood! Let us show them the might of our army!
+
+@33.44.2
+Leave it to me! Together we will take {0123:"N"}.
+
+@33.44.3
+Understood! I will form the reinforcements at once and hurry to the field.
+
+@33.44.4
+Understood. Let them have a taste of our army's might!
+
+@33.44.5
+Leave it to me! We will hit {0123:"N"} hard.
+
+@33.44.6
+Understood! This time we will beat {0113:"N"}'s army.
+
+@33.45.0
+{0118:"N"},{R}refuse to send reinforcements?
+
+@33.46.0
+I am truly sorry. Please tell your lord that we cannot spare reinforcements.
+
+@33.46.1
+We truly have no troops to spare. Please tell your lord so, and that I wish him a swift victory.
+
+@33.46.2
+My apologies. We cannot spare reinforcements. Please give up on us!
+
+@33.47.0
+{055b}, I am granting the request of {0112:"N"}'s army for reinforcements, and we now advance on {0123:"N"}.
+
+@33.47.1
+{055b}, {0112:"N"}'s army asks for support in attacking {0123:"N"}.
+
+@33.47.2
+{055b}, I am granting the request of {0112:"N"}'s army for reinforcements, and we now advance on {0123:"N"}.
+
+@33.47.4
+Could you too fight as one of the reinforcements?
+
+@33.47.5
+Could you too go to support {0123:"N"} as one of the reinforcements?
+
+@33.48.0
+{00e8:"N"},{R}join the reinforcements for {0123:"N"}?
+
+@33.49.0
+My turn to fight this time. Let the enemy learn what real war is!
+
+@33.49.1
+Ha ha! My chance has come! They shall learn that {0118:"N"}'s army has a man called {00e8:"N"}.
+
+@33.49.2
+I have longed for this day. My joints were starting to rust.
+
+@33.49.3
+My turn to fight. I will show everyone how soundly I beat the enemy.
+
+@33.49.4
+My chance has come. They shall learn that {0118:"N"}'s army has a man called {00e8:"N"}.
+
+@33.49.5
+Leave it to me! I will have the life of the enemy commander.
+
+@33.49.6
+Splendid! I have longed for this day for a very long time.
+
+@33.49.7
+As for the enemy, will they flee at the mere sight of us?
+
+@33.49.8
+Understood. I will do my best to win!
+
+@33.49.10
+Understood! I will join the army attacking {0123:"N"} at once.
+
+@33.49.11
+My turn to fight. I will charge their lines, one man against a hundred.
+
+@33.49.13
+I have longed for this day. Excellent!
+
+@33.49.14
+My turn to fight at last. Let them have a taste of hell.
+
+@33.49.16
+Please leave it to me! How I want the head off the enemy commander's shoulders!
+
+@33.49.17
+I have waited long for this day. My blade has gone rusty.
+
+@33.49.18
+I will make the enemy taste what it is to writhe in hell.
+
+@33.49.19
+Understood. I will strive for victory with an undivided heart.
+
+@33.49.20
+Please leave it to me! I will return with great deeds to repay my lord's favor.
+
+@33.49.21
+Splendid! I will join the army attacking {0123:"N"} at once.
+
+@33.50.0
+I would only be a burden there. Forgive me, I truly cannot bear such a duty.
+
+@33.50.1
+It is hardly my turn to fight! I am very sorry, but I cannot accept.
+
+@33.50.2
+I would only be a burden there. I would throw everything into a mess.
+
+@33.50.3
+It is not my turn to fight this time! Forgive me, I cannot accept.
+
+@33.51.0
+Is that so? Well, I will not force you. Another time, then!
+
+@33.51.2
+I thought that with you there, victory would be in sight...
+
+@33.52.0
+{0118:"N"} declared the alliance with {0113:"N"} ended.
+
+@33.53.0
+{0118:"N"} declared withdrawal from the Coalition against {014e:"N"}.
+
+@33.54.0
+The retainers of {0118:"N"} have begun to mistrust one another.
+
+@33.55.0
+{0110:"N"}, today I come on behalf of my lord {00ee:"N"}.
+
+@33.55.1
+We have decided to attack {0123:"N"}, which {014e:"N"} holds.
+
+@33.55.2
+We now begin the attack on {0123:"N"}, held by our common enemy {014e:"N"}.
+
+@33.55.3
+So I have come to ask you, General {0110:"N"}, to send {01d7:00000000} units in support.
+
+@33.55.4
+Under the pact of the coalition, we hope you too, {0110:"N"}, will send {01d7:00000000} units.
+
+@33.56.0
+Lord {0110:"N"},{R}join the battle for {0123:"N"}?
+
+@33.57.0
+To defeat {014e:"N"}'s army is the common wish of the coalition. I am most glad to help!
+
+@33.57.1
+Having joined the coalition, how could I refuse? I will send troops at once!
+
+@33.57.2
+Understood! The coalition shall learn how fierce {0110:"N"}'s army is.
+
+@33.58.0
+{055b}, we now join the attack on {0123:"N"} as a member of the Coalition against {014e:"N"}.
+
+@33.58.1
+{055b}, the Coalition against {014e:"N"} now marches on {0123:"N"}.
+
+@33.58.2
+{055b}, the joint battle for {0123:"N"} now begins.
+
+@33.58.3
+Our army wishes to send you. Will you accept?
+
+@33.58.4
+Could you fight as the representative of our army?
+
+@33.59.0
+Leave it to me! I will win the first honors in the coalition army!
+
+@33.59.1
+I will fight bravely and not let you lose face.
+
+@33.59.2
+Having accepted this duty, I, {00e0:"N"}, swear not to return without deeds of arms.
+
+@33.59.3
+Please leave it to me! I will win the first honors of battle in the coalition army!
+
+@33.59.4
+I will fight with all my courage and bring no shame on you.
+
+@33.59.5
+Having accepted this duty, I, {00e0:"N"}, swear not to come home without deeds of arms.
+
+@33.60.0
+{0110:"N"}, refusing the joint battle will get you expelled from the coalition. Is that all right?
+
+@33.61.0
+I am sorry. Please tell your lord that we truly cannot send troops.
+
+@33.61.1
+My apologies. We cannot send reinforcements. Please give up on us!
+
+@33.61.2
+This battle has no just cause. We do not wish to march.
+
+@33.62.0
+That even a man like {0110:"N"} fails to grasp what the coalition means...
+
+@33.62.1
+It cannot be helped. I will go back and report it as it is!
+
+@33.62.2
+That even a man like {0110:"N"} should fear {014e:"N"}...
+
+@33.63.0
+{0110:"N"} was expelled from the Coalition against {014e:"N"}.
+
+@33.64.0
+The retainers of {0110:"N"} have begun to mistrust one another.
+
+@33.65.0
+{01d7:00000000}, {0112:"N"}'s army from {0122:"N"} is coming to attack {0123:"N"}.
+
+@33.66.0
+Lord {01d7:00000000},{R}meet the invading army of {0112:"N"} in battle?
+
+@33.67.0
+Meet them without choosing an Adviser?
+
+@33.68.0
+Abandon this city and withdraw the whole army to {0120:"N"}?
+
+@33.69.0
+{055b}, will you serve as commander in this defense of {0123:"N"}?
+
+@33.69.1
+{055b}, will you lead the defense of {0123:"N"} as commander?
+
+@33.69.2
+{055b}, will you serve as commander in the defense of {0123:"N"}?
+
+@33.70.0
+{055b}, will you serve as Adviser in this defense of {0123:"N"}?
+
+@33.70.1
+{055b}, will you join the defense of {0123:"N"} as Adviser?
+
+@33.71.0
+{055b}, you too shall take part in this defense of {0123:"N"}.
+
+@33.71.1
+{055b}, lend me your {01d8:00000000} for this defense of {0123:"N"}!
+
+@33.71.2
+{055b}, I want you to lead a unit in guarding {0123:"N"}.
+
+@33.72.0
+Lord {00e3:"N"},{R}join the defense of {0123:"N"} as commander?
+
+@33.73.0
+Lord {00e3:"N"},{R}join the defense of {0123:"N"} as Adviser?
+
+@33.74.0
+Lord {00e3:"N"},{R}join the defense of {0123:"N"}?
+
+@33.75.0
+I gladly accept! I will hold {0123:"N"} to the death!
+
+@33.75.1
+Leave it to me! I will hold {0123:"N"} with all my strength.
+
+@33.75.2
+My chance has come. They shall learn how fearsome {00e3:"N"} of {0113:"N"}'s army is.
+
+@33.75.3
+Understood. I will prepare the defense of {0123:"N"} at once.
+
+@33.75.4
+Leave it to me! I will drive back the invading army of {0112:"N"}.
+
+@33.75.5
+I gladly accept. I swear to defend {0123:"N"} with my life.
+
+@33.75.6
+Please leave it to me! {0123:"N"} will resist to the last!
+
+@33.75.7
+My chance has come! They shall learn that {00e3:"N"} of {0113:"N"}'s army is not to be trifled with.
+
+@33.75.8
+Understood! I will put {0123:"N"} on full defense at once.
+
+@33.75.9
+Please leave it to me! I will drive back {0112:"N"}'s army.
+
+@33.76.0
+Leave it to me! My wits will destroy this enemy who does not know his place.
+
+@33.76.1
+Of course I accept! We will defend {0123:"N"} to the death.
+
+@33.76.2
+My chance has come! They shall learn that {0113:"N"}'s army has a great general in {00e3:"N"}.
+
+@33.76.3
+Understood! Not one of the enemy shall get home.
+
+@33.76.4
+Please leave it to me! My wits will destroy the enemy beneath our walls.
+
+@33.76.5
+Please leave it to me! We will hold {0123:"N"} to the death.
+
+@33.76.6
+My chance has come! They shall learn that {0113:"N"}'s army has a man called {00e3:"N"}.
+
+@33.76.7
+Of course I accept! Not a single enemy shall be allowed to get home.
+
+@33.77.0
+My turn to fight. I will break the enemy without mercy.
+
+@33.77.1
+My chance has come. They shall learn that {0113:"N"}'s army has {00e3:"N"}.
+
+@33.77.2
+Leave it to me! I will take the life of the enemy commander.
+
+@33.77.3
+Let them learn that we are not to be provoked.
+
+@33.77.4
+Understood! I will do my best to lead our army to victory.
+
+@33.77.6
+Understood! We will hold {0123:"N"} to the death.
+
+@33.77.7
+My turn to fight. I will beat the enemy until they run off crying for their grandmothers.
+
+@33.77.8
+My chance has come. They shall learn that {0113:"N"}'s army has one {00e3:"N"}!
+
+@33.77.9
+Please leave it to me! I will have the life of the enemy commander.
+
+@33.77.10
+We will resist to the last man!
+
+@33.77.11
+Understood! I will do my best to lead our army to victory.
+
+@33.77.12
+Please leave it to me! I will drive off the enemy and win honors.
+
+@33.77.13
+Understood! I will defend {0123:"N"} to the death.
+
+@33.78.0
+I would only be a burden here! Forgive me, I cannot take on so great a duty.
+
+@33.78.1
+It is not my turn to fight this time! Forgive me, I cannot accept the task.
+
+@33.78.2
+I would only be a burden here. I truly cannot bring myself to accept the task.
+
+@33.78.3
+It is hardly my turn to fight! Please forgive me.
+
+@33.79.0
+Is that so? I cannot force you. Another time, then!
+
+@33.79.2
+I thought that with you here, victory was in our grasp...
+
+@33.80.0
+{0113:"N"}'s army in {0123:"N"} gave battle.
+
+@33.81.0
+{0113:"N"}'s army abandoned {0123:"N"} and withdrew in full to {0120:"N"}.
+
+@33.82.0
+An envoy was sent to {00f7:"N"} in {0127:"N"} to ask for reinforcements.
+
+@33.83.0
+An envoy was sent to {0119:"N"} in {0129:"N"} to ask for reinforcements.
+
+@33.83.1
+An envoy was sent to {0119:"N"} to ask for reinforcements from {0129:"N"}.
+
+@33.84.0
+{00f7:"N"}, {0112:"N"}'s army is coming to attack {0123:"N"}.
+
+@33.84.1
+Whatever it takes, {00f7:"N"}, please send reinforcements.
+
+@33.84.2
+{00f7:"N"}, word has come that {0112:"N"}'s army is advancing on {0123:"N"}.
+
+@33.84.3
+Whatever it takes, General {00f7:"N"}, please send reinforcements.
+
+@33.85.0
+Lord {00f7:"N"},{R}send reinforcements to {0123:"N"}?
+
+@33.86.0
+{055b}, {0561} asks for reinforcements to guard {0123:"N"}.
+
+@33.86.1
+{055b}, I am granting the request of {0561} and sending reinforcements to {0123:"N"}.
+
+@33.86.2
+Could you too fight as one of the reinforcements?
+
+@33.86.3
+Could you too go to fight at {0123:"N"} as one of the reinforcements?
+
+@33.87.0
+Lord {00e7:"N"},{R}join the reinforcements for {0123:"N"}?
+
+@33.88.0
+My turn to fight at last. I will win the first honors.
+
+@33.88.1
+My chance has come. They shall learn the might of {00e7:"N"} of {0113:"N"}'s army!
+
+@33.88.3
+This time let us show the enemy a battle on the grand scale!
+
+@33.88.4
+I understand fully. I will do my best to lead our army to victory.
+
+@33.88.5
+Understood. I will hold {0123:"N"} with my life.
+
+@33.88.6
+My turn to fight at last. Here is the chance to show the enemy generals the valor of our army!
+
+@33.88.7
+My chance has come. They shall learn that {0113:"N"}'s army has a man called {00e7:"N"}.
+
+@33.88.9
+An army is kept a thousand days to be used in one hour! This time I will show my worth!
+
+@33.88.10
+War is a grim and perilous thing, and this time the enemy is in for great misfortune.
+
+@33.88.11
+Please leave it to me! I will surely win honors.
+
+@33.88.12
+Understood. I will make {0123:"N"} impossible to take.
+
+@33.89.0
+I would only be a burden here. I truly cannot bear such a duty.
+
+@33.89.1
+It is hardly my turn to fight! Forgive me, I cannot accept.
+
+@33.89.2
+I too would only be a burden here. I cannot accept.
+
+@33.89.3
+It is hardly my turn to fight! Forgive me, I cannot accept.
+
+@33.90.0
+Is that so? I will not force you. Another time, then.
+
+@33.90.2
+I thought that with you here, victory was in our grasp...
+
+@33.91.0
+Understood. I will send the army at once, and we will win.
+
+@33.91.1
+Understood. Tell your lord that we march on {0123:"N"} at once.
+
+@33.91.2
+Understood. I will form the reinforcements at once and attack the enemy's flank.
+
+@33.91.4
+Understood. Tell your lord that we march on {0123:"N"} at once.
+
+@33.92.0
+Lord {00f7:"N"},{R}refuse to send reinforcements?
+
+@33.93.0
+I am sorry. Please tell your lord that we cannot send reinforcements.
+
+@33.93.1
+We cannot send troops. Please tell your lord that I wish him victory.
+
+@33.93.2
+I am sorry. We cannot send troops. Please give up on us!
+
+@33.93.3
+I regret it. Please tell your lord that we cannot send reinforcements.
+
+@33.93.4
+We cannot send troops. Please pass on my wishes for your lord's victory.
+
+@33.94.0
+{0119:"N"}, I come on behalf of my lord {00f3:"N"}.
+
+@33.94.1
+Word has come that {0112:"N"}'s army is advancing on our {0123:"N"}.
+
+@33.94.2
+Our {0123:"N"} is about to be attacked by {0112:"N"}'s army.
+
+@33.94.3
+So I have come to ask you too, {0119:"N"}, to send reinforcements.
+
+@33.94.4
+With your help, {0119:"N"}, we will win beyond doubt. March!
+
+@33.94.5
+So I ask you, {0119:"N"}, to send reinforcements from {0129:"N"}.
+
+@33.94.6
+With your help, {0119:"N"}, we cannot lose. Please march from {0129:"N"}!
+
+@33.95.0
+Lord {0119:"N"},{R}send reinforcements to {0123:"N"}?
+
+@33.95.1
+Lord {0119:"N"},{R}send reinforcements from {0129:"N"} to {0123:"N"}?
+
+@33.96.0
+An ally is on the enemy side. Sending reinforcements will end the alliance. Is that all right?
+
+@33.97.0
+A coalition member is on the enemy side. Sending reinforcements will get you expelled from the coalition. Is that all right?
+
+@33.98.1
+Our army will defeat {0112:"N"}'s army. Tell your lord that everyone may rest easy.
+
+@33.99.0
+{055b}, {0123:"N"} of {0113:"N"} is under attack by {0112:"N"}'s army.
+
+@33.99.1
+Form the reinforcements at once and advance on {0123:"N"}.
+
+@33.99.3
+Under our pact, we are to send reinforcements to {0123:"N"}. Make ready at once.
+
+@33.100.0
+Understood. I will form the reinforcements at once.
+
+@33.100.1
+Good! Let them learn the might of our army.
+
+@33.100.2
+Leave it to me! I will help hold {0123:"N"} to the death!
+
+@33.100.3
+Leave it to me! I will soon drive back {0112:"N"}'s army.
+
+@33.101.0
+Lord {0119:"N"},{R}refuse to send reinforcements?
+
+@33.102.0
+I am sorry. Please tell your lord that we cannot spare reinforcements. My apologies.
+
+@33.102.1
+We cannot send troops. Please pass on my wishes for victory.
+
+@33.102.2
+I am sorry. We cannot send reinforcements. Please give up on us!
+
+@33.103.0
+{055b}, I am granting the request of {0113:"N"}'s army for reinforcements, and we go to the relief of {0123:"N"}.
+
+@33.103.1
+{055b}, {0561} of {0113:"N"}'s army asks for reinforcements at {0123:"N"}.
+
+@33.103.2
+{055b}, I am granting the request of {0113:"N"}'s army for reinforcements, and we head to the relief of {0123:"N"}.
+
+@33.103.4
+Could you too join as one of the reinforcements?
+
+@33.104.0
+Lord {00e9:"N"},{R}join the reinforcements for {0123:"N"}?
+
+@33.105.0
+My turn to fight. I will beat the enemy soundly.
+
+@33.105.1
+My chance has come! They shall learn that {0119:"N"}'s army has a man called {00e9:"N"}.
+
+@33.105.2
+I have longed for this day.
+
+@33.105.3
+My turn to fight. I will deal the enemy a heavy blow.
+
+@33.105.4
+My chance has come. They shall learn that {0119:"N"}'s army has {00e9:"N"}.
+
+@33.105.7
+I will scare the enemy out of their wits and send them fleeing.
+
+@33.105.8
+Understood. I will do my best to win.
+
+@33.105.10
+Understood. I will join the defenders of {0123:"N"} at once.
+
+@33.105.11
+My turn to fight. I will defeat the enemy.
+
+@33.105.16
+Please leave it to me! I will take the life of the enemy commander.
+
+@33.105.19
+Understood. I will win the first honors.
+
+@33.105.20
+Please leave it to me! I will win honors in battle.
+
+@33.105.21
+Understood. I will join the defending army of {0123:"N"} at once.
+
+@33.106.0
+I would only be a burden here. Forgive me, I cannot accept.
+
+@33.106.1
+I am hardly the one to send into battle! My apologies.
+
+@33.106.2
+I would only be a burden there. I truly cannot accept.
+
+@33.106.3
+It is hardly my turn to fight! Do forgive me!
+
+@33.108.0
+{0119:"N"} declared the alliance with {0110:"N"} ended.
+
+@33.109.0
+{0119:"N"} declared withdrawal from the Coalition against {014e:"N"}.
+
+@33.110.0
+The retainers of {0119:"N"} have begun to mistrust one another.
+
+@33.111.0
+Command the battle?
+
+@33.112.0
+There is no commander. Please form the army again.
+
+@33.113.0
+No officer is able to fight.
+
+@33.115.0
+The reinforcements for {0123:"N"} were called off.
+

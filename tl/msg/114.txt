@@ -1,0 +1,201 @@
+@114.0.0
+View the situation in 225?
+
+@114.0.1
+In the Three Kingdoms era after the Eastern Han, three mighty powers divided China.{R}Wei held the north, half the land.{R}Shu held Sichuan in the southwest.{R}Wu ruled Jiangdong in the southeast.{P}The bloody wars showed no sign of ending. No dynasty united the land, and the age of chaos went on.
+
+@114.0.2
+In the 1st year of Jianxing (223), Emperor Zhaolie, Liu Bei, died suddenly of illness in the Yong'an Palace. The second emperor, Liu Chan, was still a child, and Shu declined sharply.
+
+@114.0.3
+Taking this chance, Meng Huo, King of the Nanman, built his own force in Nanzhong and defied Shu.
+
+@114.0.4
+In the 3rd year of Jianxing (225), Meng Huo at last led a great army against Shu.
+
+@114.0.5
+Yong Kai, Zhu Bao and Gao Ding, who ruled southern Yizhou, answered Meng Huo and raised the banner of revolt against Shu. Events moved fast.
+
+@114.0.6
+Meng Huo's army took in officers who had deserted Shu and swelled at once. Shu could no longer ignore it.
+
+@114.0.7
+And for Shu, an advance on the Central Plains required full control of Nanzhong at its back.
+
+@114.0.8
+Meanwhile Cao Pi of Wei had fallen out with Sun Quan of Wu and been routed at Guangling by Xu Sheng of Wu. Neither army was likely to attack.
+
+@114.0.9
+To defeat Meng Huo and his allies while he could, Zhuge Liang, Chancellor of Shu, formed a punitive army and marched to subdue Nanzhong.
+
+@114.0.10
+Chancellor, surely you need not go to the Nanman lands yourself?
+
+@114.0.11
+If Cao Pi or Sun Quan attacks while you are away, what am I to do?
+
+@114.0.12
+Your Majesty need not worry.
+
+@114.0.13
+We have made peace with Wu. They will not attack soon.
+
+@114.0.14
+Even if they did, Li Yan is at Yong'an and can stand against Lu Xun of Wu.
+
+@114.0.15
+As for the army of Wei, Ma Chao is in Hanzhong.
+
+@114.0.16
+I have also placed Guan Xing and Zhang Bao in a mobile force to meet any emergency.
+
+@114.0.17
+Your Majesty, the Nanman must be subdued if we are to strike Wei and restore the Central Plains.
+
+@114.0.18
+Please leave this whole campaign to me!
+
+@114.0.19
+If you say so, Chancellor, then all will be well. My mind is at ease.
+
+@114.0.20
+I leave the pacifying of Nanzhong entirely to you, Chancellor.
+
+@114.0.21
+I thank Your Majesty for your leave.
+
+@114.0.22
+Your Majesty, I beg you, let me join the army against the Nanman!
+
+@114.0.23
+The wounds I took when Jingzhou fell have healed at last. I wish to serve you.
+
+@114.0.24
+Mm, very well. Then lend the Chancellor your strength!
+
+@114.0.25
+Yes, sire! I will fight bravely and not shame the name of my late father Guan Yu!
+
+@114.0.26
+Yong Kai, Zhu Bao, Gao Ding, welcome!
+
+@114.0.27
+By now Zhuge Liang of Shu must be trembling in Chengdu.
+
+@114.0.28
+We were never Liu Bei's retainers.
+
+@114.0.29
+Liu Bei stole Shu like a mountain bandit, then ruled it as if he were its master. Hateful beyond words!
+
+@114.0.30
+Zhuge Liang pulls the strings of the child emperor Liu Chan and governs as he pleases.
+
+@114.0.31
+We cannot let them run wild on our land any longer.
+
+@114.0.32
+As things stand, only with General Meng Huo's strength can we remove Zhuge Liang and win back Yizhou.
+
+@114.0.33
+We three wish to make war on Zhuge Liang under General Meng Huo.
+
+@114.0.34
+Great King Meng Huo, we cannot stand by and watch Shu spread either.
+
+@114.0.35
+We chiefs of the caves will follow Great King Meng Huo into battle.
+
+@114.0.36
+We have war elephants too. One look at an elephant and the useless soldiers of the Central Plains will go weak at the knees.
+
+@114.0.37
+Mm! With so many troops, we need not fear the army of Shu.
+
+@114.0.38
+Aye. First we take Chengdu, drive Liu Chan and Zhuge Liang out of Shu and restore our rule.
+
+@114.0.39
+I can almost see Zhuge Liang and that coward of an emperor on their knees begging for mercy, heh heh.
+
+@114.0.40
+They say Meng Huo has risen in revolt in Shu, and on no small scale.
+
+@114.0.41
+It seems nearly all of Nanzhong has gone over to Meng Huo's army.
+
+@114.0.42
+Zhuge Liang of Shu is to march there himself, so the threat must be great!
+
+@114.0.43
+Then, while Zhuge Liang looks south, what if we strike Shu from behind?
+
+@114.0.44
+Zhuge Liang has set Ma Chao at Hanzhong and Li Yan at Yong'an against our invasion.
+
+@114.0.45
+And if Guan Xing and Zhang Bao stay with the main army, we cannot break through easily.
+
+@114.0.46
+Your Majesty, we lost many soldiers at Guangling, and Zhang Liao has died too.
+
+@114.0.47
+Rather than attack Shu blindly, we should rebuild the eastern front.
+
+@114.0.48
+Mm, true. Shouchun, where Zhang Liao stood, is our most vital stronghold against Wu.
+
+@114.0.49
+Cao Xiu, only you can hold Shouchun. Take up the post at once.
+
+@114.0.50
+Yes, sire!
+
+@114.0.51
+The rest of you, build up your strength.
+
+@114.0.52
+Cao Zhen, watch Hanzhong and be ready to seize it when the chance comes.
+
+@114.0.53
+Yes, sire!
+
+@114.0.54
+Well done, Xu Sheng!
+
+@114.0.55
+It seems Cao Pi's army suffered heavy losses, and Zhang Liao died of his wounds.
+
+@114.0.56
+With Lu Xun in Jingzhou and Xu Sheng in Jiangnan, Wu is at peace.
+
+@114.0.57
+You praise me too highly. For a while, Cao Pi's army should not attack Jiangnan.
+
+@114.0.58
+If we attack Shouchun, we might take all of Huainan.
+
+@114.0.59
+No, that is dangerous. We might well take Huainan now that Zhang Liao is gone,
+
+@114.0.60
+but holding that land afterwards would take many troops.
+
+@114.0.61
+Our army broke Shu at Yiling and drove back Wei at Guangling, but battle after battle has worn it out.
+
+@114.0.62
+Wei has been dealt a blow, and Shu is marching on Nanzhong.
+
+@114.0.63
+Now is the time to restore our weakened state!
+
+@114.0.64
+Mm. We must not be content with one victory and lose sight of the whole.
+
+@114.0.65
+The revolt in Shu may soon be put down. After that, Zhuge Liang will surely attack Chang'an.
+
+@114.0.66
+It will not be too late to act once Shu has marched north.
+

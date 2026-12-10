@@ -1,0 +1,147 @@
+@111.0.0
+View the situation in 222?
+
+@111.0.1
+In the age of the Three Kingdoms that followed the Eastern Han, China was divided among three mighty forces.{R}"Wei" held the north and ruled the northern half of the land.{R}"Shu" held Sichuan in the southwest.{R}"Wu" governed Jiangdong in the southeast.{R}The wars that washed blood with blood showed no sign of ending. No dynasty united the realm, and the age of chaos went on.
+
+@111.0.2
+In the 1st year of Zhangwu of Shu-Han (221), Liu Bei, Emperor of Shu, sent his army into Jingzhou to defeat Sun Quan of Wu and avenge Guan Yu and Zhang Fei, his sworn brothers in life and death.
+
+@111.0.3
+Sun Quan's army marched out to meet him before it had found a general as able as Lu Meng to take his place.
+
+@111.0.4
+Bent on revenge, Liu Bei's army was in high spirits. It lost the old general Huang Zhong in the first battle, but won fight after fight and pressed fiercely on.
+
+@111.0.5
+Liu Bei beheaded Mi Fang and Fu Shiren, who had betrayed Guan Yu, and Fan Jiang and Zhang Da, who had murdered Zhang Fei, but he did not halt his advance.
+
+@111.0.6
+The fierce Gan Ning was lost, and Pan Zhang, who had captured Guan Yu, was killed as well. Sun Quan's army was swept under by Liu Bei's savage assault.
+
+@111.0.7
+Driven to the brink, Sun Quan boldly chose a man of talent: he named Lu Xun to Lu Meng's post.
+
+@111.0.8
+Lu Xun was still young and short of experience. But Lu Meng had thought highly of his talent, and in time Sun Quan too saw that Lu Xun was truly able.
+
+@111.0.9
+So the chief players of the Battle of Yiling were assembled. The great battle that would decide the fate of Wu was about to begin.
+
+@111.0.10
+Lu Xun answers your summons and presents himself.
+
+@111.0.11
+Lu Xun, I want you to command the army and meet Liu Bei.
+
+@111.0.12
+Will you accept?
+
+@111.0.13
+This is a great battle on which the fate of Wu depends. Am I... equal to it?
+
+@111.0.14
+My lord, Lu Xun is still young, and a mere civil official besides. Is this charge not too heavy?
+
+@111.0.15
+No, Lu Xun lacks only rank and renown. I vouch that he is fully able.
+
+@111.0.16
+Hm. The late Lu Meng also thought highly of Lu Xun's talent. I will entrust it to Lu Xun!
+
+@111.0.17
+If that is so, I accept.
+
+@111.0.18
+Good. Then from now on Wu depends wholly on you. Understood?
+
+@111.0.19
+As you command!
+
+@111.0.20
+My lords! As of now I appoint Lu Xun Grand Viceroy and corps commander on the Jingzhou front.
+
+@111.0.21
+From now on, obey Lu Xun's orders as my own, and drive back Liu Bei's army with all your strength.
+
+@111.0.22
+Your Majesty, Sun Quan has named Lu Xun to command against us.
+
+@111.0.23
+Lu Xun? I have never heard the name. Who knows this man?
+
+@111.0.24
+Your Majesty, in rank and renown Lu Xun is below the other officers, but in ability he compares with Zhou Yu and Lu Meng.
+
+@111.0.25
+It is said that the battle in which Lu Meng defeated General Guan Yu was planned by Lu Xun.
+
+@111.0.26
+What!? Then is Lu Xun the true killer of Guan Yu?
+
+@111.0.27
+If so, Yunchang's spirit in heaven cannot rest unless Lu Xun dies. This time I will be rid of that whelp Lu Xun!
+
+@111.0.28
+Your Majesty, I make bold to speak.
+
+@111.0.29
+Mi Fang, Fu Shiren and the other foes are slain, and we have won our victories.
+
+@111.0.30
+If we withdraw now and make peace, we can negotiate on terms that favor us.
+
+@111.0.31
+Sun Quan will surely agree to peace, even if he must give up Jingzhou.
+
+@111.0.32
+Silence!! The enemy stands before my very eyes! How could I let it end like this?
+
+@111.0.33
+Even if Lu Xun's talent matches Zhou Yu's, I too know the art of war.
+
+@111.0.34
+I will never lose to a boy still wet behind the ears.
+
+@111.0.36
+Guan Xing, Zhang Bao, prepare to march. Our aim: defeat Sun Quan's army.
+
+@111.0.37
+As you command, at once!
+
+@111.0.38
+We will crush Sun Quan's army!
+
+@111.0.39
+Oh? The commander of Sun Quan's army is called Lu Xun? That is a name I hear for the first time.
+
+@111.0.40
+It is said the plan Lu Meng used to defeat Guan Yu was devised by Lu Xun.
+
+@111.0.41
+And now he is the commander. He may well be the best man for it.
+
+@111.0.42
+Hm. For now Liu Bei's army has the numbers, but the unexpected may yet happen.
+
+@111.0.43
+We should plan not only for a victory of Liu Bei's army, but for one of Sun Quan's as well.
+
+@111.0.44
+Indeed. For us it is best that the armies of Liu Bei and Sun Quan weaken each other.
+
+@111.0.45
+But if one side wins too often, we should strike its rear and keep its power from growing further.
+
+@111.0.46
+Hm, quite right.
+
+@111.0.47
+In any case, with the armies of Liu and Sun massed in Jingzhou, their rear will be weak.
+
+@111.0.48
+All of you, stay alert and ready for war, watch for the moment and be prepared to march at any time.
+
+@111.0.49
+As you command!
+

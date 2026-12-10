@@ -1,0 +1,63 @@
+@259.0.0
+Prefect {00ce:"N"}, afterwards
+
+@259.0.1
+Unity and peace had been won, yet to quell unrest within and punish enemies without, the development of weapons went on without end.
+
+@259.0.2
+Freed from the usual tiresome military duties, {00ce:"N"} decided to use the spare time to develop a new weapon.
+
+@259.0.3
+{00ce:"N"} set up a workshop at home, called in craftsmen, and made trial after trial.
+
+@259.0.4
+Let us try another mixture. I hope it goes well this time.
+
+@259.0.6
+Success! With this, it can play an important part in real battle.
+
+@259.0.7
+{00ce:"N"}, congratulations! Heaven does reward those who toil.
+
+@259.0.8
+Apply this technique, and we can surely make a powerful weapon that can stand against great armies.
+
+@259.0.9
+Yes. Begin trial building of the weapon at once.
+
+@259.0.10
+After that came trial upon trial and constant improvement, until at last the new weapon was complete.
+
+@259.0.11
+Quickly, let me see this new weapon you have invented.
+
+@259.0.12
+Yes. Here it is.
+
+@259.0.13
+It is small indeed.
+
+@259.0.14
+Yet I hear it holds the power to change the way wars are fought from now on.
+
+@259.0.15
+{055b}, I shall reward this outstanding invention.
+
+@259.0.16
+I look forward to your inventions to come.
+
+@259.0.17
+Yes. I will go on doing what little I can.
+
+@259.0.18
+And so the weapon {00ce:"N"} had invented showed its full power on the battlefield.
+
+@259.0.19
+But the invention caused all the more blood to be shed, and this pained {00ce:"N"} deeply.
+
+@259.0.20
+So {00ce:"N"} resolved to give up developing new weapons.
+
+@259.0.21
+The name of {00ce:"N"} was passed down once more, after the invention of tools that brought the people good fortune.
+

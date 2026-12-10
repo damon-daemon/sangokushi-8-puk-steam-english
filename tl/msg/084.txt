@@ -1,0 +1,165 @@
+@84.0.0
+View the situation in 195?
+
+@84.0.1
+It was the time of Emperor Xian, fourteenth of the Later Han. The Han dynasty, 160 years after Emperor Guangwu restored it, lived on in name only. Without strong lords behind him, the Emperor could barely hold the capital. As the dynasty fell apart, the lords carved up the land, and history entered an age of war and slaughter.
+
+@84.0.2
+In the 4th year of Chuping (193), Cao Cao of Yanzhou raised an army against Tao Qian of Xuzhou to avenge his father Cao Song.
+
+@84.0.3
+But when Cao Cao had taken half of Xuzhou, his own rear was raided by Lu Bu. Having lost his base after destroying Dong Zhuo, Lu Bu was looking for new lands.
+
+@84.0.4
+In his haste to attack Xuzhou, Cao Cao had left his base Yanzhou unguarded, and in no time Lu Bu had seized it.
+
+@84.0.5
+Cao Cao gave up Xuzhou, made a truce with Tao Qian and turned his army against Lu Bu.
+
+@84.0.6
+The armies of the fierce Lu Bu and the shrewd Cao Cao clashed near Dingtao, and the campaign for Yanzhou began.
+
+@84.0.7
+At first the valiant Lu Bu swept all before him, but Cao Cao's schemes turned defeat into victory, and Lu Bu could only flee to Xuzhou.
+
+@84.0.8
+By then Tao Qian of Xuzhou had died of illness, and Liu Bei, stationed at Xiaopei, governed Xuzhou in his place.
+
+@84.0.9
+Lu Bu asked Liu Bei to let him enter Xiaopei. With that, the struggle of the warlords in the Central Plains took a new turn.
+
+@84.0.10
+Meanwhile Sun Ce, having given Yuan Shu the Imperial Seal for borrowed troops, pressed swiftly on into Jiangdong.
+
+@84.0.11
+Sun Ce first overcame Liu Yao of Moling. Liu Yao's officer Taishi Ci fought him in a fierce duel, and in the end he too yielded to Sun Ce.
+
+@84.0.12
+Next he marched on Yan Baihu, the self-styled "Virtuous King of Eastern Wu". Yan Baihu fled to Wang Lang in Kuaiji, who held his castle and prepared to resist to the last.
+
+@84.0.13
+Sun Ce advanced like the rising sun, ruled well and cared for the people. The conquest of Jiangdong was within his reach.
+
+@84.0.14
+{055b}, welcome to Xuzhou!
+
+@84.0.15
+{055b}, I cannot thank you enough for taking in homeless wanderers like us.
+
+@84.0.16
+Cao Cao has given up his attack on Xuzhou for now, but before long he will surely send his army again.
+
+@84.0.17
+When that day comes, we wish to fight at your side. What do you say, {055b}?
+
+@84.0.18
+I took charge here, shameless as it is, only because no one led Xuzhou after Lord Tao Qian died.
+
+@84.0.19
+I have neither talent nor virtue. If Cao Cao's army attacks, I fear I cannot hold it off.
+
+@84.0.20
+So I would entrust Xuzhou to you, {055b}. Will you accept it?
+
+@84.0.21
+Oh! Do you mean it!?
+
+@84.0.22
+{055b}, wait.
+
+@84.0.23
+The people of Xuzhou already look on you as their lord, {055b}.
+
+@84.0.24
+Would you betray their hopes?
+
+@84.0.25
+That's right. Why hand the land to a beaten general? I for one will never stand for it!
+
+@84.0.26
+............
+
+@84.0.27
+{055b}, as the saying goes, "Even a mighty dragon does not crush the local snake."
+
+@84.0.28
+Though Lord Liu Bei offers it in good will, we should not accept lightly.
+
+@84.0.29
+Then will you at least station yourself at Xiaopei?
+
+@84.0.30
+Xiaopei is the stronghold that links Yanzhou and Xuzhou. If Cao Cao's army attacks, it will surely be the bulwark of this land.
+
+@84.0.31
+...Very well. We will enter Xiaopei at once. If Cao Cao's army comes, I will drive it back.
+
+@84.0.32
+{055b}, from now on we are friends. I am in your care.
+
+@84.0.33
+{055b}, they say Lu Bu has gone over to Liu Bei and is stationed at Xiaopei.
+
+@84.0.34
+Oh? Liu Bei has taken in Lu Bu?
+
+@84.0.35
+That Liu Bei asked for a truce only when I was attacking Tao Qian.
+
+@84.0.36
+When did he make Xuzhou his own?
+
+@84.0.37
+If he joins hands with Lu Bu, he may prove a hard opponent.
+
+@84.0.38
+Lu Bu is a wolf. He will not be content to stay in Xiaopei.
+
+@84.0.39
+But he is a hero without equal in the realm. If we fight him head-on, our army is bound to suffer.
+
+@84.0.40
+Better to sow discord between Liu Bei and Lu Bu and set the two at odds.
+
+@84.0.41
+This is the plan of "two tigers fighting". "When two tigers fight, one is sure to be hurt."
+
+@84.0.42
+Yes. As Xun Yu says, a head-on clash with Lu Bu is not the best course.
+
+@84.0.43
+But if I leave Liu Bei and Lu Bu alone, they will one day be a grave threat to me.
+
+@84.0.44
+Once they fall for the scheme, we strike with all our force and destroy them. Go and make ready!
+
+@84.0.45
+Well done, Taishi Ci. At your call the troops of Moling are surrendering one after another.
+
+@84.0.46
+To follow you, {055b}, and win merit for my lord so soon is a great honor for me too.
+
+@84.0.47
+Besides Lord Taishi Ci, many able officers have joined us. Our army lacks neither officers nor troops.
+
+@84.0.48
+In Jiangdong only Wang Lang of Kuaiji, and Yan Baihu who fled to him, have yet to submit.
+
+@84.0.49
+While our army is at the height of its strength, why not march on Kuaiji and conquer Yangzhou at a stroke?
+
+@84.0.50
+Yan Baihu, Wang Lang and their kind think only of their own gain and nothing of the people.
+
+@84.0.51
+You rule well, {055b}. Once you enter those lands, the people will surely welcome you.
+
+@84.0.52
+Victory is already in our grasp. We must not let this chance slip.
+
+@84.0.53
+Good. Then we will crush Wang Lang in one blow and free Yangzhou!
+
+@84.0.54
+The constant campaigning has been hard on you all, but the conquest of Yangzhou is in sight. Keep up the fight, everyone!
+

@@ -1,0 +1,138 @@
+@121.0.0
+View the situation in 232?
+
+@121.0.1
+It was the age of the Three Kingdoms at the end of the Later Han, and three great powers had carved up China.{P}"Wei" ruled the north of China.{R}"Shu" ruled the southwest, the land of Shu.{R}"Wu" ruled the southeast, the land of Jiangdong.{P}The history of war, blood washed away with blood, showed no sign of pausing.{P}China lay in chaos, with no dynasty to unite it.
+
+@121.0.2
+In the 9th year of Shu's Jianxing (231), Zhuge Liang launched his fourth Northern Campaign with a great attack on Mount Qi.
+
+@121.0.3
+In Wei, Sima Yi took command to meet him, and Zhang He faced Zhuge Liang as vanguard.
+
+@121.0.4
+Shu had the upper hand at first. But Li Yan, in charge of moving food, reported signs that Wu would attack Shu, and Shu's army had to pull back.
+
+@121.0.5
+Seeing this, the Wei general Zhang He led the pursuit of the retreating Shu army.
+
+@121.0.6
+But Zhuge Liang lay in ambush for Wei at Mumen Trail. Zhang He fell into the trap and died in battle.
+
+@121.0.7
+Zhuge Liang withdrew safely. It came out that Li Yan had made a false report to escape blame for the late food.
+
+@121.0.8
+Li Yan was punished: stripped of office and exiled. Zhuge Liang's fourth Northern Campaign had failed as well.
+
+@121.0.9
+Your Majesty, in the fourth Northern Campaign I failed in my duty, and it came to nothing once more.
+
+@121.0.10
+I could not fulfil the late Emperor's great design for Your Majesty. I have no way to repay you.
+
+@121.0.11
+This failure was not your fault, Chancellor.
+
+@121.0.12
+Who should take over Li Yan's duties?
+
+@121.0.13
+Li Yan's son Li Feng is fit for the task.
+
+@121.0.14
+Is that so? Then give it to Li Feng, and let him clear his father's name.
+
+@121.0.15
+Yes. I will serve with all my heart.
+
+@121.0.16
+Chancellor, when does the next expedition begin?
+
+@121.0.17
+Your Majesty, I wish to turn to domestic affairs at once and build up our strength.
+
+@121.0.18
+Do you mean to stop the Northern Campaign?
+
+@121.0.19
+No. To restore the Central Plains is the late Emperor's last command. It cannot be left half done.
+
+@121.0.20
+But to march now, without building up our strength, would be to make the same mistake.
+
+@121.0.21
+We will work steadily on domestic affairs now and gather strength for the next Northern Campaign.
+
+@121.0.22
+I see. Then post the small garrison that Hanzhong needs.
+
+@121.0.23
+Let all the rest work to restore our strength.
+
+@121.0.24
+The scouts report that Zhuge Liang left troops in Hanzhong and returned to Chengdu.
+
+@121.0.25
+What do you make of it, my lords?
+
+@121.0.26
+Your Majesty, Shu was never a match for our Wei, and years of war have drained it dry.
+
+@121.0.27
+So Zhuge Liang means to restore his strength and prepare the next attack?
+
+@121.0.28
+You mean Shu will attack again before long?
+
+@121.0.29
+Shu and Wei are fire and water. Zhuge Liang is sure to attack again.
+
+@121.0.30
+Then we too will restore our strength and prepare to meet the next attack.
+
+@121.0.31
+After years of war our Wei is drained as well.
+
+@121.0.32
+While Shu exists, Wei will know no peace. Prepare with all your hearts, my lords.
+
+@121.0.34
+My lords, Shu has halted its Northern Campaign and Zhuge Liang has returned to Chengdu.
+
+@121.0.35
+What does Zhuge Liang intend?
+
+@121.0.36
+Your Majesty, Shu is weaker than Wei and worn out by years of northern campaigns.
+
+@121.0.37
+Zhuge Liang intends, first, to restore his strength and, second, to prepare another Northern Campaign.
+
+@121.0.38
+Then what will Wei do?
+
+@121.0.39
+Wei will see Zhuge Liang's intent as well.
+
+@121.0.40
+It will surely restore its strength to guard against Shu's Northern Campaign.
+
+@121.0.41
+So for a while both will turn to domestic affairs and not cross swords.
+
+@121.0.42
+Your Majesty, if Wei builds up its armament, we will have no opening.
+
+@121.0.43
+What if we attack Wei now?
+
+@121.0.44
+Hm, true enough. But if Wei holds firm, our attack will run into trouble.
+
+@121.0.45
+Wei is now well guarded against us. Victory would not come easily.
+
+@121.0.46
+This is the time for a cool head. Let us watch a little longer!
+

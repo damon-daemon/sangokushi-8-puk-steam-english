@@ -1,0 +1,1578 @@
+@265.0.0
+Set corps policy and city policy, and organize corps.
+
+@265.1.0
+Hire, dismiss, re-equip and appoint officers.
+
+@265.2.0
+Conscript, buy food, prepare for war and march.
+
+@265.3.0
+Form alliances and coalitions with other forces.
+
+@265.4.0
+Disrupt the cities of other forces in various ways.
+
+@265.5.0
+End the strategy phase.
+
+@265.6.0
+Talk with officers or choose a force to serve.
+
+@265.7.0
+Cultivate land and survey.
+
+@265.8.0
+Buy and sell items, develop commerce, hear the talk.
+
+@265.9.0
+Hunt bandits, raise Safety, hear the talk.
+
+@265.10.0
+Train Tactics and hear the talk.
+
+@265.11.0
+Give gifts to and talk with wandering army officers.
+
+@265.12.0
+Give gifts to and talk with Ronin.
+
+@265.13.0
+Visit other cities, fortify, hear the talk.
+
+@265.14.0
+Decide the corps policy.
+
+@265.15.0
+Decide the city policy.
+
+@265.16.0
+Organize the corps.
+
+@265.17.0
+Change officers' equipment.
+
+@265.18.0
+Hire Ronin and officers of other forces.
+
+@265.19.0
+Grant an item to an officer to raise Loyalty.
+
+@265.20.0
+Confiscate an item from an officer.
+
+@265.21.0
+Appoint corps commanders, Prefects and Tacticians.
+
+@265.22.0
+Dismiss an officer.
+
+@265.23.0
+Transport gold, food and troops.
+
+@265.24.0
+Attack an adjacent city.
+
+@265.25.0
+Buy food from the merchant (Buy rate: {01d7:00000000})
+
+@265.26.0
+Sell food to the merchant (Sell rate: {01d7:00000000})
+
+@265.27.0
+Increase the city's troops.
+
+@265.28.0
+Plot a rebellion against {010e:"N"} and go independent.
+
+@265.29.0
+Found a new force in this city.
+
+@265.30.0
+Abandon this city and become a wandering army.
+
+@265.31.0
+Move the whole wandering army to another city.
+
+@265.32.0
+Send gold to another force to raise Friendship.
+
+@265.33.0
+Demand gold or the like from another force.
+
+@265.34.0
+Urge a city or a whole force to submit.
+
+@265.35.0
+Form an alliance with another force.
+
+@265.36.0
+Break an alliance with another force.
+
+@265.37.0
+Call for a coalition against a mighty force.
+
+@265.38.0
+Leave the coalition.
+
+@265.39.0
+Join an existing coalition.
+
+@265.40.0
+Gather information on another force's city.
+
+@265.41.0
+Lower the Loyalty of another force's officer.
+
+@265.42.0
+Wreck another force's city walls to lower Defense.
+
+@265.43.0
+Stir the people of another force's city to riot.
+
+@265.44.0
+Make an enemy officer a turncoat who rebels in battle.
+
+@265.45.0
+Send a spy to confuse enemy units in battle.
+
+@265.46.0
+Serve the force of {01d7:00000000}.
+
+@265.47.0
+Pay your Money into the city's gold.
+
+@265.48.0
+Take city gold as your own Money.
+
+@265.49.0
+Talk with an officer under {01d7:00000000} in {011f:"N"}.
+
+@265.50.0
+Give an item to an officer under {01d7:00000000} in {011f:"N"}.
+
+@265.51.0
+Win over an officer under {01d7:00000000} in {011f:"N"}.
+
+@265.52.0
+Expand farmland to raise Land.
+
+@265.53.0
+Expand trade land to raise Commerce.
+
+@265.54.0
+Buy items.
+
+@265.55.0
+Sell items.
+
+@265.56.0
+Develop technology to raise Tech.
+
+@265.57.0
+Patrol the city to raise Safety.
+
+@265.58.0
+Wipe out the bandits of {011f:"N"}.
+
+@265.59.0
+Train a Tactic to raise its Mastery.
+
+@265.60.0
+Increase the wandering army's troops.
+
+@265.61.0
+Pay your Money into the wandering army's gold.
+
+@265.62.0
+Take wandering army gold as your own Money.
+
+@265.63.0
+Talk with an officer of the wandering army.
+
+@265.64.0
+Give an item to an officer of the wandering army.
+
+@265.65.0
+Win over an officer of the wandering army.
+
+@265.66.0
+Talk with a Ronin in {011f:"N"}.
+
+@265.67.0
+Give an item to a Ronin in {011f:"N"}.
+
+@265.68.0
+Recommend a Ronin in {011f:"N"}.
+
+@265.69.0
+Repair the walls to raise Defense.
+
+@265.70.0
+Plunder the outskirts of another city.
+
+@265.71.0
+Visit another city.
+
+@265.72.0
+Move to another city.
+
+@265.73.0
+Listen to the people's voices at the {01d7:00000000}.
+
+@265.74.0
+Raise an ability (WAR, INT, POL, CHA).
+
+@265.75.0
+Invite officers in the city to a banquet.
+
+@265.76.0
+Spread rumors about an officer in the city to hurt their standing.
+
+@265.77.0
+Resign and become a Ronin.
+
+@265.78.0
+Form a wandering army with officers in the city.
+
+@265.79.0
+End the personal phase.
+
+@265.80.0
+Carry out {01d7:00000000}.
+
+@265.81.0
+Carry out the {01d7:00000000} proposal.
+
+@265.82.0
+Cancel {01d7:00000000}.
+
+@265.83.0
+Cancel the {01d7:00000000} proposal.
+
+@265.84.0
+Show the description of {01d7:00000000}.
+
+@265.85.0
+Normally no agent is selected.
+
+@265.86.0
+Select the target corps on the map.
+
+@265.87.0
+This is not a city of your force.
+
+@265.88.0
+Select the target province on the map.
+
+@265.89.0
+This province is already under your rule.
+
+@265.90.0
+Select the target force on the map.
+
+@265.91.0
+This is a city of your own force.
+
+@265.92.0
+This is a city of an allied force.
+
+@265.93.0
+This is a city of a force in the same coalition.
+
+@265.94.0
+This is a neutral city.
+
+@265.95.0
+Give no corps policy; leave all to the corps commander.
+
+@265.96.0
+Select the corps to set a policy for.
+
+@265.97.0
+Choose Conquer Province as the corps policy.
+
+@265.98.0
+Select a province on the map as the Conquer Province target.
+
+@265.99.0
+There is no force to target.
+
+@265.100.0
+Choose Defeat Force as the corps policy.
+
+@265.101.0
+Select the force to defeat.
+
+@265.102.0
+Choose Delegate as the corps policy.
+
+@265.103.0
+Select the target corps and set its policy.
+
+@265.104.0
+Select the target province for Conquer Province.
+
+@265.105.0
+Select the target force for Defeat Force.
+
+@265.106.0
+The corps policy of {01d7:00000000} is unchanged.
+
+@265.107.0
+Select the target city on the map.
+
+@265.108.0
+Select the domestic priority.
+
+@265.109.0
+Select the city to attack on the map.
+
+@265.110.0
+Select the city to transport to on the map.
+
+@265.111.0
+Set no city policy; leave all to the Prefect.
+
+@265.112.0
+Select the city to set a policy for.
+
+@265.113.0
+Choose Domestic as the city policy.
+
+@265.115.0
+{01d7:00000000} is already at its maximum.
+
+@265.116.0
+There is no city to attack.
+
+@265.118.0
+Choose War as the city policy.
+
+@265.120.0
+The corps has only one city.
+
+@265.121.0
+There is no city to transport to.
+
+@265.122.0
+Choose Transport as the city policy.
+
+@265.123.0
+Choose Delegate as the city policy.
+
+@265.124.0
+Select the city to set a city policy for.
+
+@265.125.0
+Select the city to capture.
+
+@265.126.0
+Select the city to transport to.
+
+@265.127.0
+The city policy of {01d7:00000000} is unchanged.
+
+@265.128.0
+The target must be a city of your own corps.
+
+@265.129.0
+Cannot transport to this city now.
+
+@265.130.0
+This city's gold is already at its maximum.
+
+@265.131.0
+There is no Prefect.
+
+@265.132.0
+Only an adjacent city can be selected.
+
+@265.133.0
+This is a city of an allied force.
+
+@265.134.0
+This is a city of a force in the same coalition.
+
+@265.135.0
+The destination must be a city of your own corps.
+
+@265.136.0
+Select the city to add to {01d7:00000000} on the map.
+
+@265.137.0
+Switch to organizing {01d7:00000000}.
+
+@265.138.0
+The commander of the 1st Corps cannot be changed.
+
+@265.139.0
+Select the city to add to {01d7:00000000}.
+
+@265.140.0
+Decide the corps commander of {01d7:00000000}.
+
+@265.141.0
+Not enough cities for a corps.
+
+@265.142.0
+No Prefect can become the new corps commander.
+
+@265.143.0
+This city belongs to {01d7:00000000}.
+
+@265.144.0
+A city whose corps commander has retainers cannot be selected.
+
+@265.145.0
+This is a city of another force.
+
+@265.146.0
+Select from the cities that have a Prefect.
+
+@265.147.0
+Apply the changes to the corps.
+
+@265.148.0
+The corps are unchanged.
+
+@265.149.0
+Decide the corps commander of {01d7:00000000}.
+
+@265.150.0
+The Ruler cannot be selected.
+
+@265.151.0
+Select the officers to move to {01d7:00000000}.
+
+@265.152.0
+Select the officers to propose moving to {01d7:00000000}.
+
+@265.153.0
+Select the officers to propose inviting to {01d7:00000000}.
+
+@265.155.0
+The destination city is outside the corps.
+
+@265.157.0
+You can only propose your own transfer.
+
+@265.158.0
+{01d7:00000000} cannot be selected.
+
+@265.159.0
+Select the destination city on the map.
+
+@265.161.0
+Not connected.
+
+@265.162.0
+Your own city cannot be selected.
+
+@265.163.0
+No city other than {011e:"N"} has officers.
+
+@265.164.0
+Select the destination city.
+
+@265.165.0
+Select the officers to move to {01d7:00000000}.
+
+@265.166.0
+Select the agent.
+
+@265.167.0
+A colleague cannot be selected as agent.
+
+@265.168.0
+Select the agent.
+
+@265.169.0
+You can only propose yourself as agent.
+
+@265.170.0
+Select the target officer.
+
+@265.171.0
+This city has no target officer.
+
+@265.172.0
+List only officers of the selected city as targets.
+
+@265.173.0
+List officers of all cities as targets.
+
+@265.175.0
+Select the target officer.
+
+@265.176.0
+Select the terms and the signing gold.
+
+@265.177.0
+A Ronin is offered 9th Class.
+
+@265.178.0
+The target officer's terms cannot be set.
+
+@265.179.0
+Select the item to give.
+
+@265.182.0
+Select the item to grant and the target officer.
+
+@265.183.0
+Select the item to grant.
+
+@265.184.0
+Select the target officer.
+
+@265.185.0
+Select the item to grant.
+
+@265.187.0
+Select the item to confiscate.
+
+@265.188.0
+Select the item to confiscate.
+
+@265.190.0
+Select the corps to name a commander for on the map.
+
+@265.191.0
+Select the officer for corps commander of {01d7:00000000}.
+
+@265.192.0
+Appoint {01d7:00000000} corps commander of {01d7:01000000}.
+
+@265.193.0
+Select the city to name a Prefect for on the map.
+
+@265.194.0
+Select the officer for Prefect of {01d7:00000000}.
+
+@265.195.0
+Appoint {01d7:00000000} Prefect of {01d7:01000000}.
+
+@265.196.0
+Select the officer for Tactician.
+
+@265.197.0
+Appoint {01d7:00000000} Tactician.
+
+@265.200.0
+This is not a city of your own corps.
+
+@265.201.0
+There is no target officer.
+
+@265.202.0
+There is only one corps.
+
+@265.204.0
+The corps commander cannot be selected.
+
+@265.205.0
+The Prefect cannot be selected.
+
+@265.206.0
+Appoint a corps commander.
+
+@265.207.0
+{012e:"N"} has only one city.
+
+@265.208.0
+No city in the corps has an officer besides its Prefect.
+
+@265.210.0
+Appoint the Prefect of another city in the corps.
+
+@265.211.0
+No officer can be appointed Tactician.
+
+@265.212.0
+Appoint the Tactician of this city.
+
+@265.213.0
+Select the officer for corps commander of {01d7:00000000}.
+
+@265.214.0
+Select the target corps.
+
+@265.215.0
+Select the officer for Prefect of {01d7:00000000}.
+
+@265.216.0
+Select the target city.
+
+@265.217.0
+Only 1 officer can be appointed Tactician.
+
+@265.218.0
+Select the officer for Tactician.
+
+@265.219.0
+Select the corps to name a commander for on the map.
+
+@265.220.0
+Select the officer for corps commander.
+
+@265.221.0
+Select the city to name a Prefect for on the map.
+
+@265.225.0
+Select the target officer.
+
+@265.226.0
+Select the target officer.
+
+@265.227.0
+Select the city to transport from on the map.
+
+@265.228.0
+Select the city to transport to on the map.
+
+@265.230.0
+This is a city of another corps.
+
+@265.231.0
+There is no gold, food or troops to transport.
+
+@265.232.0
+Gold, food and troops are at their maximum.
+
+@265.233.0
+The order cannot be delivered.
+
+@265.234.0
+There is no agent.
+
+@265.235.0
+This is the city you transport from.
+
+@265.236.0
+A Prefect can only transport from his own city.
+
+@265.237.0
+Select the city to transport from.
+
+@265.238.0
+Select the city to transport to.
+
+@265.240.0
+Select the city to transport from.
+
+@265.241.0
+Select the city to transport from.
+
+@265.242.0
+{01d7:00000000} has no gold.
+
+@265.243.0
+{01d7:00000000} has no food.
+
+@265.244.0
+{01d7:00000000} has no troops.
+
+@265.245.0
+Select the city to transport from.
+
+@265.246.0
+Select the city to transport to.
+
+@265.247.0
+Select the agent.
+
+@265.248.0
+Set the amounts (gold, food, troops).
+
+@265.249.0
+Select the city to march from on the map.
+
+@265.250.0
+Select the city to capture on the map.
+
+@265.251.0
+Select the city to ask for reinforcements on the map.
+
+@265.252.0
+Select the city to ask for reinforcements on the map.
+
+@265.254.0
+This is a city of your own force.
+
+@265.256.0
+A Prefect can only order his own city to march.
+
+@265.257.0
+Not adjacent to the city marching out.
+
+@265.260.0
+Reinforcements can be asked of cities adjacent to the target.
+
+@265.261.0
+No alliance.
+
+@265.263.0
+This is the city of the first reinforcements.
+
+@265.264.0
+No city can be ordered to march.
+
+@265.265.0
+A Prefect can only march from his own city.
+
+@265.266.0
+Select the city to march from.
+
+@265.267.0
+Select the city to march from.
+
+@265.268.0
+There is only one city to capture.
+
+@265.269.0
+Select the city to capture.
+
+@265.270.0
+There is no one to ask for reinforcements.
+
+@265.271.0
+Reinforcements cannot be named in a joint operation.
+
+@265.273.0
+Decide the first reinforcements first.
+
+@265.274.0
+Select a city or wandering army to call for reinforcements.
+
+@265.275.0
+Organize the attacker's main army.
+
+@265.276.0
+Organize the defender's main army.
+
+@265.277.0
+There is nowhere to retreat to.
+
+@265.278.0
+Cancel the defense.
+
+@265.279.0
+Select the city to march from.
+
+@265.281.0
+Organize the marching army.
+
+@265.283.0
+Select the agent.
+
+@265.284.0
+The Ruler, corps commander, Prefect or leader is commander.
+
+@265.285.0
+{01d7:00000000} is the commander.
+
+@265.286.0
+Change the commander.
+
+@265.287.0
+Select the agent.
+
+@265.288.0
+There is only one agent.
+
+@265.289.0
+Change the Adviser.
+
+@265.290.0
+Decide the Adviser.
+
+@265.291.0
+Select the agent.
+
+@265.292.0
+Sort by commander, Adviser, other units.
+
+@265.293.0
+Sort by officer name.
+
+@265.294.0
+Sort by WAR.
+
+@265.295.0
+Sort by INT.
+
+@265.296.0
+Sort by unit type.
+
+@265.297.0
+Sort by troops.
+
+@265.298.0
+Sort by weapon.
+
+@265.299.0
+Sort by cost.
+
+@265.300.0
+There is no matching agent.
+
+@265.301.0
+A wandering army can only field light infantry.
+
+@265.302.0
+Select the unit type of {01d7:00000000}.
+
+@265.303.0
+Select the weapon of {01d7:00000000}.
+
+@265.304.0
+Tech is too low to field weapons.
+
+@265.305.0
+Not enough gold to equip weapons.
+
+@265.306.0
+A wandering army cannot carry weapons.
+
+@265.307.0
+Show the terrain map of {01d7:00000000}.
+
+@265.308.0
+Select the agent.
+
+@265.309.0
+Select the unit type for all agents.
+
+@265.310.0
+Select the agent.
+
+@265.311.0
+Remove all assigned troops.
+
+@265.312.0
+Select the agent.
+
+@265.313.0
+Assign maximum troops in order from the top.
+
+@265.314.0
+Select the agent.
+
+@265.315.0
+Select the weapon for all agents.
+
+@265.316.0
+Select the agent.
+
+@265.317.0
+No troops have been assigned.
+
+@265.318.0
+Cannot return to the previous screen.
+
+@265.319.0
+March with this formation.
+
+@265.320.0
+Return to the previous screen.
+
+@265.321.0
+Select the city to retreat to on the map.
+
+@265.322.0
+Only an adjacent city can be selected.
+
+@265.323.0
+This is not a city of your force.
+
+@265.324.0
+Select the city to retreat to.
+
+@265.325.0
+{01d7:00000000} retreated.
+
+@265.325.1
+Retreat to {01d7:00000000}.
+
+@265.326.0
+Intercept at {01d7:00000000}.
+
+@265.327.0
+Show the description of retreat.
+
+@265.328.0
+Select the agent.
+
+@265.329.0
+Set the amount of food to buy.
+
+@265.331.0
+Select the agent.
+
+@265.332.0
+Set the amount of food to buy.
+
+@265.333.0
+Select the agent.
+
+@265.334.0
+Set the amount of food to sell.
+
+@265.336.0
+Select the agent.
+
+@265.337.0
+Set the amount of food to sell.
+
+@265.338.0
+Select the agent.
+
+@265.339.0
+Set the number of troops to conscript.
+
+@265.341.0
+Select the agent.
+
+@265.342.0
+Set the number of troops to conscript.
+
+@265.343.0
+Select the city to move to on the map.
+
+@265.344.0
+Only an adjacent city can be selected.
+
+@265.345.0
+Select the city to move to.
+
+@265.346.0
+Select the city to move to.
+
+@265.347.0
+Select the target force on the map.
+
+@265.351.0
+There is only one officer.
+
+@265.352.0
+Select what to give.
+
+@265.353.0
+Select the item to give.
+
+@265.355.0
+The gift is not an item.
+
+@265.356.0
+Select the target force.
+
+@265.357.0
+Select the agent.
+
+@265.358.0
+Select the item.
+
+@265.359.0
+Set the amount to give.
+
+@265.360.0
+Select the target force on the map.
+
+@265.366.0
+There is only one officer.
+
+@265.367.0
+Select the target force.
+
+@265.368.0
+Select what to demand.
+
+@265.369.0
+Select the item to demand.
+
+@265.371.0
+The demand is not an item.
+
+@265.372.0
+Select the target force.
+
+@265.373.0
+Select the agent.
+
+@265.374.0
+Select the item.
+
+@265.375.0
+Set the amount to demand.
+
+@265.376.0
+Select the Annex target on the map.
+
+@265.382.0
+There is only one officer.
+
+@265.383.0
+Select the Annex target.
+
+@265.384.0
+Select the agent for Annex.
+
+@265.385.0
+Select the target force on the map.
+
+@265.388.0
+The alliance term is at its maximum.
+
+@265.390.0
+There is only one officer.
+
+@265.391.0
+Select what to give.
+
+@265.394.0
+The gift is not an item.
+
+@265.395.0
+Select the target force.
+
+@265.396.0
+Select the agent.
+
+@265.397.0
+Select the item.
+
+@265.398.0
+Set the amount to give.
+
+@265.399.0
+Select the target force on the map.
+
+@265.404.0
+There is only one officer.
+
+@265.405.0
+Select the target force.
+
+@265.406.0
+Select the agent.
+
+@265.407.0
+Select the target force on the map.
+
+@265.408.0
+Select the force to invite on the map.
+
+@265.409.0
+Select the target force.
+
+@265.410.0
+Select the force to invite.
+
+@265.413.0
+This is the target force.
+
+@265.414.0
+This is the force to invite.
+
+@265.415.0
+Select the target force.
+
+@265.416.0
+Select the force to invite
+
+@265.417.0
+Leave the coalition.
+
+@265.419.0
+There is only one officer.
+
+@265.420.0
+The coalition leader's Ruler declares the withdrawal.
+
+@265.421.0
+Select the agent.
+
+@265.422.0
+Select the coalition leader's force on the map.
+
+@265.425.0
+This is not a city of a coalition leader.
+
+@265.426.0
+This is a city of the hostile coalition's leader.
+
+@265.428.0
+There is only one officer.
+
+@265.429.0
+Select the coalition leader's force on the map.
+
+@265.430.0
+Select the agent.
+
+@265.431.0
+Select the target city on the map.
+
+@265.432.0
+The Spy term is at its maximum.
+
+@265.435.0
+There is only one officer.
+
+@265.437.0
+Select the agent.
+
+@265.438.0
+Select the target officer.
+
+@265.444.0
+List only officers of the selected city as targets.
+
+@265.445.0
+List officers of all cities as targets.
+
+@265.446.0
+Select the target officer.
+
+@265.447.0
+Select the target officer.
+
+@265.448.0
+There is only one officer.
+
+@265.450.0
+There is only one officer.
+
+@265.451.0
+Select the target officer.
+
+@265.452.0
+Select the agent.
+
+@265.453.0
+Select the target city on the map.
+
+@265.459.0
+There is only one officer.
+
+@265.461.0
+Select the agent.
+
+@265.462.0
+Select the target city on the map.
+
+@265.468.0
+There is only one officer.
+
+@265.470.0
+Select the agent.
+
+@265.471.0
+Select the target officer.
+
+@265.476.0
+There is no target officer.
+
+@265.477.0
+List only officers of the selected city as targets.
+
+@265.478.0
+List officers of all cities as targets.
+
+@265.479.0
+Select the target officer.
+
+@265.480.0
+Select the target officer.
+
+@265.481.0
+There is only one officer.
+
+@265.483.0
+There is only one officer.
+
+@265.484.0
+Select the target officer.
+
+@265.485.0
+Select the agent.
+
+@265.486.0
+Select the target officer.
+
+@265.491.0
+There is no target officer.
+
+@265.492.0
+List only officers of the selected city as targets.
+
+@265.493.0
+List officers of all cities as targets.
+
+@265.494.0
+Select the target officer.
+
+@265.495.0
+Select the target officer.
+
+@265.496.0
+There is only one officer.
+
+@265.498.0
+There is only one officer.
+
+@265.499.0
+Select the target officer.
+
+@265.500.0
+Select the agent.
+
+@265.501.0
+Select the work to propose.
+
+@265.502.0
+Land is at its maximum.
+
+@265.503.0
+Choose Cultivate.
+
+@265.504.0
+Commerce is at its maximum.
+
+@265.505.0
+Choose Commerce.
+
+@265.506.0
+Tech is at its maximum.
+
+@265.507.0
+Choose Tech.
+
+@265.508.0
+Defense is at its maximum.
+
+@265.509.0
+Choose Fortify.
+
+@265.510.0
+Safety is at its maximum.
+
+@265.511.0
+Choose Safety.
+
+@265.512.0
+Select the work.
+
+@265.513.0
+Propose {01d7:00000000} as work.
+
+@265.514.0
+Cancel the work proposal.
+
+@265.515.0
+Show the description of work proposals.
+
+@265.516.0
+Decide the work to assign to officers.
+
+@265.517.0
+Land is at its maximum.
+
+@265.518.0
+Select the officer for Cultivate.
+
+@265.519.0
+Commerce is at its maximum.
+
+@265.520.0
+Select the officer for Commerce.
+
+@265.521.0
+Tech is at its maximum.
+
+@265.522.0
+Select the officer for Tech.
+
+@265.523.0
+Defense is at its maximum.
+
+@265.524.0
+Select the officer for Fortify.
+
+@265.525.0
+Safety is at its maximum.
+
+@265.526.0
+Select the officer for Safety.
+
+@265.527.0
+No officer has proposed work.
+
+@265.528.0
+Adopt the officers' proposals.
+
+@265.529.0
+Decide the work.
+
+@265.530.0
+Assign the work as shown.
+
+@265.531.0
+Assign no work.
+
+@265.532.0
+Show the description of assigning work.
+
+@265.533.0
+Decide the terms for {01d7:00000000}.
+
+@265.534.0
+Hire {01d7:00000000}.
+
+@265.535.0
+Banish {01d7:00000000}.
+
+@265.536.0
+Execute {01d7:00000000}.
+
+@265.537.0
+{01d7:00000000} has no items.
+
+@265.538.0
+Show the items {01d7:00000000} holds.
+
+@265.539.0
+Show the biography of {01d7:00000000}.
+
+@265.540.0
+Serve the force of this city.
+
+@265.541.0
+Welcome {01d7:00000000} into your service.
+
+@265.542.0
+Accept {01d7:00000000} into your service.
+
+@265.543.0
+Refuse {01d7:00000000} entry into your service.
+
+@265.544.0
+{01d7:00000000} has no items.
+
+@265.545.0
+Show the items {01d7:00000000} holds.
+
+@265.546.0
+Show the biography of {01d7:00000000}.
+
+@265.547.0
+Set the amount of gold to pay in.
+
+@265.548.0
+Set the amount of gold to pay in.
+
+@265.549.0
+Set the amount of gold to take out.
+
+@265.550.0
+Set the amount of gold to take out.
+
+@265.551.0
+Select the target officer.
+
+@265.552.0
+There is only one target officer.
+
+@265.553.0
+Select the target officer.
+
+@265.554.0
+Select the target officer.
+
+@265.555.0
+Select the item and the target officer.
+
+@265.556.0
+There is only one item.
+
+@265.557.0
+Select the item.
+
+@265.558.0
+There is only one target officer.
+
+@265.559.0
+Select the target officer.
+
+@265.560.0
+Select the item.
+
+@265.561.0
+Select the target officer.
+
+@265.562.0
+Select the target officer.
+
+@265.563.0
+There is only one target officer.
+
+@265.564.0
+Select the target officer.
+
+@265.565.0
+Select the target officer.
+
+@265.566.0
+Select the item to buy.
+
+@265.567.0
+There is no item to buy.
+
+@265.568.0
+Not enough Money.
+
+@265.569.0
+There is no item to buy.
+
+@265.570.0
+Select the item to sell.
+
+@265.571.0
+Select the item.
+
+@265.572.0
+Select the item.
+
+@265.573.0
+There is only one item to sell.
+
+@265.574.0
+Select the Tactic to train.
+
+@265.575.0
+You do not know {01d7:00000000}.
+
+@265.576.0
+{01d7:00000000} cannot improve by training.
+
+@265.577.0
+Choose {01d7:00000000}.
+
+@265.578.0
+Select the Tactic.
+
+@265.579.0
+Training.
+
+@265.580.0
+Teaching a Tactic.
+
+@265.581.0
+Select the Tactic you want to learn.
+
+@265.582.0
+Carry out the Tactic lesson.
+
+@265.583.0
+Cancel the Tactic lesson.
+
+@265.584.0
+Show the description of Tactic lessons.
+
+@265.585.0
+Choose {01d7:00000000}.
+
+@265.586.0
+You already know {01d7:00000000}.
+
+@265.587.0
+{00e0:"N"} does not know {01d7:00000000}.
+
+@265.588.0
+Select the Tactic.
+
+@265.589.0
+Needs Mastery 4 or more in Charge and Disrupt.
+
+@265.590.0
+Needs Mastery 4 or more in Charge and Surprise.
+
+@265.591.0
+Needs Mastery 4 or more in Salvo and Disrupt.
+
+@265.592.0
+Set the amount of gold to pay in.
+
+@265.593.0
+Set the amount of gold to pay in.
+
+@265.594.0
+Set the amount of gold to take out.
+
+@265.595.0
+Set the amount of gold to take out.
+
+@265.596.0
+Select the target city on the map.
+
+@265.597.0
+The only target city is {01d7:00000000}.
+
+@265.599.0
+Select the target city. Pick an officer to talk.
+
+@265.600.0
+Show only officers of the selected city.
+
+@265.601.0
+Show officers of all cities.
+
+@265.604.0
+Select the target city on the map.
+
+@265.606.0
+Select the ability to train.
+
+@265.607.0
+{01d7:00000000} is at its maximum.
+
+@265.608.0
+Choose {01d7:00000000}.
+
+@265.609.0
+Select the target officer.
+
+@265.610.0
+There is only one target officer.
+
+@265.611.0
+Select the target officer.
+
+@265.612.0
+Select the target officer.
+
+@265.613.0
+Select the target officer.
+
+@265.614.0
+There is only one target officer.
+
+@265.615.0
+Select the target officer.
+
+@265.616.0
+Select the target officer.
+
+@265.617.0
+Select the target officer.
+
+@265.618.0
+There is only one target officer.
+
+@265.619.0
+Select the target officer.
+
+@265.620.0
+Select the target officer.
+

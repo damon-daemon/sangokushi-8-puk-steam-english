@@ -1,0 +1,1941 @@
+@9.0.0
+{00df:"N"} and {00e0:"N"} got along well and talked for a long time.
+
+@9.1.0
+{00df:"N"} and {00e0:"N"} chatted for a while.
+
+@9.2.0
+{00e0:"N"} cut the conversation short.
+
+@9.3.0
+{00df:"N"} made the acquaintance of {00e0:"N"}.
+
+@9.4.0
+{00e0:"N"} made the acquaintance of {00df:"N"}.
+
+@9.5.0
+Lord {00df:"N"},{R}{00e0:"N"} is the sworn foe of {01d7:00000000}.{R}What will you do?{R}Bribe a way in and kill{R}Sneak in and kill{R}Make peace
+
+@9.6.0
+Lord {00df:"N"},{R}{00e0:"N"} is the sworn foe of {01d7:00000000}.{R}What will you do?{R}Sneak in and kill{R}Make peace
+
+@9.7.0
+I have important business here. Could you look the other way?
+
+@9.7.1
+I have important business here. Could you look the other way?
+
+@9.8.0
+...You are too kind. Lord {00e0:"N"} is over there. This way, please.
+
+@9.9.0
+Is that so... Then I will come again another time.
+
+@9.9.1
+Is that so... Then I will come again another time.
+
+@9.10.0
+...A little later, {00df:"N"} slipped past the guards and stole into the residence of {00e0:"N"}.
+
+@9.11.0
+I have important business. Please announce that {00df:"N"} has come to make peace.
+
+@9.11.1
+I have important business. Please announce that {00df:"N"} has come to make peace.
+
+@9.12.0
+Very well. Please wait a moment.
+
+@9.13.0
+{055b}, you say you wish to make peace. What is this about?
+
+@9.14.0
+To avenge {0566}, I have long been looking for a chance to kill you...
+
+@9.14.1
+But now I see that it would change nothing, so I have decided to forget the old grudge.
+
+@9.15.0
+That is good news. With you after me, no number of lives would be enough.
+
+@9.15.1
+{055b}, I thank you for your generosity.
+
+@9.15.2
+That is good news. In truth, the matter of {0561} has often weighed on my mind too.
+
+@9.15.3
+{055b}, I thank you for your generosity.
+
+@9.16.0
+{00df:"N"} gave up the grudge against {00e0:"N"}.
+
+@9.17.0
+...Before long, {00df:"N"} reached the bedchamber of {00e0:"N"}.
+
+@9.18.0
+{00df:"N"} slipped past the guards and headed inside, and then...
+
+@9.19.0
+{00df:"N"} reached the bedchamber of {00e0:"N"}.
+
+@9.20.0
+Hm? Who goes there!? Guards! Guards! An assassin!
+
+@9.21.0
+{00df:"N"} escaped alive, but was wounded.
+
+@9.22.0
+{0560}! Pay with your life for {0566}!
+
+@9.22.1
+{0560}! Pay with your life for {0566}!
+
+@9.22.2
+{0560}, your life is mine!
+
+@9.23.0
+Lord {00e0:"N"},{R}{00df:"N"} has come for revenge!{R}What will you do?{R}Call for help{R}Fight back{R}Persuade
+
+@9.24.0
+Lord {00e0:"N"},{R}{00df:"N"} has come to kill you!{R}What will you do?{R}Call for help{R}Fight back
+
+@9.25.0
+Ah! An assassin! {055b}! Where are you, {055b}?
+
+@9.26.0
+{055b}! Leave this to me!
+
+@9.26.1
+{055b}! Leave this to me!
+
+@9.27.0
+{01d7:00000000} fought hard and drove off {00df:"N"}.
+
+@9.28.0
+Just one more step... To fail at the very last...
+
+@9.28.1
+Just one more step... To fail at the very last...
+
+@9.29.0
+{00df:"N"} fled.
+
+@9.30.0
+Ah! An assassin! Guards! Guards!
+
+@9.30.1
+Ah! An assassin! Guards! Guards!
+
+@9.31.0
+But nobody came.
+
+@9.32.0
+Lord {00e0:"N"}, are you unharmed? Assassin, give yourself up!
+
+@9.33.0
+Curse it! Fate has spared this one... Enough, I can only withdraw.
+
+@9.33.1
+Curse it, fate has spared this one... Enough, I must withdraw.
+
+@9.34.0
+{00df:"N"} gave up and fled.{R}The assassination failed.
+
+@9.35.0
+......Who are you? Who allowed you in here!?
+
+@9.35.1
+......{0560}! What are you doing here!?
+
+@9.35.2
+Wh-who goes there!? Who allowed you in here!
+
+@9.35.3
+Ah... {0560}!? What are you doing here!?
+
+@9.36.0
+I am {00df:"N"}! I have come to avenge {0566}!
+
+@9.36.1
+{0560}, pay with your life for {0561}!
+
+@9.36.2
+I am {00df:"N"}! I have come to avenge {0566}!
+
+@9.36.3
+{0560}! Pay with your life for {0561}!
+
+@9.37.0
+Ridiculous! You, of all people!? You got in, but you will not get out!
+
+@9.37.1
+Ridiculous! You, of all people!? You are a moth flying into the flame!
+
+@9.38.0
+Haaah!
+
+@9.38.1
+Die!
+
+@9.39.0
+Ugh! Ooh...
+
+@9.39.1
+Ugh! Aaah...
+
+@9.40.0
+I... I did it! At last I have slain my foe with my own hands!
+
+@9.40.1
+{055b}, did you see? I have avenged you!
+
+@9.41.0
+{00df:"N"} killed the sworn foe {00e0:"N"}.
+
+@9.42.0
+{00e0:"N"} was killed by {00df:"N"}.
+
+@9.43.0
+{00df:"N"} succeeded in killing {00e0:"N"}, but was found out as the killer!
+
+@9.44.0
+Hmph, you wretch. Did you think to take my life with such a petty trick?
+
+@9.45.0
+Curse it! I can only withdraw for now!
+
+@9.45.1
+C-curse you... I must withdraw for now...
+
+@9.46.0
+{00df:"N"} was wounded when {00e0:"N"} fought back, but managed to escape.
+
+@9.47.0
+W-wait! Please let me explain!
+
+@9.47.1
+Had I not struck then, I might have been the one killed.
+
+@9.47.2
+You must understand that in these troubled times, many things cannot be helped.
+
+@9.47.3
+And tell me, {055b}, are you not ashamed to use so base a means as assassination?
+
+@9.47.4
+If you want revenge, you should fight me fair and square on the battlefield.
+
+@9.48.0
+Wait! Please hear what I have to say!
+
+@9.48.1
+We stand on different sides, but we both fight for the sake of the realm.
+
+@9.48.2
+I can understand your hatred of me, {055b}, but that is only a private grudge.
+
+@9.48.3
+Besides, can you face the spirit of the dead after resorting to assassination?
+
+@9.48.4
+If you must have my head here and now no matter what, then take it!
+
+@9.49.0
+Lord {00df:"N"},{R}what will you do?{R}Assassinate{R}Give up{R}Submit
+
+@9.50.0
+Lord {00df:"N"},{R}what will you do?{R}Assassinate{R}Give up
+
+@9.51.0
+Enough talk! Take this!
+
+@9.52.0
+...There is some sense in what you say. Very well! I will let you go today.
+
+@9.53.0
+Hm... There is some sense in what you say. Perhaps it is true.
+
+@9.53.1
+Even if I killed you today, {0561} would not come back to life, and I would only leave a foul name behind.
+
+@9.53.2
+{055b}, it is well that you showed me what is right. I nearly made a grave mistake.
+
+@9.53.3
+If you will have me, I wish to serve you.
+
+@9.54.0
+Lord {00e0:"N"},{R}will you hire {00df:"N"}?
+
+@9.55.0
+Well said. You are a person of reason after all. I too apologize to you for the matter of {0561}.
+
+@9.55.1
+From now on, I hope you will use your talents and lend me your strength.
+
+@9.56.1
+Leave it to me!
+
+@9.57.0
+{00df:"N"} became a retainer of {00e0:"N"}.
+
+@9.58.0
+{00df:"N"} became a retainer of {00e0:"N"}.
+
+@9.59.0
+{00df:"N"} defected and became a retainer of {00e0:"N"}.
+
+@9.60.0
+No, no, I have no reason to accept so great an honor.
+
+@9.60.1
+Think it over calmly first. If you truly wish to serve me, it will not be too late to come to me then.
+
+@9.61.0
+I understand. In that case, I will take my leave for today.
+
+@9.62.0
+Lord {00df:"N"},{R}{00e0:"N"} is the sworn foe of {01d7:00000000}.{R}What will you do?{R}Assassinate{R}Make peace
+
+@9.63.0
+Lord {00df:"N"},{R}{00e0:"N"} is completely off guard.{R}What will you do?{R}Assassinate{R}Make peace
+
+@9.64.0
+{055b}, you do not look well...
+
+@9.64.1
+{055b}, what is the matter? You do not look well...
+
+@9.64.2
+{055b}, what is the matter? You do not look well...
+
+@9.64.3
+{055b}, what is the matter? You do not look well...
+
+@9.65.0
+I have not been feeling well lately. It is a nuisance.
+
+@9.65.1
+I recall that you are skilled in medicine, {055b}. Could you brew me a remedy?
+
+@9.65.2
+I have not been feeling well lately. It is a nuisance.
+
+@9.65.3
+Forgive me, {055b}, but could you brew me a remedy?
+
+@9.65.4
+I have not been feeling well lately. It is a nuisance.
+
+@9.65.5
+I recall that you are skilled in medicine, {055b}. Could you brew me a remedy?
+
+@9.66.0
+If you are ill, of course I cannot stand by. Come, let me take your pulse.
+
+@9.66.1
+Fine, I will show you what I can do.
+
+@9.66.2
+How could I refuse a request of yours, {055b}? I will examine you right now.
+
+@9.66.3
+How could I refuse a request of yours, {055b}? I will examine you right now.
+
+@9.66.4
+I understand. Then let me examine you now!
+
+@9.66.5
+...Hm... I see.
+
+@9.66.6
+I know what the illness is. I will prepare a good remedy for you at once, {055b}.
+
+@9.67.0
+Lord {00e0:"N"},{R}will you treat {00df:"N"}?
+
+@9.68.0
+Bad luck, I have just run out of medicine. Bear with it this time!
+
+@9.68.1
+Bad luck, I have just run out of medicine. Bear with it this time!
+
+@9.68.2
+I am sorry, I have just run out of medicine. Try another physician.
+
+@9.68.3
+I am sorry, I have just run out of medicine. Try another physician.
+
+@9.68.4
+Bad luck, I have just run out of medicine. Bear with it this time!
+
+@9.69.0
+I never thought you would treat me like this, {055b}. I should not have asked.
+
+@9.69.1
+Oh? That is a pity...
+
+@9.69.2
+Oh? I had thought you would surely be glad to help me, {055b}...
+
+@9.69.3
+Oh? I had thought you would surely be glad to help me, {055b}...
+
+@9.69.4
+Oh? That is a pity...
+
+@9.69.5
+Hm, then it cannot be helped.
+
+@9.70.0
+{00df:"N"} recovered.
+
+@9.71.0
+I have not been well lately. Could you examine me, {055b}?
+
+@9.72.0
+In that case, very well! I will examine you.
+
+@9.72.1
+In that case, very well! Quick, let me examine you.
+
+@9.72.2
+No need for formality between us. I will examine you right now.
+
+@9.72.3
+In that case, very well! I will examine you.
+
+@9.72.4
+Of course. I will examine you right now.
+
+@9.73.0
+Thank you. I owe you a favor, {055b}.
+
+@9.73.1
+Thank you. I owe you a favor, {055b}.
+
+@9.73.2
+Thank you. If only I knew medicine too.
+
+@9.73.3
+Thank you. You truly are my best friend.
+
+@9.73.4
+Thank you. If only I knew medicine too.
+
+@9.73.5
+Thank you. Then I leave it in your hands.
+
+@9.73.6
+Thank you. If only I knew medicine too.
+
+@9.74.0
+{00e0:"N"} recovered.
+
+@9.75.0
+Lord {00e0:"N"}, you can now become sworn brothers with {00df:"N"}.{R}Will you propose the oath?
+
+@9.76.0
+{055b}, I have been thinking about this for a long time...
+
+@9.76.1
+I wish to swear brotherhood with you and raise our friendship to a new height. What do you say?
+
+@9.76.2
+I wish to swear brotherhood with you, so that we may fight side by side. What do you say?
+
+@9.77.0
+Lord {00df:"N"},{R}will you become sworn brothers with {00e0:"N"}?
+
+@9.78.0
+I have had the same thought. I could wish for nothing better.
+
+@9.78.1
+A fine proposal. I could wish for nothing better.
+
+@9.79.0
+No... It is better that we each go our own way!
+
+@9.79.1
+No... It is better that we each go our own way!
+
+@9.80.0
+Is that so... That is a great pity.
+
+@9.80.1
+Is that so... It seems I presumed too much.
+
+@9.81.0
+{00df:"N"} and {00e0:"N"} became sworn brothers.
+
+@9.82.0
+{01d7:01000000}, sworn brother of {01d7:00000000}, also became a sworn brother of {01d7:02000000}.
+
+@9.83.0
+I happen to have some free time today. Let me teach you the skill of Astronomy, {055b}!
+
+@9.83.1
+I happen to have some free time today. Let me teach you the skill of Astronomy, {055b}!
+
+@9.83.2
+I happen to have some free time today. Let me teach you the skill of Astronomy, {055b}!
+
+@9.84.0
+Astronomy...? What kind of skill is that?
+
+@9.84.1
+Astronomy...? What kind of skill is that?
+
+@9.84.2
+Astronomy...? What kind of skill is that?
+
+@9.85.0
+Astronomy is the skill of reading the stars above and the land below to understand the movements of heaven and earth.
+
+@9.86.0
+Is such a thing possible...?
+
+@9.87.0
+Besides foreseeing the weather, one can at times even call up wind and rain. Come, let us begin!
+
+@9.88.0
+{00df:"N"} learned the skill "Astronomy".
+
+@9.89.0
+Whether you can put this knowledge to use depends on your own insight, {055b}. Study it with care!
+
+@9.89.1
+Whether you can put this knowledge to use depends on your own insight, {055b}. Please study it with care!
+
+@9.89.2
+Whether you can put this knowledge to use depends on your own insight, {055b}. Study it with care!
+
+@9.90.0
+I understand. Thank you, {055b}.
+
+@9.90.1
+Thank you for the lesson. The skill of Astronomy I learned today will surely prove useful one day.
+
+@9.90.2
+I understand. Thank you, {055b}.
+
+@9.91.0
+Do you know medicine, {055b}?
+
+@9.91.1
+{055b}, do you know anything of medicine?
+
+@9.91.2
+Do you know medicine, {055b}?
+
+@9.92.0
+No, not yet.
+
+@9.92.1
+No, I have not learned it yet.
+
+@9.92.2
+No, not yet.
+
+@9.93.0
+Then let me teach you the essentials of Medicine!
+
+@9.93.1
+Then let me teach you the essentials of Medicine!
+
+@9.93.2
+Then let me teach you the essentials of Medicine!
+
+@9.94.0
+That is wonderful. Many thanks.
+
+@9.94.1
+That is wonderful. Please do teach me.
+
+@9.94.2
+That is wonderful. Many thanks.
+
+@9.95.0
+Good. First, I will teach you to recognize the plants that can be used as medicine.
+
+@9.95.1
+Good. First, I will teach you to recognize the plants that can be used as medicine.
+
+@9.95.2
+Good. First, I will teach you to recognize the plants that can be used as medicine.
+
+@9.96.0
+{00df:"N"} learned the skill "Medicine".
+
+@9.97.0
+With this, I believe you too can practice medicine, {055b}.
+
+@9.97.1
+I hope you will use it to help the world and save lives, so that my efforts are not wasted.
+
+@9.98.0
+That I understand. {055b}, I am most grateful.
+
+@9.98.1
+I will bear it in mind. {055b}, I am most grateful.
+
+@9.98.2
+Rest assured, {055b}, I will put it to good use.
+
+@9.98.3
+That I understand. {055b}, I am most grateful.
+
+@9.98.4
+I will bear it in mind. {055b}, I am most grateful.
+
+@9.99.0
+Today I would like to introduce someone to you, {055b}.
+
+@9.100.0
+Today I would like to introduce someone to you, {055b}.
+
+@9.101.0
+{055b}, I have long known your name. Today I finally have the honor of meeting you.
+
+@9.102.0
+My name is {00e1:"N"}. I hope for your guidance and your friendship from now on.
+
+@9.103.0
+{00df:"N"}, {00e0:"N"} and {01d7:00000000} enjoyed a good talk.
+
+@9.104.0
+I am just going hunting. Will you come along?
+
+@9.104.1
+I am just going hunting. Would you care to join me?
+
+@9.105.0
+Lord {00df:"N"},{R}will you go hunting together?
+
+@9.106.0
+Good, I was just wanting to stretch my limbs.
+
+@9.106.1
+A fine idea. Then let us set out at once!
+
+@9.106.2
+A fine idea. Then let us set out at once!
+
+@9.106.3
+I could wish for nothing better. Then I will gladly accept.
+
+@9.106.4
+Good, I was just wanting to stretch my limbs.
+
+@9.106.5
+A fine idea. Then let us set out at once!
+
+@9.107.0
+Thank you for the kind offer, but today is not convenient. I am sorry.
+
+@9.107.1
+Thank you for the kind offer, but sadly today is not convenient. Please do not take it amiss.
+
+@9.107.2
+Thank you for the kind offer, but today is not convenient. I am sorry.
+
+@9.108.0
+I did not think you would turn down my invitation...
+
+@9.108.1
+Is that so? That is a pity.
+
+@9.108.2
+That is a real pity. Well then, another time!
+
+@9.108.3
+That is a real pity. Well then, another time!
+
+@9.108.4
+Is that so? That is a pity.
+
+@9.108.5
+That is a real pity. Well then, another time!
+
+@9.108.6
+Is that so? That is a pity.
+
+@9.109.0
+{00df:"N"} and {00e0:"N"} were enjoying the hunt together, when suddenly...
+
+@9.110.0
+Is that not {0561} of {01d7:00000000}?
+
+@9.111.0
+{0561}? We have not met. Please introduce us!
+
+@9.111.1
+It is indeed {0561}.
+
+@9.112.0
+{055b}, a pleasure to meet you. My name is {00e1:"N"}.
+
+@9.112.1
+{055b}, what a coincidence to meet you here.
+
+@9.113.0
+The hunt deepened the friendship of {00df:"N"}, {00e0:"N"} and {00e1:"N"}.
+
+@9.114.0
+The ground around here is uneven and a horse is hard to control. Be very careful.
+
+@9.115.0
+Do not worry, this path is nothing...
+
+@9.115.1
+Ah! Waaah!
+
+@9.116.0
+{00df:"N"} fell from the horse.
+
+@9.117.0
+I had only just said it... {055b}, are you all right?
+
+@9.117.1
+{055b}, hold on!
+
+@9.117.2
+{055b}, are you all right? Hold on!
+
+@9.117.3
+{055b}, hold on! You are not hurt?
+
+@9.117.4
+{055b}, hold on!
+
+@9.117.5
+{055b}, are you unharmed? Hold on!
+
+@9.117.6
+{055b}, hold on!
+
+@9.118.0
+The hunt was over. The injured {00df:"N"} and {00e0:"N"} returned home.
+
+@9.119.0
+{055b}, there is a deer over there.
+
+@9.119.1
+Good. Let us settle a contest with that deer: whoever hits it first wins.
+
+@9.119.2
+{055b}, there is a deer over there.
+
+@9.119.3
+Good. A fine chance to compare our archery.
+
+@9.119.4
+{055b}, there is a deer over there.
+
+@9.119.5
+Good. Let us settle a contest with that deer: whoever hits it first wins.
+
+@9.119.6
+{055b}, there is a deer over there.
+
+@9.119.7
+Good. A fine chance to compare our archery.
+
+@9.119.8
+{055b}, look, there is a deer over there.
+
+@9.119.9
+Good. Let us settle a contest with that deer: whoever hits it first wins.
+
+@9.119.10
+{055b}, there is a deer over there.
+
+@9.119.11
+Good. A fine chance to compare our archery.
+
+@9.119.12
+{055b}, there is a deer over there.
+
+@9.119.13
+Good. Let us settle a contest with that deer: whoever hits it first wins.
+
+@9.120.0
+I could wish for nothing better. I will not lose to you, {055b}.
+
+@9.120.1
+A fine idea! {055b}, then I shoot first!
+
+@9.120.2
+Good, I accept the challenge.
+
+@9.120.3
+Good, I will show you what I can do.
+
+@9.120.4
+I could wish for nothing better! Come on!
+
+@9.120.5
+Good, I will show you what I can do.
+
+@9.121.0
+The two vied with each other, and both showed uncommon skill.
+
+@9.122.0
+There is something I have been thinking about for a long time...
+
+@9.122.1
+{055b}, would you join my wandering army?
+
+@9.122.2
+{055b}, to be frank, I have a favor to ask today.
+
+@9.122.3
+{055b}, would you lend your strength to our wandering army?
+
+@9.123.0
+Lord {00df:"N"},{R}will you leave {010f:"N"} and join the wandering army of {00e0:"N"}?
+
+@9.124.0
+Lord {00df:"N"},{R}will you leave {010f:"N"} and join the wandering army of {00e0:"N"}?
+
+@9.125.0
+Lord {00df:"N"},{R}will you join the wandering army of {00e0:"N"}?
+
+@9.126.0
+I have waited a long time to hear those words from you, {055b}.
+
+@9.126.1
+I will gladly join your army.
+
+@9.126.2
+How could I refuse your kindness, {055b}? I will serve you with all I have.
+
+@9.126.3
+I too was just thinking that it was time to decide where I stand.
+
+@9.126.4
+Let me join your army, {055b}!
+
+@9.126.5
+As it happens, I too am far from content with my present lot.
+
+@9.126.6
+Let me make a new start under your banner, {055b}!
+
+@9.126.7
+Good. I entrust my life to you, {055b}.
+
+@9.127.0
+With you, {055b}, our army is a tiger that has grown wings. Splendid, splendid.
+
+@9.127.1
+Thank you. From now on let us work as one and fight side by side!
+
+@9.127.2
+Wonderful. From now on we fight side by side.
+
+@9.128.0
+I cannot betray my lord for your sake, {055b}.
+
+@9.128.1
+Much as I respect you, {055b}, I cannot commit such a faithless act. Please do not speak of it again.
+
+@9.128.2
+Much as I respect you, {055b}, I cannot commit such a faithless act. Please do not speak of it again.
+
+@9.128.3
+{055b}, I am sorry. I do not wish to change my situation for now.
+
+@9.128.4
+I have my own considerations. Please forgive me.
+
+@9.129.0
+Is that so? In that case I will not press you. Let us drop the matter!
+
+@9.129.1
+Is that so? In that case I will not press you. Let us drop the matter!
+
+@9.129.2
+Very well! Let us drop the matter!
+
+@9.129.3
+Very well! Let us drop the matter!
+
+@9.130.0
+{00df:"N"} left {010f:"N"} and became a retainer of {00e0:"N"}.
+
+@9.131.0
+{00df:"N"} left {010f:"N"} and became a retainer of {00e0:"N"}.
+
+@9.132.0
+{00df:"N"} became a retainer of {00e0:"N"}.
+
+@9.133.0
+Hm? {055b}, was that not {0561} just now?
+
+@9.133.1
+Being too close to an officer of another side at this time may invite trouble. I cannot approve.
+
+@9.133.2
+To avoid needless misunderstanding, it is best to be careful.
+
+@9.133.3
+Hm? {055b}, was that not {0561} just now?
+
+@9.133.4
+Being too close to an officer of another side at this time may invite trouble. It will arouse suspicion.
+
+@9.133.5
+It is best to be careful.
+
+@9.133.6
+Hm? {055b}, was that not {0561} just now?
+
+@9.133.7
+If {0561} came over to our side, it would be a great help to us.
+
+@9.133.8
+{055b}, why not persuade your friend to join us?
+
+@9.134.0
+Hm? {055b}, was that not {0561} just now?
+
+@9.134.1
+Being too close to an officer of another side at this time may invite trouble. I cannot approve.
+
+@9.134.2
+To avoid needless misunderstanding, it is best to be careful.
+
+@9.134.3
+Hm? {055b}, was that not {0561} just now?
+
+@9.134.4
+Being too close to an officer of another side at this time may invite trouble. It will arouse suspicion.
+
+@9.134.5
+It is best to be careful.
+
+@9.134.6
+Hm? {055b}, was that not {0561} just now?
+
+@9.134.7
+If {0561} came over to our side, it would be a great help to us.
+
+@9.134.8
+{055b}, why not persuade your friend to join us?
+
+@9.135.0
+Lord {00df:"N"}, you have come at a good time.
+
+@9.135.1
+May I ask, Lord {00df:"N"}, whether you have learned medicine?
+
+@9.136.0
+No, I never have.
+
+@9.136.1
+No, I never have.
+
+@9.136.2
+I have not learned it yet...
+
+@9.137.0
+To tell the truth, this old man obtained a book called "Taiping Qingling Dao" by the spring of Quyang.
+
+@9.137.1
+In this book are recorded the arts of healing illness.
+
+@9.137.2
+I have now mastered its contents, so I will pass the book on to you!
+
+@9.138.0
+Thank you.
+
+@9.139.0
+{00df:"N"} received the "Taiping Qingling Dao".
+
+@9.140.0
+With this, I believe you too can practice medicine, my lord.
+
+@9.140.1
+I hope you will use this art well, for the good of the common people.
+
+@9.141.0
+Rest assured, Master Yu Ji, I will put it to good use.
+
+@9.142.0
+Lord {00df:"N"}, forgive me for not coming out to greet you.
+
+@9.142.1
+By the way, may I ask, Lord {00df:"N"}, whether you know medicine?
+
+@9.143.0
+No, I never learned it.
+
+@9.143.1
+No, I never learned it.
+
+@9.143.2
+I have not learned it yet...
+
+@9.144.0
+In that case, I have a medical book called "Qing Nang Shu", which I wrote from my many years of practice as a physician.
+
+@9.144.1
+Since you and I are good friends, Lord {00df:"N"}, I can give it to you if you need it.
+
+@9.145.0
+That is wonderful. Thank you.
+
+@9.146.0
+{00df:"N"} received the "Qing Nang Shu".
+
+@9.147.0
+With this, I believe you too can practice medicine, my lord.
+
+@9.147.1
+I hope you will use this art well, for the good of the common people.
+
+@9.148.0
+Rest assured, Master Hua Tuo, I will put it to good use.
+
+@9.149.0
+Lord {00df:"N"}, you have come at a good time.
+
+@9.149.1
+May I ask, Lord {00df:"N"}, whether you know the art of {01d7:00000000}?
+
+@9.150.0
+No, I never learned it.
+
+@9.150.1
+No, I never learned it.
+
+@9.150.2
+I have not learned it yet...
+
+@9.151.0
+After many years of training, this old man has grasped the true essence of {01d7:00000000}.
+
+@9.151.1
+If you are willing, my lord, shall I pass this art on to you?
+
+@9.152.0
+That is wonderful. Thank you.
+
+@9.153.0
+Good, let us begin!
+
+@9.154.0
+{00df:"N"} learned the skill "{01d7:00000000}".
+
+@9.155.0
+With this, I believe you too can use the art of {01d7:00000000}, my lord.
+
+@9.155.1
+I hope you will use this art well, for the good of the common people.
+
+@9.156.0
+Rest assured, Master Yu Ji, I will put it to good use.
+
+@9.157.0
+Lord {00df:"N"}, forgive me for not coming out to greet you.
+
+@9.157.1
+By the way, may I ask, Lord {00df:"N"}, whether you know the art of {01d7:00000000}?
+
+@9.158.0
+No, I never learned it.
+
+@9.158.1
+No, I never learned it.
+
+@9.158.2
+I have not yet learned it...
+
+@9.159.0
+You may not know it, my lord, but I have made some study of {01d7:00000000}.
+
+@9.159.1
+If you are willing, Lord {00df:"N"}, shall I teach you?
+
+@9.160.0
+That is wonderful. Thank you.
+
+@9.161.0
+You are too kind, my lord. Then let us begin at once!
+
+@9.162.0
+{00df:"N"} learned the skill "{01d7:00000000}".
+
+@9.163.0
+With this, I believe you too can use the art of {01d7:00000000}, my lord.
+
+@9.163.1
+I hope you will use this art well, for the good of the common people.
+
+@9.164.0
+Rest assured, Master Hua Tuo, I will put it to good use.
+
+@9.165.0
+Lord {00df:"N"}, forgive me for not coming out to greet you.
+
+@9.165.1
+By the way, may I ask, Lord {00df:"N"}, whether you know the art of {01d7:00000000}?
+
+@9.166.0
+No, I never learned it.
+
+@9.166.1
+No, I never learned it.
+
+@9.166.2
+I have not learned it yet...
+
+@9.167.0
+As I see it, Lord {00df:"N"}, you have the gift to learn the art of {01d7:00000000}.
+
+@9.167.1
+If you are willing, my lord, I will teach you the secrets of {01d7:00000000}.
+
+@9.168.0
+That is wonderful. Thank you.
+
+@9.169.0
+Good. Listen closely to what I teach.
+
+@9.170.0
+{00df:"N"} learned the skill "{01d7:00000000}".
+
+@9.171.0
+With this, I believe you too can use the art of {01d7:00000000}, my lord.
+
+@9.171.1
+I hope you will use this art well, for the good of the common people.
+
+@9.172.0
+Rest assured, Master Guan Lu, I will put it to good use.
+
+@9.173.0
+Lord {00df:"N"}, you have come at a good time.
+
+@9.173.1
+May I ask, Lord {00df:"N"}, whether you know the art of {01d7:00000000}?
+
+@9.174.0
+No, I never learned it.
+
+@9.174.1
+No, I never learned it.
+
+@9.174.2
+I have not learned it yet...
+
+@9.175.0
+As I see it, Lord {00df:"N"}, you have the gift to learn the art of {01d7:00000000}.
+
+@9.175.1
+If you are willing, my lord, I can teach you the secrets of {01d7:00000000}.
+
+@9.176.0
+That is wonderful. Thank you.
+
+@9.177.0
+Good. Then let us begin at once! I will teach you now.
+
+@9.178.0
+{00df:"N"} learned the skill "{01d7:00000000}".
+
+@9.179.0
+Hm, just as I expected. You grasp it at a single hint, my lord.
+
+@9.180.0
+Thank you for the lesson, Master Xu Shao.
+
+@9.181.0
+Oh? Is that Lord {00df:"N"}? What luck, I was just about to call on you.
+
+@9.181.1
+May I ask, Lord {00df:"N"}, whether you know the art of {01d7:00000000}?
+
+@9.182.0
+No, I never learned it.
+
+@9.182.1
+No, I never learned it.
+
+@9.182.2
+I have not learned it yet...
+
+@9.183.0
+I happen to have made some study of {01d7:00000000}.
+
+@9.183.1
+If it interests you, my lord, shall I teach you?
+
+@9.184.0
+That is wonderful. Thank you.
+
+@9.185.0
+Good, good! Then let us begin at once!
+
+@9.186.0
+{00df:"N"} learned the skill "{01d7:00000000}".
+
+@9.187.0
+Hm, as expected of you, Lord {00df:"N"}. You grasp it at a single hint.
+
+@9.187.1
+I hope you will keep refining it day by day, for the good of the common people.
+
+@9.188.0
+Thank you for the lesson, Master Sima Hui.
+
+@9.189.0
+Oh? Is that {00df:"N"}? Have you been well of late?
+
+@9.189.1
+By the way, do you know the art of {01d7:00000000}?
+
+@9.190.0
+No, I never learned it.
+
+@9.190.1
+No, I never learned it.
+
+@9.190.2
+I have not learned it yet...
+
+@9.191.0
+Hm, just as I thought.
+
+@9.191.1
+To be frank, I know "{01d7:00000000}" very well indeed.
+
+@9.191.2
+Since fortune has brought us together today, I can make an exception and teach you. What do you say?
+
+@9.192.0
+That is wonderful. Thank you.
+
+@9.193.0
+Good, good! I will teach you the true essence of "{01d7:00000000}".
+
+@9.194.0
+{00df:"N"} learned the skill "{01d7:00000000}".
+
+@9.195.0
+Hm, it seems you have grasped the key to "{01d7:00000000}".
+
+@9.196.0
+Thank you, Master Mi Heng.
+
+@9.197.0
+Father, I am so glad to see you in such good health.
+
+@9.197.1
+By the way, Father, do you know the skill {01d7:00000000}?
+
+@9.197.2
+Lord {00df:"N"}, what an honored guest. I bid you welcome.
+
+@9.197.3
+By the way, Lord {00df:"N"}, do you know the skill {01d7:00000000}?
+
+@9.198.0
+No, I do not.
+
+@9.198.1
+No, I do not.
+
+@9.198.2
+I never learned it, so no.
+
+@9.199.0
+The other day I found a book about "{01d7:00000000}", and I have already mastered it.
+
+@9.199.1
+If you like, I would be glad to teach you, Father.
+
+@9.199.2
+As it happens, I once learned the skill {01d7:00000000} from my father.
+
+@9.199.3
+If you do not mind, let me teach it to you too, Lord {00df:"N"}!
+
+@9.200.0
+Wonderful. Go ahead!
+
+@9.200.1
+That is wonderful. Thank you.
+
+@9.201.0
+Yes. Then I will now explain what {01d7:00000000} is.
+
+@9.202.0
+{00df:"N"} learned the skill "{01d7:00000000}".
+
+@9.203.0
+I am so happy to be of help to you, Father.
+
+@9.203.1
+As expected of you, Lord {00df:"N"}. You understand so quickly.
+
+@9.203.2
+For the good of the people, please be sure to keep studying it.
+
+@9.204.0
+Ho ho ho, what a good daughter I have.
+
+@9.204.1
+Thank you for the lesson, Lady Cai Yan.
+
+@9.205.0
+I have long heard of you. This old man is called Yu Ji, and knows a little sorcery.
+
+@9.205.1
+I look forward to your guidance.
+
+@9.205.2
+Though the House of Han shows signs of decline, most people still hold that the realm belongs to the Han emperor.
+
+@9.205.3
+To slight others is to earn their resentment.
+
+@9.205.4
+This old man is versed in sorcery. Calling up wind and rain is as easy as turning my hand.
+
+@9.205.5
+If you join a coalition, it is best to fight on to the very end.
+
+@9.205.6
+Those who desert in the face of battle are not to be trusted.
+
+@9.205.7
+If you form an alliance, think well about its term.
+
+@9.205.8
+Attack an ally or break an alliance, and you will lose all trust.
+
+@9.205.9
+Those who rebel lightly are not to be trusted.
+
+@9.205.10
+One who leans on a ruler's power to seize the belongings of subordinates at will...
+
+@9.205.11
+...will in the end be forsaken by followers and kin alike.
+
+@9.205.12
+A great ruler is one who knows how to raise up subordinates.
+
+@9.205.13
+Cast people aside the moment they displease you, and no one will follow you.
+
+@9.205.14
+One with a gift for trade will profit from dealings with merchants.
+
+@9.205.15
+Those who feed their own greed in secret earn only contempt.
+
+@9.205.16
+It takes rare courage for the people to ask their lord for help.
+
+@9.205.17
+Whether a lord listens or not shows the measure of that lord.
+
+@9.205.18
+On campaign, some rulers order their soldiers to plunder to make up for a shortage of food.
+
+@9.205.19
+Troubled times or not, such conduct is no different from banditry.
+
+@9.205.20
+Whatever the circumstances, assassination is never to be commended.
+
+@9.205.21
+Since ancient times, those who kill an immortal have met with retribution. Heaven preserve us, heaven preserve us.
+
+@9.205.22
+I hear someone means to seize the Imperial Seal and claim the throne.
+
+@9.205.23
+To claim the throne with no great deeds to one's name will surely bring only resentment!
+
+@9.205.24
+One who heeds the small requests of the people is fit to be a lord.
+
+@9.206.0
+We meet for the first time. I am Hua Tuo, styled Yuanhua. I make my living as a physician.
+
+@9.206.1
+I look forward to your guidance.
+
+@9.206.2
+My lord, do you know of a Tactic called {01d7:00000000}?
+
+@9.206.3
+As I see it, Lord {00df:"N"}, you should be able to use this Tactic.
+
+@9.206.4
+For each person, some Tactics are easy to learn and others are hard.
+
+@9.206.5
+To this day I have treated several hundred patients.
+
+@9.206.6
+By now I need only see a person's color and hear a few words to know what kind of person stands before me.
+
+@9.206.7
+I have a medicine called Mafeisan.
+
+@9.206.8
+It numbs the sense of pain, so that the patient can be treated without suffering.
+
+@9.206.9
+I hear that a medical book by Zhang Ji, the "Shanghan Zabing Lun", is passing among the people.
+
+@9.206.10
+If you read this book, Lord {00df:"N"}, you will surely learn medicine.
+
+@9.207.0
+We meet for the first time. I am Hua Tuo, styled Yuanhua. I make my living as a physician.
+
+@9.207.1
+I look forward to your guidance.
+
+@9.207.2
+There is a Tactic in this world called {01d7:00000000}.
+
+@9.207.3
+As I see it, this Tactic does not seem to suit you, Lord {00df:"N"}.
+
+@9.207.4
+For each person, some Tactics are easy to learn and others are hard.
+
+@9.207.5
+To this day I have treated several hundred patients.
+
+@9.207.6
+By now I need only see a person's color and hear a few words to know what kind of person stands before me.
+
+@9.207.7
+Tactics can be strengthened by training, but only real use on the battlefield brings them to perfection.
+
+@9.207.8
+I hear that a medical book by Zhang Ji, the "Shanghan Zabing Lun", is passing among the people.
+
+@9.207.9
+If you read this book, Lord {00df:"N"}, you will surely learn medicine.
+
+@9.208.0
+We meet for the first time. I am Hua Tuo, styled Yuanhua. I make my living as a physician.
+
+@9.208.1
+I look forward to your guidance.
+
+@9.208.2
+One who has learned Medicine can treat wounded soldiers on the battlefield.
+
+@9.208.3
+One who has learned Medicine, whether wounded in battle or struck by illness...
+
+@9.208.4
+...will recover quickly.
+
+@9.208.5
+Liangzhou is a land with ties to the Qiang.
+
+@9.208.6
+Whoever holds it can raise powerful Qiang cavalry.
+
+@9.208.7
+Youzhou is a land with ties to the Wuhuan.
+
+@9.208.8
+Whoever holds it can raise powerful Wuhuan cavalry.
+
+@9.208.9
+It is said that in Nanzhong there are units formed of war elephants.
+
+@9.208.10
+In the land of Nanzhong, I hear, there is a kind of infantry that marches through forest and hills as if on level ground.
+
+@9.209.0
+We meet for the first time. I am Guan Lu, styled Gongming. I am skilled in divination.
+
+@9.209.1
+I look forward to your guidance.
+
+@9.209.2
+My lord, do you know {01d7:00000000} of {01d7:01000000}?
+
+@9.209.3
+I hear this person is looking for you, Lord {00df:"N"}, to avenge {01d7:02000000}...
+
+@9.209.4
+A person's growth has its limits. To master every talent completely is all but impossible.
+
+@9.209.5
+One who has mastered Astronomy can call up wind and rain.
+
+@9.209.6
+I hear that one who learns the skill "Majesty" can overwhelm the enemy on the battlefield by sheer presence.
+
+@9.209.7
+People have their likes and dislikes, yet by talking often one can befriend anyone.
+
+@9.209.8
+Life and death are decreed by heaven. It is no use to strive against it.
+
+@9.209.9
+Better yourself day by day, and seek only to have nothing to be ashamed of.
+
+@9.209.10
+A life may be lost, but an ambition must not be.
+
+@9.209.11
+As the saying goes, the son inherits the father's will, the younger brother carries on the elder's work.
+
+@9.210.0
+We meet for the first time. I am Guan Lu, styled Gongming. I am skilled in divination.
+
+@9.210.1
+I look forward to your guidance.
+
+@9.210.2
+The other day I cast a divination, and it showed an ill omen for {01d7:01000000}.
+
+@9.210.3
+I fear Lord {01d7:00000000} is not long for this world.
+
+@9.210.4
+A person's growth has its limits. To master every talent completely is all but impossible.
+
+@9.210.5
+One who has mastered Astronomy can call up wind and rain.
+
+@9.210.6
+I hear that one who learns the skill "Majesty" can overwhelm the enemy on the battlefield by sheer presence.
+
+@9.210.7
+People have their likes and dislikes, yet by talking often one can befriend anyone.
+
+@9.210.8
+Life and death are decreed by heaven. It is no use to strive against it.
+
+@9.210.9
+Better yourself day by day, and seek only to have nothing to be ashamed of.
+
+@9.210.10
+A life may be lost, but an ambition must not be.
+
+@9.210.11
+As the saying goes, the son inherits the father's will, the younger brother carries on the elder's work.
+
+@9.211.0
+We meet for the first time. I am Guan Lu, styled Gongming. I am skilled in divination.
+
+@9.211.1
+I look forward to your guidance.
+
+@9.211.2
+A person's growth has its limits. To master every talent completely is all but impossible.
+
+@9.211.3
+One who has mastered Astronomy can call up wind and rain.
+
+@9.211.4
+I hear that one who learns the skill "Majesty" can overwhelm the enemy on the battlefield by sheer presence.
+
+@9.211.5
+People have their likes and dislikes, yet by talking often one can befriend anyone.
+
+@9.211.6
+Life and death are decreed by heaven. It is no use to strive against it.
+
+@9.211.7
+Better yourself day by day, and seek only to have nothing to be ashamed of.
+
+@9.211.8
+A life may be lost, but an ambition must not be.
+
+@9.211.9
+As the saying goes, the son inherits the father's will, the younger brother carries on the elder's will.
+
+@9.212.0
+We meet for the first time. I am Xu Shao, styled Zijiang. I am skilled in reading faces.
+
+@9.212.1
+I look forward to your guidance.
+
+@9.212.2
+Lord {00e1:"N"}, who governs {0121:"N"}, is a person who values honor and keeps faith.
+
+@9.212.3
+As I see it, this is surely someone of great ambition.
+
+@9.212.4
+Lord {00e1:"N"}, who governs {0121:"N"}, is a person who values honor and keeps faith.
+
+@9.212.5
+Lord {01d7:00000000}, too, clearly has an eye for people.
+
+@9.212.6
+Lord {00e1:"N"}, who governs {0121:"N"}, has the look of a ruthless hero who will stop at nothing to achieve great things.
+
+@9.212.7
+Such a person will never be content to remain long under Lord {01d7:00000000}.
+
+@9.212.8
+Lord {00e1:"N"}, who governs {0121:"N"}, is a short-sighted seeker of quick gain.
+
+@9.212.9
+There is surely no spirit there to defy Lord {01d7:00000000}.
+
+@9.212.10
+Lord {00e1:"N"}, who governs {0121:"N"}, is a person of burning ambition.
+
+@9.212.11
+It all depends on how well Lord {01d7:00000000} makes use of Lord {00e1:"N"}.
+
+@9.212.12
+Lord {00e1:"N"}, who governs {0121:"N"}, rates as no more than passable.
+
+@9.213.0
+We meet for the first time. I am Xu Shao, styled Zijiang. I am skilled in reading faces.
+
+@9.213.1
+I look forward to your guidance.
+
+@9.213.2
+Lord {00e1:"N"} of {0121:"N"} has the talent to assist a king.
+
+@9.213.3
+Lord {00e1:"N"} of {0121:"N"} could be an able minister in times of peace, or a ruthless hero in times of chaos.
+
+@9.213.4
+Lord {00e1:"N"} of {0121:"N"} is brave and decisive, worthy of the name "Fierce Tiger of Jiangdong".
+
+@9.213.5
+Lord {00e1:"N"} of {0121:"N"} is brave and bold, a worthy child of the "Fierce Tiger of Jiangdong".
+
+@9.214.0
+Lord {00df:"N"}, thank you for calling, but I am tied up with business just now and cannot get away. Let us talk another time!
+
+@9.215.0
+We meet for the first time. I am Sima Hui, styled Decao.
+
+@9.215.1
+People also call me "Shuijing". I look forward to your guidance.
+
+@9.215.2
+Hm... {00e1:"N"} of {0121:"N"} bears you a blood feud, my lord, and has sworn to see you dead.
+
+@9.215.3
+But for this feud, you two might have become friends for life and death. A pity, a pity.
+
+@9.215.4
+Hm... {00e1:"N"} of {0121:"N"} bears you a blood feud, my lord, and has sworn to see you dead.
+
+@9.215.5
+But for this feud, you two might have become friends for life and death. A pity, a pity.
+
+@9.215.6
+Of late, my lord, you seem to be on poor terms with Lord {00e1:"N"} of {0121:"N"}.
+
+@9.215.7
+But for this rift, you two might have become friends for life and death. A pity, a pity.
+
+@9.215.8
+Of late, my lord, you seem to be on poor terms with Lord {00e1:"N"} of {0121:"N"}.
+
+@9.215.9
+But for this rift, you two might have become friends for life and death. A pity, a pity.
+
+@9.215.10
+Of late, my lord, you seem to be vying for merit with Lord {00e1:"N"} of {0121:"N"}.
+
+@9.215.11
+If the rivalry spurs you both on, you may one day become friends for life and death.
+
+@9.215.12
+As I see it, {00e1:"N"} of {0121:"N"} is very much a kindred spirit of yours, my lord.
+
+@9.215.13
+Why not pay a visit next time?
+
+@9.215.14
+As I see it, {00e1:"N"} of {0121:"N"} is very much a kindred spirit of yours, my lord.
+
+@9.215.15
+Deepen the friendship, and you can form a bond as firm as that of father and son.
+
+@9.215.16
+Win the Sleeping Dragon, and you can win the realm.
+
+@9.215.17
+Win the Young Phoenix, and you can win the realm.
+
+@9.215.18
+{00d0:"N"} of {0090:"N"} is one of my good friends. You might pay a visit next time!
+
+@9.215.19
+{00d0:"N"} of {0090:"N"} is one of my good friends. You might pay a visit next time!
+
+@9.215.20
+{00d0:"N"} of {0090:"N"} is one of my good friends. You might pay a visit next time!
+
+@9.215.21
+{00d0:"N"} of {0090:"N"} is one of my good friends. You might pay a visit next time!
+
+@9.215.22
+People differ in whom they like and trust. Some are open, and some keep their thoughts buried deep.
+
+@9.215.23
+People come in every kind. Listen to their words and watch their deeds.
+
+@9.215.24
+My humble home is in Xiangyang. But I am often out and away.
+
+@9.215.25
+People have their likes and dislikes, yet by talking often one can befriend anyone.
+
+@9.215.26
+The bond of sworn brothers is thicker than blood.
+
+@9.215.27
+Whether in domestic affairs or on the battlefield, a sworn brother will brave any danger to come to your aid when you are in trouble.
+
+@9.215.28
+If you would swear brotherhood, choose someone of like mind and aims.
+
+@9.215.29
+Next time, if fate allows, I will introduce someone to you, my lord. You will surely regret not having met sooner.
+
+@9.215.30
+Oh? So it is Lord {00df:"N"}? Splendid, splendid.
+
+@9.216.0
+Allow me to introduce myself. I am Sima Hui, styled Decao.
+
+@9.216.1
+People also call me "Shuijing". I look forward to your guidance.
+
+@9.216.2
+Lord Cai Yong had a daughter. I wonder how she is faring now.
+
+@9.216.3
+Win the Sleeping Dragon, and you can win the realm.
+
+@9.216.4
+Win the Young Phoenix, and you can win the realm.
+
+@9.216.5
+{00e1:"N"} of {0121:"N"} is one of my good friends. You might pay a visit next time!
+
+@9.216.6
+{00e1:"N"} of {0121:"N"} is one of my good friends. You might pay a visit next time!
+
+@9.216.7
+{00e1:"N"} of {0121:"N"} is one of my good friends. You might pay a visit next time!
+
+@9.216.8
+{00e1:"N"} of {0121:"N"} is one of my good friends. You might pay a visit next time!
+
+@9.216.9
+Oh? So it is Lord {00df:"N"}. Splendid, splendid.
+
+@9.217.0
+Lord {00df:"N"}, thank you for calling, but I am tied up with business just now and cannot get away. Let us talk another time!
+
+@9.218.0
+Greetings, my lord. I am the daughter of Cai Yong. My name is Cai Yan, styled Wenji.
+
+@9.218.1
+I hope you will favor me with your guidance.
+
+@9.218.2
+I hear that Master Hua Tuo need only glance at a suffering patient by the roadside to know the illness.
+
+@9.218.3
+No wonder the world praises Master Hua Tuo as the "Divine Physician".
+
+@9.218.4
+I hear that the immortal Yu Ji has the power to call up wind and rain.
+
+@9.218.5
+To farmers suffering from drought, he must seem a merciful savior.
+
+@9.218.6
+It is said that Master Guan Lu knows the Book of Changes and is also versed in astronomy.
+
+@9.218.7
+Rumor has it that Master Guan Lu once met the gods who govern life and death.
+
+@9.218.8
+I hear that Master Mi Heng is so sharp of tongue that he often drives others to fury.
+
+@9.218.9
+As the saying goes, misfortune comes from the mouth. I hope he brings no disaster on himself.
+
+@9.218.10
+Master Mi Heng seems to think himself an outstanding persuader.
+
+@9.218.11
+As for eloquence, he is indeed out of the ordinary, but...
+
+@9.218.12
+I hear that Sima Hui, Master Shuijing, is versed in all manner of plots.
+
+@9.218.13
+At the home of Sima Hui, Master Shuijing, there is a young lady of uncommon wit.
+
+@9.218.14
+Rumor tells of an immortal who knows secret arts that ordinary people can hardly learn.
+
+@9.218.15
+I too often read the books my father collected, and study politics in earnest.
+
+@9.218.16
+A general who wins every battle will surely be famed far and wide.
+
+@9.218.17
+I hear that in Jiangdong there are two peerless beauties, called Da Qiao and Xiao Qiao.
+
+@9.218.18
+However busy, one must care for the people.
+
+@9.218.19
+Only when such a person governs a city can the people be at ease.
+
+@9.219.0
+Oh? So you are {00df:"N"}? My name is Mi Heng, styled Zhengping. I am busy today, so farewell.
+
+@9.219.1
+{00df:"N"}, your reputation of late is none too good!
+
+@9.219.2
+Take care. Evil is repaid with evil.
+
+@9.219.3
+Oh? If it is not the notorious Lord {00df:"N"}. Have you been well?
+
+@9.220.0
+Oh? So you are {00df:"N"}? My name is Mi Heng, styled Zhengping. I am busy today, so farewell.
+
+@9.220.1
+I do not boast, but of the heavens and the earth, of every school and every trade, there is nothing I do not know.
+
+@9.220.2
+I do not deign to keep company with common mediocrities.
+
+@9.221.0
+{00df:"N"}, you came all this way, but I am busy today, so farewell.
+
+@9.221.1
+The only one in the realm worth calling a person of note is {00e1:"N"} of {0121:"N"}.
+
+@9.221.2
+The only one in the realm worth calling a person of note is {00e1:"N"} of {0121:"N"}.
+
+@9.221.3
+{00e1:"N"} of {0121:"N"} is like a god in a temple: offered sacrifices, yet working no wonders.
+
+@9.221.4
+With such gifts, {00e1:"N"} of {0121:"N"} might just barely do as a drum officer.
+
+@9.221.5
+{00e1:"N"} of {0121:"N"} is just fit to be a storyteller.
+
+@9.221.6
+{00e1:"N"} of {0121:"N"} is just fit to be a plasterer.
+
+@9.221.7
+{00e1:"N"} of {0121:"N"} is fit only to be an envoy, sent to mourn at funerals and offer condolences.
+
+@9.221.8
+With such gifts, {00e1:"N"} of {0121:"N"} is fit only to beat the drum before battle.
+
+@9.221.9
+With such gifts, {00e1:"N"} of {0121:"N"} is fit only to be a blacksmith.
+
+@9.221.10
+With such gifts, {00e1:"N"} of {0121:"N"} might just barely do selling meat in the market.
+
+@9.221.11
+With such gifts, {00e1:"N"} of {0121:"N"} might just barely do as a menial.
+
+@9.221.12
+With such gifts, {00e1:"N"} of {0121:"N"} is good for nothing but to be fed on chaff like a pig or a dog.
+
+@9.221.13
+{00e1:"N"} of {0121:"N"} is a schemer who will stop at nothing to achieve great things.
+
+@9.221.14
+{00e1:"N"} of {0121:"N"} is shrewd, but deeply mistrustful.
+
+@9.221.15
+{00e1:"N"} of {0121:"N"} is brave, but suspicious.
+
+@9.221.16
+{00e1:"N"} of {0121:"N"} is a person of deep suspicion.
+
+@9.221.17
+{00e1:"N"} of {0121:"N"} is a person who values honor and keeps faith.
+
+@9.221.18
+I dare say this is surely someone of great ambition.
+
+@9.221.19
+{00e1:"N"} of {0121:"N"} is a person of no ambition at all.
+
+@9.221.20
+{00e1:"N"} of {0121:"N"} is a person who values honor and keeps faith.
+
+@9.221.21
+{00e1:"N"} of {0121:"N"} trusts in sheer valor and looks down on everyone.
+
+@9.221.22
+{00e1:"N"} of {0121:"N"} trusts in sheer cleverness and looks down on everyone.
+
+@9.221.23
+{00e1:"N"} of {0121:"N"} has the heart of a wolf and burns with ambition.
+
+@9.221.24
+{00e1:"N"} of {0121:"N"} is a person who can be trusted.
+
+@9.221.25
+{00e1:"N"} of {0121:"N"} is both brave and capable of cool judgment.
+
+@9.221.26
+{00e1:"N"} of {0121:"N"} is hot-blooded and very easily carried away.
+
+@9.221.27
+Seen in that light, the post of Tactician would not suit this person.
+
+@9.221.28
+{00e1:"N"} of {0121:"N"} is brave, but very easily carried away.
+
+@9.221.29
+{00e1:"N"} of {0121:"N"} is a person of violent temper.
+
+@9.221.30
+{00e1:"N"} of {0121:"N"} is calm and composed, the stuff a Tactician is made of.
+
+@9.221.31
+{00e1:"N"} of {0121:"N"} is a person who thinks matters through calmly.
+
+@9.221.32
+{00e1:"N"} of {0121:"N"} tends to hang back when things happen, and is unfit for the post of Tactician.
+
+@9.221.33
+{00e1:"N"} of {0121:"N"} is a person lacking in decisiveness.
+
+@9.221.34
+{00e1:"N"} of {0121:"N"} is a person lacking in calm thought.
+
+@9.221.35
+Judging the figures of our day is an interest I have taken up only recently.
+

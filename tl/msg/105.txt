@@ -1,0 +1,144 @@
+@105.0.0
+View the situation in 216?
+
+@105.0.1
+Emperor Xian, fourteenth emperor of the Eastern Han, sat on the throne.{R}The dynasty that had ruled the land for two centuries was failing, worn down by endless revolts and the rise of the warlords.{R}The Court kept only an empty name, and the strong fought again and again for mastery of the Central Plains.
+
+@105.0.2
+In the 20th year of Jian'an (215), Cao Cao attacked Hanzhong, the gateway to Shu, to strike at Liu Bei in Shu.
+
+@105.0.3
+Zhang Lu of Hanzhong held Yangping Pass and checked Cao Cao's army well, but in the end he was beaten by its mighty assault.
+
+@105.0.4
+With Hanzhong fallen, Liu Bei faced a direct attack by Cao Cao's army. To turn its spearhead east, he asked Sun Quan of Wu to send out his army.
+
+@105.0.5
+Having received the three eastern commanderies of Jingzhou, Jiangxia, Changsha and Guiyang, Sun Quan agreed and marched on Shouchun, Cao Cao's eastern base.
+
+@105.0.6
+Zhang Liao, the defender of Shouchun, used a secret plan given to him by Cao Cao, boldly struck by surprise and drove Sun Quan's army back.
+
+@105.0.7
+After this battle Zhang Liao's fame spread far and wide. All Jiangnan knew his name, and it is said that even a child crying at night fell silent on hearing it.
+
+@105.0.8
+The first battle ended in victory for Cao Cao's army, but Sun Quan did not give up on Shouchun. He massed his forces at Ruxukou and stood ready.
+
+@105.0.9
+Zhang Liao saw this and asked Cao Cao for help, and Cao Cao himself led a great army into Shouchun.
+
+@105.0.10
+So the armies of Cao and Sun faced each other across Ruxukou. Another great battle, the first since the Battle of Chibi, was about to begin.
+
+@105.0.11
+What!? Cao Cao is coming with a great army?
+
+@105.0.12
+It is all too true. Cao Cao's army massed at Ruxukou looks as mighty as at the Battle of Chibi.
+
+@105.0.13
+Hmm. For our Wu this is the first crisis since Chibi.
+
+@105.0.14
+My lord, Cao Cao's army has marched a long way and is worn out.
+
+@105.0.15
+Why don't we raid them and knock the swagger out of them?
+
+@105.0.16
+Good. Then who will lead the vanguard?
+
+@105.0.17
+My lord, let me do it!
+
+@105.0.18
+No, no. This is a task for me and no one else.
+
+@105.0.19
+What did you say! You mean I am not up to it!?
+
+@105.0.20
+Stop quarreling, both of you, in front of our lord.
+
+@105.0.21
+Ling Tong, Gan Ning: our enemy is Cao Cao's army before us.
+
+@105.0.22
+Show your might to the enemy instead!
+
+@105.0.23
+Yes, my lord! Forgive me...
+
+@105.0.24
+Sooner or later we must fight a decisive battle with Cao Cao's army. This is the critical moment for us.
+
+@105.0.25
+The fate of Wu rests on you all. Lend me your strength now!
+
+@105.0.26
+Zhang Liao, you stopped Sun Quan. That Shouchun still stands is thanks to you.
+
+@105.0.27
+You praise me too much. This victory was won with the help of Generals Li Dian and Yue Jin.
+
+@105.0.28
+The credit is not mine alone.
+
+@105.0.29
+I see. The two generals shall be richly rewarded.
+
+@105.0.30
+All of you, listen well.
+
+@105.0.31
+At the "Battle of Chibi" we lost to Zhou Yu, but that Zhou Yu is no more.
+
+@105.0.32
+Now is the time to wipe out the bitterness of Chibi and comfort the spirits of our fallen.
+
+@105.0.33
+We take this chance to defeat Sun Quan, then seize Shu from Hanzhong. What do you say!?
+
+@105.0.34
+Kongming, I hear Cao Cao's great army has reached Ruxukou. Can Lord Sun Quan hold him off?
+
+@105.0.35
+There is no need to worry. Zhou Yu has died of illness, but Wu is full of able commanders in their prime.
+
+@105.0.36
+Still, if the fighting drags on, Lord Sun Quan too will be in danger.
+
+@105.0.37
+I would attack Hanzhong to tie Cao Cao down before Sun Quan's army is in trouble. What do you think?
+
+@105.0.38
+If the Strategist says so, well, let us attack at once!
+
+@105.0.39
+The troops are ready. Please, let me lead the vanguard!
+
+@105.0.40
+Wait, generals. Cao Cao's great army may be at Ruxukou,
+
+@105.0.41
+but Xiahou Yuan and others are in Hanzhong. We must not be careless.
+
+@105.0.42
+Xiahou Yuan is indeed the foremost general of Cao Cao's army. Master Kongming, what should we do?
+
+@105.0.43
+My lord, at times one must make one's own opening.
+
+@105.0.44
+Hanzhong is ground we will have to fight for.
+
+@105.0.45
+If it is to take Hanzhong, we must not waver, whoever the enemy general is.
+
+@105.0.46
+True. Without Hanzhong we cannot stand against Cao Cao.
+
+@105.0.47
+So, all of you, prepare quickly for the attack on Hanzhong.
+

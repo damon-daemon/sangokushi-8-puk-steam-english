@@ -1,0 +1,661 @@
+# Officer records 0-657 of D_SCE.S8 (tools/s8scen.py): index<TAB>name<TAB>style name.
+# Modern pinyin, VII spellings; the first word of a name = surname (two-character surnames: Zhuge, Sima, Taishi ...).
+# 559 and the generic roles (Official, Townsman, Empress ...) are replaced as whole strings only (names.py ROLES).
+0	Ahuinan	
+1	Wei Zhao	Hongsi
+2	Yi Ji	Jibo
+3	Yin Shang	
+4	Yin Damu	
+5	Yin Mo	Siqian
+6	Yu Ji	
+7	Yu Jin	Wenze
+8	Yu Quan	
+9	Yue Ji	
+10	Yuan Yi	Boye
+11	Yuan Yin	
+12	Yan Yu	Wenping
+13	Yuan Xi	Xianyi
+14	Yan Rou	
+15	Yuan Shu	Gonglu
+16	Yuan Shang	Xianfu
+17	Yuan Shao	Benchu
+18	Yuan Tan	Xiansi
+19	Yan Pu	
+20	Yuan Yao	
+21	Wang Wei	
+22	Wang Yun	Zishi
+23	Wang Ji	Boyu
+24	Wang Qi	Kongshuo
+25	Wang Kuang	Gongjie
+26	Wang Jing	Yanwei
+27	Wang Kang	
+28	Wang Hun	Xuanchong
+29	Wang Can	Zhongxuan
+30	Wang Xiu	Shuzhi
+31	Wang Rong	Junchong
+32	Wang Jun	Shizhi
+33	Wang Shuang	Ziquan
+34	Wang Chang	Wenshu
+35	Wang Ping	Zijun
+36	Wang Fu	Guoshan
+37	Wang Lei	
+38	Wang Lang	Jingxing
+39	Yu Fuluo	
+40	He Yan	Pingshu
+41	Kuai Yue	Yidu
+42	Kuai Liang	Zirou
+43	Hua He	Yongxian
+44	Ehe Shaoge	
+45	Jia Kui	Liangdao
+46	He Yi	
+47	Hua Xin	Ziyu
+48	Jia Xu	Wenhe
+49	Guo Yi	Boyi
+50	Guo Jia	Fengxiao
+51	E Huan	
+52	Guo Si	
+53	Huo Jun	Zhongmiao
+54	Hao Zhao	Bodao
+55	Yue Jin	Wenqian
+56	Yue Lin	
+57	Guo Tu	Gongze
+58	Guo Youzhi	Yanchang
+59	Huo Yi	Shaoxian
+60	Guo Huai	Boji
+61	Xiahou Wei	Jiquan
+62	Xiahou Yuan	Miaocai
+63	Xiahou En	
+64	Xiahou He	Yiquan
+65	Xiahou Hui	Zhiquan
+66	Xiahou Xuan	Taichu
+67	Xiahou Shang	Boren
+68	Xiahou De	
+69	Xiahou Dun	Yuanrang
+70	Xiahou Ba	Zhongquan
+71	Xiahou Mao	Zilin
+72	Jia Chong	Gonglu
+73	He Qi	Gongmiao
+74	Hua Tuo	Yuanhua
+75	Ya Dan	
+76	Jia Fan	
+77	Ke Bineng	
+78	Hua Xiong	
+79	Guan Yi	
+80	Guan Yu	Yunchang
+81	Guan Hai	
+82	Wu Qiujian	Zhonggong
+83	Han Xuan	
+84	Han Hao	Yuansi
+85	Guan Xing	Anguo
+86	Guan Suo	
+87	Han Sui	Wenyue
+88	Han Song	Degao
+89	Han Xian	
+90	Kan Ze	Derun
+91	Guan Tong	
+92	Han Dang	Yigong
+93	Gan Ning	Xingba
+94	Huan Fan	Yuanze
+95	Han Fu	Wenjie
+96	Guan Ping	
+97	Jian Yong	Xianhe
+98	Yan Liang	
+99	Guan Lu	Gongming
+100	Wei Yan	Wenchang
+101	Qu Yi	
+102	Xi Zhicai	
+103	Wei Xu	
+104	Wei You	
+105	Niu Jin	
+106	Niu Fu	
+107	Qiu Liju	
+108	Jiang Wei	Boyue
+109	Gong Zhi	
+110	Qiao Rui	
+111	Gong Du	
+112	Qiao Mao	Yuanwei
+113	Xu Yi	
+114	Xu Gong	
+115	Xu Shao	Zijiang
+116	Xu Jing	Wenxiu
+117	Xu Chu	Zhongkang
+118	Xu You	Ziyuan
+119	Ji Ling	
+120	Jinhuan Sanjie	
+121	Jin Xuan	Yuanji
+122	Yu Fan	Zhongxiang
+123	Xing Daorong	
+124	Xi Zheng	Lingxian
+125	Yan Yan	
+126	Yan Gang	
+127	Yan Jun	Mancai
+128	Yan Baihu	
+129	Yan Yu	
+130	Wu Yi	Ziyuan
+131	Huang Gai	Gongfu
+132	Gao Gan	Yuancai
+133	Geng Ji	Jixing
+134	Huang Quan	Gongheng
+135	Huang Hao	
+136	Gao Shun	
+137	Gao Xiang	
+138	Hou Cheng	
+139	Huang Zu	
+140	Gongsun Yue	
+141	Gongsun Yuan	
+142	Gongsun Gong	
+143	Gongsun Kang	
+144	Gongsun Zan	Bogui
+145	Gongsun Xu	
+146	Gongsun Du	Shengji
+147	Gongsun Fan	
+148	Kong Zhou	Gongxu
+149	Huang Zhong	Hansheng
+150	Gao Ding	
+151	Gao Pei	
+152	Huangfu Song	Yizhen
+153	Kong Rong	Wenju
+154	Gao Lan	
+155	Wu Ju	
+156	Wu Yan	Zize
+157	Wu Gang	
+158	Wu Zhi	Jizhong
+159	Hu Che-Er	
+160	Hu Zun	
+161	Hu Chuquan	
+162	Wu Tugu	
+163	Hu Ban	
+164	Wu Ban	Yuanxiong
+165	Hu Fen	Xuanwei
+166	Gu Yong	Yuantan
+167	Wu Lan	
+168	Cui Yan	Jigui
+169	Cai He	
+170	Cai Xun	
+171	Cai Zhong	
+172	Cai Mao	Degui
+173	Cai Yong	
+174	Ze Rong	
+175	Zuo Ci	Yuanfang
+176	Zou Jing	
+177	Dian Man	
+178	Pang Hui	
+179	Yang Hong	
+180	Yan Xiang	
+181	Shisun Rui	Junrong
+182	Sima Yi	Zhongda
+183	Sima Yan	Anshi
+184	Sima Hui	Decao
+185	Sima Shi	Ziyuan
+186	Sima Zhao	Zishang
+187	Sima Fu	Shuda
+188	Sima Wang	Zichu
+189	Sima You	Dayou
+190	Sima Lang	Boda
+191	Xie Jing	
+192	Che Zhou	
+193	Sha Moke	
+194	Zhu Yi	Jiwen
+195	Zhou Xin	Daming
+196	Zhou Zhi	
+197	Zhou Cang	
+198	Zhou Tai	Youping
+199	Zhou Tai	
+200	Zhou Fang	Ziyu
+201	Zhou Yu	Gongjin
+202	Zhu Huan	Xiumu
+203	Zhu Ju	Zifan
+204	Zhurong	
+205	Zhu Jun	Gongwei
+206	Zhu Ran	Yifeng
+207	Zhu Zhi	Junli
+208	Zhu Bao	
+209	Zhu Ling	Wenbo
+210	Xun Yu	Wenruo
+211	Chunyu Qiong	Zhongjian
+212	Xun Chen	Youruo
+213	Xun You	Gongda
+214	Jiang Wan	Gongyan
+215	Zhong Hui	Shiji
+216	Jiang Gan	Ziyi
+217	Jiang Yiqu	
+218	Jiang Qin	Gongyi
+219	Jiang Ji	Zitong
+220	Qiao Zhou	Yunnan
+221	Jiang Shu	
+222	Xiang Chong	
+223	Zhong Yao	Yuanchang
+224	Xiang Lang	Juda
+225	Xu Rong	
+226	Zhuge Ke	Yuanxun
+227	Zhuge Jin	Ziyu
+228	Zhuge Jun	
+229	Zhuge Shang	
+230	Zhuge Jing	Zhongsi
+231	Zhuge Zhan	Siyuan
+232	Zhuge Dan	Gongxiu
+233	Zhuge Liang	Kongming
+234	Xu Huang	Gongming
+235	Xu Zhi	
+236	Xu Shu	Yuanzhi
+237	Xu Sheng	Wenxiang
+238	Xu Miao	Jingshan
+239	Shen Ying	
+240	Shen Yi	
+241	Cen Hun	
+242	Shen Dan	Yiju
+243	Shen Pei	Zhengnan
+244	Xin Pi	Zuozhi
+245	Xin Ping	Zhongzhi
+246	Qin Mi	Zichi
+247	Sui Gu	Baitu
+248	Cheng Yi	
+249	Shi Bao	Zhongrong
+250	Xue Ying	Daoyan
+251	Xue Zong	Jingwen
+252	Quan Yi	
+253	Shan Jing	
+254	Quan Cong	Zihuang
+255	Quan Duan	
+256	Cao Yu	Pengzu
+257	Cao Rui	Yuanzhong
+258	Cao Huan	Jingming
+259	Cao Xi	
+260	Cao Xiu	Wenlie
+261	Cao Xun	
+262	Song Xian	
+263	Cao Ang	Zixiu
+264	Cao Hong	Zilian
+265	Cao Chun	Zihe
+266	Cao Zhang	Ziwen
+267	Cao Zhi	Zijian
+268	Cao Zhen	Zidan
+269	Cao Ren	Zixiao
+270	Cao Xing	
+271	Cao Cao	Mengde
+272	Cao Shuang	Zhaobo
+273	Zang Ba	Xuangao
+274	Cao Pi	Zihuan
+275	Cao Bao	
+276	Cao Fang	Lanqing
+277	Cao Mao	Yanshi
+278	Cao Xiong	
+279	Ju Shou	
+280	Su Fei	
+281	Zu Mao	Darong
+282	Sun Yi	
+283	Sun He	Zixiao
+284	Sun Huan	Shuwu
+285	Sun Xiu	Zilie
+286	Sun Kuang	Jizuo
+287	Sun Xin	
+288	Sun Jian	Wentai
+289	Sun Qian	Gongyou
+290	Sun Quan	Zhongmou
+291	Sun Hao	Yuanzong
+292	Sun Ce	Bofu
+293	Sun Xiu	
+294	Sun Jun	Ziyuan
+295	Sun Shao	Gongli
+296	Sun Jing	Youtai
+297	Sun Chen	Zitong
+298	Sun Deng	Zigao
+299	Sun Yu	Zhongyi
+300	Sun Yi	Shubi
+301	Sun Liang	Ziming
+302	Sun Li	Deda
+303	Sun Lang	Zaoan
+304	Taishi Xiang	Yuanfu
+305	Taishi Ci	Ziyi
+306	Dailai Dongzhu	
+307	Zhuo Ying	
+308	King Duosi	
+309	Tan Xiong	
+310	Zhang Yun	
+311	Zhao Yun	Zilong
+312	Zhang Wei	
+313	Zhang Ying	
+314	Zhang Yan	
+315	Zhang Heng	
+316	Zhang Wen	Huishu
+317	Zhang Hua	Maoxian
+318	Zhang Kai	
+319	Zhang Ji	Derong
+320	Zhang Xiu	Shusi
+321	Zhang Yi	Boqi
+322	Zhang Xun	
+323	Zhang Hu	
+324	Zhang Hong	Zigang
+325	Zhang He	Junyi
+326	Zhao Guang	
+327	Zhang Ji	
+328	Zhang Xiu	
+329	Zhang Zhao	Zibu
+330	Zhang Song	Yongnian
+331	Zhang Shao	
+332	Zhang Ren	
+333	Zhang Jie	
+334	Zhang Ti	Juxian
+335	Zhao Tong	
+336	Zhang Nan	Wenjin
+337	Zhang Miao	Mengzhuo
+338	Zhao Fan	
+339	Zhang Fei	Yide
+340	Zhang Bu	
+341	Zhang Bao	
+342	Zhang Yang	Yashu
+343	Zhang Yi	Bogong
+344	Zhang Liao	Wenyuan
+345	Zhao Lei	
+346	Zhang Lu	Gongqi
+347	Chen Heng	
+348	Chen Gong	Gongtai
+349	Chen Jiao	Jibi
+350	Chen Qun	Changwen
+351	Chen Gui	Hanyu
+352	Chen Qian	Xiuyuan
+353	Chen Shou	Chengzuo
+354	Chen Shi	
+355	Chen Zhen	Xiaoqi
+356	Chen Tai	Xuanbo
+357	Chen Deng	Yuanlong
+358	Chen Dao	Shuzhi
+359	Chen Wu	Zilie
+360	Chen Lan	
+361	Chen Lin	Kongzhang
+362	Cheng Yu	Zhongde
+363	Cheng Yin	
+364	Mi Heng	Zhengping
+365	Cheng Pu	Demou
+366	Cheng Wu	
+367	Cheng Bing	Deshu
+368	Ding Feng	Chengyuan
+369	Che Liji	
+370	Dian Wei	
+371	Tian Kai	
+372	Tian Xu	
+373	Tian Chou	Zitai
+374	Tian Feng	Yuanhao
+375	Teng Yin	Chengsi
+376	Dong Yun	Xiuzhao
+377	Deng Ai	Shizai
+378	Dong Jue	Gongxi
+379	Tao Qian	Gongzu
+380	Deng Xian	
+381	Deng Zhi	Bomiao
+382	Tang Zi	
+383	Dong Xi	Yuandai
+384	Tao Jun	
+385	Dong Cheng	
+386	Dong Zhao	Gongren
+387	Dong Zhuo	Zhongying
+388	Deng Zhong	
+389	Dong Tuna	
+390	Ta Dun	
+391	Dong Min	Shuying
+392	Dong He	Youzai
+393	Du Yu	Yuankai
+394	Pei Yuanshao	
+395	Ma Wan	
+396	Ma Xiu	
+397	Ma Jun	Deheng
+398	Ma Midi	Wengshu
+399	Ma Zun	
+400	Ma Su	Youchang
+401	Ma Dai	
+402	Ma Zhong	
+403	Ma Zhong	Dexin
+404	Ma Chao	Mengqi
+405	Ma Tie	
+406	Ma Teng	Shoucheng
+407	Ma Miao	
+408	Ma Liang	Jichang
+409	Wan Yu	
+410	Fan Jian	Changyuan
+411	Pan Jun	Chengming
+412	Pan Zhang	Wengui
+413	Fan Chou	
+414	Pan Feng	
+415	Fei Yi	Wenwei
+416	Bei Yan	
+417	Fei Shi	Gongju
+418	Mi Zhu	Zizhong
+419	Mi Fang	Zifang
+420	Wu Anguo	
+421	Feng Xi	Xiuyuan
+422	Fu Ying	
+423	Fu Wan	
+424	Fu Shiren	Junyi
+425	Fu Qian	
+426	Fu Xun	Gongti
+427	Fu Tong	
+428	Wen Yang	
+429	Wen Qin	Zhongruo
+430	Wen Chou	
+431	Wen Pin	Zhongye
+432	Bian Xi	
+433	Mangya Chang	
+434	Feng Ji	Yuantu
+435	Pang Xi	
+436	Bao Xin	
+437	Fa Zheng	Xiaozhi
+438	Pang Tong	Shiyuan
+439	Pang De	Lingming
+440	Bao Long	
+441	Mu Shun	
+442	Puyang Xing	Ziyuan
+443	King Mulu	
+444	Bu Zhi	Zishan
+445	Man Chong	Boning
+446	King Midang	
+447	Mao Jie	Xiaoxian
+448	Meng Huo	
+449	Meng Da	Ziqing
+450	Meng You	
+451	Yang Huai	
+452	Yong Kai	
+453	Yang Yi	Weigong
+454	Yang Hu	Shuzi
+455	Yang Chou	
+456	Yang Xiu	Dezu
+457	Yang Qiu	
+458	Yang Song	
+459	Yang Zuo	
+460	Yang Bai	
+461	Yang Biao	Wenxian
+462	Yang Feng	
+463	Yang Feng	
+464	Lei Tong	
+465	Lei Bo	
+466	Luo Tong	Gongxu
+467	Li Yi	
+468	Li Hui	Deang
+469	Li Jue	Zhiran
+470	Lu Kai	Jingfeng
+471	Lu Kang	Youjie
+472	Lu Ji	Gongji
+473	Lu Xun	Boyan
+474	Li Yan	Zhengfang
+475	Li Ru	
+476	Li Su	Weigong
+477	Li Dian	Mancheng
+478	Li Feng	
+479	Liu Yong	Gongshou
+480	Liu Yan	Junlang
+481	Liu Qi	
+482	Liu Yu	Boan
+483	Liu Xun	Zitai
+484	Liu Xian	
+485	Liu Xun	
+486	Liu Zhang	Jiyu
+487	Liu Chen	
+488	Liu Chan	Gongsi
+489	Liu Cong	
+490	Liu Dai	Gongshan
+491	Liu Du	
+492	Liu Ba	Zichu
+493	Liu Bei	Xuande
+494	Liu Biao	Jingsheng
+495	Liu Bao	
+496	Liu Pi	
+497	Liu Feng	
+498	Liu Ye	Ziyang
+499	Liu Yao	Zhengli
+500	Liu Li	Fengxiao
+501	Liu Lue	
+502	Lu Weihuang	
+503	Liao Hua	Yuanjian
+504	Liang Xing	
+505	Ling Cao	
+506	Ling Tong	Gongji
+507	Liao Li	Gongyuan
+508	Lu Kai	Jiping
+509	Lu Yi	
+510	Lu Qian	Zike
+511	Lu Kuang	
+512	Lu Xiang	
+513	Lu Dai	Dinggong
+514	Lu Fan	Ziheng
+515	Lu Bu	Fengxian
+516	Lu Meng	Ziming
+517	Lun Zhi	
+518	Lu Su	Zijing
+519	Lu Zhi	Zigan
+520	Yu She	
+521	Fang Yue	
+522	Leng Bao	
+523	Lu Ju	
+524	Liu Gui	
+525	Yang Ren	
+526	Yang Ang	
+527	Cao Zun	
+528	Zhu Zan	
+529	Zhang Jiao	
+530	Zhang Liang	
+531	Zhang Bao	
+532	Cheng Yuanzhi	
+533	Deng Mao	
+534	Zhao Hong	
+535	Han Zhong	
+536	Yan Zheng	
+537	Gao Sheng	
+538	Sun Zhong	
+539	Zhang Ju	
+540	He Jin	Suigao
+541	Ding Yuan	Jianyang
+542	Ou Xing	
+543	Dai Ling	
+544	Zhang Chun	
+545	Bian Zhang	
+546	Beigong Yu	
+547	Sun Shangxiang	
+548	Wang Zhong	
+549	Fei Yao	
+550	Song Yang	
+551	Zhou Chao	
+552	Guo Shi	
+553	Zhang Qiu	
+554	Tian Yu	
+555	Liu Shao	
+556	Zhang Cheng	
+557	Liu Zan	
+558	Quan Yi	
+559	Zhang Wen	
+560	Emperor Ling	
+561	Emperor Shao	
+562	Emperor Xian	
+563	Diao Chan	
+564	Da Qiao	
+565	Xiao Qiao	
+566	Cai Yan	Wenji
+567	Yunling	
+568	Linzhi	
+569	Jiang Rong	
+570	Cuilan	
+571	Huji	
+572	Elder Qiao	
+573	Lady Wu	
+574	Xiaoyu	
+575	Old Mother	
+576	Empress Dowager He	
+577	Empress	
+578	Cai Yang	
+579	Secret Envoy	
+580	Official	
+581	Imperial Envoy	
+582	Townsman	
+583	Northern Dipper	
+584	Southern Dipper	
+585	Official	
+586	Wa Envoy	
+587	Shan Fu	
+588	Magistrate	
+589	Guan Ding	
+590	Liu Bi	
+591	Black Marketeer	
+592	Tribesman	
+593	Xu Jian	
+594	Zhao Yi	
+595	Officer	
+596	Old Man	
+597	Scholar	
+598	Wen Hu	
+599	Song Qian	
+600	Jia Hua	
+601	Chen Ying	
+602	Wei Guan	Boyu
+603	Wang Han	
+604	Wang Su	Ziyong
+605	Qian Hong	
+606	Wu Yan	
+607	Hu Ji	Weidu
+608	Hu Chong	
+609	Shi Zuan	
+610	Sima Zhou	Zijiang
+611	Zhuge Xu	
+612	Jiang Bin	
+613	Sun Ji	
+614	Zhang Xiang	
+615	Ding Feng	
+616	Dang Jun	
+617	Pei Xiu	Jiyan
+618	Yang Xin	
+619	Lu Jing	Shiren
+620	Liu Ping	
+621	Lou Xuan	Chengxian
+622	Wang Dun	
+623	He Zhi	
+624	Wang Ling	Yanyun
+625	Wei Miao	
+626	Qiu Jian	
+627	Gou An	
+628	Hu Yuan	Shiyuan
+629	Hu Lie	Xuanwu
+630	Shi Shuo	
+631	Xun Yi	Jingqian
+632	Xun Xu	
+633	Shao Ti	Yuanbo
+634	Zhang Ji	Jingzhong
+635	Zhang Zun	
+636	Zhang Te	Zichan
+637	Teng Xiu	
+638	Tang Bin	Ruzong
+639	Li Xin	
+640	Han De	
+641	Cui Liang	
+642	Xun Kai	
+643	Cen Wei	
+644	Qin Lang	Yuanming
+645	Xue Ze	
+646	Dong Xi	
+647	Yang Ling	
+648	Li Sheng	Gongzhao
+649	Liang Xu	
+650	Guan Jing	Shiqi
+651	Cheng Ji	
+652	Quan Ji	
+653	Quan Shang	
+654	Bao Zhong	
+655	Yang Fu	Yishan
+656	Li Feng	Anguo
+657	Liu Cheng	

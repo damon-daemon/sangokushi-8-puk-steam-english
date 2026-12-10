@@ -1,0 +1,681 @@
+@42.0.0
+Confuse which unit?
+
+@42.1.0
+Confuse whom?
+
+@42.2.0
+Throw the ranks of {00e0:"N"}'s army into disorder! Just watch!!
+
+@42.2.1
+{00e0:"N"}'s unit seems poorly led! Send them a false order!
+
+@42.2.2
+The enemy unit of {00e0:"N"} looks as if no one commands it. Send them a false order!
+
+@42.2.3
+{00e0:"N"}'s soldiers seem to have no one leading them. Go and throw them into disorder!
+
+@42.2.4
+Send a spy into the unit of the enemy officer {00e0:"N"} and sow confusion from within.
+
+@42.3.0
+Good! We will turn {00df:"N"}'s plot against its maker.
+
+@42.3.1
+Hmph! That {00df:"N"} and his petty tricks... A fine chance to strike back!
+
+@42.3.2
+Would I, {00e0:"N"}, fall for so obvious a trick? Pay them back in their own coin!!
+
+@42.3.3
+{00df:"N"}, such a ploy can be seen through at a glance. Now reap what you have sown!
+
+@42.4.0
+Hm! The enemy seems well prepared.
+
+@42.4.1
+Blast, were we noticed? It cannot be helped! Let us think of another plan!
+
+@42.4.2
+Hm! It seems to have failed...
+
+@42.4.3
+It failed... I seem to have underrated {00e0:"N"}.
+
+@42.4.4
+There is no sign of confusion in {00e0:"N"}'s unit. This will not be done so easily.
+
+@42.5.0
+It is going well! The enemy is in chaos from top to bottom.
+
+@42.5.1
+Good! The enemy's command is paralyzed. They cannot advance for now.
+
+@42.5.2
+The enemy is in chaos. So much for the defense of {00e0:"N"}.
+
+@42.5.3
+{00e0:"N"}'s unit has fallen into utter confusion. Use this chance and crush them!
+
+@42.5.4
+Splendidly done! I can still see the panic on the face of {00e0:"N"}.
+
+@42.6.0
+Good, the enemy is in chaos now! It is going well!
+
+@42.6.1
+Good, now {00e0:"N"}'s unit cannot move for a while.
+
+@42.6.2
+{00e0:"N"}! It is too late to panic now. Good, seize the moment and attack!
+
+@42.6.3
+The enemy's command is in confusion. This is our chance!
+
+@42.6.4
+To be broken so easily... The defense of {00e0:"N"} is far too slack.
+
+@42.7.0
+Shout at the enemy?
+
+@42.8.0
+You are no match for me! Fall back if you value your lives!
+
+@42.8.1
+You small fry are in my way! Out of my sight!
+
+@42.8.2
+You do not know your own measure! Fall back if you want to live!
+
+@42.8.3
+Back, back! Whoever dares to bar my way will get no mercy!
+
+@42.9.0
+Hm! It seems to have had no effect...
+
+@42.9.1
+It failed... The enemy soldiers have more nerve than I thought.
+
+@42.9.2
+No good... The enemy's discipline is not to be taken lightly.
+
+@42.9.3
+It failed... It cannot be helped! Let us think of something else!
+
+@42.10.0
+Well done! The enemy has lost all will to fight!
+
+@42.10.1
+The enemy fears our army now! Do not let this chance slip!
+
+@42.10.2
+The enemy soldiers want nothing but to run. Do not let this chance slip!
+
+@42.10.3
+Look at the sorry state of them! Now is the perfect time to strike the enemy hard!
+
+@42.10.4
+A great success! Now is the perfect time to strike the enemy hard!
+
+@42.11.0
+The enemy is terrified. Now is a good chance to attack!
+
+@42.11.1
+The enemy is scared out of their wits! Do not let this chance slip!
+
+@42.11.2
+Mm, well done! All troops, prepare to attack!
+
+@42.11.3
+Good! Strike hard before the enemy finds their feet!
+
+@42.11.4
+The enemy seems to have lost the will to fight. Attack them in one push!
+
+@42.12.0
+Provoke which unit?
+
+@42.13.0
+Provoke whom?
+
+@42.14.0
+I pity the soldiers who are led by you. Go home quietly!
+
+@42.14.1
+The likes of you are only a burden on the battlefield!
+
+@42.14.2
+Who would ever take {00e0:"N"} for a match for me?
+
+@42.14.3
+If even a weakling like {00e0:"N"} leads troops, they must have run out of men!
+
+@42.14.4
+Poor soldiers, to be commanded by {00e0:"N"}! They will never get home alive.
+
+@42.15.0
+Hm, they will not take the bait?
+
+@42.15.1
+No effect at all... It cannot be helped. We must think of something else!
+
+@42.15.2
+Hm! No effect? I seem to have taken the enemy too lightly.
+
+@42.15.3
+It failed...? {00e0:"N"} is no fool either, it seems!
+
+@42.16.0
+Scoundrel! You dare look down on me? I will not have it!
+
+@42.16.1
+How dare you talk such nonsense! I will show you what I am made of!
+
+@42.16.2
+What? Wait right there! I will give you a taste of my strength!
+
+@42.16.3
+Scoundrel! You will regret having said that!
+
+@42.17.0
+{00df:"N"}! You dare boast like that? You will not say it twice!
+
+@42.17.1
+What? You look down on us? Wait right there!
+
+@42.17.2
+Scoundrel! How dare you say that! Do not claim later that you have forgotten it!
+
+@42.17.3
+What! All troops, attack! Catch {00df:"N"} for me!
+
+@42.18.0
+I have my own thoughts on this. The time has not yet come.
+
+@42.18.1
+I cannot change sides yet. Wait a little longer.
+
+@42.19.0
+Call on the turncoat {00e0:"N"} to change sides as agreed?
+
+@42.20.0
+Call on whom to change sides?
+
+@42.21.0
+{055b}, come over to us as agreed!
+
+@42.21.1
+{055b}, the agreed hour has come. Come over to our army now!!
+
+@42.21.2
+{055b}, do not forget our agreement of the other day. Now is the time to decide!
+
+@42.21.3
+{055b}, the real fighting starts now. If you mean to come over, it must be now.
+
+@42.21.4
+{055b}, miss this moment and you will have no other chance to change sides!
+
+@42.22.0
+Tell all the officers: the chance to change sides is now!
+
+@42.22.1
+Now, and only now, is the time to keep your promise! Come over to our army!
+
+@42.22.2
+Do not forget our agreement of the other day. Lend us your strength, quickly!
+
+@42.23.0
+{055b}, open the gate for our army!
+
+@42.23.1
+{055b}, open the gate!
+
+@42.24.0
+Officers in the castle, the agreed hour has come. Open the gate!
+
+@42.24.1
+Now open the gate as agreed and let our army in.
+
+@42.25.0
+Good, from this moment we join {013f:"N"}'s army! Come along, all of you!
+
+@42.25.1
+Understood. From now on I, {00e0:"N"}, will aid {013f:"N"}'s army.
+
+@42.26.0
+We will not be left behind either! Follow me, everyone!
+
+@42.26.1
+Now is a good chance. We will follow the orders of {013f:"N"}'s army.
+
+@42.26.2
+This is the turning point of our lives! From now on {00e0:"N"} will support {013f:"N"}'s army.
+
+@42.27.0
+{00df:"N"}, we have waited long for you!
+
+@42.27.1
+{00df:"N"}, open the gate now! Victory belongs to {013f:"N"}'s army!
+
+@42.27.2
+{00df:"N"}, sorry to have kept you waiting! This castle belongs to {013f:"N"}'s army!
+
+@42.27.3
+{00df:"N"}, all the troops in the castle are on our side!
+
+@42.27.4
+The castle is full of soldiers loyal to {013f:"N"}'s army. Open the gate now!
+
+@42.28.0
+Stop dawdling and open the gate, quickly!
+
+@42.28.1
+Hurry! Everyone in the castle welcomes {013f:"N"}'s army.
+
+@42.28.2
+Hurry! Open the gate and welcome {013f:"N"}'s army.
+
+@42.28.3
+Open the gate, quickly! Hurry, hurry!
+
+@42.28.4
+There are still enemies in the castle. Open the gate at once and let {013f:"N"}'s army in!
+
+@42.29.0
+Good, do not fall behind {01d7:00000000}'s army.
+
+@42.29.1
+Hurry, do not fall behind {01d7:00000000}'s army!
+
+@42.29.2
+We must not fall behind {01d7:00000000}'s army. Follow them!
+
+@42.29.3
+Hurry! Hurry! Let {013f:"N"}'s army into the castle as soon as we can.
+
+@42.29.4
+Do not let {01d7:00000000}'s army take all the credit! We go to the gate too!
+
+@42.30.0
+What! {0162:"N"} has changed sides?
+
+@42.30.1
+What! {0162:"N"}'s army has gone over to the enemy?
+
+@42.31.0
+{00e0:"N"} has turned traitor! Seize him, everyone!
+
+@42.31.1
+{00e0:"N"} has turned traitor! Seize {00e0:"N"} before the gate is opened!
+
+@42.31.2
+Seize {00e0:"N"}! The gate must not be opened!
+
+@42.31.3
+{00e0:"N"} has turned traitor! Seize him, quickly! The gate must not be opened!
+
+@42.31.4
+Seize {00e0:"N"}!! Do not let the gate be opened!
+
+@42.32.0
+Good! The gate is thinly guarded. Open it now!
+
+@42.32.1
+Now! Open the gate before the enemy gathers!
+
+@42.32.2
+Good, now! Open the gate!
+
+@42.32.3
+Good, open the gate! {013f:"N"}'s army has won!
+
+@42.32.4
+Quick, open the gate! Do not miss this moment!!
+
+@42.33.0
+Good, the gate is open! Now the victory of {013f:"N"}'s army is certain!
+
+@42.33.1
+The gate is open! Keep the way clear for {013f:"N"}'s army!
+
+@42.33.2
+The gate is open! All that is left is to sweep the enemy out of the castle.
+
+@42.33.3
+Good, the gate is open. With this, the victory of {013f:"N"}'s army is certain!
+
+@42.33.4
+The gate is open! {013f:"N"}'s army is sure to win now.
+
+@42.34.0
+Ah! Did it fail...?
+
+@42.34.1
+Have they reinforced the gate? Bah! It failed...
+
+@42.34.2
+Ah! One step too late. It failed.
+
+@42.34.3
+Ah! Have they strengthened the guard?
+
+@42.34.4
+Ah! All I can do now is wait for {013f:"N"}'s army to rescue me...
+
+@42.35.0
+So you have turned traitor, {055b}? Then there is no more need to keep watch on you.
+
+@42.36.0
+The officers captured by {00e0:"N"} were seized by {0143:"N"}'s army as well.
+
+@42.37.0
+Heal the wounded of which unit?
+
+@42.38.0
+Select the unit to heal.
+
+@42.39.0
+I will tend the wounded.
+
+@42.39.1
+Now, how are the wounded soldiers? Let me treat their wounds.
+
+@42.39.2
+The wounded must be suffering badly! I will treat them.
+
+@42.39.3
+Leave the wounded to me.
+
+@42.39.4
+Are the soldiers all right? I will see to them.
+
+@42.40.0
+The wounds of the soldiers will soon close.
+
+@42.40.1
+Very good. The wounded seem much better.
+
+@42.40.2
+Let me see... Mm! Very good. You can still fight like this!
+
+@42.40.3
+...This will do. Take good care of yourselves from now on.
+
+@42.40.4
+Feeling a little better? You will be all right now.
+
+@42.41.0
+The soldiers seem much better. Wonderful!
+
+@42.41.1
+Many thanks!
+
+@42.41.3
+That saved us. Now we can go on fighting!
+
+@42.42.0
+Cure the abnormal status of the units in sight?
+
+@42.43.0
+Cure the abnormal status of the units in the castle?
+
+@42.44.0
+Steady, everyone! Do not fall for the enemy's plot!
+
+@42.44.1
+Stay calm! Give the enemy no opening!
+
+@42.44.2
+This is a battlefield! Stay calm!
+
+@42.44.4
+Wake up! If this goes on, we will be doing just what the enemy wants.
+
+@42.45.0
+Steady, everyone! Do not fall for the enemy's scheme!
+
+@42.46.0
+Ah! The trouble in {0561}'s unit has not died down...
+
+@42.46.1
+Hm! {0561}'s unit is still in confusion...
+
+@42.46.2
+No good... Hold out a little longer!
+
+@42.46.3
+No good... {0561}'s unit is beyond control!
+
+@42.46.4
+No good... {0561}'s unit is hard to bring under control...
+
+@42.47.0
+Hmph, no effect...
+
+@42.47.1
+No good... We cannot fight like this.
+
+@42.48.0
+Oh, everyone is calm again.
+
+@42.48.1
+That saved us.
+
+@42.48.2
+I am most grateful!
+
+@42.48.3
+Wonderful! They have steadied at last.
+
+@42.48.4
+Mm... Back to normal at last.
+
+@42.48.5
+Wonderful, no one is falling for the enemy's tricks any more!
+
+@42.48.6
+Mm... back to normal at last.
+
+@42.49.0
+Good, they look quite steady!
+
+@42.49.1
+That is a relief. No one fell for the enemy's tricks!
+
+@42.50.0
+Douse the fire?
+
+@42.51.0
+Go and put out the fire, quickly!
+
+@42.51.1
+The fire must not spread! Put it out at once!
+
+@42.51.2
+Douse the fire!
+
+@42.51.3
+Keep away from anything that burns! Everyone, put out the fire!
+
+@42.51.4
+Everyone, put your minds to the fire! Stop it from spreading!
+
+@42.52.0
+Ah! It has not gone out at all!
+
+@42.52.1
+What is this! The fire is not out at all!
+
+@42.52.2
+The fire is too strong. There is nothing we can do...
+
+@42.52.3
+The fire is not under control at all...
+
+@42.52.4
+No good...?
+
+@42.53.0
+Good, at least some of it is out.
+
+@42.53.1
+Not all of it is out...
+
+@42.53.2
+It seems to be still burning in places...
+
+@42.53.3
+It is not completely out...
+
+@42.53.4
+Mm, it is a little more under control.
+
+@42.54.0
+Good! It is all out.
+
+@42.54.1
+Well done! The fire is completely out.
+
+@42.54.2
+Good! The fire is out!
+
+@42.54.3
+The fire is out! Now our army can move freely again.
+
+@42.54.4
+Good! Well doused!
+
+@42.55.0
+Select the unit to lie in ambush.
+
+@42.56.0
+Select the unit to lie in ambush in the castle.
+
+@42.57.0
+Tell our men hidden in {00e0:"N"}'s unit to act now!
+
+@42.57.1
+Now is a good chance for the plot. Send the order to our spies!
+
+@42.57.2
+Order our men who slipped into the ranks of {00e0:"N"} to throw the enemy into disorder now!
+
+@42.57.3
+Good! Send word to our men lying in ambush in the ranks of {00e0:"N"}!
+
+@42.57.4
+Tell our men hidden in {00e0:"N"}'s army that now is the chance to disrupt the enemy!
+
+@42.58.0
+Fool! Did you think I had not noticed the ambush?
+
+@42.58.1
+{00df:"N"}, did you think such a plot would work?
+
+@42.58.2
+A waste of effort! I saw long ago what you were up to!
+
+@42.58.3
+{00df:"N"}, stop this pointless business. We know everything!
+
+@42.58.4
+{00df:"N"}, we saw through your trick from the very start!
+
+@42.59.0
+Hm... Have our men already been done away with...?
+
+@42.59.1
+As expected of {00e0:"N"}. Petty tricks do not work on him!
+
+@42.59.2
+Were we found out...?
+
+@42.59.4
+I did not expect it to fail. We must think of something else!
+
+@42.60.0
+What? What has come over the soldiers! Calm down!!
+
+@42.60.1
+What is the matter with you all!? Quiet! Quiet!
+
+@42.60.2
+What is this uproar? Quiet!
+
+@42.60.3
+What!? What on earth has unsettled you so!
+
+@42.60.4
+Quiet, quiet!! What on earth is going on?
+
+@42.61.0
+{00e0:"N"}'s unit is in utter confusion!
+
+@42.61.1
+Well done! {00e0:"N"} probably still does not know what has happened!
+
+@42.61.2
+Haha... Very well done! {00e0:"N"} cannot move for now!
+
+@42.61.3
+Good, it worked! Our soldiers hidden in {00e0:"N"}'s army did a fine job!
+
+@42.61.4
+Haha, {00e0:"N"}'s soldiers are in chaos and cannot move!
+
+@42.62.0
+What? A fire, now? ...This must be the enemy's plot.
+
+@42.62.1
+What? A fire! Put it out at once!
+
+@42.62.2
+Flames are rising! Go and put them out at once!
+
+@42.62.3
+Fire! Put it out, quickly!
+
+@42.62.4
+Hm, unless we put this out quickly...
+
+@42.63.0
+Make the retreating enemy soldiers change sides!
+
+@42.63.1
+{00df:"N"}, the soldiers have all come over to us!
+
+@42.63.2
+{00df:"N"}, the enemy troops say they will fight alongside us.
+
+@42.63.3
+The men who pulled out of the enemy unit have come over to us!
+
+@42.63.4
+{00df:"N"}! I have brought {00e0:"N"}'s soldiers to surrender!
+
+@42.64.0
+What a hothead. Let us mock them a little more!
+
+@42.64.1
+Look at them bristling with rage. The provocation was not wasted!
+
+@42.65.0
+Hm, they do not seem to hear me. They are too angry!
+
+@42.65.1
+Hm, did it fail? They will not listen to those around them!
+
+@42.66.0
+Even you dare make a fool of me! I will not have it!
+
+@42.66.1
+How dare you make a fool of me!! I will not have it!
+
+@42.67.0
+Stop mocking me! I will show you that I am no coward!
+
+@42.67.1
+Scoundrel! I will kill you first, to raise the spirits of my army!
+

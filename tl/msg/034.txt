@@ -1,0 +1,534 @@
+@34.0.0
+Proposer: {00de:"N"}{R}Agent: {00df:"N"}{R}Skill: {01d7:00000000}{R}Buy rate: {01d7:01000000}{R}Food to buy: {01d7:02000000}
+
+@34.1.0
+{055b}, may we buy {01d7:00000000} Food?
+
+@34.1.1
+{055b}, may we buy {01d7:00000000} Food to prepare for war?
+
+@34.1.2
+{055b}, may we buy as much as {01d7:00000000} Food to feed the troops?
+
+@34.1.3
+{055b}, shall we buy {01d7:00000000} Food?
+
+@34.1.4
+{055b}, shall we buy {01d7:00000000} Food to prepare for war?
+
+@34.1.5
+{055b}, may we buy as much as {01d7:00000000} Food to feed the troops?
+
+@34.1.6
+{055b}, how about ordering {0561} to buy {01d7:00000000} Food?
+
+@34.1.7
+{055b}, how about having {0561} buy {01d7:00000000} Food?
+
+@34.1.8
+Please allow the purchase of {01d7:00000000} Food.
+
+@34.1.9
+{055b}, please buy {01d7:00000000} Food to prepare for war.
+
+@34.1.10
+{055b}, please let me buy {01d7:00000000} Food to feed the troops.
+
+@34.1.11
+{055b}, please buy {01d7:00000000} Food.
+
+@34.1.12
+{055b}, how about buying {01d7:00000000} Food to prepare for war?
+
+@34.1.13
+{055b}, how about buying as much as {01d7:00000000} Food to feed the troops?
+
+@34.1.14
+{055b}, please order {0561} to buy {01d7:00000000} Food.
+
+@34.1.15
+{055b}, please order {0561} to buy {01d7:00000000} Food to prepare for war.
+
+@34.1.16
+{055b}, please order {0561} to buy {01d7:00000000} Food to feed the troops.
+
+@34.2.0
+Understood. I will buy the food right away.
+
+@34.2.1
+A good thought! Buy it in right away.
+
+@34.2.2
+A good idea! Go and buy the food at once.
+
+@34.2.3
+Agreed. Go and lay in the food for me at once!
+
+@34.2.4
+Understood. I leave this deal to you, {055b}.
+
+@34.2.5
+A good idea indeed! I will have {0561} buy the food right away.
+
+@34.2.6
+Understood. I will send {0561} to bargain right away.
+
+@34.2.7
+A good thought indeed! Have {0561} buy the food!
+
+@34.3.0
+There are other things that should be done. I do not agree to this proposal.
+
+@34.3.1
+There is no need. Our stores of food are still ample!
+
+@34.3.3
+I have ideas of my own. I do not agree to that proposal.
+
+@34.4.0
+{055b}, there is something I wish to say again.
+
+@34.4.1
+In view of my past service, may I go and buy {01d7:00000000} Food?
+
+@34.4.2
+{055b}, I have a special request.
+
+@34.4.3
+May I go and buy as much as {01d7:00000000} Food?
+
+@34.5.0
+Since you put it that way, I agree!
+
+@34.5.1
+Since you wish it so, I cannot ignore it. I agree.
+
+@34.5.2
+Since you put it that way, I agree, then!
+
+@34.6.0
+{055b}, could you buy food for me to prepare for war?
+
+@34.6.1
+{055b}, can you take on the task of buying {01d7:00000000} Food?
+
+@34.6.2
+{055b}, I want to buy as much as {01d7:00000000} Food.
+
+@34.7.0
+Lord {00df:"N"},{R}accept the task of buying {01d7:00000000} Food?
+
+@34.8.0
+Understood. I will buy it right away.
+
+@34.8.1
+Understood. I will see to it right away.
+
+@34.9.0
+That task can be done without me. Order someone else to go!
+
+@34.9.1
+Sorry, let me pass on this one!
+
+@34.9.3
+That task can be done without me. Please order someone else to go!
+
+@34.9.4
+My apologies, please let me pass on this one!
+
+@34.9.5
+I have ideas of my own. Please allow me to decline this time.
+
+@34.10.1
+It cannot be helped. Next time, then!
+
+@34.11.0
+Lord {00df:"N"}, what brings you here today?
+
+@34.11.1
+Well now, Lord {00df:"N"}, what might bring you here today?
+
+@34.11.2
+Lord {00df:"N"}, what do you need today?
+
+@34.12.0
+I want to buy as much as {01d7:00000000} Food, but the going rate of {01d7:01000000} is too dear.
+
+@34.12.1
+Could you use your influence to arrange something for me?
+
+@34.13.0
+Can you sell me as much as {01d7:00000000} Food?
+
+@34.13.1
+We need as much as {01d7:00000000} Food. Can you get it ready for us?
+
+@34.13.2
+I want to buy {01d7:00000000} Food.
+
+@34.14.0
+You put me in a hard spot! But if it is Lord {00df:"N"} who asks, of course I cannot refuse.
+
+@34.14.1
+The price was {01d7:00000000}. Let us say {01d7:01000000}!
+
+@34.15.0
+{01d7:00000000} Food, sold to you. Thank you for your custom!
+
+@34.15.1
+Understood. I will get it ready right away.
+
+@34.16.0
+Lord {00df:"N"},{R}pocket the {01d7:00000000} gold saved by the discount?
+
+@34.17.0
+Bought {01d7:00000000} Food.
+
+@34.18.0
+After bargaining with the merchant, the price came down by {01d7:00000000} gold.
+
+@34.18.1
+Thanks to bargaining with the merchant, the price came down by {01d7:00000000} gold.
+
+@34.19.0
+{055b}, well done!
+
+@34.19.1
+As expected of you, {055b}! From now on I leave all trading to you.
+
+@34.20.0
+{00df:"N"} spent {01d7:00000000} gold and bought {01d7:01000000} Food.
+
+@34.21.0
+Lord {00ee:"N"},{R}buy {01d7:00000000} Food?
+
+@34.21.1
+Lord {00ee:"N"},{R}allow {00df:"N"} to buy {01d7:00000000} Food?
+
+@34.21.2
+Lord {00ee:"N"},{R}order {00df:"N"} to buy {01d7:00000000} Food?
+
+@34.22.0
+Proposer: {00de:"N"}{R}Agent: {00df:"N"}{R}Sell rate: {01d7:01000000}{R}Food to sell: {01d7:02000000}
+
+@34.23.0
+{055b}, may we sell {01d7:00000000} Food?
+
+@34.23.1
+{055b}, would you permit us to sell {01d7:00000000} Food?
+
+@34.23.2
+{055b}, how about selling {01d7:00000000} Food to add to our gold?
+
+@34.23.3
+{055b}, how about selling as much as {01d7:00000000} Food?
+
+@34.23.4
+{055b}, how about ordering {0561} to sell {01d7:00000000} Food?
+
+@34.23.5
+{055b}, how about having {0561} sell {01d7:00000000} Food?
+
+@34.23.6
+{055b}, please allow us to sell as much as {01d7:00000000} Food.
+
+@34.23.7
+{055b}, please let us sell as much as {01d7:00000000} Food.
+
+@34.23.8
+{055b}, how about selling {01d7:00000000} Food and adding to our gold?
+
+@34.23.9
+{055b}, what about selling as much as {01d7:00000000} Food?
+
+@34.23.10
+{055b}, please give the order to sell {01d7:00000000} Food.
+
+@34.23.11
+{055b}, how about letting {0561} sell {01d7:00000000} Food?
+
+@34.24.0
+Understood. I will sell the food right away.
+
+@34.24.1
+A good idea indeed! Sell it right away!
+
+@34.24.2
+A good idea indeed! Go and sell the food right away!
+
+@34.24.3
+Understood. I leave the deal to you.
+
+@34.24.4
+A good idea indeed! I will have {0561} sell the food right away.
+
+@34.24.5
+Understood. I will send {0561} to bargain right away.
+
+@34.24.6
+A good thought indeed! Have {0561} sell the food!
+
+@34.25.0
+There are other things to do. I cannot agree to that proposal!
+
+@34.25.1
+There is no need. Our savings of gold are still quite ample.
+
+@34.25.3
+I have ideas of my own. I cannot agree to that proposal!
+
+@34.26.1
+In view of my past service, may I go and sell {01d7:00000000} Food?
+
+@34.26.3
+May we sell as much as {01d7:00000000} Food?
+
+@34.27.0
+Since you put it that way, I agree!
+
+@34.27.1
+Since you wish it so, I cannot ignore it. I agree!
+
+@34.28.0
+{055b}, could you sell as much as {01d7:00000000} Food for me?
+
+@34.28.1
+{055b}, I would like to sell as much as {01d7:00000000} Food...
+
+@34.28.2
+{055b}, I want to sell as much as {01d7:00000000} Food.
+
+@34.29.0
+Lord {00df:"N"},{R}accept the errand of selling {01d7:00000000} Food?
+
+@34.30.0
+Understood. I will sell it right away.
+
+@34.30.1
+Understood. I will make the deal right away.
+
+@34.30.2
+A trifling matter.
+
+@34.31.0
+This errand can be done without me. Order someone else to go!
+
+@34.31.1
+My apologies, let me decline this one!
+
+@34.31.2
+I have ideas of my own. Let me decline this one!
+
+@34.31.3
+This errand can be done without me. Please order someone else to go!
+
+@34.31.4
+My apologies! I cannot accept this time.
+
+@34.31.5
+I have ideas of my own. I cannot accept this time.
+
+@34.32.1
+It cannot be helped. I will think of some other way!
+
+@34.33.0
+Well now... Lord {00df:"N"}, what brings you here today?
+
+@34.33.1
+Well now... Lord {00df:"N"}, what do you require today?
+
+@34.33.2
+Lord {00df:"N"}, what do you need today?
+
+@34.34.0
+I want to sell {01d7:00000000} Food.
+
+@34.34.1
+Can you take as much as {01d7:00000000} Food?
+
+@34.35.0
+I will take your {01d7:00000000} Food. Many thanks!
+
+@34.35.1
+Understood. I will take it in right away.
+
+@34.36.0
+Sold {01d7:00000000} Food.
+
+@34.37.0
+{00df:"N"} sold {01d7:00000000} Food for {01d7:01000000} gold.
+
+@34.38.0
+Lord {00ee:"N"},{R}sell {01d7:00000000} Food?
+
+@34.38.1
+Lord {00ee:"N"},{R}allow {00df:"N"} to sell {01d7:00000000} Food?
+
+@34.38.2
+Lord {00ee:"N"},{R}order {00df:"N"} to sell {01d7:00000000} Food?
+
+@34.39.0
+Proposer: {00de:"N"}{R}Agent: {00df:"N"}{R}Conscript: {01d7:00000000}
+
+@34.40.0
+{055b}, could you recruit {01d7:00000000} soldiers for me?
+
+@34.40.1
+{055b}, I wish to recruit {01d7:00000000} soldiers. Do you agree?
+
+@34.40.2
+{055b}, how about recruiting {01d7:00000000} soldiers to prepare for war?
+
+@34.40.3
+{055b}, how about conscripting {01d7:00000000} men to prepare for war?
+
+@34.40.4
+{055b}, what about ordering {0561} to conscript {01d7:00000000} men?
+
+@34.40.5
+{055b}, how about ordering {0561} to conscript {01d7:00000000} men to prepare for war?
+
+@34.40.6
+{055b}, please permit me to recruit {01d7:00000000} soldiers!
+
+@34.40.7
+{055b}, I wish to go and recruit {01d7:00000000} soldiers. Will you allow it?
+
+@34.40.8
+{055b}, let us recruit {01d7:00000000} soldiers to prepare for war!
+
+@34.40.9
+{055b}, what about conscripting {01d7:00000000} men to prepare for war?
+
+@34.40.10
+{055b}, how about ordering {0561} to conscript {01d7:00000000} men?
+
+@34.40.11
+{055b}, please order {0561} to conscript {01d7:00000000} men to prepare for war.
+
+@34.41.0
+A good idea indeed! I will gather men and horses right away and build up our arms.
+
+@34.41.1
+Understood. I will conscript at once.
+
+@34.41.2
+True, the army is our most pressing need. Conscript at once!
+
+@34.41.3
+A good idea indeed! I leave it to you, {055b}.
+
+@34.41.4
+Agreed. Go and gather men and horses for me right away!
+
+@34.41.5
+A good idea indeed! Carry it out right away!
+
+@34.41.6
+A good idea indeed! I will order {0561} to conscript right away!
+
+@34.41.7
+Understood. I will have {0561} conscript right away.
+
+@34.41.8
+A good idea indeed! Let us order {0561} to conscript right away!
+
+@34.42.0
+There are other things that should be done. I do not agree to that proposal!
+
+@34.42.1
+There is no need. Our troops are still quite sufficient!
+
+@34.42.3
+I have ideas of my own. I do not agree to that proposal.
+
+@34.43.0
+{055b}, there is something I wish to explain further.
+
+@34.43.1
+In view of my past service, may I go and conscript {01d7:00000000} men?
+
+@34.43.3
+I wish to conscript about {01d7:00000000} men to prepare for the next battle. Will you allow it?
+
+@34.44.0
+Since you put it that way, I agree. I await your good news!
+
+@34.44.2
+Since you put it that way, I agree! I shall await good news.
+
+@34.45.0
+{055b}, go and raise {01d7:00000000} soldiers!
+
+@34.45.1
+{055b}, I would like you to conscript {01d7:00000000} men from the people...
+
+@34.45.2
+{055b}, I want you to conscript {01d7:00000000} men. Will you accept?
+
+@34.46.0
+Lord {00df:"N"},{R}accept the task of conscripting {01d7:00000000} men from the people?
+
+@34.47.0
+Understood. I will conscript at once.
+
+@34.47.1
+Understood. I will call on the people right away and find us fine soldiers.
+
+@34.47.2
+No trouble. I will conscript right away.
+
+@34.48.0
+Conscription can be done without me. Order someone else to go!
+
+@34.48.1
+I have ideas of my own. I cannot accept this time!
+
+@34.48.2
+My apologies! I cannot accept this time!
+
+@34.48.3
+Conscription can be done without me. Please order someone else!
+
+@34.48.4
+I have ideas of my own. Please let me decline this time!
+
+@34.48.5
+My apologies, please allow me to decline this time.
+
+@34.49.0
+That is a great pity!
+
+@34.49.1
+It cannot be helped. Next time, then!
+
+@34.50.0
+The men are conscripted. Whether these soldiers live or die now rests with their commanders.
+
+@34.50.1
+The men are conscripted. I expect them to do well in the next campaign.
+
+@34.50.2
+The soldiers have been recruited. They can be sent into battle at once.
+
+@34.50.3
+The men are conscripted. Whether these soldiers fight or fall rests wholly with their commanders.
+
+@34.50.4
+The men are conscripted. I expect them to do well in the next campaign.
+
+@34.51.0
+{00df:"N"} conscripted {01d7:00000000} men in {011e:"N"}.
+
+@34.52.0
+Safety in {011e:"N"} became {01d7:00000000} ({01d7:01000000}).
+
+@34.53.0
+Lord {00ee:"N"},{R}conscript {01d7:00000000} men from the people?
+
+@34.53.1
+Lord {00ee:"N"},{R}allow {00df:"N"} to conscript {01d7:00000000} men?
+
+@34.53.2
+Lord {00ee:"N"},{R}order {00df:"N"} to conscript {01d7:00000000} men?
+

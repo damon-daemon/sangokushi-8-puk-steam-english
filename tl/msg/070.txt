@@ -1,0 +1,87 @@
+@70.0.0
+Guide to the City
+
+@70.1.0
+Hello, did you call me? Ah, you need something. Is there anything you do not understand?
+
+@70.2.0
+　　　　　　　◆About work{R}　　　　　　　◆About the facilities{R}　　　　　　　◆Dealing with other officers{R}　　　　　　　◆Raising your abilities{R}　　　　　　　◆Gathering information{R}　　　　　　　◆Traveling to other cities{R}　　　　　　　◆When you are a Ronin
+
+@70.3.0
+About Work
+
+@70.4.0
+Basically, this means the domestic work decided at the Council. But you may do other work too.
+
+@70.5.0
+ａ◆Domestic work{R}　For Officers and Tacticians, the Council decides the work they take on.{R}　The job is to ｃproduce as many results as possible in 3 monthsｄ.{R}{R}　Rulers, corps commanders and Prefects take no domestic duty, but when something needs urgent attention they may do it themselves.{R}{R}{R}　Domestic work is done in person at the city's facilities.
+
+@70.6.0
+ａ◆Domestic commands{R}　Domestic work is done at these facilities:{R}　●Farm: "Cultivate". Needs CHA.{R}　●Market: "Commerce". Needs POL.{R}　●Guard Post: raises Safety. Needs WAR.{R}　●Workshop: raises Tech. Needs INT.{R}　●Gate: raises the city's Defense. Needs INT.{R}{R}　Work costs gold. A domestic duty brings in some funds, but much work needs more: pay the rest from your own pocket.{R}{R}　Finally, your work uses "AP". Keep that in mind.
+
+@70.7.0
+About the Facilities
+
+@70.8.0
+There are many facilities. Work, training, socializing... there is much to do. Let me explain briefly.
+
+@70.9.0
+ａ◆Acting on your own in a city{R}　In a city you can do many things: work, raise your abilities, mix with others. But each thing can only be done in a set place. Look around and learn them quickly.{R}　For details press "?" in a command window; I am always at your service.{R}　The trickiest are "Train" at "Home" and "Drill" at the "Barracks".{R}　Train raises your abilities; Drill practises Tactics.{R}　ｃEvery action at a facility uses "AP"ｄ ("AP" next to your portrait).{R}　Whatever you do, work or otherwise, plan ahead.
+
+@70.10.0
+ａ◆Facility commands{R}　These commands are found at the facilities:{R}　●Talk: at the Palace, Tavern or Inn, by the other's status.{R}　●Listen: at the Farm, Market, Workshop, Gate, Guard Post.{R}　●Gift: at the Palace, Tavern or Inn, by the other's status.{R}　Now, here is what each facility offers.{R}{R}　●Palace, "Donate": the Ruler puts Money into the city's gold.{R}　　　　　"Withdraw": the Ruler takes out the city's gold.{R}　　　　　"Slander": discredit another officer.{R}　　　　　"Serve": a Ronin asks to enter service.{R}　Continued on the next page.
+
+@70.11.0
+　●Gate, "Plunder": raid a nearby city and seize its goods.{R}　　　　　"Travel": travel to another city.{R}　　　　　"Fortify": raise the city's Defense.{R}　　　　　"Relocate": a Ronin moves to another city.{R}　●Farm, "Cultivate": raise the city's Land.{R}　●Barracks, "Drill": train Tactics.{R}　●Tavern, "Recruit": recruit troops for a wandering army.{R}　　　　　"Deposit": the Leader pays Money into the army's gold.{R}　　　　　"Withdraw": the Leader takes out the army's gold.{R}　●Inn, "Recommend": recommend a Ronin to the Ruler.{R}{R}　　Continued on the next page, the last one.
+
+@70.12.0
+　●Workshop, "Tech": raise the city's Tech.{R}　●Guard Post, "Safety": keep the city's Safety.{R}　　　　　"Suppress": wipe out bandits.{R}　●Market, "Commerce": boost the city's Commerce.{R}　　　　　"Buy": buy items from merchants.{R}　　　　　"Sell": sell items to merchants.{R}　●Home, "Train": raise your abilities.{R}　　　　　"Banquet": entertain other officers, deepen ties.{R}　　　　　"Resign": become a Ronin.{R}　　　　　"Raise Army": a Ronin forms a wandering army.{R}　●Rest: end the turn.
+
+@70.13.0
+Dealing with Other Officers
+
+@70.14.0
+Try to be on friendly terms with your comrades and superiors. You can deal with enemies too, but that is harder.
+
+@70.15.0
+ａ◆Deepening friendship{R}　You meet others at the "Palace", "Tavern" and "Inn".{R}　Get to know them with "Talk", or hold a "Banquet" at "Home". When someone invites you, be sure to go.{R}　Also, when someone greets you by chance or some small incident occurs, respond kindly.{R}{R}　Friend or foe, to meet people of another city choose "Travel" at the "Gate", and on arrival choose the "Palace" to meet them. Of course, dealings with the enemy call for care.
+
+@70.16.0
+Raising Your Abilities
+
+@70.17.0
+This is important. Train every day and do not slack. If you are tired, I will bring you some tea!
+
+@70.18.0
+ａ◆Training abilities and drilling Tactics{R}　There are several ways to raise your abilities.{R}　First, work. Abilities rise as work builds up.{R}{R}　Then choose "Train" at "Home" to raise abilities directly, and "Drill" at the "Barracks" to practise Tactics.{R}{R}　Do not court even very close friends in secret: friendship with such motives is not sincere.
+
+@70.19.0
+Gathering Information
+
+@70.20.0
+Yes, gathering information is the basics. What you know is clear at a glance; what you do not know, a little digging reveals.
+
+@70.21.0
+ａ◆Viewing information{R}　There are round buttons at the top left and top right of the screen. They show all kinds of information. The current screen shows the basics of the city you are in.{R}{R}　"Force" or "Corps" at the top left shows your own force.{R}　"Map" at the top right shows the whole land at a glance; choose "Info" for lists of all kinds of data.{R}{R}　But ｃonly what has been investigated is shownｄ.{R}　To see enemy information, choose "Spy" at the Council, or "Travel" at the city's "Gate" to see for yourself.
+
+@70.22.0
+ａ◆What the information means{R}　The controls are easy, but there is so much information that some may be unclear.{R}　Then look it up in the "Dictionary" under "Help" at the top right.{R}ａ◆How long spying lasts{R}　Information on the enemy expires one year after it is gathered.{R}　Wrong information is trouble, so gather it with care.
+
+@70.23.0
+Traveling to Other Cities
+
+@70.24.0
+You can go any time. Even to enemy cities: that way you can make many friends.
+
+@70.25.0
+ａ◆What travel brings{R}　With "Travel" at the "Gate" you can go anywhere.{R}　Do not travel lightly, though: you need AP for other things.{R}　When you travel, gather that city's information, of course, and buy goods from its merchants.{R}{R}　To make friends in other cities, you must go and visit them.{R}{R}{R}ａ◆As a Ronin{R}　A Ronin goes to other cities with "Relocate".
+
+@70.26.0
+When You Are a Ronin
+
+@70.27.0
+Ah, free as a white cloud in the blue sky. But these are troubled times: you cannot stay carefree for long.
+
+@70.28.0
+ａ◆What a Ronin can do{R}　Train your abilities, gather information, make friends.{R}　With "Relocate" at the "Gate" you can move to another city and make friends on your travels.{R}　When the chance comes, choose "Serve" at the "Palace" to ask a Ruler for a post.{R}{R}ａ◆About wandering armies{R}　As a last step, choose "Raise Army" at "Home" to form a wandering army.{R}　With many friends, you can try forming one.
+

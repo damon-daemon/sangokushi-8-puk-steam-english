@@ -1,0 +1,57 @@
+@180.0.0
+One day, an envoy of Emperor Ling came to {00ce:"N"}'s house.
+
+@180.0.1
+His Majesty wishes to see {00ce:"N"}. Please go to him at once, my lord.
+
+@180.0.2
+His Majesty summons me!? Please tell him I will attend him at once.
+
+@180.0.3
+One day, an envoy of Emperor Shao came to {00ce:"N"}'s house.
+
+@180.0.4
+His Majesty wishes to see {00ce:"N"}. Please go to him with all haste, my lord.
+
+@180.0.6
+One day, an envoy of Emperor Xian came to {00ce:"N"}'s house.
+
+@180.0.9
+Your Majesty, {00ce:"N"} is filled with awe to stand before you.
+
+@180.0.10
+Ah, {00ce:"N"}. Welcome.
+
+@180.0.11
+I hear you have won merit time and again under {00d1:"N"}. You have a great future.
+
+@180.0.12
+With a fierce general of both wit and valor like you, {00d1:"N"} must feel assured!
+
+@180.0.13
+With a hero without equal like you, {00d1:"N"} must feel assured!
+
+@180.0.14
+With a famed general of both wit and valor like you, {00d1:"N"} must feel assured!
+
+@180.0.15
+With an adviser of such deep cunning as you, {00d1:"N"} must feel assured!
+
+@180.0.16
+With a brave warrior like you, {00d1:"N"} must feel assured!
+
+@180.0.17
+With a fine officer like you, {00d1:"N"} must feel assured!
+
+@180.0.18
+This is my reward. Take it.
+
+@180.0.19
+{00ce:"N"} received 2000 gold.
+
+@180.0.20
+I thank Your Majesty for this reward.
+
+@180.0.21
+Good. From now on, under {00d1:"N"}'s banner, do your utmost to restore the Han.
+

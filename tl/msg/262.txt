@@ -1,0 +1,99 @@
+@262.0.0
+Ronin {00ce:"N"}, afterwards
+
+@262.0.1
+Forgive me for calling on you so suddenly.
+
+@262.0.2
+I come on behalf of my lord {00cf:"N"}.
+
+@262.0.3
+You have come a long way.
+
+@262.0.4
+What business do you have with me...?
+
+@262.0.5
+{00cf:"N"} has heard of the great name of {00ce:"N"},
+
+@262.0.6
+and bade me beg you, by all means, to lend your strength.
+
+@262.0.7
+I am content with the life I have now.
+
+@262.0.8
+I have no wish to take office at present...
+
+@262.0.9
+Today's peace was won by the toil of many people.
+
+@262.0.10
+Is it not our duty to repay them by guarding that peace forever?
+
+@262.0.11
+We will not make things hard for you.
+
+@262.0.13
+Will you let me think it over?
+
+@262.0.14
+I understand.
+
+@262.0.15
+I shall await your good news.
+
+@262.0.16
+{00ce:"N"}, we heard the rumor!
+
+@262.0.17
+{00ce:"N"} is now the one the palace has its eye on.
+
+@262.0.18
+We are all proud of you.
+
+@262.0.19
+No, no, you praise me too highly.
+
+@262.0.20
+I have not yet decided to take office.
+
+@262.0.21
+That would be such a pity...
+
+@262.0.22
+Why is that?
+
+@262.0.23
+People like us, with neither talent nor virtue, can do nothing for the country however much we wish to.
+
+@262.0.24
+But you, {00ce:"N"}, with your great talent and vision, would surely be equal to the task.
+
+@262.0.25
+It pains me to hear you say so.
+
+@262.0.26
+To live only for myself may be to waste what talent I have.
+
+@262.0.28
+I will think it over carefully once more.
+
+@262.0.29
+{055b}, you have come at a good time.
+
+@262.0.30
+I have neither talent nor virtue, but I wish to offer what little strength I have.
+
+@262.0.31
+China's growth needs more people of talent.
+
+@262.0.32
+I expect much of you.
+
+@262.0.34
+{00ce:"N"} gave up a quiet life in the hills and chose to enter {00cf:"N"}'s service.
+
+@262.0.35
+{00ce:"N"}'s work amazed all around and greatly pleased {00cf:"N"}.
+

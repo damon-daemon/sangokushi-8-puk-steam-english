@@ -1,0 +1,99 @@
+@197.0.0
+Husband, the other day I bought a rare book at the market.
+
+@197.0.1
+{00ce:"N"}, the other day
+
+@197.0.2
+{00ce:"N"}, the other day
+
+@197.0.3
+{s}I bought a rare book at the market.
+
+@197.0.4
+Oh? What book is it?
+
+@197.0.5
+It is a book called "{01d7:01000000}", a rare work on {01d7:02000000}.
+
+@197.0.6
+I thought it might be of help to you, my lord, so I bought it.
+
+@197.0.7
+It is a book called "{01d7:01000000}", on {01d7:02000000}.
+
+@197.0.8
+It should help your work, {00ce:"N"},
+
+@197.0.9
+I thought it would help your work, {00ce:"N"},
+
+@197.0.10
+{s}so I bought it and brought it home.
+
+@197.0.11
+Oh, I have not yet learned "{01d7:01000000}". How good of you to give it to me.
+
+@197.0.12
+You are always helping me in so many ways. I must thank you.
+
+@197.0.13
+Why so formal? As long as it helps you, I am content.
+
+@197.0.14
+As long as you always come home safe, I ask for nothing more.
+
+@197.0.15
+It is nothing. As long as it helps you, I am very glad.
+
+@197.0.18
+That you come home safe is all I ask.
+
+@197.0.19
+{00ce:"N"}, the other day
+
+@197.0.20
+{00ce:"N"}, the other day
+
+@197.0.21
+{s}I found a rare book at the market.
+
+@197.0.22
+Oh, what book is it?
+
+@197.0.23
+It is a book called "{01d7:01000000}", a rare work on {01d7:02000000}.
+
+@197.0.24
+I thought it would help you, {00ce:"N"},
+
+@197.0.25
+I thought it would help you,
+
+@197.0.26
+{s}so I bought it.
+
+@197.0.27
+I have not yet learned "{01d7:01000000}". How good of you to give it to me.
+
+@197.0.28
+You are always helping me in so many ways. Thank you.
+
+@197.0.29
+It is nothing.
+
+@197.0.30
+As long as it helps you, {00ce:"N"}, I am content.
+
+@197.0.31
+As long as it helps you, {00ce:"N"}, I am content.
+
+@197.0.32
+As long as you are safe, {00ce:"N"}, I ask for nothing more.
+
+@197.0.33
+As long as you are safe, {00ce:"N"}, I ask for nothing more.
+
+@197.0.34
+From the book {00cf:"N"} bought, {00ce:"N"} learned the {01d7:02000000} "{01d7:01000000}".
+

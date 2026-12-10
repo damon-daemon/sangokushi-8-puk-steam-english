@@ -1,0 +1,327 @@
+@45.0.0
+Because of the fire, {01d7:00000000} had no effect.
+
+@45.1.0
+The fire spread and set other places alight too.
+
+@45.2.0
+{00df:"N"} of {013f:"N"}'s army was wounded in the fierce fire.
+
+@45.3.0
+{00e0:"N"} of {0140:"N"}'s army seems to have been burned in the fierce fire.
+
+@45.4.0
+With our base taken, Morale will sink lower and lower! We must win it back soon.
+
+@45.4.1
+Losing our base so quickly hurts the troops' Morale. Something must be done!
+
+@45.5.0
+Out of Food, {0140:"N"}'s army fell into disorder.
+
+@45.6.0
+With no Food left, Morale will sink lower and lower. We must deal with it!
+
+@45.6.1
+With nothing to eat, the soldiers lose heart. We must deal with it...
+
+@45.7.0
+With Morale so low, it seems some soldiers have begun to desert.
+
+@45.8.0
+{01d7:01000000}'s {01d7:00000000} unit could not be placed. Wait for the next turn!
+
+@45.9.0
+Reinforcements for {013f:"N"} arrived.
+
+@45.10.0
+The great army of {0140:"N"} arrived to reinforce {013f:"N"}.
+
+@45.11.0
+Now that we are here, {0140:"N"}'s army is no match at all.
+
+@45.11.1
+Let us fight hard and settle this.
+
+@45.12.0
+It seems our own units have arrived. Morale will rise for it.
+
+@45.12.1
+It seems reinforcements have arrived. That will raise our Morale too.
+
+@45.13.0
+Reinforcements are here! That should lift everyone's Morale a little!
+
+@45.13.1
+Reinforcements, is it? That will do the soldiers good as well.
+
+@45.13.2
+Reinforcements are here, and the soldiers will take heart. The battle has only begun.
+
+@45.14.0
+It seems {0110:"N"}'s army has arrived. That will raise our Morale.
+
+@45.14.1
+Tell everyone that {0110:"N"}'s army has arrived. The whole army's Morale will rise.
+
+@45.15.0
+It seems {0110:"N"}'s army has arrived. Our Morale will rise.
+
+@45.15.1
+We must not fall behind {0110:"N"}'s army. Everyone, give it your all!
+
+@45.16.0
+Here at last. Let us strike back at {0140:"N"}!
+
+@45.16.1
+We made it at last. Late or not, make ready for battle at once!
+
+@45.19.0
+At last the confusion has been stopped.
+
+@45.19.1
+Stopped at last. The battle starts now!
+
+@45.20.0
+At last we can move.
+
+@45.20.1
+At last we can move. Now we strike back!
+
+@45.21.0
+I feel the enemy provoked us. We must keep calmer.
+
+@45.21.1
+Calm at last. The battle starts now!
+
+@45.22.0
+Lord {00e3:"N"}, the effect of Firm Stand is gone.
+
+@45.23.0
+The weather changed, and the effect of Weather is gone.
+
+@45.24.0
+The wind changed, and the effect of Wind is gone.
+
+@45.25.0
+At last things are back as they were.
+
+@45.25.1
+The soldiers have shaken off their panic. Good! Strike back!
+
+@45.26.0
+In its panic, the Morale of {00e0:"N"}'s army is falling.
+
+@45.27.0
+Lord {00e3:"N"}, the effect of Breach is gone.
+
+@45.28.0
+Lord {00e2:"N"}, the effect of Tunnel is gone.
+
+@45.29.0
+Turn {01d7:00000000}
+
+@45.31.0
+Ngh, I am done... No help for it. Fall back.
+
+@45.31.1
+Fighting on would be hard... We can only fall back.
+
+@45.32.0
+{00e0:"N"} fell back to {0121:"N"}.
+
+@45.33.0
+I never thought I would fall into enemy hands.
+
+@45.33.1
+I, {00e0:"N"}... have blundered.
+
+@45.33.2
+Ah! What a pity.
+
+@45.33.3
+So I have fallen into enemy hands...
+
+@45.34.0
+{01d7:00000000} was captured by {01d7:01000000}.
+
+@45.35.0
+The officers captured by {00e0:"N"} were released.
+
+@45.36.0
+10 turns have passed. The Morale of the Attacker's main army fell sharply.
+
+@45.37.0
+10 turns have passed. The Morale of the Defender's main army fell.
+
+@45.38.0
+Fighting on would be hard. We can only retreat.
+
+@45.38.1
+We cannot drag this out any longer. We can only retreat.
+
+@45.38.3
+We cannot drag this out any longer. A pity, but retreat!
+
+@45.39.0
+The supply line of {00e0:"N"}'s unit was cut.
+
+@45.40.0
+The Morale of {00e0:"N"}'s unit fell, and soldiers are deserting in numbers.
+
+@45.41.0
+The Morale of {00e0:"N"}'s unit fell.
+
+@45.42.0
+Soldiers of {00e0:"N"}'s unit are deserting in numbers.
+
+@45.43.0
+Good! We wiped out the enemy commander's unit!
+
+@45.43.1
+I, {00df:"N"}, have wiped out the unit of the enemy commander {00e0:"N"}.
+
+@45.43.2
+Ah! The enemy commander's unit is wiped out. The whole army's Morale will soar.
+
+@45.43.3
+Good! We wiped out the enemy commander's unit!
+
+@45.43.4
+I, {00df:"N"}, have wiped out the unit of the enemy commander {00e0:"N"}!
+
+@45.43.5
+Ah! The enemy commander's unit has been wiped out! The whole army's Morale is sure to rise.
+
+@45.44.0
+Good! Our sworn foe {00e0:"N"} has fallen at last!
+
+@45.44.1
+At last... at last {00e0:"N"} is beaten. How many times I saw this day in my dreams...!
+
+@45.44.2
+Do you see, {00e0:"N"}? Those who earn hatred reap what they sow.
+
+@45.44.3
+Well done! Our sworn foe {00e0:"N"} has fallen at last!
+
+@45.44.4
+At last... at last {00e0:"N"} is beaten.
+
+@45.44.5
+Do you see, {00e0:"N"}! Those who earn resentment reap what they sow.
+
+@45.45.0
+With our commander beaten, our Morale is bound to fall.
+
+@45.45.1
+Even with our commander struck down, we will not lose. Everyone, do not panic!
+
+@45.45.2
+Even without our commander we fight on. Do not lose heart.
+
+@45.46.0
+(Hm! {0561} has retreated. I only hope all is well!)
+
+@45.46.1
+(What! I only hope all is well.)
+
+@45.46.2
+({0561} was struck down? What a misfortune!)
+
+@45.47.0
+Damn it! I will help {0561}, whatever it takes!
+
+@45.47.1
+How dare you say that! I too will help {0561}, whatever it takes!
+
+@45.47.2
+Ah! If {0561} could not be kept safe, then I must find some way to the rescue!
+
+@45.48.0
+({055b}... Thank goodness you are safe.)
+
+@45.48.1
+({055b}... Get away safely, far from here.)
+
+@45.48.2
+({055b} has retreated... We will not lose this battle.)
+
+@45.49.0
+{0561} was taken prisoner!? I will rescue {0561}, whatever it takes.
+
+@45.49.1
+I could not protect you, {055b}... I will get you out!
+
+@45.49.2
+{055b}... I will get you out! All troops, follow me!
+
+@45.50.0
+({0561} seems to have retreated safely. Now I can fight with an easy mind.)
+
+@45.50.1
+(So {0561} retreated safely... Safety matters more than anything.)
+
+@45.51.0
+Damn it! I will rescue {0561}, whatever it takes!
+
+@45.51.1
+Damn you, how dare you say such a thing! I will rescue {0561} myself!
+
+@45.51.2
+Ah! {0561} must be kept safe. I will help, whatever it takes!
+
+@45.52.0
+{0560}'s unit seems to have been wiped out. We are no longer safe either.
+
+@45.54.0
+The Morale of {00df:"N"}'s unit rose by {01d7:00000000}.
+
+@45.55.0
+The Morale of {00df:"N"}'s unit fell by {01d7:00000000}.
+
+@45.56.0
+All {01d7:00000000} forces retreated.
+
+@45.57.0
+{0140:"N"}'s main army ({01d7:00000000}) is gone from the field.
+
+@45.58.0
+The Defense is almost gone.
+
+@45.59.0
+Remaining turns fell to 0.
+
+@45.60.0
+{0140:"N"}'s army ({01d7:00000000}) won.
+
+@45.61.0
+{0140:"N"}'s army ({01d7:00000000}) lost.
+
+@45.62.0
+Other units block us on every side. We cannot move...
+
+@45.62.1
+Hemmed in like this, we cannot move at all...
+
+@45.62.2
+The units around us are in the way. We cannot move even if we want to...
+
+@45.62.4
+Hemmed in like this, we cannot move even if we want to...
+
+@45.62.5
+The units around us are in the way. We cannot move...
+
+@45.63.0
+{00e0:"N"}'s unit is in confusion.
+
+@45.64.0
+{00e0:"N"}'s unit is in a panic.
+
+@45.65.0
+{00de:"N"}'s turn
+
+@45.66.0
+The wounded soldiers recovered.
+

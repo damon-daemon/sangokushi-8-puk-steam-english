@@ -1,0 +1,132 @@
+@188.0.0
+One day, while inspecting Lujiang, {00ce:"N"} and {00cf:"N"} were caught in heavy rain and took shelter at a manor nearby.
+
+@188.0.1
+Good sirs, what a trial for you in this foul weather.
+
+@188.0.2
+The rain will not stop for some time. Please shelter in our humble country manor for a while.
+
+@188.0.3
+We are most grateful. Then we will trouble you.
+
+@188.0.4
+You two do not look like ordinary travelers. Where have you come from?
+
+@188.0.5
+Father, wait. Could these two be...
+
+@188.0.6
+Forgive me, but are you {00ce:"N"} and {00cf:"N"}?
+
+@188.0.7
+We are. How did you know?
+
+@188.0.8
+When you two returned in triumph, we sisters went into town to watch.
+
+@188.0.9
+We saw your faces from afar that day.
+
+@188.0.10
+I did not know you were our lords. Forgive my rudeness. I am Qiao Xuan, a simple villager.
+
+@188.0.11
+These are my daughters, Da Qiao and Xiao Qiao.
+
+@188.0.12
+Ah, then you are the Elder Qiao who gave away his fortune to relieve the people during the Yellow Turban Rebellion.
+
+@188.0.13
+Elder Qiao himself! I have long wished to meet you.
+
+@188.0.14
+Not at all, not at all, you shame me. Please come in, both of you.
+
+@188.0.15
+I have a little wine ready. It is a poor welcome.
+
+@188.0.16
+So {00ce:"N"} and {00cf:"N"} met Elder Qiao, the noted gentleman of Lujiang, and stayed as his guests for several days.
+
+@188.0.17
+You have hosted us for days, but our duties call. We must take our leave.
+
+@188.0.18
+It is hard to part. Take good care of yourselves...
+
+@188.0.19
+We wish you both good fortune.
+
+@188.0.20
+We are most grateful. Please, no further. Farewell.
+
+@188.0.21
+Wait. Before we part, will you hear an old man's request?
+
+@188.0.22
+If it is within our power, sir, please ask anything.
+
+@188.0.23
+{00ce:"N"}, {00cf:"N"}, would you be willing to marry my two daughters?
+
+@188.0.24
+Father...!
+
+@188.0.25
+I have found the two of them the finest sons-in-law under heaven.
+
+@188.0.26
+Da Qiao for {00ce:"N"} and Xiao Qiao for {00cf:"N"}. What do you say?
+
+@188.0.27
+{00ce:"N"}, {00cf:"N"},{R}will you accept this marriage?{R}Accept{R}Refuse
+
+@188.0.28
+I could ask for nothing better.
+
+@188.0.29
+I too am deeply honored. But what do your two dear daughters think?
+
+@188.0.30
+We have admired you since we first saw you. Please let us stay at your side.
+
+@188.0.31
+And let me stay at the side of {00ce:"N"}.
+
+@188.0.32
+We brothers gladly accept.
+
+@188.0.33
+So {00ce:"N"} and {00cf:"N"} married the sisters Da Qiao and Xiao Qiao, known as "the Two Qiaos".
+
+@188.0.34
+The two held a grand wedding, and all Jiangdong said with one voice: "The Two Qiaos are the luckiest women under heaven."
+
+@188.0.35
+{00ce:"N"} took Da Qiao as wife, and {00cf:"N"} took Xiao Qiao as wife.
+
+@188.0.36
+The Fame of {00ce:"N"} and {00cf:"N"} rose by 500.
+
+@188.0.37
+We must ask your pardon. This is the very time when we have made it our task to bring peace to the land.
+
+@188.0.38
+With so many people in dire suffering, we cannot enjoy comfort alone.
+
+@188.0.39
+Hm. If you put it so, it cannot be helped.
+
+@188.0.40
+It is a pity, but we wish you both success in your great work.
+
+@188.0.41
+May you bring peace to the land soon, and so fulfil our wish.
+
+@188.0.42
+We are most grateful. We will do all we can to be worthy of your hopes.
+
+@188.0.43
+So {00ce:"N"} and {00cf:"N"} left the Qiao house, each for his own post.
+

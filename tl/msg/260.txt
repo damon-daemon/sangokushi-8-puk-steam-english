@@ -1,0 +1,93 @@
+@260.0.0
+Prefect {00ce:"N"}, afterwards
+
+@260.0.1
+{055b}, I have summoned you for one reason only.
+
+@260.0.2
+I think highly of you, and there is a task I wish to entrust to you.
+
+@260.0.4
+What task?
+
+@260.0.5
+What task might that be?
+
+@260.0.6
+To build a canal joining the north and south of China.
+
+@260.0.7
+I want to link the Yangtze and the Yellow River by canal and strengthen the ties between north and south.
+
+@260.0.8
+I entrust this task to you.
+
+@260.0.9
+To open a canal...
+
+@260.0.10
+Yes. If the canal is opened, our country's economy will grow greatly.
+
+@260.0.11
+Will you do it?
+
+@260.0.12
+How long will it take...?{s}
+
+@260.0.13
+There is no reckoning it.{s}
+
+@260.0.14
+There is no reckoning it.{s}
+
+@260.0.15
+I accept the task.
+
+@260.0.16
+So you will do it? Then I leave everything to you.
+
+@260.0.17
+Only after surveying the terrain did it become clear how hard this work would be.
+
+@260.0.18
+Hmm, this is a daunting piece of work, but...
+
+@260.0.19
+To join the two great rivers of north and south... The vision of {00cf:"N"} is truly grand.
+
+@260.0.20
+If the canal is opened, it is sure to bring growth to our country.
+
+@260.0.21
+{00ce:"N"} is truly a hard worker.
+
+@260.0.22
+It is a heavy duty. I do not know whether it can be finished in my lifetime.
+
+@260.0.23
+But when I think of the day it is done,{s}
+
+@260.0.24
+my heart is stirred beyond words.
+
+@260.0.25
+my heart is stirred beyond words.
+
+@260.0.26
+I feel as though I have begun a new life.
+
+@260.0.27
+Is that so? I wish you every success.
+
+@260.0.28
+So began one of the great works of China.
+
+@260.0.29
+Under the able direction of {00ce:"N"}, it seemed the work would take far less time than planned.
+
+@260.0.30
+{00ce:"N"} took care to keep morale high, and the retainers placed great trust in {00ce:"N"}.
+
+@260.0.31
+People said in praise that without {00ce:"N"} there would be no Grand Canal.
+

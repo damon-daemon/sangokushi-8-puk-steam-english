@@ -1,0 +1,189 @@
+@60.0.0
+Turncoat
+
+@60.1.0
+Asking someone of another force to change sides during battle. If it goes well, splendid.
+
+@60.2.0
+　　　　　　　◆What is Turncoat?{R}　　　　　　　◆How to succeed{R}　　　　　　　◆Preparing a turncoat{R}{R}　　　　　　　◇"Defect" in battle{R}{R}　　　　　　　■Details
+
+@60.3.0
+ａ◆What is Turncoat?{R}　Persuading an officer of another force to come over to your side in battle with the "Defect" command.{R}　But the promise holds only one year; after that it lapses.{R}{R}　Anyone can do this. Officers must do it themselves.{R}{R}ａ◆How to succeed{R}　The envoy should be cunning and close to the officer, the officer not very loyal, and the city already spied on.
+
+@60.4.0
+ａ◆Preparing a turncoat{R}　This plot rarely succeeds, but its effect is absolute.{R}{R}　To prepare, first Spy: once you know your target's city, why not drop in and meet the officer? Then meet several more times.{R}{R}　Next, "Stir Up": ruin the city's Safety as far as you can, to prepare for Sow Discord.{R}　Last, "Sow Discord" to make the officer disloyal.{R}{R}{R}　Once you get this far, success is finally in reach.
+
+@60.5.0
+ｂ◇"Defect" in battle{R}　After the promise, you must attack or be attacked within a year.{R}{R}　Then, when the officer's unit comes into sight on the battlefield, use "Defect" under "Plot": the officer comes over to you with the whole unit.{R}{R}　Of course, if the officer is not able enough to go to the battlefield, it is all for nothing.
+
+@60.6.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's INT and "Eloquence" skill{R}　‧Target officer's Loyalty (if not a Ronin){R}　‧Bond between agent and target officer{R}　‧Kinship or sworn brotherhood: agent and target officer{R}　‧Kinship or sworn brotherhood: target and acting Ruler{R}　‧Kinship or sworn brotherhood: target and target Ruler{R}{R}ｂ[Effects]{R}　↑Agent's INT XP
+
+@60.7.0
+ｂ[On success]{R}　‧Target officer becomes a turncoat for the agent's force{R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}{R}ｂ[On failure]{R}　↓Friendship of agent's force and target force{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Issuer's (proposer's) privileges (if one is used){R}　↓Agent's AP: 50
+
+@60.8.0
+Ambush
+
+@60.9.0
+A plot to prepare for battle. Even if it succeeds, it means nothing unless the enemy gives battle.
+
+@60.10.0
+　　　　　　　◆What is Ambush?{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　◇"Ambush" in battle{R}{R}　　　　　　　■Details
+
+@60.11.0
+ａ◆What is Ambush?{R}　Slipping spies in near an enemy officer.{R}　If the officer gives battle, the "Ambush" raiders throw the officer's unit into disorder.{R}{R}　Anyone can do this. Officers must do it themselves.{R}{R}ａ◆How to succeed{R}　Having spied on the officer's city, sending a cunning officer and having the "Confusion" skill matter most.{R}　The spies can stay only a year: if battle does not come within the agreed time, it is all for nothing.
+
+@60.12.0
+ｂ◇"Ambush" in battle{R}　Once it is set, attack within a year; being attacked works too.{R}{R}　When the officer's unit comes into sight on the battlefield, use "Ambush" under "Plot". Utter chaos!{R}{R}　Of course, if the officer is not able enough to go to the battlefield, it is all for nothing.
+
+@60.13.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's INT and skill ("Confusion"){R}　‧Target officer's INT and skill ("Guard"){R}{R}ｂ[Effects]{R}　↑Agent's INT XP
+
+@60.14.0
+ｂ[On success]{R}　‧Ambush set on the target officer for the agent's force{R}　↑Agent's Deeds and Fame{R}　↑Issuer's (proposer's) Deeds and Fame{R}{R}ｂ[On failure]{R}　↓Friendship of agent's force and target force{R}ｂ[Cost]{R}　↓Issuer's (proposer's) Strategy points{R}　↓Issuer's (proposer's) privileges (if one is used){R}　↓Agent's AP: 50
+
+@60.15.0
+Talk
+
+@60.16.0
+Make friends with all kinds of people! You need not always go to gatherings, but many friends make things easier, and that is the best joy of all!
+
+@60.17.0
+　　　　　　　◆Effects and tips{R}　　　　　　　◆Whom to befriend{R}{R}　　　　　　　◇Events{R}{R}　　　　　　　■Details
+
+@60.18.0
+ａ◆Effects and tips{R}　Talking together, you slowly grow closer.{R}　But the same talk will not please everyone.{R}　Choose topics that suit the other person as best you can.{R}　People of other forces may refuse to see you.{R}　Then send a gift, or try some other way.{R}{R}　After that, it depends on whether you get along.{R}　If the talk never gets going, it is hard to become friends.{R}　If you still want to be friends, just keep talking patiently...
+
+@60.19.0
+ａ◆Whom to befriend{R}　People who matter to you come first.{R}　Key figures: Ruler, corps commander, Prefect, Tactician...{R}　The able, the skilled, masters of war: good friends to have!{R}{R}　Naturally, befriend those you want to hire or make turncoats.{R}　As a Ronin, friends in the force you wish to serve help too.{R}{R}　ｃIf you get very close, you may swear lifelong brotherhoodｄ.{R}　Like "Though not born on the same day of the same year..."
+
+@60.20.0
+ｂ◇Events{R}　A talk may begin with an unusual topic.{R}　Such as "You are very busy... shall we go hunting?"{R}　If you want to be friends, go along.{R}　Of course, things may not turn out as you expected.{R}{R}　More important things may happen too. Cherish your friends!
+
+@60.21.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's force{R}　‧Agent's Fame{R}　‧Target officer's force{R}　‧Bond between agent and target officer
+
+@60.22.0
+ｂ[Effects]{R}　↑Bond between agent and target officer{R}{R}ｂ[Cost]{R}　↓Agent's AP: 10
+
+@60.23.0
+Gift
+
+@60.24.0
+If you have something the other person wants, do give it. They will be delighted.
+
+@60.25.0
+　　　　　　　◆Effects of a gift{R}{R}　　　　　　　◇Getting items{R}{R}　　　　　　　■Details
+
+@60.26.0
+ａ◆Effects of a gift{R}　Giving one of your items to another officer.{R}　Items include horses, weapons, books and more. Give something the officer likes, and your relationship improves at once!{R}{R}ｂ◇Getting items{R}　Items can be bought with "Buy" at the "Market".{R}　You can also go to another city with "Visit" at the "Gate" and buy what is sold there; a merchant must be present.
+
+@60.27.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Target officer's items (the gift){R}　↑Bond between agent and target officer{R}　↓Agent's items (the gift){R}{R}ｂ[Cost]{R}　↓Agent's AP: 10
+
+@60.28.0
+Recommend
+
+@60.29.0
+Here is someone you know. Do recommend them! If they enter service thanks to you, they will surely be very glad.
+
+@60.30.0
+　　　　　　　◆About Recommend{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　■Details
+
+@60.31.0
+ａ◆About Recommend{R}　Recommending a Ronin to your force.{R}　Once you have met a Ronin at a city's "Inn", talk several times, then recommend!{R}　Left alone, the Ronin may go elsewhere.{R}{R}ａ◆How to succeed{R}　Above all, you must be close to the person.{R}　If they enter service, you will surely stay friends for good.
+
+@60.32.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's CHA{R}　‧Bond between agent and target officer{R}　‧Kinship or sworn brotherhood: agent and target officer{R}{R}ｂ[Effects]{R}　↑Agent's CHA XP
+
+@60.33.0
+ｂ[On success]{R}　↑Officers of the agent's force{R}　↑Agent's Deeds and Fame{R}{R}ｂ[Cost]{R}　↓Agent's Money: 10{R}　↓Agent's AP: 10
+
+@60.34.0
+Listen
+
+@60.35.0
+Patiently and diligently go and listen to what people have seen and heard. You may pick up something worth hearing.
+
+@60.36.0
+　　　　　　　◆About Listen{R}　　　　　　　◆Learning skills{R}{R}　　　　　　　◇Listen when stuck{R}{R}　　　　　　　■Details
+
+@60.37.0
+ａ◆About Listen{R}　Talking with the people at a facility.{R}　You can hear tips on how to work and much else.{R}{R}　But there is something more important.{R}　Talking raises your "Trust" at that facility.{R}　You may also grow close to one of the people there.{R}　For example, ｃhigher Trust at the Farm makes "Cultivate" go smoothlyｄ.
+
+@60.38.0
+ａ◆Learning skills{R}　Now and then, something good happens.{R}　Get on good terms with the farmers, and they may share the secrets of farming.{R}　That is, the "Farming" skill.{R}{R}ｂ◇Listen when stuck{R}　When the Ruler orders "find this person or thing", your usual actions may get you nowhere.{R}{R}　Then go round the facilities and listen: you may just find a lead.
+
+@60.39.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Agent's Trust{R}{R}ｂ[Cost]{R}　↓Agent's AP: 20
+
+@60.40.0
+Serve
+
+@60.41.0
+Oh, you have decided to take service! Wonderful, now I can rest easy! I was a little worried about what you would do...
+
+@60.42.0
+　　　　　　　◆About Serve{R}　　　　　　　◆Getting accepted{R}{R}　　　　　　　◇Before you serve{R}{R}　　　　　　　■Details
+
+@60.43.0
+ａ◆About Serve{R}　Asking the force that rules this city to take you into service.{R}　If it goes well, you are hired.{R}　You may work here right away, or be sent elsewhere.{R}{R}ａ◆Getting accepted{R}　It depends on your abilities, your Fame and your Bond with the Ruler.{R}　The great take no interest in nobodies.{R}　Build up your abilities bit by bit with "Train" at "Home".{R}　The only way to get close to the Ruler is "Talk" at the "Palace".
+
+@60.44.0
+ｂ◇Before you serve{R}　However talented you are, work is hard if you know no one around you.{R}　Befriending the Ruler matters, and so does knowing the key retainers.{R}　Once you serve, you must of course work.{R}　Doing just as you please or going to other cities will be hard, so do what you want to do now.
+
+@60.45.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's WAR, INT, POL, CHA and Fame{R}　‧Bond between agent and target Ruler{R}{R}ｂ[On success]{R}　↑Officers of the target force{R}{R}ｂ[Cost]{R}　↓Agent's AP: 10
+
+@60.46.0
+Donate
+
+@60.47.0
+A fine thing to do. The gold will be multiplied many times over.
+
+@60.48.0
+　　　　　　　◆Donated gold{R}{R}　　　　　　　■Details
+
+@60.49.0
+ａ◆Donated gold{R}　Donated gold goes into the city treasury.{R}　It pays for domestic affairs and the officers' wages.{R}{R}　Buying items with your Money to grant to retainers is fine too, but it favours only one person.{R}　While the city is still being built up, set aside your own affairs and think of its growth.
+
+@60.50.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Gold of the target city{R}　↓Agent's Money{R}{R}ｂ[Cost]{R}　↓Agent's AP: 10
+
+@60.51.0
+Withdraw
+
+@60.52.0
+Drawing gold from the city. Is there something you want to buy? When you find an item, you just have to buy it!
+
+@60.53.0
+　　　　　　　◆Withdrawn gold{R}{R}　　　　　　　■Details
+
+@60.54.0
+ａ◆Withdrawn gold{R}　Gold drawn from the city treasury becomes your own Money.{R}{R}　Use it to "Buy" items at the "Market", or to fund your own work.
+
+@60.55.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Agent's Money{R}　↓Gold of the target city{R}{R}ｂ[Cost]{R}　↓Agent's AP: 10
+
+@60.56.0
+Cultivate
+
+@60.57.0
+Adding farmland to the city. Please, do encourage it.
+
+@60.58.0
+　　　　　　　◆Cultivate and its effects{R}　　　　　　　◆Mind the Safety{R}{R}　　　　　　　◇When to cultivate{R}{R}　　　　　　　■Details
+
+@60.59.0
+ａ◆Cultivate and its effects{R}　Cultivating raises the city's Land, and the Food harvest in autumn grows.{R}　The work costs gold.{R}　You can do it even if you are not assigned domestic affairs at the council.{R}　But it hardly counts as Deeds then.{R}{R}ａ◆Mind the Safety{R}　Cultivating alone makes the city's Safety worse.{R}　If Safety drops sharply, see to it yourself now and then.{R}　Safety work is "Safety" at the "Guard Post".
+
+@60.60.0
+ｂ◇When to cultivate{R}　Food comes in with the autumn harvest in Month 7; cultivate after Month 7 and the harvest waits until next year.{R}　Unless Land is very low, Commerce is better from autumn to winter.{R}　Commerce is done with "Commerce" at the "Market".
+
+@60.61.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's CHA and "Farming" skill{R}　‧Helper's CHA and "Farming" skill (if there is a helper)
+
+@60.62.0
+ｂ[Effects]{R}　↑Land of the target city{R}　↑Agent's Fame{R}　↑Agent's CHA XP{R}　↑Helper's Fame (if there is a helper){R}　↑Helper's CHA XP (if there is a helper){R}　↓Safety of the target city{R}{R}ｂ[Cost]{R}　↓Agent's AP: 60{R}　↓Agent's Money: 10
+

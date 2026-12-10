@@ -1,0 +1,90 @@
+@95.0.0
+View the situation in 206?
+
+@95.0.2
+In the 5th month of the 7th year of Jian'an (202), Yuan Shao, beaten in the Battle of Guandu, died of illness while preparing to strike back at Cao Cao.
+
+@95.0.3
+As Yuan Shao died without naming an heir, the Yuan split into the party of the third son Yuan Shang and that of the eldest, Yuan Tan, and began to fight each other.
+
+@95.0.4
+Cao Cao did not let the moment slip and marched north. In the 9th month of the 9th year of Jian'an (204), Yuan Shang's base at Ye fell.
+
+@95.0.5
+Yuan Tan joined hands with Cao Cao for a time, but no sooner had Ye fallen than Cao Cao attacked him. He was destroyed in the 1st month of the 10th year of Jian'an (205).
+
+@95.0.6
+Yuan Shang, who had fled to Youzhou, had his cousin Gao Gan hold the fortress of Hu Pass in Bingzhou and sought to rise again.
+
+@95.0.7
+Even that fortress could not stop Cao Cao's great army. It fell in the 3rd month of the 11th year of Jian'an (206).
+
+@95.0.8
+Cao Cao pressed on after Yuan Shang, who, all but overtaken, took refuge with the Wuhuan, the nomads of the north.
+
+@95.0.9
+The last battle for the north, between Cao Cao's army and the allied army of Yuan Shang and the Wuhuan, was at hand.
+
+@95.0.10
+Lord Tadun, you have come at a good time.
+
+@95.0.11
+We once received great favor from the house of Yuan. We cannot look away when our patron is in danger.
+
+@95.0.12
+Some among the Wuhuan follow Cao Cao, but I will fight to the end.
+
+@95.0.13
+Well said! After so many defeats, our retainers have scattered one after another.
+
+@95.0.14
+Gao Gan, who held Hu Pass, has not come back either.
+
+@95.0.15
+Gao Gan, who held Hu Pass, has not come back yet.
+
+@95.0.16
+I would like to find him before Cao Cao catches him.
+
+@95.0.17
+We need more comrades now. Go and search at once.
+
+@95.0.18
+Hu Pass has fallen at last, and the Yuan have only Youzhou left.
+
+@95.0.19
+It is a sad thing that the great house of Yuan, which gave ministers and generals for generations, has come to this.
+
+@95.0.20
+{055b}, Yuan Shang has few troops left. He is no match for us.
+
+@95.0.21
+I think we should be more wary of Liu Bei in Jingzhou than of Yuan Shang.
+
+@95.0.22
+Once the Yuan are destroyed, we will march south.
+
+@95.0.23
+There would be no harm in starting to shift the army now.
+
+@95.0.24
+Please wait. When we strike an enemy, we must strike with all our strength.
+
+@95.0.25
+It is said that Yuan Shang has made common cause with the Wuhuan nomads.
+
+@95.0.26
+We should subdue Youzhou in one stroke and make friends with the nomads.
+
+@95.0.27
+To turn the whole army south after that is also the better strategy.
+
+@95.0.28
+Yes, it is as Guo Jia says. If we spare the Yuan, they will trouble us later.
+
+@95.0.29
+Of course we must watch the south, but we will also keep marching north as before.
+
+@95.0.30
+When this battle is over, all the north will be ours. Hold on to the end and do not lose heart.
+

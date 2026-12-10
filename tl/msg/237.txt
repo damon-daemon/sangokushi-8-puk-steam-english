@@ -1,0 +1,81 @@
+@237.0.0
+Corps Commander {00ce:"N"}, afterwards
+
+@237.0.1
+In this unification of China, you earned the highest praise as corps commander.
+
+@237.0.2
+Yes. You honor me too much.
+
+@237.0.3
+{055b}, you shall remain corps commander and hold command of the army.
+
+@237.0.4
+In time of war you will command. I am counting on you.
+
+@237.0.5
+Yes. Leave it to me.
+
+@237.0.6
+How did today's drill go?
+
+@237.0.7
+Well enough, but the soldiers seem to lack spirit.
+
+@237.0.8
+Drilling without a purpose, as now, they can hardly improve.
+
+@237.0.10
+{00ce:"N"}, there is something I am not sure I should ask...
+
+@237.0.11
+Do not stand on ceremony. Speak.
+
+@237.0.12
+In time of war we had to give our all, for the state and for our own survival.
+
+@237.0.13
+But now there is peace. Is there still a need to train ourselves and drill the soldiers?
+
+@237.0.14
+It is not that I disagree with you...
+
+@237.0.15
+But some are still unhappy with the unification, and there are foreign tribes on the borders.
+
+@237.0.16
+So we must go on drilling the troops.
+
+@237.0.17
+Just then, news reached {00ce:"N"}.
+
+@237.0.18
+A rebellion, so soon!
+
+@237.0.19
+{00ce:"N"}, you foresaw it so exactly. I am truly impressed.
+
+@237.0.20
+Not at all.{s}
+
+@237.0.21
+Now, now.{s}
+
+@237.0.22
+No need to hurry.
+
+@237.0.23
+Now is the time to test the fruits of our drill!
+
+@237.0.24
+Well then, let us go!
+
+@237.0.25
+The soldiers drilled by {00ce:"N"} fought bravely, and the revolt was soon put down.
+
+@237.0.26
+Word of the feats of {00ce:"N"} and the soldiers soon spread among the people.
+
+@237.0.27
+From then on, all believed that as long as the corps led by {00ce:"N"} was there, people could live in peace.
+

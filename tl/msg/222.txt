@@ -1,0 +1,75 @@
+@222.0.1
+After China was unified, {00ce:"N"} resigned and withdrew to the mountains.
+
+@222.0.2
+How is the channel we repaired the other day?
+
+@222.0.3
+Thanks to you, {00ce:"N"}, the water now reaches the fields.
+
+@222.0.4
+It seems we can hope for a good harvest this year.
+
+@222.0.5
+{00ce:"N"}, we cannot thank you enough.
+
+@222.0.6
+The whole village is grateful to you, {00ce:"N"}.
+
+@222.0.7
+Oh, come! It was a small thing; no need for thanks.
+
+@222.0.8
+That I can spend my days writing is thanks to your help, too.
+
+@222.0.9
+I am the one who should be thanking you.
+
+@222.0.10
+You are too kind.
+
+@222.0.11
+Well then, shall we go?
+
+@222.0.12
+Everyone is waiting in the square.
+
+@222.0.13
+Oh, it is time for the lesson.
+
+@222.0.14
+Everyone looks forward to your lessons, {00ce:"N"}.
+
+@222.0.15
+...That is all for today's lesson.
+
+@222.0.16
+Thank you.
+
+@222.0.17
+{00ce:"N"}, your lessons are easy to follow, and we learn a great deal.
+
+@222.0.18
+Farming, crafts, astronomy... everything {00ce:"N"} teaches is of use in our lives.
+
+@222.0.19
+{00ce:"N"}, tell us a story, as you always do.
+
+@222.0.20
+Yes, I would like that too.
+
+@222.0.22
+Well, I have kept you waiting. Let me tell you a story.
+
+@222.0.23
+We have been waiting!
+
+@222.0.24
+Very well. I will tell of the decisive battle in which our ruler {00cf:"N"} won the realm.
+
+@222.0.25
+So {00ce:"N"} lived in the mountain village, teaching and telling the people tales of heroes.
+
+@222.0.26
+And {00ce:"N"} went on writing, to leave that knowledge and the stories of history to later ages.
+

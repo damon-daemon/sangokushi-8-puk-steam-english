@@ -1,0 +1,468 @@
+@30.0.0
+Proposer: {00de:"N"}{R}Target city: {0120:"N"}{R}Agent: {00df:"N"}{R}Demand: {01d7:00000000}
+
+@30.1.0
+Lord {00ee:"N"},{R}press a demand on {0110:"N"}?
+
+@30.1.1
+Lord {00ee:"N"},{R}{00df:"N"} would press a demand on {0110:"N"}.{R}Allow it?
+
+@30.1.2
+Lord {00ee:"N"},{R}order {00df:"N"} to press a demand on {0110:"N"}?
+
+@30.2.0
+I have nothing to say.
+
+@30.2.2
+Diplomacy turns on how the talks go. It is hard to foresee.
+
+@30.3.0
+{0567} will surely agree to this demand.
+
+@30.3.1
+It is worth a try. We would learn where they stand.
+
+@30.3.2
+{0567} is not likely to refuse!
+
+@30.4.0
+I do not think {0567} will meekly accept the demand.
+
+@30.4.1
+It will only stir up their enmity. It is no use.
+
+@30.4.2
+It is sure to be refused.
+
+@30.5.0
+{0561} will not take on this task!
+
+@30.5.1
+I fear {0561} will not agree to serve as envoy.
+
+@30.6.0
+{055b}, I wish to demand {01da} {01db} from {0567}.
+
+@30.6.1
+I would like to go as envoy. What do you say?
+
+@30.6.2
+I would like to name you envoy. What do you say?
+
+@30.6.3
+I would like to name {0561} envoy. What do you say?
+
+@30.7.0
+{055b}, I wish to demand that {0567} hand over {01db}.
+
+@30.7.1
+I would like to go as envoy. What do you say?
+
+@30.7.2
+I would like to appoint you envoy. What do you say?
+
+@30.7.3
+I would like to appoint {0561} envoy. What do you say?
+
+@30.8.0
+(...I expect {0563} will grant the demand.)
+
+@30.8.1
+(...As things stand, even {0563} will accept the demand.)
+
+@30.9.0
+(...I am sure {0561} will not meekly grant the demand.)
+
+@30.9.1
+(...I am sure {0563} will not give in.)
+
+@30.10.0
+(...Whether it succeeds is hard to say.)
+
+@30.11.0
+I do not think {0561} will accept this task.
+
+@30.12.0
+Lord {0152:"N"},{R}what of the demand on {00f0:"N"}?{R}Approve{R}Oppose
+
+@30.13.0
+With your approval, {055b}, my mind is at ease. Go to {0569} at once!
+
+@30.13.1
+Having your approval, {055b}, my mind is at ease. Go to {0569} at once!
+
+@30.13.2
+Having your approval, {055b}, my mind is at ease. Order {0561} to go as envoy without delay!
+
+@30.14.0
+If you oppose it, {055b}, there is no help for it. Let us hold off for now!
+
+@30.14.1
+Understood. As you say, {055b}, let us leave it there this time!
+
+@30.15.0
+Is that so? Then please leave this matter to me!
+
+@30.15.1
+At least you do not oppose it!
+
+@30.15.2
+Please go to {0569} as soon as you can!
+
+@30.15.3
+Is that so? Then I shall order {0561} to go, as planned!
+
+@30.16.0
+{055b}, I doubt {0567} has the strength to refuse us.
+
+@30.16.1
+{055b}, the balance of strength between us and {0567} is plain to see.
+
+@30.16.2
+Please name me envoy to demand {01da}!
+
+@30.16.3
+Please send me as envoy to demand {01da}.
+
+@30.16.4
+How about demanding {01da} as tribute?
+
+@30.16.5
+Order {0561} to go as envoy and demand {01da}!
+
+@30.16.6
+How about sending {0561} as envoy to demand {01da}?
+
+@30.17.0
+A good proposal. It will show us where they stand.
+
+@30.17.1
+Good. Press the demand on {0561} at once!
+
+@30.17.2
+A good proposal. Please go to {0567} with all speed.
+
+@30.17.3
+Agreed. Press the demand on {0561} at once!
+
+@30.17.4
+A good proposal. Send {0561} as envoy!
+
+@30.17.5
+A good proposal. Go and find out where they stand!
+
+@30.18.0
+There are other things that must be done. I cannot agree to this proposal.
+
+@30.18.1
+I am in no mood for it. Another time!
+
+@30.18.2
+Doing that would achieve nothing.
+
+@30.18.3
+I have plans of my own. I cannot agree to this proposal.
+
+@30.19.0
+{055b}, I wish to demand {01da} {01db} from {0565}.
+
+@30.19.1
+Will you help me?
+
+@30.19.2
+Will you go to {0565}?
+
+@30.20.0
+{055b}, I wish to demand {01da} from {0565}.
+
+@30.21.0
+Lord {00df:"N"},{R}go as envoy to {00f0:"N"}?
+
+@30.22.0
+I accept. I shall set out on the mission at once.
+
+@30.22.2
+Gladly. Please await good news.
+
+@30.22.3
+Leave it to me. I shall set out as envoy at once.
+
+@30.22.4
+Understood. I will not fail.
+
+@30.23.0
+I can hardly accept such a mission. Please appoint someone else.
+
+@30.23.1
+There are better envoys than I. Please order someone else.
+
+@30.23.2
+This task is too heavy for me. Please allow me to decline.
+
+@30.23.3
+I have other plans. Please allow me to decline this time.
+
+@30.23.4
+I can hardly accept such a mission. Please appoint another.
+
+@30.24.1
+It cannot be helped. Let us find another way!
+
+@30.24.2
+Is that so... Then there is nothing to be done!
+
+@30.25.0
+{055b}, I have come today with an important matter to discuss.
+
+@30.25.2
+I have come today with a matter to discuss in person.
+
+@30.25.5
+{055b}, I bring word today on behalf of my lord {010e:"N"}.
+
+@30.25.6
+I have come as an envoy.
+
+@30.25.8
+I have come today on behalf of my lord {010e:"N"}.
+
+@30.25.9
+{055b}, today on behalf of my lord {010e:"N"}{s}
+
+@30.25.10
+I have a matter to report.
+
+@30.25.11
+I come as an envoy.
+
+@30.25.12
+{055b}, today on behalf of my lord {010e:"N"},{s}
+
+@30.25.15
+{055b}, today on behalf of Corps Commander {00ee:"N"},{s}
+
+@30.25.16
+I have a matter to report.
+
+@30.25.19
+I have come today on behalf of Corps Commander {00ee:"N"}.
+
+@30.25.20
+{055b}, today on behalf of Corps Commander {00ee:"N"}{s}
+
+@30.25.23
+{055b}, this day on behalf of Corps Commander {00ee:"N"}{s}
+
+@30.25.25
+I come as an emissary.
+
+@30.26.0
+This cannot be good news!
+
+@30.26.1
+What business could you have at such a time?
+
+@30.26.2
+{055b}, what is your business?
+
+@30.26.3
+May I ask what on earth brings you here?
+
+@30.27.0
+{055b}, your fate now flickers like a candle in the wind.
+
+@30.27.1
+Our great army of picked troops stands ready to march.
+
+@30.27.2
+Hand over {01da} {01db}, and we can hold off the march.
+
+@30.27.3
+Let us speak of nothing ill-omened. Why not hand it over quietly?
+
+@30.27.5
+{055b}, what is your answer?
+
+@30.27.7
+Our great army of picked troops stands ready and waiting.
+
+@30.27.11
+Our picked troops stand ready to march.
+
+@30.27.17
+What is your answer, {055b}?
+
+@30.28.1
+Our army stands ready to march.
+
+@30.28.2
+Hand over {01da}, and we can hold off the march.
+
+@30.28.4
+Let us speak of nothing ill-omened. Why not hand it over quietly?
+
+@30.28.7
+Our great army stands ready to march.
+
+@30.28.11
+Our mighty host of picked troops stands ready to march.
+
+@30.29.0
+(...There is nothing for it but to grant the demand.)
+
+@30.29.1
+(...If it comes to war, we are sure to lose. Better to...)
+
+@30.29.2
+(...If we were attacked as we are now, our losses would be heavy.)
+
+@30.30.0
+(If we show weakness, they will take advantage of it.)
+
+@30.30.1
+(...We should not grant such a demand.)
+
+@30.30.2
+(...We are fully prepared to meet them.)
+
+@30.31.0
+Lord {0154:"N"},{R}advise on {00ee:"N"}'s demand?{R}Accept{R}Refuse{R}No advice
+
+@30.32.0
+For now we should grant the demand and buy time.
+
+@30.32.1
+If we were attacked now, our losses would only grow. There is no better course.
+
+@30.32.2
+It is a pity, but for now we can only grant the demand.
+
+@30.33.0
+Even if we grant the demand, we have no such thing at present.
+
+@30.33.1
+Even if we agreed, we have nothing to offer.
+
+@30.34.0
+{0565} is a foe we must settle things with. We must firmly refuse such a threat.
+
+@30.34.1
+They are our sworn foe. There is nothing to discuss. We must firmly refuse.
+
+@30.35.1
+Considering who they are, there is nothing to discuss. We must firmly refuse.
+
+@30.36.0
+If we were attacked as things stand, we would lose for want of Food.
+
+@30.37.0
+There is no need to fear the likes of {0565}. We must firmly refuse.
+
+@30.37.1
+So insolent an envoy should be driven out.
+
+@30.38.0
+I need say no more.
+
+@30.38.1
+This time I leave it to your judgment, {055b}.
+
+@30.39.0
+Lord {00f0:"N"},{R}grant {00ee:"N"}'s demand?
+
+@30.40.0
+Not enough {01da}.
+
+@30.41.0
+There is no better course. For now we can only swallow the insult and agree.
+
+@30.41.1
+It is a pity, but we can only grant their demand.
+
+@30.42.0
+If I granted this demand, I could not face my {0198} {0197} in the grave.
+
+@30.42.1
+I will have your head before long. Just you wait!
+
+@30.43.0
+If I granted this demand, I could not face my {019a} {0199} in the grave.
+
+@30.43.1
+I will have that head before long. Just you wait!
+
+@30.44.0
+I will never bow to such a threat. Come back in a hundred years!
+
+@30.44.1
+I cannot accept such a demand. Brace yourselves and let us fight to the death!
+
+@30.45.0
+You seem to know where you stand, {055b}. We shall keep our word.
+
+@30.45.1
+Is that so? In that case, we shall call off the march!
+
+@30.46.0
+Remember those words well!
+
+@30.46.1
+{055b}, no one can defy the will of Heaven.
+
+@30.46.3
+{055b}, no one can defy the will of Heaven, you know.
+
+@30.46.5
+{055b}, no one can swim against the current, you know.
+
+@30.47.0
+{0565} handed over what we demanded.
+
+@30.48.0
+{0565} did not grant our demand.
+
+@30.48.1
+I am ashamed to say {0565} refused the demand.
+
+@30.48.2
+I am sorry. {0565} refused the demand.
+
+@30.49.1
+Well done. {0561} seems to fear our strength.
+
+@30.50.0
+I never thought I would be held so cheap...
+
+@30.50.1
+My judgment seems to have been too hopeful...
+
+@30.50.2
+{055b}, the demand you proposed has ended in failure.
+
+@30.50.3
+You had better make up for this failure with good service later.
+
+@30.50.4
+Sooner or later you will pay for the cost of this blunder!
+
+@30.50.11
+My judgment seems to have been too naive...
+
+@30.50.12
+{055b}, I regret to say the demand you proposed was refused...
+
+@30.50.13
+Next time, think it through before you propose. This must not happen again.
+
+@30.50.14
+Sooner or later you will pay for the cost of this blunder.
+
+@30.51.0
+{00ee:"N"} seems to have sent {00f0:"N"} an envoy demanding goods.
+
+@30.52.0
+{00f0:"N"} accepted {00ee:"N"}'s demand.
+
+@30.53.0
+{00f0:"N"} refused {00ee:"N"}'s demand.
+

@@ -1,0 +1,333 @@
+@28.0.0
+Proposer: {00de:"N"}{R}Target city: {0120:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:00000000}{R}Skill: {01d7:01000000}
+
+@28.1.0
+Lord {00ee:"N"},{R}stir up the people of {0120:"N"}?
+
+@28.1.1
+Lord {00ee:"N"},{R}let {00df:"N"} stir up the people of {0120:"N"}?
+
+@28.1.2
+Lord {00ee:"N"},{R}order {00df:"N"} to stir up the people of {0120:"N"}?
+
+@28.3.0
+A good idea. If we disturb the peace in {0120:"N"}, the enemy's fighting strength will be weakened.
+
+@28.3.1
+This would be one step toward taking {0120:"N"}. It is worth a try.
+
+@28.3.2
+Leave it to me! I am confident of success.
+
+@28.3.3
+A good idea. If we disturb the peace in {0120:"N"}, the enemy's fighting strength will be weakened.
+
+@28.3.4
+This would be one step toward taking {0120:"N"}. It is worth a try.
+
+@28.4.0
+I am sorry, but stirring up the people of {0120:"N"} would be hard.
+
+@28.4.1
+I do not think it will succeed. Better to call it off.
+
+@28.4.2
+It is bound to fail. Better to think of another plot.
+
+@28.5.0
+{0561} will hardly accept this task!
+
+@28.5.1
+{0561} will hardly accept this plot!
+
+@28.6.1
+We lack information. Should we not gather some first...?
+
+@28.7.0
+{055b}, I wish to stir up the people of {0120:"N"} and ruin its Safety.
+
+@28.7.1
+I would like to handle the plan myself. May I go ahead?
+
+@28.7.2
+{055b}, I wish to stir up the people of {0120:"N"} so that we can take it.
+
+@28.7.3
+I would like to handle the plan myself. May I go ahead?
+
+@28.7.4
+{055b}, I wish to ruin the Safety of {0120:"N"} so that we can take it.
+
+@28.7.6
+{055b}, I wish to stir up the people of {0120:"N"} so that we can take it.
+
+@28.7.7
+I would like you to carry out the plan, {055b}. Will you accept?
+
+@28.7.8
+{055b}, I wish to ruin the Safety of {0120:"N"} so that we can take it.
+
+@28.7.9
+I would entrust the plan to {0561}. Will it succeed?
+
+@28.7.10
+{055b}, I wish to stir up the people of {0120:"N"} so that we can take it.
+
+@28.7.11
+I would entrust the plan to {0561}. Will it succeed?
+
+@28.8.2
+(...{0561} would succeed.)
+
+@28.9.0
+(...I am not confident I can do it.)
+
+@28.10.0
+(...Hard to say whether it will succeed.)
+
+@28.11.0
+(...I do not think {0561} will accept this task.)
+
+@28.13.0
+Lord {0152:"N"},{R}what do you say to stirring up the people of {0120:"N"}?{R}Approve{R}Oppose
+
+@28.14.0
+I trusted you would agree, {055b}. Let us carry out the plot at once!
+
+@28.14.1
+Good, you agree as well, {055b}. Let us prepare the plot at once!
+
+@28.14.2
+{055b} agrees as well. I will have {0561} prepare the plot at once.
+
+@28.15.0
+If you are against it, {055b}, it cannot be helped. Let us cancel the plan!
+
+@28.15.1
+Understood. As you say, {055b}, let us drop it this time!
+
+@28.16.2
+Then I will begin preparing the plot at once.
+
+@28.16.3
+Is that so? Then I will have {0561} carry it out as planned.
+
+@28.17.0
+{055b}, I wish to stir up the people of {0120:"N"}.
+
+@28.17.2
+{055b}, I wish to stir up the people of {0120:"N"} and ruin its Safety.
+
+@28.17.4
+{055b}, what if I stir up the people of {0120:"N"} myself?
+
+@28.17.5
+{055b}, what if you went to stir up the people of {0120:"N"}?
+
+@28.17.6
+You, {055b}, could surely sway the hearts of the people of {0120:"N"}.
+
+@28.17.7
+{055b}, the defenses of {0120:"N"} appear to be strong.
+
+@28.17.8
+What if we had {0561} stir up the people and ruin its Safety?
+
+@28.17.9
+{055b}, what if you ordered {0561} to stir up the people of {0120:"N"}?
+
+@28.18.0
+A good idea. Leave this matter to me!
+
+@28.18.1
+A good idea. I will prepare at once.
+
+@28.18.5
+A good idea. I will have {0561} carry it out at once.
+
+@28.18.6
+Understood. I will give this task to {0561} at once.
+
+@28.19.0
+There must be other things to do. I cannot agree to this proposal.
+
+@28.19.1
+It does not interest me much. Let us speak of it another time.
+
+@28.19.2
+There is no need for that now.
+
+@28.19.3
+I have other ideas of my own. I cannot agree to this proposal.
+
+@28.20.1
+In view of my past service, will you let me stir up the people of {0120:"N"}?
+
+@28.20.2
+{055b}, I have a favor to ask.
+
+@28.20.3
+I wish to stir up the people of {0120:"N"} and ruin its Safety. Will you agree?
+
+@28.21.0
+Since you put it that way, I will allow it! I await good news.
+
+@28.21.1
+If you insist on doing it, I cannot be unkind. You have my leave!
+
+@28.21.2
+Since you put it that way, I will allow it! I look forward to good news.
+
+@28.21.3
+If you insist on doing it, I cannot refuse you. You have my leave!
+
+@28.22.0
+{055b}, {0561} proposes to stir up the people of {0120:"N"}.
+
+@28.23.0
+Indeed. Then I will leave it to {0561} this time! I look forward to the result.
+
+@28.24.0
+A good idea. I will be sure to stir up the people of {0120:"N"}.
+
+@28.24.1
+For you, {055b}, stirring up the people of {0120:"N"} will take no effort at all.
+
+@28.24.2
+This would be one step toward taking {0120:"N"}. It is worth a try.
+
+@28.25.0
+I am very sorry, but stirring up the people of {0120:"N"} is impossible.
+
+@28.25.1
+I do not think it will succeed. It would be better to call it off.
+
+@28.27.0
+We lack information. It is unwise to judge like this!
+
+@28.27.1
+We lack information. Should we not gather intelligence first...?
+
+@28.28.0
+{055b}, I wish to stir up the people of {0120:"N"}.
+
+@28.28.1
+{055b}, I wish to ruin the Safety of {0120:"N"} so that we can take it.
+
+@28.28.2
+May I borrow your strength to stir up the people of {0120:"N"}?
+
+@28.29.0
+Lord {00df:"N"},{R}accept the task of stirring up the people of {0120:"N"}?
+
+@28.30.1
+It is time for me to show my skill. I will go at once.
+
+@28.30.2
+I accept. Please await good news.
+
+@28.30.5
+I accept. Please await good news.
+
+@28.31.0
+I am not confident of success. Please give it to someone else!
+
+@28.31.1
+Others are better suited than I. I cannot do it; give it to someone else!
+
+@28.31.2
+The task is too heavy for me. I really cannot accept.
+
+@28.31.3
+I have my own thoughts on this. I cannot accept this time. Forgive me.
+
+@28.31.4
+I am not confident of success. I cannot accept.
+
+@28.31.6
+The task may be too heavy for me. Please allow me to decline.
+
+@28.31.7
+I have my own thoughts on this. Please allow me to decline this time.
+
+@28.32.2
+Is that so? It cannot be helped.
+
+@28.33.0
+The people of {0120:"N"} seem to be in an uproar.
+
+@28.34.0
+A man who looked like a spy was caught in {0120:"N"}. He seems to be one of {00df:"N"}'s men.
+
+@28.35.0
+The people of {0120:"N"} are greatly agitated and restless.
+
+@28.35.1
+The people of {0120:"N"} are seething with discontent.
+
+@28.35.2
+The people of {0120:"N"} are greatly agitated.
+
+@28.35.3
+The people of {0120:"N"} are seething with deep discontent.
+
+@28.35.4
+A revolt of the people is sure to break out soon.
+
+@28.35.5
+If we attack while the people are restless, we can take {0120:"N"}.
+
+@28.36.0
+The plan to stir up the people of {0120:"N"} succeeded.
+
+@28.36.1
+The discontent of the people of {0120:"N"} has grown.
+
+@28.36.2
+We succeeded in stirring up the people of {0120:"N"}.
+
+@28.36.3
+The discontent among the people of {0120:"N"} has grown.
+
+@28.37.0
+I am very sorry. The spy sent to {0120:"N"} seems to have been caught.
+
+@28.37.1
+I am very sorry. We failed to stir up the people of {0120:"N"}.
+
+@28.37.2
+I am very sorry. The spy sent to {0120:"N"} seems to have been caught.
+
+@28.37.3
+I am very sorry. We failed to stir up the people of {0120:"N"}.
+
+@28.38.1
+As expected of you, {055b}. I am impressed.
+
+@28.38.2
+Well done! This deed will be richly rewarded in time.
+
+@28.39.3
+How do you mean to answer for this failure?
+
+@28.39.4
+You will make up for this blunder later. Agreed?
+
+@28.39.8
+This failure proves how badly you misjudged.
+
+@28.39.9
+You will atone for this blunder with merit later. Agreed?
+
+@28.39.13
+Think carefully before you propose again, so that nothing so regrettable happens twice.
+
+@28.39.14
+You will make up for this blunder later. Understood?
+
+@28.40.0
+The Safety of {0120:"N"} became {01d7:00000000} ({01d7:01000000}).
+
+@28.41.0
+A spy sent by {00df:"N"} of {011f:"N"} was caught in {0120:"N"}.
+

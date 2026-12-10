@@ -1,0 +1,81 @@
+@71.0.0
+Guide to the War Council
+
+@71.1.0
+The battle has begun... I hope you come back safely... Please be careful.
+
+@71.2.0
+　　　　　　　◆What the war council does{R}　　　　　　　◆How to investigate{R}　　　　　　　◆Learning from "Situation"{R}　　　　　　　◆What is a "Tactic"?{R}　　　　　　　◆How to choose "Stratagems"{R}　　　　　　　◆Making use of "Advice"{R}　　　　　　　◆Setting "Traps"
+
+@71.3.0
+What the War Council Does
+
+@71.4.0
+The war council decides how each unit advances and which stratagems to use, and hears everyone's opinion... Above all, information is vital.
+
+@71.5.0
+ａ◆What the war council considers{R}　Based on what you know of both sides and of the terrain, the war council must consider how to fight and what must be done.{R}　Neglect this, and you may suffer an unexpected defeat!{R}　The enemy may be few, yet strong reinforcements may come; the enemy may be few, yet include a truly fearsome warrior. Take care to make no slip.{R}　Now, a short look at what you can do.
+
+@71.6.0
+ａ◆What the war council can do{R}　The commander decides these. Advisers make proposals for{R}　him to judge; the others only confirm the decisions.{R}{R}　●Situation: view data. Enemy data needs spying first.{R}　●Tactic: decide how to advance or intercept.{R}　●Stratagems: choose them. Not without an Adviser.{R}　●Advice: hear the opinions of other officers.{R}　●Traps: when attacked, set traps on the battlefield.{R}{R}　It is no use now, but if you gathered information on the enemy before the battle, choose "Situation" for the details.
+
+@71.7.0
+ａ◆Before the battle{R}　Decide tactic and stratagems after learning all about both sides.{R}　Nothing is more dangerous than a careful plan that slips on the battlefield.{R}　Lastly, advice from officers with high INT is never wrong: be sure to ask often.{R}{R}　When all is ready, choose "Begin Battle" and the fight starts.{R}　Even without a commander or Adviser, it is enough to have a general leading a unit.{R}　Use plots and Tactics well, and may you return in triumph soon.
+
+@71.8.0
+How to Investigate
+
+@71.9.0
+As the saying goes, know yourself and know your enemy... You understand without my telling you. Exactly!
+
+@71.10.0
+ａ◆Checking information{R}　For your own side, press "Info" at the top right of the screen.{R}　For the rest, choose "Situation".{R}{R}　If ｃyou did not learn about the enemy city beforehand, you will know ｃnothingｄ.{R}　Understand that fighting without knowledge of the enemy is very dangerous.{R}　Information is built up by careful daily work.{R}　To investigate an enemy city, use "Spy" at the Council.
+
+@71.11.0
+Learning from "Situation"
+
+@71.12.0
+Before the battle you can get the information you need. But you must have gathered it beforehand.
+
+@71.13.0
+ａ◆What "Situation" shows{R}　It shows the following 5 things:{R}　ｂ●Enemy commandｄ: the enemy commander and Advisers.{R}　ｂ●Our reinforcementsｄ: from where, and when they arrive.{R}　ｂ●Enemy reinforcementsｄ: from where, and when they arrive.{R}　ｂ●Terrainｄ: the terrain of the battlefield.{R}　ｂ●Enemy tacticｄ: the tactic the enemy attacks with.{R}{R}　Without an Adviser, stratagems cannot be used.{R}　Unless you gather information with "Spy" at the Council or by going to the city yourself, the enemy's situation stays unknown.
+
+@71.14.0
+What Is a "Tactic"?
+
+@71.15.0
+A tactic is the attacker's means of attack and the defender's means of meeting the enemy.
+
+@71.16.0
+ａ◆Choosing a "Tactic"{R}　The commander decides this.{R}　Advisers only propose; the final word is the commander's.{R}　Here are the attacker's and the defender's tactics.{R}ａ◆Attacker's tactics{R}　ｂ●Blitzｄ: mobility and Morale rise at the start of battle.{R}　ｂ●Normalｄ: a balanced advance.{R}　ｂ●Evasionｄ: trap evasion rises, mobility falls.{R}{R}　With their "skills", the commander and Advisers can choose more.
+
+@71.17.0
+ａ◆Defender's tactics{R}　ｂ●Sortieｄ: all units are placed near the walls.{R}　ｂ●Interceptｄ: all units are placed near the forts.{R}　ｂ●Hold castleｄ: all units are placed inside the walls; Morale falls at the start of battle.{R}{R}　With the "skills" of the commander and Advisers, more can be chosen.{R}　After choosing a tactic, the defender decides where each unit is placed.
+
+@71.18.0
+Choosing "Stratagems"
+
+@71.19.0
+Decide the kinds and number of stratagems used in battle. What you can use depends on the commander's and Advisers' abilities.
+
+@71.20.0
+ａ◆Choosing stratagems and their limits{R}　The commander decides this.{R}　Advisers can only propose; the final word is the commander's.{R}　Oh, and ｃwithout an Adviser, no stratagems can be usedｄ.{R}　Plots, though, anyone can use.{R}{R}　There are many kinds of stratagems, but which can be used depends on the "skills" the commander and Advisers have learned. Not all of them are available.{R}{R}　How many can be used is limited by the "council points", and these depend on the INT of the commander and Advisers.
+
+@71.21.0
+Making Use of "Advice"
+
+@71.22.0
+Listen to everyone's opinions. They will tell you things you did not notice.
+
+@71.23.0
+ａ◆What advice offers{R}　Hear the officers in the battle give their views on tactics.{R}　Knowing the enemy's information, you can find better ways to deal with them; officers with high INT can judge well.{R}{R}ａ◆Advice and tactics{R}　By the way, adopting the view of the one who proposed it raises Morale.{R}　So it is also fun to try the tactics many people urge.
+
+@71.24.0
+Setting "Traps"
+
+@71.25.0
+When you are attacked, you can set traps. So judging the enemy's line of advance is vital.
+
+@71.26.0
+ａ◆Number and kinds of traps{R}　The commander decides this. Advisers can propose; the commander decides.{R}　Many traps can be set within the council points; how many depends on the INT of the commander and Advisers.{R}　ｃThe kind of trap depends on the terrain where it is setｄ.{R}　Rock traps cannot be set on plains.{R}{R}ａ★Note{R}　Choosing stratagems also uses council points, so spending them all on traps is dangerous. Decide by the situation.
+

@@ -1,0 +1,156 @@
+@82.0.0
+View the situation in 193?
+
+@82.0.1
+It was the time of Emperor Xian, fourteenth of the Later Han. The Han dynasty, 160 years after Emperor Guangwu restored it, lived on in name only. Without strong lords behind him, the Emperor could barely hold the capital. As the dynasty fell apart, the lords carved up the land, and an age of war and slaughter began.
+
+@82.0.2
+In the 4th month of the 3rd year of Chuping (192), Dong Zhuo, at the height of his power in Chang'an, was murdered by his adopted son Lu Bu and Wang Yun, Minister of the Masses.
+
+@82.0.3
+Lu Bu wiped out Dong Zhuo's whole clan, and the capital Chang'an was freed at a stroke from the rule of force.
+
+@82.0.4
+But before long Li Jue led the remnants of Dong Zhuo's men east, and Lu Bu armed himself and rode out to meet them.
+
+@82.0.5
+With Lu Bu away and the capital unguarded, Li Jue sent other units and took the city.
+
+@82.0.6
+Lu Bu fled in defeat, and Wang Yun, who had planned Dong Zhuo's death, was killed. The capital was again in the hands of traitors.
+
+@82.0.7
+Li Jue held the Emperor captive and ruled as cruelly as Dong Zhuo had. The authority of the Court was lost entirely.
+
+@82.0.8
+In the Central Plains, Cao Cao spread his power from Yanzhou. He put down the Yellow Turban remnants in Qingzhou, took in their troops and became a mighty force.
+
+@82.0.9
+Tao Qian of Xuzhou wished for friendship with Cao Cao. He treated Cao Cao's father Cao Song, who lived in his lands, with honor and sent his man Zhang Miao to escort him to Yanzhou.
+
+@82.0.10
+But Zhang Miao had his eye on Cao Song's wealth. He killed Cao Song and fled, and matters took a sudden turn.
+
+@82.0.11
+Enraged at his father's murder, Cao Cao raised the banner of "Vengeance", swore to destroy Tao Qian and began to invade Xuzhou.
+
+@82.0.12
+At Tao Qian's request, Kong Rong of Beihai and Liu Bei of Pingyuan allied with him and sent reinforcements to Xuzhou.
+
+@82.0.13
+And so...{R}the struggle for the Central Plains flared up all at once.
+
+@82.0.14
+Oh, Ziyi! You are back just in time!
+
+@82.0.15
+I hope you are well, Mother. Why did you call me home in such haste?
+
+@82.0.16
+Lord Tao Qian of the neighboring land is in trouble, and Lord Kong Rong wishes to send reinforcements.
+
+@82.0.17
+But Lord Kong Rong's castle is surrounded by Yellow Turban remnants, and he cannot get away.
+
+@82.0.18
+Lord Kong Rong has always looked after me. He is a great benefactor to us both.
+
+@82.0.19
+That is why I want you to go to Lord Kong Rong's rescue.
+
+@82.0.20
+So that is it. Then I will hurry to Lord Kong Rong at once.
+
+@82.0.21
+Can you spare the time?
+
+@82.0.22
+My mother's benefactor is my benefactor. It is only right to repay a kindness.
+
+@82.0.23
+Well said indeed. Then I leave it to you.
+
+@82.0.24
+Yes. I will set out for Lord Kong Rong's side right away.
+
+@82.0.25
+Taishi Ci hurried to Beihai, swept away the Yellow Turban remnants and relieved Kong Rong.
+
+@82.0.26
+Overjoyed, Kong Rong welcomed Taishi Ci into the castle. Liu Bei of Pingyuan arrived just then, and they allied to break the siege of Tao Qian.
+
+@82.0.27
+{055b}, thank you for agreeing to help me. I am truly grateful.
+
+@82.0.28
+This misfortune was an accident, and the fault is not yours, Lord Tao Qian. Cao Cao has no good reason to raise an army.
+
+@82.0.29
+I have long heard of your fame as a wise lord. Today I offer what little strength I have.
+
+@82.0.30
+But if you help me, you will make an enemy of Cao Cao. Does that truly not trouble you?
+
+@82.0.31
+All that I do, I do for the just cause.
+
+@82.0.32
+Besides, I did not come here to fight Cao Cao's army.
+
+@82.0.33
+What do you mean?
+
+@82.0.34
+Lord Cao Cao is a far-sighted man. If Lord Kong Rong aids Lord Tao Qian, he may call off the war.
+
+@82.0.35
+I would like to go to Lord Cao Cao and speak for peace. What do you say?
+
+@82.0.36
+If it could be done, nothing would be better. But will Cao Cao agree?
+
+@82.0.37
+If not, we will stand against the enemy together.
+
+@82.0.38
+What is Cao Cao's army to us? Leave it to me!
+
+@82.0.39
+Good, good. Then, {055b}, I leave it all in your hands.
+
+@82.0.40
+I understand.
+
+@82.0.41
+In the end Liu Bei's truce talks failed. So Liu Bei, with Kong Rong of Beihai, allied with Tao Qian to fight Cao Cao together.
+
+@82.0.42
+In his fury Cao Cao overran half of Xuzhou in no time. Then a letter from Liu Bei arrived.
+
+@82.0.43
+That wretch Liu Bei dares to mock me!
+
+@82.0.44
+{055b}, what has angered you so?
+
+@82.0.45
+The wretch urges me to call off the war. How dare he?
+
+@82.0.46
+He writes that I should not attack Xuzhou over a private grudge, but first root out the remnants of Dong Zhuo's men.
+
+@82.0.47
+{055b}, Liu Bei is not wrong.
+
+@82.0.48
+While we attack Xuzhou, Yanzhou lies empty. That bodes very ill.
+
+@82.0.49
+Even so, Tao Qian killed my father. I cannot live under the same sky as him.
+
+@82.0.50
+If I leave such a blood debt unpaid, how can I stand between heaven and earth?
+
+@82.0.51
+I swear to storm Xuzhou and offer Tao Qian's head to my dead father. Whoever urges otherwise again shall die!
+

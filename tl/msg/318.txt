@@ -1,0 +1,90 @@
+@318.0.0
+One day, {00d0:"N"} met a strange old man by the roadside.
+
+@318.0.1
+You there, young one. Would you not like to become a great person?
+
+@318.0.2
+...?
+
+@318.0.3
+Do not doubt it. I mean you, young one.
+
+@318.0.4
+Well?
+
+@318.0.5
+Do you not want to become a great person?
+
+@318.0.6
+I hold more secret arts than can be counted, you know.
+
+@318.0.7
+If I work my secret art on you, the power sleeping in you may be awakened.
+
+@318.0.8
+What do you say?
+
+@318.0.9
+Receive my secret art?
+
+@318.0.10
+Ho ho ho... you are quite obedient.
+
+@318.0.11
+Good. Let me take a proper look.
+
+@318.0.12
+But it may not succeed.
+
+@318.0.13
+Ho ho ho... let me see...
+
+@318.0.14
+Oh! Th-this! (To think such power lies hidden in this child...)
+
+@318.0.15
+Now, behold my secret art...
+
+@318.0.17
+There! It worked!
+
+@318.0.18
+Well, {00d0:"N"}, your {01d7:00000000} has opened up a little.
+
+@318.0.19
+Ho ho ho.
+
+@318.0.20
+Well, I am hungry. I will be on my way.
+
+@318.0.21
+With these words, the strange old man left.
+
+@318.0.22
+Oh, dear...
+
+@318.0.23
+My hand slipped.
+
+@318.0.24
+Well, I am hungry. I will be on my way.
+
+@318.0.25
+Ouch! Ah... no good... my back...
+
+@318.0.26
+...Not today. Another time.
+
+@318.0.27
+Saying so, the strange old man left.
+
+@318.0.28
+Ho ho ho, what a pity.
+
+@318.0.29
+As long as you do not regret it. Ho ho ho. Well then, until we meet again.
+
+@318.0.30
+Having said this, the strange old man left.
+

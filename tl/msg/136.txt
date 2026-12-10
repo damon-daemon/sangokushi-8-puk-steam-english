@@ -1,0 +1,93 @@
+@136.0.0
+{00ce:"N"}, your retainer has urgent news.
+
+@136.0.1
+The scouts report that the banished Emperor of the Han has been found within our lands.
+
+@136.0.2
+{055b}, urgent news.
+
+@136.0.3
+The scouts report that the banished Emperor of the Han has been found within our lands.
+
+@136.0.4
+What? Is this true?
+
+@136.0.5
+The scouts have now confirmed his hiding place. May I ask what is to be done with him?
+
+@136.0.6
+The scouts have now confirmed his hiding place. What should be done with him?
+
+@136.0.7
+The scouts have now confirmed his hiding place. What should be done with him?
+
+@136.0.8
+The scouts have now confirmed his hiding place. What should be done with him?
+
+@136.0.9
+{00ce:"N"},{R}protect the Emperor of the Han?{R}Protect him{R}Drive him from our lands
+
+@136.0.10
+The Emperor today is nothing but a bringer of misfortune.
+
+@136.0.11
+Drive him over the border. He must not stay within our lands.
+
+@136.0.12
+Yes. I will see to it at once.
+
+@136.0.13
+Yes. I will see to it at once.
+
+@136.0.14
+{00ce:"N"} secretly drove the Emperor of the Han over the border.
+
+@136.0.15
+Need you ask? Go and welcome His Majesty at once.
+
+@136.0.16
+I will go in person too. Lead the way, quickly.
+
+@136.0.17
+Your Majesty, are you safe and well?
+
+@136.0.18
+{00ce:"N"} has come too late to your rescue. I beg Your Majesty's pardon.
+
+@136.0.19
+{00ce:"N"}, the Han has fallen low, and I cannot reward you as you deserve.
+
+@136.0.20
+Will you help me even so?
+
+@136.0.21
+I am a subject of the Han. It is only right for a subject to give his life for his sovereign.
+
+@136.0.22
+From this day I will guard Your Majesty's safety. Please set your heart at ease.
+
+@136.0.23
+Is that so? Then I am in your debt. But I have no heart left for affairs of state.
+
+@136.0.24
+My only remaining wish is to pass the rest of my days in quiet.
+
+@136.0.25
+Your servant understands.
+
+@136.0.26
+The Emperor of the Han came under the protection of {00ce:"N"}.
+
+@136.0.27
+{00ce:"N"}'s Fame rose by 1000.
+
+@136.0.28
+As expected of you, {055b}. To serve you is truly worthwhile.
+
+@136.0.29
+As expected of you, {055b}. To serve you is truly worthwhile.
+
+@136.0.30
+The Loyalty of {00ce:"N"} and the other retainers loyal to the Han rose.
+

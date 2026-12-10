@@ -1,0 +1,66 @@
+@240.0.1
+I have a grave matter to discuss.
+
+@240.0.2
+I wish to resign my office and leave service.
+
+@240.0.3
+{00ce:"N"}, what are you saying? Whatever for?
+
+@240.0.4
+I mean to devote myself to writing a book on the art of war.
+
+@240.0.5
+Once the land is at peace and the generations change, the army is sure to weaken, and the officers will forget how to fight.
+
+@240.0.6
+Without the art of war, one fails to win when one should; with it, one is not defeated.
+
+@240.0.7
+But foreign tribes may cross the border any day now.
+
+@240.0.8
+At such a time, how can you leave your military duties?
+
+@240.0.9
+Do not worry.{s}
+
+@240.0.10
+Do not trouble yourself.{s}
+
+@240.0.11
+Our state will not fall into turmoil so easily.
+
+@240.0.12
+The officers and men under my orders are already prepared against war.
+
+@240.0.13
+I trust them to defend the state.
+
+@240.0.14
+I understand your mind fully, Lord {00ce:"N"}.
+
+@240.0.15
+From now on I mean to live alone, deep in the mountains.
+
+@240.0.16
+You have done much for me until now. I am very grateful.
+
+@240.0.17
+Lord {00ce:"N"}, you are too kind...
+
+@240.0.18
+I am proud to have been at your side. Please take good care of yourself...
+
+@240.0.19
+Envoys came many times to hold him back, but {00ce:"N"} formally resigned and withdrew to a thatched hut.
+
+@240.0.20
+With the Sunzi and the Wuzi beside him, {00ce:"N"} began to write his book on the art of war.
+
+@240.0.21
+In moments of rest from the endless work, {00ce:"N"} would sometimes gaze at the trees and the sky and worry for the future of the state.
+
+@240.0.22
+The vast work on the art of war that {00ce:"N"} wrote was later used by many masters of war.
+

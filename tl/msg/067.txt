@@ -1,0 +1,135 @@
+@67.0.0
+A chance to carry out commands. When a city's turn comes, its council begins. In battle, only units whose turn has come can act.
+
+@67.1.0
+An officer status. Rules one city and holds power over personnel, domestic, military, plot and spy matters, but not diplomacy.
+
+@67.2.0
+1) Domestic value: how safe a city is. Good Safety raises taxes and speeds population growth; poor Safety lets bandits run wild and enemy plots succeed easily.{R}2) Command: a work assignment that raises a city's Safety.
+
+@67.3.0
+A skill. Helps with commands on walls, such as repairing them and destroying those of enemy cities.
+
+@67.4.0
+A skill. Raises the cap of INT.
+
+@67.5.0
+An officer's devotion to their Ruler or leader. A loyal officer will not betray them.
+
+@67.6.0
+1) Skill: the plot "Stir up" succeeds easily, and "Provoke" can be used in battle.{R}2) Battle plot: a provoked unit can no longer be commanded and moves toward the enemy.
+
+@67.7.0
+A command that gathers information on a city. Plots against a city without spy reports rarely succeed. An officer with the "Scout" skill also gathers information on the nearby cities.
+
+@67.8.0
+How long the information from spying on a city lasts: one year per spy mission. Cities you visit count as spied too.
+
+@67.9.0
+A skill. Raises the cap of POL.
+
+@67.10.0
+An officer ability. It affects the results of plots and domestic work.
+
+@67.11.0
+A skill. One spy mission also reveals the nearby cities. Gives a wider sight on the battlefield and makes traps easier to avoid.
+
+@67.12.0
+A skill. Allows the stratagems "Weather" and "Wind".
+
+@67.13.0
+A follower of a wandering army's leader. Can be hired if you know them.
+
+@67.14.0
+The head of a wandering army. Has retainers and soldiers but no city. By raising a banner in an empty city, the leader becomes a Ruler.
+
+@67.15.0
+Special talents officers take pride in. Skills let them use stratagems, plots and tactics with ease.
+
+@67.16.0
+The character of a city. It affects the caps of its domestic values.
+
+@67.17.0
+The smallest unit of land. Ruling a city brings taxes; you can also take the taxes of cities held by wandering armies.
+
+@67.18.0
+A crossbow unit type. Can attack from range.
+
+@67.19.0
+A defensive base on the battlefield. Until the attacker takes the forts, its food supply range is limited; while the defender holds a fort, its wounded can recover.
+
+@67.20.0
+A skill. The domestic command "Tech" goes well.
+
+@67.21.0
+A skill. When caught by a plot in battle, gets one more chance.
+
+@67.22.0
+Where the strategy of the force and its cities is decided and carried out. Usually the Tactician proposes and the Prefect, corps commander or the officer ruling the Ruler's city carries it out. Officers are also rewarded and matters decided here.
+
+@67.23.0
+Feeds the soldiers in peace and supplies the units in war. It comes in at the autumn harvest and builds up in the city. If the city has a merchant, it can be bought and sold.
+
+@67.24.0
+A body of soldiers led by one officer in battle. A unit that loses its soldiers, or an officer left alone, is wiped out.
+
+@67.25.0
+An officer ability. It affects a unit's attack power and duel strength in battle, and the effect of the "Safety" command.
+
+@67.26.0
+The soldiers' arms: infantry such as light infantry, cavalry such as light cavalry, and bowmen such as crossbows. As the force's tech level rises, more unit types appear.
+
+@67.27.0
+People drawn from the populace to fight.
+
+@67.28.0
+A skill. Helps in negotiations: diplomacy, hiring and turncoats.
+
+@67.29.0
+How strong a city's gates are. The stronger the gates, the higher the castle's defense in battle.
+
+@67.30.0
+A force without a city as its base, made up of a leader and followers. By taking a city or raising a banner in an empty one, the leader becomes a Ruler and rules that city.
+
+@67.31.0
+The limit up to which the attacker's food supply is secure on the battlefield. Attacker units that cross it lose Morale. Taking the forts lifts the limit.
+
+@67.32.0
+A work assignment. Raises a city's Defense.
+
+@67.33.0
+A family of unit types: light infantry, heavy infantry, Nanman troops. Weak in attack and mobility but strong in defense. The "Infantry" skill gives an edge when leading infantry units.
+
+@67.34.0
+An officer's standing: Ruler, corps commander, Prefect, Tactician, Officer, Ronin, leader, comrade.
+
+@67.35.0
+An officer ability. High CHA helps with hiring, diplomacy and cultivation.
+
+@67.36.0
+How well the people who work the facilities get along with you. The higher the Trust, the better the facilities work.
+
+@67.37.0
+The head of a coalition: the Ruler of the force that called for it.
+
+@67.38.0
+How well known an officer is across China. With high Fame you can meet officers who are usually hard to see.
+
+@67.39.0
+Short-term and long-term aims: personal goals, force goals, city goals and corps goals.
+
+@67.40.0
+A skill. Raises the cap of WAR.
+
+@67.41.0
+How friendly a force is with another. A force with strong Friendship will not attack, alliances and coalitions come more easily, and more goods are sent as gifts.
+
+@67.42.0
+A military league of several forces formed to defeat one force. When attacking the target force, members send reinforcements.
+
+@67.43.0
+The defender pulls its units back inside the castle when attacked. Holing up from the start lowers Morale at the outset.
+
+@67.44.0
+Laid on the battlefield by the defender's support units. The war council's choice matters: the kinds of trap depend on the terrain, and traps are easier to find if the attacker picks the "Evasion" tactic.
+

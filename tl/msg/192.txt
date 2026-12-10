@@ -1,0 +1,93 @@
+@192.0.0
+One day {00ce:"N"} came to the thatched hall at Sima Hui's invitation.
+
+@192.0.1
+Master Shuijing, what is it you want of me?
+
+@192.0.2
+Ah, welcome. I have been waiting for your visit.
+
+@192.0.3
+Come, {00d0:"N"}. This is {00ce:"N"}. Pay your respects.
+
+@192.0.4
+I am honored to meet you. I am the daughter of Sima Decao. My name is {00d0:"N"}.
+
+@192.0.5
+I have often heard my father speak of the great name of {00ce:"N"}.
+
+@192.0.6
+Is that so? But I never heard that Master Shuijing had a daughter.
+
+@192.0.7
+In truth, this girl is the daughter of a late friend. I took her in.
+
+@192.0.8
+It is all my fault. I have kept her buried in her studies since she was small.
+
+@192.0.9
+She has no wish to marry and spends her days in the library. I do not know what to do with the girl.
+
+@192.0.10
+Father, you make me sound like a fool.
+
+@192.0.11
+No, no. To set one's heart on learning in times like these is admirable.
+
+@192.0.13
+Hm, you do see things differently from others.
+
+@192.0.14
+There is something I want to ask of you. {00ce:"N"}, would you take this girl as your wife?
+
+@192.0.15
+What? I am to marry Lady {00d0:"N"}?
+
+@192.0.16
+Yes. Better to marry a man famed across the land like you than into some common house. Only so would she not be wasted.
+
+@192.0.17
+I vouch for it, she is brimming with talent. What do you say?
+
+@192.0.18
+{00ce:"N"},{R}will you marry {00d0:"N"}?{R}Marry her{R}Decline
+
+@192.0.19
+I could ask for nothing better. Lady {00d0:"N"}, will you come home with me?
+
+@192.0.20
+...I have long looked forward to meeting {00ce:"N"}.
+
+@192.0.21
+Now that we have met, I understand why my father wants me to marry {00ce:"N"}.
+
+@192.0.22
+I too wish to serve the country together with {00ce:"N"}.
+
+@192.0.23
+Good. Then from today you two are husband and wife. Splendid, splendid.
+
+@192.0.24
+{00ce:"N"} took {00d0:"N"} as wife.
+
+@192.0.25
+{00ce:"N"}'s Fame rose by 100.
+
+@192.0.26
+I thank you for your kindness, but I have no thought of taking a wife for now.
+
+@192.0.27
+Please find a better husband than me.
+
+@192.0.28
+Father, I do not wish to marry yet.
+
+@192.0.29
+To press the matter would only trouble our guest.
+
+@192.0.30
+Hm, is that so? I thought it would be a happy match. It cannot be helped.
+
+@192.0.31
+{00ce:"N"} declined the marriage with {00d0:"N"}.
+

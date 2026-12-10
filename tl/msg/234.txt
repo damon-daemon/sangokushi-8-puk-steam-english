@@ -1,0 +1,66 @@
+@234.0.0
+Corps Commander {00ce:"N"}, afterwards
+
+@234.0.1
+In the years up to the unification of China, a great deal happened, in public life and in private.
+
+@234.0.2
+Now that there is peace, I can at last give my thoughts a form.
+
+@234.0.3
+I want to set down my experience in a book, that it may be of some help to later ages.
+
+@234.0.4
+{00ce:"N"} won today's standing by deeds in war.
+
+@234.0.5
+The book will surely be filled with victories and tales of success.
+
+@234.0.6
+Not so. My government had its failures too.
+
+@234.0.7
+I mean to write of those mistakes as well, hiding nothing.
+
+@234.0.8
+For it is just as important to learn from failure.
+
+@234.0.9
+There must be many in the world today who eagerly await such a book.
+
+@234.0.10
+If it can help many people, nothing would make me happier.
+
+@234.0.11
+{00ce:"N"} recorded his government and his campaigns in the book without omission, and did not forget to reflect on his own rule.
+
+@234.0.12
+The old friends who came to celebrate the finished book were full of praise once they had read it.
+
+@234.0.13
+The ruler {00cf:"N"} heard of it and took great interest in the book. After reading it over and over, he summoned {00ce:"N"} to the palace.
+
+@234.0.14
+{055b}, you have written a very fine book.
+
+@234.0.15
+You put me to shame.
+
+@234.0.16
+No need for modesty.
+
+@234.0.17
+What you say is of the highest value for domestic affairs, diplomacy and the art of war.
+
+@234.0.18
+Have copies made at once, and let the officers in the provinces read it.
+
+@234.0.19
+{055b}, you shall be the lecturer and explain its meaning to the Prefects, Tacticians and officers.
+
+@234.0.21
+So the book of {00ce:"N"} became the guide for those who aspired to be statesmen and generals, and many read it closely.
+
+@234.0.22
+And one famous passage of the book passed from mouth to mouth among the people, and was handed down to later ages.
+

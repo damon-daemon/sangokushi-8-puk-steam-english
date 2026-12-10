@@ -1,0 +1,168 @@
+@113.0.0
+View the situation in 224?
+
+@113.0.1
+In the Three Kingdoms era after the Eastern Han, three mighty powers divided China.{R}Wei held the north, half the land.{R}Shu held Sichuan in the southwest.{R}Wu ruled Jiangdong in the southeast.{R}The bloody wars showed no sign of ending. No dynasty united the land, and the age of chaos went on.
+
+@113.0.2
+In the 1st year of Jianxing (223), Liu Bei, Emperor Zhaolie of Shu, died, and his son Liu Chan succeeded him as second emperor.
+
+@113.0.3
+Shu had been routed the year before at the Battle of Yiling and was badly weakened. The young emperor's accession shook it further.
+
+@113.0.4
+Cao Pi, Emperor of Wei, seized the chance. He called on Meng Huo, who had risen in Nanzhong, and Sun Quan of Wu to attack Shu in force.
+
+@113.0.5
+In answer, Zhuge Kongming, Chancellor of Shu, sent defending armies to every front and made ready.
+
+@113.0.6
+Following Zhuge Liang's plans, the armies of Shu drove back Cao Pi's army from the north and Meng Huo's army in Nanzhong.
+
+@113.0.7
+Seeing this, Sun Quan's army withdrew without a fight. So Shu under its new emperor escaped the five-pronged invasion.
+
+@113.0.8
+Zhuge Liang took the chance to set old grudges aside and worked to restore friendship with Wu.
+
+@113.0.9
+Sun Quan, for his part, had come to distrust Cao Pi, an ally who attacked whenever he saw a chance.
+
+@113.0.10
+Persuaded by the Shu envoy Deng Zhi, Sun Quan resolved to ally with Shu, and the two stood together against Wei. The balance of the three kingdoms shifted once more.
+
+@113.0.11
+What!? Sun Quan has made friends with Shu?
+
+@113.0.12
+They say Sun Quan received the Shu envoy Deng Zhi and, in return, sent his envoy Zhang Wen to Shu.
+
+@113.0.13
+Hmph. So Sun Quan means to ally with Liu Chan and attack my Wei?
+
+@113.0.14
+Then let us strike before the two can join against us!
+
+@113.0.15
+Zhang Liao, are the troops at Shouchun ready?
+
+@113.0.16
+Men and horses are ready, but... my corps alone cannot defeat Wu.
+
+@113.0.17
+If we attack Wu, I believe we should strike in one push with a greater force than ever!
+
+@113.0.18
+Mm, well said. Leave only a few troops to hold the front and gather the rest against Wu.
+
+@113.0.19
+All of you, make ready at once.
+
+@113.0.20
+Yes, sire!
+
+@113.0.21
+My lord, if Cao Pi of Wei learns of our alliance with Shu, he will surely attack.
+
+@113.0.22
+We must strengthen the defenses of Jiangdong at once.
+
+@113.0.23
+Mm. Then recall Lu Xun to Jiangdong to guard against Wei.
+
+@113.0.24
+My lord, Lu Xun bears the heavy duty of defending Jingzhou.
+
+@113.0.25
+If you recall Lu Xun to Jiangdong, Cao Pi's army will come in through Jingzhou.
+
+@113.0.26
+True enough. But who besides Lu Xun can stop the great army of Wei?
+
+@113.0.27
+My lord, why do you think so little of the men before you?
+
+@113.0.28
+Give me an army, and I, Xu Sheng, will defeat the army of Wei.
+
+@113.0.29
+Oh? You would take on so heavy a task?
+
+@113.0.30
+Very well! Xu Sheng shall have an army. When Cao Pi comes, drive him back.
+
+@113.0.31
+Yes, my lord! When Cao Pi crosses the river, I will take him alive and bring him to you.
+
+@113.0.32
+Good! Then Lu Xun shall go on defending Jingzhou.
+
+@113.0.33
+Yes, understood.
+
+@113.0.34
+The army of Wei has tried many times to invade our Dongguan, and we have driven it back every time.
+
+@113.0.35
+The fighting ahead will be fierce. Stand together, all of you, and defeat the army of Wei!
+
+@113.0.36
+Yes, my lord!
+
+@113.0.37
+Well done, Deng Zhi! Thanks to you, we are spared an invasion by Wu.
+
+@113.0.38
+I am glad I did not fail Your Majesty's trust.
+
+@113.0.39
+Your Majesty, Wei will surely resent the alliance between Wu and us.
+
+@113.0.40
+The army of Wei may well invade Wu before long.
+
+@113.0.41
+Perhaps. But is that not another state's affair? Need we worry?
+
+@113.0.42
+No. If our ally Wu falls, we lose everything too: without lips, the teeth grow cold.
+
+@113.0.43
+I believe what matters most now is to recover from the defeat at Yiling, slowly rebuild our army,
+
+@113.0.44
+and aid Wu as far as we can.
+
+@113.0.45
+I understand. First let us restore the state's strength and prepare for war!
+
+@113.0.46
+Yes, Your Majesty!
+
+@113.0.47
+Zhuge Liang, a famous strategist? He only runs about. Does he not dare to fight?
+
+@113.0.48
+And Cao Pi is Cao Pi. He spoke of attacking together, then pulled back in a blink.
+
+@113.0.49
+Hmph. Men grown soft in the Central Plains have no stomach for a hard fight, blade to blade.
+
+@113.0.50
+Zhuge Liang avoids battle because his state is weak.
+
+@113.0.51
+Why not use this chance to march on Chengdu and take Shu?
+
+@113.0.52
+Oh, as expected of Zhurong. Good, let me teach those weaklings of the Central Plains what fighting is!
+
+@113.0.53
+But Shu is still stronger than we are. A long war may go against us.
+
+@113.0.54
+Nonsense. Once we reach the Central Plains, its wealth and glory are ours. Enjoy it all you like.
+
+@113.0.55
+The riches they toiled for years to gather, all carried off by us... How pitiful for them! Wahahaha!
+

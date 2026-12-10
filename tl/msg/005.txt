@@ -1,0 +1,606 @@
+@5.0.0
+{00de:"N"}'s {0198} {0197} was killed by {0195}.
+
+@5.1.0
+Will {00de:"N"} take {0195} as a sworn foe?
+
+@5.2.0
+Hateful {0560}! I, {00de:"N"}, will surely avenge my {0198} {0197}!
+
+@5.3.0
+{00de:"N"} took {0195} as a sworn foe.
+
+@5.4.0
+{0197} is dead!? How can that be!?
+
+@5.4.1
+There was still so much I wanted us to do together...
+
+@5.5.0
+Among the defeated officers is {00e0:"N"}, the sworn foe of {00de:"N"}.
+
+@5.6.0
+Ah... my {0198} {0197}... You are avenged at last!
+
+@5.7.0
+{00de:"N"} achieved the personal goal "Defeat the Foe".
+
+@5.8.0
+Even if I kill {0560} now...
+
+@5.8.1
+...my {0198} {0197} will not come back to life.
+
+@5.8.2
+Ah... my {0198} {0197}...
+
+@5.8.3
+Please forgive me...
+
+@5.9.0
+{00de:"N"} pardoned {00e0:"N"} and achieved the personal goal "Defeat the Foe".
+
+@5.10.0
+Even if I kill you now, {055b}...
+
+@5.10.2
+{055b}, from now on you too must do your part in place of the late {0197}.
+
+@5.10.3
+{055b}, from now on, will you assist {0561} together with me?
+
+@5.12.0
+A person named {00e0:"N"} asks to see {00de:"N"}.
+
+@5.12.1
+{00e0:"N"} has come to call on {00de:"N"}.
+
+@5.13.0
+Will {00de:"N"} see {00e0:"N"}?
+
+@5.14.0
+We meet for the first time. My name is Xu Shao; I make my living reading faces.
+
+@5.14.1
+I heard that a remarkable person had lately come to {011e:"N"}.
+
+@5.14.2
+So I came all this way to call on you.
+
+@5.14.3
+It has been a long time. I heard Your Excellency had resigned.
+
+@5.14.4
+I wished to see how you were faring, so I came to call.
+
+@5.15.0
+Lord {00de:"N"}, what do you mean to do from here on?
+
+@5.16.0
+How will {00de:"N"} answer?{R}Go independent and build my own force{R}Take service with some force{R}I have no time for this
+
+@5.17.0
+Independence, is it? Indeed, you have{s}
+
+@5.17.1
+the look of a hero of troubled times.
+
+@5.17.2
+the look of one who will conquer this troubled age.
+
+@5.17.3
+Then let me give Your Excellency some advice!
+
+@5.17.4
+To go independent, you need companions who share your aims.
+
+@5.17.5
+First, you would do well to travel the land and make many true friends.
+
+@5.17.6
+Once you have enough such friends, you can choose "Uprising" in a city and become a wandering army.
+
+@5.18.0
+"Found a Force" was added to {00de:"N"}'s personal goals.
+
+@5.19.0
+Taking service, is it? Indeed, you have{s}
+
+@5.19.1
+the look of an able minister for an ordered age.
+
+@5.19.2
+the look of one fit to assist a king.
+
+@5.19.3
+the look of a born assistant.
+
+@5.19.5
+Rulers often differ in what they look for when choosing men.
+
+@5.19.6
+Some prize fame, some prize connections, and some prize ability.
+
+@5.19.7
+Find out which of these the ruler you wish to serve prizes, and train yourself in it.
+
+@5.19.8
+When you are ready, choose "Serve" in a city of the force you like.
+
+@5.20.0
+Ho ho ho, it seems I have disturbed Your Excellency.
+
+@5.21.0
+The world is wide; perhaps we shall meet again. Farewell.
+
+@5.22.0
+{00de:"N"} achieved the personal goal "Found a Force".
+
+@5.23.0
+{010e:"N"} has come to visit {00de:"N"}.
+
+@5.24.0
+{055b}, today I have a favor to ask of you.
+
+@5.24.1
+I hear that somewhere in this {015e:"N"}{s}
+
+@5.24.2
+there lives in seclusion a great strategist called the Sleeping Dragon.
+
+@5.24.3
+there lives in seclusion a great strategist called the Young Phoenix.
+
+@5.24.4
+there lives in seclusion a strategist known as one of the Two Zhangs.
+
+@5.24.6
+there lives in seclusion a sage said to have the talent to assist a king.
+
+@5.24.7
+there lives in seclusion a great hero known as the Mad Tiger.
+
+@5.24.8
+there lives in seclusion a great hero known as Elai.
+
+@5.24.9
+there lives in seclusion a remarkable hero.
+
+@5.24.10
+there lives in seclusion a remarkable thinker.
+
+@5.24.11
+there lives in seclusion a remarkable talent.
+
+@5.24.12
+The name is "{00e0:"N"}". I want this person to join my force.
+
+@5.25.0
+Lord {00de:"N"}, will you seek out and hire {00e0:"N"} of {015e:"N"}?
+
+@5.26.0
+As you command. I will begin the search for {0561} at once.
+
+@5.27.0
+Then I want to know the outcome in 6 months. I hope you bring good news.
+
+@5.28.0
+Then this time I free you from your other duties. Give yourself wholly to the search.
+
+@5.28.1
+You have 6 months. I hope for good news by then.
+
+@5.29.0
+I am sorry, but I cannot get away just now.
+
+@5.29.1
+I am truly sorry, but I cannot get away just now.
+
+@5.30.0
+Is that so? Very well, never mind then.
+
+@5.31.0
+{055b}, how goes the matter of finding {0561} that I set you?
+
+@5.32.0
+I could not see it done. I am sorry.
+
+@5.32.1
+I could not see it done. I am truly sorry.
+
+@5.33.0
+Oh? It seems this task was a little too hard for you.
+
+@5.33.1
+I will find another chance to hire {0561}.
+
+@5.34.0
+{00de:"N"} failed the personal goal "Hire Talent".
+
+@5.35.0
+{055b}, I have brought {0561}.
+
+@5.36.0
+I will gladly lend you what little strength I have, {055b}.
+
+@5.36.1
+I am honored by your favor. I will offer what little strength I have.
+
+@5.37.0
+Is that so? Splendid. With this we are a tiger that has grown wings.
+
+@5.37.1
+As expected of you, {055b}, to bring our guest so soon. Well done!
+
+@5.38.0
+Is that so? Splendid. With this we are a tiger that has grown wings.
+
+@5.38.1
+You did well. I knew you would not let me down.
+
+@5.39.1
+{055b}, the time limit has passed, but you did well.
+
+@5.40.0
+{00de:"N"} achieved the personal goal "Hire Talent".
+
+@5.42.0
+{055b}, to be frank, I wish to make you a corps commander.
+
+@5.43.0
+But for you to serve as corps commander, {055b}, your Class is not yet high enough.
+
+@5.43.1
+So I hope you will work harder still and reach 3rd Class or above.
+
+@5.44.0
+But for you to serve as corps commander, {055b}, your Fame is not yet high enough.
+
+@5.44.1
+So from now on, work to raise your Fame.
+
+@5.45.0
+But for you to serve as corps commander, {055b}, you lack some battle experience.
+
+@5.45.1
+So I hope you can take {01d7:00000000} cities.
+
+@5.46.0
+Will {00de:"N"} accept the trial for corps commander?
+
+@5.47.0
+Good! I will strive to become a corps commander!
+
+@5.47.1
+I understand. I will strive to become a corps commander.
+
+@5.48.0
+Then I look forward to what you do from here on.
+
+@5.48.1
+When you have enough to show for it, come and see me!
+
+@5.49.0
+"Corps Commander" was added to {00de:"N"}'s personal goals.
+
+@5.50.0
+I am sorry, but high office and rich pay do not interest me. Thank you for the kindness.
+
+@5.50.1
+I am deeply sorry, but high office and rich pay do not interest me. Please forgive me.
+
+@5.51.0
+Is that so? Never mind, then.
+
+@5.52.0
+{055b}, you come at a good time. Are you ready to be a corps commander?
+
+@5.53.0
+Hm. To make you corps commander, {055b}, your Class still seems too low.
+
+@5.53.1
+Come and see me again when you are 3rd Class or above!
+
+@5.54.0
+Hm. To make you corps commander, {055b}, your Fame still seems too low.
+
+@5.54.1
+Come and see me again when your Fame has risen!
+
+@5.55.0
+Hm. To make you corps commander, {055b}, your battle experience is still lacking.
+
+@5.55.1
+Come and see me again when you have taken {01d7:00000000} more cities!
+
+@5.56.0
+{055b}, it seems you now have what it takes to be a corps commander.
+
+@5.56.1
+As promised, from today I appoint you corps commander of {01d7:00000000}.
+
+@5.56.2
+I leave {01d7:00000000} to you.
+
+@5.56.3
+The rise or fall of {01d7:00000000} is now in your hands.
+
+@5.57.0
+{00de:"N"} achieved the personal goal "Corps Commander".
+
+@5.58.1
+But sadly, our force has no corps commander's post for you to fill just now.
+
+@5.58.2
+I am sorry. This time I cannot promote you to corps commander.
+
+@5.58.3
+But I grant you 1000 Gold to make up for it.
+
+@5.58.4
+I hope you will do even better from now on.
+
+@5.59.0
+{00de:"N"} achieved the personal goal, but for other reasons the promotion to corps commander was shelved.
+
+@5.59.1
+In return, a reward of 1000 Gold was received.
+
+@5.60.0
+{00fe:"N"} has come to visit {00de:"N"}.
+
+@5.61.0
+{055b}, to be frank, I wish to make you a Prefect.
+
+@5.62.0
+But for you to serve as Prefect, {055b}, your Class seems too low.
+
+@5.62.1
+So I hope you will work harder still and reach 6th Class or above.
+
+@5.63.0
+But for you to serve as Prefect, {055b}, your WAR seems too low.
+
+@5.63.1
+So from now on, work to raise your WAR.
+
+@5.64.0
+But for you to serve as Prefect, {055b}, your CHA seems too low.
+
+@5.64.1
+So from now on, work to raise your CHA.
+
+@5.65.0
+Will {00de:"N"} accept the trial for Prefect?
+
+@5.66.0
+Good! I will strive to become a Prefect!
+
+@5.66.1
+I understand. I will strive to become a Prefect.
+
+@5.67.1
+When you have enough to show for it, come and see me!
+
+@5.68.0
+"Prefect" was added to {00de:"N"}'s personal goals.
+
+@5.71.0
+{055b}, you come at a good time. Are you ready to be a Prefect? Have you honed what a Prefect needs?
+
+@5.72.0
+Hm. To make you Prefect, {055b}, your Class still seems too low.
+
+@5.72.1
+Come and see me again when you are 6th Class or above!
+
+@5.73.0
+Hm. To make you Prefect, I feel your WAR is still too low.
+
+@5.73.1
+Come and see me again when your WAR is a little higher!
+
+@5.74.0
+Hm. To make you Prefect, I feel your CHA is still too low.
+
+@5.74.1
+Come and see me again when you have raised your CHA!
+
+@5.75.0
+It seems you now have what it takes to be a Prefect.
+
+@5.75.1
+As promised, from today I appoint you Prefect of {01d7:00000000}.
+
+@5.75.3
+How far {01d7:00000000} grows now depends on you.
+
+@5.76.0
+{00de:"N"} achieved the personal goal "Prefect".
+
+@5.77.0
+{055b}, it seems you now have what it takes to be a Prefect.
+
+@5.77.1
+But sadly, there is no fitting city for you to govern just now.
+
+@5.77.2
+I am sorry. This time I cannot promote you to Prefect.
+
+@5.77.3
+But I grant you a reward of 500 Gold and 1 strategy privilege.
+
+@5.77.4
+I hope you will put the privilege to good use and give your all for our force.
+
+@5.78.0
+{00de:"N"} achieved the personal goal, but for other reasons the promotion to Prefect was shelved.
+
+@5.78.1
+In return, a reward of 500 Gold and 1 privilege was received.
+
+@5.78.2
+A privilege is used when proposing a strategy: the proposal is then sure to be accepted.
+
+@5.79.0
+{00ee:"N"} has come to visit {00de:"N"}.
+
+@5.80.0
+{055b}, to be frank, I wish to make you Tactician.
+
+@5.81.0
+But for you to serve as Tactician, {055b}, I fear your Class is too low.
+
+@5.81.1
+So from now on, work harder still and reach 6th Class or above.
+
+@5.82.0
+But for you to serve as Tactician, {055b}, your INT seems too low.
+
+@5.82.1
+So from now on, work harder still and raise your INT.
+
+@5.83.0
+Will {00de:"N"} accept the trial for Tactician?
+
+@5.84.0
+Good! I will strive to become Tactician!
+
+@5.84.1
+I understand. I will strive to become Tactician.
+
+@5.86.0
+"Tactician" was added to {00de:"N"}'s personal goals.
+
+@5.89.0
+{055b}, you come at a good time. Are you ready to be Tactician?
+
+@5.90.0
+Hm. To make you Tactician, {055b}, your Class still seems too low.
+
+@5.91.0
+Hm. To make you Tactician, {055b}, your INT still seems too low.
+
+@5.91.1
+Come and see me again when your INT has risen!
+
+@5.92.0
+{055b}, it seems you now have what it takes to be Tactician.
+
+@5.92.1
+As promised, from today I appoint you Tactician of {01d7:00000000}. I count on you.
+
+@5.93.0
+{00de:"N"} achieved the personal goal "Tactician".
+
+@5.94.1
+But sadly, there is now someone in {011e:"N"} better suited than you to be Tactician.
+
+@5.94.2
+I am sorry. This time I cannot promote you to Tactician.
+
+@5.94.3
+But I grant you a reward of 500 Gold and 1 strategy privilege.
+
+@5.95.0
+{00de:"N"} achieved the personal goal, but for other reasons the promotion to Tactician was shelved.
+
+@5.96.0
+{00de:"N"}'s force goal "Protect the Emperor" was called off.
+
+@5.97.0
+{00de:"N"}'s force goal "Punish the Traitor" was called off.
+
+@5.98.0
+{0195}, the sworn foe of {00de:"N"}, has died: the personal goal "Defeat the Foe" was called off.
+
+@5.99.0
+{00de:"N"}'s personal goal "Found a Force" was called off.
+
+@5.100.0
+{00de:"N"}'s personal goal "Hire Talent" was called off.
+
+@5.101.0
+{00de:"N"}'s personal goal "Corps Commander" was called off.
+
+@5.102.0
+{00de:"N"}'s personal goal "Prefect" was called off.
+
+@5.103.0
+{00de:"N"}'s personal goal "Tactician" was called off.
+
+@5.104.0
+{012e:"N"}'s corps policy "Defeat Force" was called off.
+
+@5.105.0
+{012e:"N"}'s corps policy "Conquer Province" was called off.
+
+@5.106.0
+{011e:"N"}'s city policy "War" was called off.
+
+@5.107.0
+{011e:"N"}'s city policy "Transport" was called off.
+
+@5.108.0
+Gain troops and start an Uprising
+
+@5.109.0
+Kill your foe {01d7:00000000}
+
+@5.110.0
+Hire {01d7:01000000} of {01d7:00000000}
+
+@5.111.0
+Reach 3rd Class
+
+@5.112.0
+Fame 10000 or more
+
+@5.113.0
+Take {01d7:00000000} more cities
+
+@5.114.0
+Conditions met
+
+@5.115.0
+WAR 60 or more
+
+@5.116.0
+CHA 60 or more
+
+@5.117.0
+Reach 6th Class
+
+@5.118.0
+INT 70 or more
+
+@5.119.0
+POL 80 or more
+
+@5.121.0
+Protect the Emperor: rule {01d7:01000000}, home of {01d7:00000000}
+
+@5.122.0
+Punish the Traitor: defeat {01d7:00000000}'s force
+
+@5.123.0
+Coalition: defeat {01d7:00000000}'s force
+
+@5.124.0
+Raise a Force: rise in an empty city
+
+@5.125.0
+Conquest: hold every city
+
+@5.126.0
+Become Emperor: hold 40 cities
+
+@5.127.0
+Become King: hold 25 cities
+
+@5.128.0
+Become Duke: hold 10 cities
+
+@5.129.0
+Become Governor: hold 1 province
+

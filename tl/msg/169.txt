@@ -1,0 +1,42 @@
+@169.0.0
+A smith from the Workshop came to see {00ce:"N"}.
+
+@169.0.1
+With the rise in Tech we have developed the {01d7:00000000}. I have come to report it.
+
+@169.0.2
+Ha ha, very good. But what is a {01d7:00000000}?
+
+@169.0.3
+And what is a {01d7:00000000}?
+
+@169.0.4
+The {01d7:00000000} is a weapon used in battle.
+
+@169.0.6
+Is that so! Well done.
+
+@169.0.7
+Is that so! Very well done.
+
+@169.0.8
+{00ce:"N"}'s force can now use the {01d7:00000000}.
+
+@169.1.0
+Give the old infantry sturdy gear and they are far better fit for battle.
+
+@169.2.0
+Give the old cavalry sturdy gear and they are far better fit for battle.
+
+@169.3.0
+With a ram, even the stoutest gate is easily broken through in a siege.
+
+@169.4.0
+With a catapult, even the strongest wall is easily destroyed.
+
+@169.5.0
+With a siege tower, the soldiers on a wall can be shot however high it is.
+
+@169.6.0
+With a repeating crossbow cart, even the strongest foe falls before its bolts.
+

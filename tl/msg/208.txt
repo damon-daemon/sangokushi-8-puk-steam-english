@@ -1,0 +1,129 @@
+@208.0.0
+When {00ce:"N"} returned home, an old man in ragged clothes had come into the room.
+
+@208.0.1
+Hm, you must be {00ce:"N"}. Pardon the intrusion.
+
+@208.0.2
+Excuse me, but who are you?
+
+@208.0.3
+Ha ha. I am Zuo Ci, styled Yuanfang, a great ascetic.
+
+@208.0.4
+An ascetic? What do you want with me, Master Zuo Ci?
+
+@208.0.5
+Nothing much. You... seem to be rather rich!
+
+@208.0.6
+If you have gold to spare, would you not spend it to learn a skill from me?
+
+@208.0.7
+I will charge you a teaching fee of only 2000. Well?
+
+@208.0.8
+{00ce:"N"},{R}ask Zuo Ci to teach a skill?{R}Accept the lesson{R}Drive him out
+
+@208.0.9
+In that case, please do teach me.
+
+@208.0.10
+Hm. As they say, no skill is ever a burden.
+
+@208.0.11
+Very well, this skill is yours!
+
+@208.0.12
+{00ce:"N"} learned the skill "{01d7:01000000}".
+
+@208.0.13
+Well then, I will collect my fee.
+
+@208.0.14
+{00ce:"N"} lost 3000 gold.
+
+@208.0.15
+!? Did you not say 2000?
+
+@208.0.16
+Come now, you are rich. Do not talk like a miser.
+
+@208.0.17
+Do not worry, I will put this money to good use. Well then, farewell.
+
+@208.0.18
+Then I will collect my fee.
+
+@208.0.19
+{00ce:"N"} lost 2000 gold.
+
+@208.0.20
+Heh heh. Earning a little money is easy as can be!
+
+@208.0.21
+Which rich man's house shall I visit next? Well, farewell.
+
+@208.0.22
+After {00ce:"N"} returned home, an old man who looked familiar came into the room.
+
+@208.0.23
+Ah, {00ce:"N"}. You look lively enough.
+
+@208.0.24
+Oh my! If it isn't Master Zuo Ci. What brings you here today?
+
+@208.0.25
+Hm. You are this old man's prize pupil.
+
+@208.0.26
+You seem well off, so let me teach you a skill, for a fee!
+
+@208.0.27
+I have lowered the fee to 2000. Well?
+
+@208.0.28
+{00ce:"N"},{R}ask Zuo Ci to teach a skill?{R}Accept the lesson{R}Send him off
+
+@208.0.29
+I am sorry to trouble you so. Please do teach me!
+
+@208.0.30
+Now, now. No need for ceremony between master and pupil.
+
+@208.0.31
+Well then, I will teach you this skill!
+
+@208.0.32
+{00ce:"N"} learned the skill "{01d7:01000000}".
+
+@208.0.33
+I do not mean to rely on the power of immortals. Be off with you!
+
+@208.0.34
+Hm, how mean-spirited. Never mind.
+
+@208.0.35
+Still, I came all this way. You should at least give me some wine money!
+
+@208.0.36
+{00ce:"N"} lost 100 gold.
+
+@208.0.37
+Heh heh. How about a drink? Farewell, {00ce:"N"}.
+
+@208.0.38
+I need no more skills for now. Please go!
+
+@208.0.39
+Ah, all my trouble for nothing. Never mind.
+
+@208.0.40
+Still, I came all this way to see you. You should at least give me some wine money!
+
+@208.0.41
+{00ce:"N"} lost 100 gold.
+
+@208.0.42
+Heh heh. Then off for a drink! Farewell, {00ce:"N"}.
+

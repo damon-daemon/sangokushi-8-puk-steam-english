@@ -1,0 +1,639 @@
+@3.0.0
+No strategy points.
+
+@3.1.0
+No officer can do this.
+
+@3.2.0
+Needs {01d7:00000000} AP.
+
+@3.3.0
+{010e:"N"} needs {01d7:00000000} AP.
+
+@3.4.0
+All need {01d7:00000000} AP.
+
+@3.5.0
+Already done.
+
+@3.6.0
+{010e:"N"} is already done.
+
+@3.7.0
+Some officers are already done.
+
+@3.8.0
+No items.
+
+@3.9.0
+No items to sell.
+
+@3.10.0
+No officer to reward.
+
+@3.11.0
+No officer to confiscate from.
+
+@3.12.0
+No officer to appoint.
+
+@3.13.0
+No officers: cannot form a wandering army.
+
+@3.14.0
+No target officer.
+
+@3.15.0
+Needs {01d7:00000000} Money.
+
+@3.16.0
+Needs at least {01d7:00000000} Money.
+
+@3.17.0
+No Money.
+
+@3.18.0
+Money is at the maximum.
+
+@3.19.0
+The merchant sells no items this month.
+
+@3.20.0
+All Tactics are at maximum skill.
+
+@3.21.0
+All abilities are at the maximum.
+
+@3.22.0
+Use your privilege?
+
+@3.23.0
+You already have info on every city.
+
+@3.24.0
+Needs at least 100 Gold.
+
+@3.25.0
+Needs 1000 Gold.
+
+@3.26.0
+No Gold.
+
+@3.27.0
+Gold is at the maximum.
+
+@3.28.0
+Needs at least {01d7:00000000} Food.
+
+@3.29.0
+No Food.
+
+@3.30.0
+Food is at the maximum.
+
+@3.31.0
+No Soldiers.
+
+@3.32.0
+Soldiers are at the maximum.
+
+@3.33.0
+Nothing to give.
+
+@3.34.0
+Choose Gold, Food or Soldiers to send.
+
+@3.35.0
+No target force.
+
+@3.36.0
+No Prefect can be made corps commander.
+
+@3.37.0
+You rule only 1 city.
+
+@3.38.0
+No city to move to.
+
+@3.39.0
+No city to transport to.
+
+@3.40.0
+No city to march on.
+
+@3.41.0
+No city to capture.
+
+@3.42.0
+No merchant.
+
+@3.43.0
+Already conscripted.
+
+@3.44.0
+Population is under 50000.
+
+@3.45.0
+Wandering armies are at the limit of 10.
+
+@3.46.0
+Cannot rise without an empty city.
+
+@3.47.0
+No other forces.
+
+@3.48.0
+No city next to {01d7:00000000} can be asked.
+
+@3.49.0
+No target to annex.
+
+@3.50.0
+No force to ally with.
+
+@3.51.0
+Alliance terms are already at the maximum.
+
+@3.52.0
+No allied force.
+
+@3.53.0
+Already in a coalition.
+
+@3.54.0
+No force can be the target.
+
+@3.55.0
+Calling a coalition needs at least 3 forces.
+
+@3.56.0
+No coalition to join.
+
+@3.57.0
+No city to spy on.
+
+@3.58.0
+No target city.
+
+@3.59.0
+Cannot take office in an empty city.
+
+@3.60.0
+Land is at the maximum.
+
+@3.61.0
+Commerce is at the maximum.
+
+@3.62.0
+Safety is at the maximum.
+
+@3.63.0
+Tech is at the maximum.
+
+@3.64.0
+Defense is at the maximum.
+
+@3.65.0
+No bandits.
+
+@3.66.0
+Bandits appear.
+
+@3.67.0
+No Personnel command available.
+
+@3.68.0
+No Personnel command to propose.
+
+@3.69.0
+No Military command available.
+
+@3.70.0
+No Military command to propose.
+
+@3.71.0
+No Diplomacy command available.
+
+@3.72.0
+No Diplomacy command to propose.
+
+@3.73.0
+No Plot command available.
+
+@3.74.0
+No Plot command to propose.
+
+@3.75.0
+No Palace command available.
+
+@3.76.0
+No Farm command available.
+
+@3.77.0
+No Market command available.
+
+@3.78.0
+No Guard Post command available.
+
+@3.79.0
+No Workshop command available.
+
+@3.80.0
+No Barracks command available.
+
+@3.81.0
+No Tavern command available.
+
+@3.82.0
+No Inn command available.
+
+@3.83.0
+No Gate command available.
+
+@3.84.0
+No Personal command available.
+
+@3.85.0
+{00df:"N"}'s Fame rose by {01d7:00000000}.
+
+@3.86.0
+{00df:"N"}'s Fame and Deeds rose by {01d7:00000000}.
+
+@3.87.0
+{00de:"N"}'s Fame rose by {01d7:00000000}.
+
+@3.88.0
+{00de:"N"}'s Fame and Deeds rose by {01d7:00000000}.
+
+@3.89.0
+{00ee:"N"}'s Fame rose by {01d7:00000000}.
+
+@3.90.0
+{00ee:"N"}'s Fame and Deeds rose by {01d7:00000000}.
+
+@3.91.0
+{00df:"N"} and {00e0:"N"} are now {01d7:00000000}{01d7:01000000}.
+
+@3.92.0
+{01d7:00000000} and {01d7:01000000} are now {01d7:02000000}{01d7:03000000}.
+
+@3.93.0
+{00df:"N"}'s {01d7:00000000} skill level is now {01d7:01000000} ({01d7:02000000}).
+
+@3.94.0
+{00df:"N"}'s Money is now {00df:"KIN"} ({01d7:00000000}).
+
+@3.95.0
+{00df:"N"}'s WAR XP is now {01d7:00000000} ({01d7:01000000}).
+
+@3.96.0
+{00df:"N"}'s WAR is now {01d7:00000000} ({01d7:01000000}).
+
+@3.97.0
+{00df:"N"}'s INT XP is now {01d7:00000000} ({01d7:01000000}).
+
+@3.98.0
+{00df:"N"}'s INT is now {01d7:00000000} ({01d7:01000000}).
+
+@3.99.0
+{00df:"N"}'s POL XP is now {01d7:00000000} ({01d7:01000000}).
+
+@3.100.0
+{00df:"N"}'s POL is now {01d7:00000000} ({01d7:01000000}).
+
+@3.101.0
+{00df:"N"}'s CHA XP is now {01d7:00000000} ({01d7:01000000}).
+
+@3.102.0
+{00df:"N"}'s CHA is now {01d7:00000000} ({01d7:01000000}).
+
+@3.103.0
+{00e0:"N"}'s Loyalty is now {01d7:00000000} ({01d7:01000000}).
+
+@3.104.0
+{011e:"N"}'s {01d7:00000000} is now {01d7:01000000} ({01d7:02000000}).
+
+@3.105.0
+{0120:"N"}'s {01d7:00000000} is now {01d7:01000000} ({01d7:02000000}).
+
+@3.106.0
+Friendship with {01d7:02000000} is now {01d7:00000000} ({01d7:01000000}).
+
+@3.107.0
+Friendship between {010e:"N"} and {0110:"N"} is now {01d7:00000000} ({01d7:01000000}).
+
+@3.108.0
+The Coalition against {014e:"N"} has formed: Friendship among its members has risen.
+
+@3.109.0
+The members of the Coalition against {014e:"N"} lost Friendship with {014e:"N"}.
+
+@3.110.0
+The members of the Coalition against {014e:"N"} gained Friendship with {010e:"N"}.
+
+@3.111.0
+The members of the Coalition against {014e:"N"} lost Friendship with {010e:"N"}.
+
+@3.112.0
+Friendship between {010e:"N"} and {014e:"N"} is now {01d7:00000000} ({01d7:01000000}).
+
+@3.113.0
+Friendship between {0110:"N"} and {014e:"N"} is now {01d7:00000000} ({01d7:01000000}).
+
+@3.114.0
+Friendship between {010e:"N"} and {01d7:02000000} is now {01d7:00000000} ({01d7:01000000}).
+
+@3.115.0
+The forces that refused to join the coalition lost Friendship with {010e:"N"}.
+
+@3.116.0
+The forces that refused to join the coalition gained Friendship with {014e:"N"}.
+
+@3.117.0
+{010e:"N"}'s {01d7:00000000} is now {01d7:01000000} ({01d7:02000000}).
+
+@3.118.0
+As expected of you, {055b}. A masterly reading. I count on you again.
+
+@3.118.1
+Just as you foresaw, {055b}. Well done.
+
+@3.119.0
+You read it exactly, {055b}. I count on you again.
+
+@3.120.0
+Forgive me. You had it right, {055b}.
+
+@3.120.1
+It went just as you said, {055b}. I am put to shame.
+
+@3.120.2
+From now on I will not let your words pass me by.
+
+@3.121.0
+Hm. I never thought you could misjudge, {055b}. It seems I cannot rely on you.
+
+@3.121.1
+{055b}, it seems you were wrong this time.
+
+@3.121.2
+Hm. I never thought you could misjudge, {055b}.
+
+@3.121.4
+Hm. So even you can misjudge, {055b}...
+
+@3.121.6
+I trusted you greatly, but this time you have let me down.
+
+@3.121.7
+I hope this will not happen again.
+
+@3.122.4
+Hm. So even you can be wrong, {055b}...
+
+@3.123.0
+{055b}, it is well that I did not take your advice, or the chance would have been lost.
+
+@3.123.2
+Too much caution does no good either, it seems!
+
+@3.124.0
+Unsaved progress will be lost.{R}Load anyway?
+
+@3.125.0
+Cannot load the game.
+
+@3.126.0
+Unsaved progress will be lost.{R}Return to the title screen?
+
+@3.127.0
+Return to the title screen?
+
+@3.128.0
+Unsaved progress will be lost.{R}Quit the game?
+
+@3.129.0
+Quit the game?
+
+@3.130.0
+Quit the game.{R}Choose how to go on.{R}Quit the game{R}Give {00de:"N"} to the computer{R}Give all officers to the computer{R}Continue
+
+@3.131.0
+Give {00de:"N"} to the computer?
+
+@3.132.0
+Give all officers to the computer?
+
+@3.133.0
+Quit the game.{R}Choose how to go on.{R}Quit the game{R}Give {00de:"N"} to the computer{R}Continue
+
+@3.134.0
+{010e:"N"}'s army{R}Council of {011e:"N"}
+
+@3.136.0
+Then let us begin the Council.
+
+@3.136.1
+Then let us begin this season's Council.
+
+@3.137.0
+Our force is in the Coalition against {014e:"N"}.
+
+@3.138.0
+{01d7:00000000} our force is allied with {01d7:01000000}.
+
+@3.139.0
+Our city's policy now is to take {01d7:00000000}. Are there any opinions?
+
+@3.139.1
+Our city's policy now is to take {01d7:00000000}. If you have something to say, say it!
+
+@3.140.0
+Our city's policy now is to transport to {01d7:00000000}. Are there any opinions?
+
+@3.140.1
+Our city's policy now is to transport to {01d7:00000000}. If you have something to say, say it!
+
+@3.141.0
+Our city's policy now is to build up domestic affairs, but first let us settle our strategy.
+
+@3.141.1
+Are there any opinions?
+
+@3.141.3
+If you have something to say, say it!
+
+@3.142.0
+Our city's policy is not yet decided. Are there any opinions?
+
+@3.142.1
+Our city's policy is not yet decided. If you have something to say, say it!
+
+@3.142.4
+This city is now left entirely to us. Are there any opinions?
+
+@3.142.5
+This city is now left entirely to us. If you have something to say, say it!
+
+@3.143.0
+Then let us decide the strategy. Are there any opinions?
+
+@3.143.1
+Then let us decide our army's strategy. Are there any opinions?
+
+@3.143.2
+Come, let us talk strategy. If you have something to say, say it!
+
+@3.143.3
+Then let us decide our army's strategy. If you have something to say, say it!
+
+@3.144.0
+Lord {00de:"N"}, please decide the strategy.
+
+@3.145.0
+Lord {00de:"N"}, please decide the strategy to propose.
+
+@3.146.0
+End the strategy?
+
+@3.147.0
+End the strategy proposals?
+
+@3.148.0
+Next, let us assign each one's duties.
+
+@3.149.0
+With that, the Council is over.
+
+@3.150.0
+Dismissed.
+
+@3.151.0
+{015d:"N"} - {011f:"N"}
+
+@3.152.0
+Lord {00de:"N"}, please decide this month's actions.
+
+@3.153.0
+End this month's actions.{R}Rest?
+
+@3.154.0
+End this month's actions.{R}Serve at the palace next month{R}Do not serve at the palace next month{R}Cancel
+
+@3.155.0
+Return to {01d7:00000000} and end this month's actions.{R}Rest?
+
+@3.156.0
+Return to {01d7:00000000} and end this month's actions.{R}Serve at the palace next month{R}Do not serve at the palace next month{R}Cancel
+
+@3.157.0
+On success, deals heavy damage to the enemy.
+
+@3.158.0
+On success, damages the enemy repeatedly.
+
+@3.159.0
+On success, confuses the enemy and deals damage.
+
+@3.160.0
+On success, panics the enemy and deals damage.
+
+@3.161.0
+On success, panics the enemy and deals heavy damage.
+
+@3.162.0
+On success, confuses the enemy and deals heavy damage.
+
+@3.163.0
+On success, sets fire to the target of the shot.
+
+@3.165.0
+On success, shoots the enemy repeatedly.
+
+@3.166.0
+On success, confuses the enemy and deals heavy damage.
+
+@3.167.0
+On success, confuses enemies aboard ship in a naval battle.
+
+@3.168.0
+On success, sets fire to the enemy camp.
+
+@3.171.0
+On success, deals heavy damage to the enemy city.
+
+@3.172.0
+Left-click to tuck the city info panel away at the top.
+
+@3.173.0
+Left-click to pin the city info panel.
+
+@3.174.0
+Lord {00de:"N"}, quit the game?
+
+@3.175.0
+{01d7:01000000}'s Fame rose by {01d7:00000000}.
+
+@3.176.0
+{01d7:01000000}'s Deeds rose by {01d7:00000000}.
+
+@3.177.0
+{01d7:01000000}'s Fame and Deeds rose by {01d7:00000000}.
+
+@3.179.0
+The target city is now ours, so the city policy of {0120:"N"} ({0110:"N"}'s army) became Delegate.
+
+@3.180.0
+The target city now belongs to an ally, so the city policy of {0120:"N"} ({0110:"N"}'s army) became Delegate.
+
+@3.181.0
+The target city now belongs to a coalition member, so the city policy of {0120:"N"} ({0110:"N"}'s army) became Delegate.
+
+@3.182.0
+Transport to the target city is no longer possible, so the city policy of {0120:"N"} ({0110:"N"}'s army) became Delegate.
+
+@3.183.0
+The force to be defeated has fallen, so the corps policy of {0130:"N"} ({0110:"N"}'s army) became Delegate.
+
+@3.184.0
+The force to be defeated is now an ally, so the corps policy of {0130:"N"} ({0110:"N"}'s army) became Delegate.
+
+@3.185.0
+The force to be defeated is now a coalition member, so the corps policy of {0130:"N"} ({0110:"N"}'s army) became Delegate.
+
+@3.186.0
+The target province's capital was occupied, so the corps policy of {0130:"N"} ({0110:"N"}'s army) became Delegate.
+
+@3.187.0
+The target province has a city that cannot be captured, so the corps policy of {0130:"N"} ({0110:"N"}'s army) became Delegate.
+
+@3.188.0
+So you are {0114:"N"}? I shall rely on you from now on.
+
+@3.188.1
+{0114:"N"}, the fate of the Han is in your hands.
+
+@3.188.2
+{0114:"N"}, you must bring peace to this troubled age without delay.
+
+@3.189.0
+{0114:"N"} is now the protector of {01d7:00000000}.
+
+@3.190.0
+P-please, spare my life.
+
+@3.190.1
+So the fortune of the Han ends here...
+
+@3.190.2
+To think the Han should perish in my hands...
+
+@3.191.0
+{0114:"N"} banished {01d7:00000000}, and the Han dynasty came to its end.
+
+@3.192.0
+{01d7:00000000} and {01d7:01000000} became colleagues, so their feud is over.
+
+@3.193.0
+Please click the mouse.
+

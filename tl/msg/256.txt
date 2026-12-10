@@ -1,0 +1,132 @@
+@256.0.0
+Prefect {00ce:"N"}, afterwards
+
+@256.0.1
+You wish to resign your office? Why?
+
+@256.0.2
+In an age of peace, my task is done.
+
+@256.0.3
+I wish to leave office and enjoy a new life.
+
+@256.0.4
+I had hoped you would go on working to build the state, {055b}.
+
+@256.0.5
+If anything about your present post displeases you, say so freely.
+
+@256.0.6
+I am glad that in the years of chaos I gave my all to solving every kind of hard problem.
+
+@256.0.7
+But the work from now on is only a matter of settling petty trifles. It means nothing to me.
+
+@256.0.8
+There is nothing left that needs me to do it.
+
+@256.0.9
+...Is that so?
+
+@256.0.10
+But there are still things that only you can do. Will you not reconsider?
+
+@256.0.11
+I beg you, whatever else, grant me this...
+
+@256.0.12
+On hearing that an envoy had come, {00ce:"N"} understood the purpose at once.
+
+@256.0.13
+{00ce:"N"}, please read the imperial edict.
+
+@256.0.14
+I bear you no ill will, but I do not wish to read it.
+
+@256.0.15
+Then I cannot fulfill my task as envoy.
+
+@256.0.16
+Please, I beg of you!
+
+@256.0.17
+I am grateful for His Majesty's kindness.
+
+@256.0.18
+But please tell His Majesty that my mind will not change.
+
+@256.0.20
+{055b}...!
+
+@256.0.21
+That Your Majesty should come in person... I am overwhelmed by the honor.
+
+@256.0.22
+Had you listened to me, I would not have needed to come here.
+
+@256.0.23
+I am deeply sorry.
+
+@256.0.24
+What do you intend to do?
+
+@256.0.25
+I have not yet decided. I mean to read, talk with the people, and slowly seek my path ahead.
+
+@256.0.26
+Will you not lend your strength for the growth of the nation?
+
+@256.0.27
+In a time of peace, there is no duty left for me to fulfill as Prefect.
+
+@256.0.28
+I would rather enjoy a new life as my heart leads me.
+
+@256.0.29
+It would be far too great a waste to leave you buried among the common folk.
+
+@256.0.30
+I shall grant you a post in which you can use your abilities to the full.
+
+@256.0.31
+{055b}, I appoint you corps commander and grant you lands to command.
+
+@256.0.32
+C-corps commander! What merit or virtue have I, to be given such a post...
+
+@256.0.33
+Is there still something that displeases you?
+
+@256.0.34
+I would not dare. Held in such high regard, I can only obey!
+
+@256.0.35
+All the lands around {011e:"N"} are yours to govern.
+
+@256.0.36
+I am sure you will prove equal to it.
+
+@256.0.37
+I will give my all to the duties of corps commander, that I may not disgrace Your Majesty's command.
+
+@256.0.38
+Good, good. Well said.
+
+@256.0.39
+I look to you for still greater efforts from now on.
+
+@256.0.41
+I, {00ce:"N"}, take up the post of corps commander from today.
+
+@256.0.42
+For the lasting prosperity of the nation, I will give my all together with you.
+
+@256.0.43
+I count on you all.
+
+@256.0.44
+Appointed corps commander, {00ce:"N"} took a new step forward.
+
+@256.0.45
+In time {00ce:"N"} made those lands the foremost in the country, an achievement still fondly told in later ages.
+

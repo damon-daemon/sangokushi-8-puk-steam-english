@@ -1,0 +1,459 @@
+@286.0.1
+The one I wish to introduce is this young lady.
+
+@286.0.3
+{055b}, the one I wish to introduce is this young lady.
+
+@286.0.15
+The one I wish to introduce is this person.
+
+@286.0.17
+{055b}, the one I wish to introduce is this person.
+
+@286.0.22
+The one I wish to introduce is this gentleman.
+
+@286.0.24
+{055b}, the one I wish to introduce is this gentleman.
+
+@286.0.28
+A pleasure to meet you. I am {00d0:"N"}.
+
+@286.0.29
+I have long known the name of {00ce:"N"}; {00cf:"N"} has often spoken of you.
+
+@286.0.32
+I am surprised that you have such a friend, {055b}.
+
+@286.0.33
+I never thought you had so beautiful a friend, {055b}.
+
+@286.0.35
+I never knew you had such a friend, {055b}.
+
+@286.0.38
+No, in truth this young lady is the daughter of a late friend; I took her in.
+
+@286.0.39
+I taught her a little of the martial arts, but I never thought she would be so taken with them.
+
+@286.0.40
+Ever since, she has trained day and night. I do not know what to do with her.
+
+@286.0.41
+As you can see, she is gentle by nature, and everyone around here speaks well of her.
+
+@286.0.42
+Yet somehow heaven has not granted her a good match. The poor girl.
+
+@286.0.43
+I taught her to read a little, and to my surprise she became wholly taken with learning.
+
+@286.0.44
+She says she does not want to marry and shuts herself in the study every day.
+
+@286.0.45
+No, in truth this young lady is the daughter of a friend of mine.
+
+@286.0.46
+I taught her a little of the martial arts, and I never thought she would be so taken with them.
+
+@286.0.47
+Since then, she has trained day and night. I do not know what to do with her.
+
+@286.0.50
+She has loved books since she was small and is wholly taken with learning.
+
+@286.0.51
+She is of an age to marry, yet she only shuts herself in the study.
+
+@286.0.52
+Yes, this young lady is the daughter of a late friend.
+
+@286.0.53
+I took her in.
+
+@286.0.54
+I taught her a little of the martial arts, and she became wholly taken with them.
+
+@286.0.59
+She says she does not want to marry and hides in the study every day.
+
+@286.0.60
+Yes, this girl is the daughter of a friend of mine.
+
+@286.0.62
+Since then, she has trained night and day. I do not know what to do with her.
+
+@286.0.70
+As you can see, she is gentle by nature, and people around here speak well of her.
+
+@286.0.72
+I taught her to read a little, and she became wholly taken with learning.
+
+@286.0.73
+She says she does not want to marry and hides in the study all day.
+
+@286.0.74
+No, in truth this young lady is the daughter of a late friend of mine.
+
+@286.0.79
+She has loved books since she was small, and she is wholly taken with learning.
+
+@286.0.81
+No, in truth this young lady is the daughter of a late friend.
+
+@286.0.88
+She refuses every proposal and will not leave the study. I do not know what to do with her.
+
+@286.0.89
+No, this girl is the daughter of a friend of mine.
+
+@286.0.92
+As you can see, she is gentle, and everyone around here speaks well of her.
+
+@286.0.96
+No, this girl is the daughter of a late friend; I took her in.
+
+@286.0.99
+She is gentle by nature, too, and people around here speak well of her.
+
+@286.0.101
+I taught her to read a little, and to my surprise she became wholly taken with learning...
+
+@286.0.102
+She refuses every proposal and locks herself in the study. I do not know what to do with her.
+
+@286.0.110
+No, this girl is the daughter of a late friend.
+
+@286.0.111
+I took her in myself.
+
+@286.0.125
+He was the heir of a rich merchant.
+
+@286.0.126
+But he hated the family trade and left home. Since then he and I have been friends who practice the sword together.
+
+@286.0.127
+He does nothing but practice the sword from dawn to dusk. I do not know what to do with him.
+
+@286.0.128
+But he hated the family trade and left home. Since then he and I have been friends who study the Book of Changes together.
+
+@286.0.129
+I hear he likes to call himself a wandering poet, and tells fortunes when the mood takes him.
+
+@286.0.130
+This gentleman was the heir of a rich merchant.
+
+@286.0.140
+This man was the heir of a rich merchant.
+
+@286.0.145
+This man was once the heir of a rich merchant.
+
+@286.0.155
+{00cf:"N"}, when you put it that way, I sound like some sort of oddity.
+
+@286.0.156
+Ah, {00cf:"N"}...
+
+@286.0.157
+Surely there is no need to tell {00ce:"N"} such things?
+
+@286.0.158
+{00cf:"N"}, is there really any need to tell {00ce:"N"} such things?
+
+@286.0.159
+Oh my!
+
+@286.0.160
+Such skill in the martial arts is most reassuring.
+
+@286.0.161
+Oh my! Such beauty.
+
+@286.0.162
+It would set any man's heart pounding.
+
+@286.0.164
+To devote oneself to learning in such troubled times is truly admirable.
+
+@286.0.166
+Oh my! In an age such as this...
+
+@286.0.167
+To choose the way of arms shows how high {0561}'s aspirations are.
+
+@286.0.168
+Oh my! To travel the land and broaden one's mind in an age such as this...
+
+@286.0.169
+It shows how high {0561}'s aspirations are.
+
+@286.0.170
+You flatter me. I truly do not deserve it.
+
+@286.0.171
+Hm, your insight is out of the ordinary indeed, {055b}.
+
+@286.0.172
+All things can be arranged.{s}
+
+@286.0.173
+Perhaps this, too, is a kind of fate.{s}
+
+@286.0.174
+{055b}, will you not take this young lady as your wife?
+
+@286.0.175
+Hm, your insight is indeed out of the ordinary, {055b}.
+
+@286.0.178
+{055b}, will you not take this girl as your wife?
+
+@286.0.188
+All things can be arranged. {055b}, will you not take this young lady as your wife?
+
+@286.0.193
+{055b}, you and {0561} look truly well matched standing side by side.
+
+@286.0.194
+I believe this is a match made by heaven.
+
+@286.0.195
+Why not take this chance and become husband and wife?
+
+@286.0.198
+Why not become husband and wife here and now?
+
+@286.0.199
+My, {055b}, you and {0561} look truly well matched standing side by side.
+
+@286.0.202
+{055b}, standing side by side, you and {0561} look truly well matched.
+
+@286.0.207
+Why not become husband and wife?
+
+@286.0.208
+{055b}, you and {0561} look truly well matched, standing side by side.
+
+@286.0.211
+What merit have I, that I should take {0561} as my wife?
+
+@286.0.212
+{00cf:"N"}!? Please do not say such embarrassing things.
+
+@286.0.213
+Even if I could serve the young master, I would only be in his way!
+
+@286.0.214
+What? {0561} as my husband?
+
+@286.0.215
+{00cf:"N"}!? Please stop saying such embarrassing things.
+
+@286.0.216
+A man without a single merit like me is not fit to be {00ce:"N"}'s husband.
+
+@286.0.217
+An idler like me is not fit to be {00ce:"N"}'s husband.
+
+@286.0.218
+To marry one of the realm's great names like you, {055b}, would be the best thing for her.
+
+@286.0.219
+She will surely be a fine support to you. What do you say?
+
+@286.0.220
+She is just the one to support one of the realm's great names such as {0561}.
+
+@286.0.221
+{055b}, will you accept this match?
+
+@286.0.226
+To marry one of the realm's great names like you, {055b}, would be the best thing for her.
+
+@286.0.230
+To be at the side of one of the realm's great names like you, {055b}, would be the best thing for her, too.
+
+@286.0.234
+You know a warrior's heart well, so you are the one to support one of the realm's great names such as {0561}.
+
+@286.0.235
+You should put your learning to use for one of the realm's great names such as {0561}.
+
+@286.0.240
+{00ce:"N"}, will you take {00d0:"N"} as your wife?
+
+@286.0.241
+{00ce:"N"}, will you marry {00d0:"N"}?
+
+@286.0.242
+I could wish for nothing better, if only {0561} agrees too.
+
+@286.0.243
+Would {0561} agree?
+
+@286.0.244
+If you will stay by my side, I will protect you all my life.
+
+@286.0.245
+Ever since I heard about Master {00ce:"N"}...
+
+@286.0.246
+I have been looking forward to the day we would meet.
+
+@286.0.247
+I cannot thank {00cf:"N"} enough for introducing me to Master {00ce:"N"}.
+
+@286.0.248
+I, too, wish to serve the country loyally together with {00ce:"N"}.
+
+@286.0.249
+I hardly dare... Do you truly think me suitable?
+
+@286.0.250
+{00d0:"N"},{s}
+
+@286.0.251
+you understand a warrior's heart better than anyone.
+
+@286.0.252
+you have the power to put others at ease.
+
+@286.0.253
+you know politics as well.
+
+@286.0.254
+You will surely be a fine support to {0561}.{s}
+
+@286.0.255
+You will surely be a help to {0561}.{s}
+
+@286.0.256
+Have faith in yourself.
+
+@286.0.261
+You will surely be a fine support to {0561}. Have faith in yourself.
+
+@286.0.270
+you understand better than anyone.
+
+@286.0.272
+you know politics.
+
+@286.0.279
+You will surely be a help to {0561}. Have faith in yourself.
+
+@286.0.284
+You will surely be of help to {0561}.{s}
+
+@286.0.287
+Yes... Then please be kind to my unworthy self.
+
+@286.0.288
+I, too, would gladly spend my whole life with this man.
+
+@286.0.289
+But {0561} has set his heart on the way of arms...
+
+@286.0.290
+I wonder what {0561} thinks?
+
+@286.0.291
+But {0561} loves his freedom...
+
+@286.0.293
+What do you think, {055b}?
+
+@286.0.294
+Lady {00ce:"N"}...
+
+@286.0.295
+For a nobody like me to be held in such regard is more than I deserve.
+
+@286.0.296
+I have traveled through every land, and there is no other woman under heaven like Lady {00ce:"N"}.
+
+@286.0.297
+I could wish for nothing better. I humbly accept this match.
+
+@286.0.298
+No time to lose: let us choose a lucky day for the wedding. Ah, how wonderful.
+
+@286.0.299
+No time to lose: let us choose a lucky day for the wedding.
+
+@286.0.300
+{055b}, I leave {00d0:"N"} in your care.
+
+@286.0.301
+No time to lose. Let us choose a lucky day for the wedding.
+
+@286.0.302
+I shall be the matchmaker, since I am here.
+
+@286.0.313
+No time to lose: let us choose a lucky day for the wedding. How wonderful.
+
+@286.0.315
+{055b}, may you and {0561} grow old together.
+
+@286.0.320
+{055b}, I wish you happiness forever.
+
+@286.0.340
+{055b}, may you and {0561} be happy forever.
+
+@286.0.343
+Well then, let us choose a lucky day for the wedding. Ah, wonderful.
+
+@286.0.344
+Well then, let us choose a lucky day for the wedding.
+
+@286.0.347
+I shall be the matchmaker.
+
+@286.0.348
+Well then, let us choose a lucky day for the wedding. Wonderful.
+
+@286.0.360
+{00d0:"N"} became {00ce:"N"}'s husband.
+
+@286.0.362
+Later, a grand wedding was held.
+
+@286.0.363
+Thank you for your kindness, but I do not wish to start a family yet.
+
+@286.0.364
+{0561} will surely find a better husband than me.
+
+@286.0.370
+{0561} will surely find a better wife than me.
+
+@286.0.371
+Thank you for your kindness, but I do not wish to marry yet.
+
+@286.0.375
+{00cf:"N"}, I do not wish to marry yet.
+
+@286.0.376
+I am grateful for your kindness all the same.
+
+@286.0.379
+I see... I thought it a good match. A pity.
+
+@286.0.380
+I see. I thought it a good match. A pity.
+
+@286.0.383
+Oh, I see... I thought it a good match. A pity.
+
+@286.0.391
+{00ce:"N"} declined the marriage with {00d0:"N"}.
+

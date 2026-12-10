@@ -1,0 +1,171 @@
+@204.0.0
+A month has passed since Diao Chan was sent to Dong Zhuo's mansion, and Lu Bu has been sullen every day.
+
+@204.0.1
+He thought of storming the mansion to take her back, but gave it up for fear that she might be hurt.
+
+@204.0.2
+Then one day Lu Bu had occasion to visit Dong Zhuo's mansion, and secretly went looking for Diao Chan.
+
+@204.0.3
+A month after Dong Zhuo took Diao Chan in, Lu Bu came to Dong Zhuo's mansion.
+
+@204.0.4
+Too impatient to call on Dong Zhuo first, he searched the mansion and burst into one of the rooms.
+
+@204.0.5
+...Fengxian!
+
+@204.0.6
+Diao Chan, so this is where you were! How I have missed you!
+
+@204.0.7
+...Fengxian, please forgive me.
+
+@204.0.8
+And please, forget me!
+
+@204.0.9
+What nonsense is this! Have you grown tired of me?
+
+@204.0.10
+How could I? How could I ever forget you, Fengxian!
+
+@204.0.11
+Do you know how I have longed to see you this past month?
+
+@204.0.12
+But as I am now, I have no right to long for you.
+
+@204.0.13
+I have borne this shame and lived on only to tell you I am sorry.
+
+@204.0.14
+Today that wish is granted. I hope for nothing more.
+
+@204.0.15
+Please do not think of me. Find a woman more worthy of you, General!
+
+@204.0.16
+Diao Chan...
+
+@204.0.17
+I meant to take you away by force, whatever it took, but I feared you would be hurt and could not do it.
+
+@204.0.18
+But my mind is made up. I will get you out of here, even if I must kill Dong Zhuo!
+
+@204.0.19
+Fengxian...
+
+@204.0.20
+Hm? Diao Chan, is someone coming?
+
+@204.0.21
+Fengxian, flee quickly, or you will never get out of this mansion.
+
+@204.0.22
+...So be it. But Diao Chan, I will take you back, I swear it.
+
+@204.0.23
+Wait for me. Will you!?
+
+@204.0.24
+...Yes. I will wait, however long it takes.
+
+@204.0.25
+So! It really was Lu Bu who met with Diao Chan.
+
+@204.0.26
+Indeed. And it is said that Lu Bu and Diao Chan have long been close.
+
+@204.0.27
+What!? Why was I never told of this?
+
+@204.0.28
+Lu Bu seems to believe that you knew and took Diao Chan from him on purpose.
+
+@204.0.29
+How did it come to this? It is not too late: explain the matter to him and give Diao Chan back. What do you say?
+
+@204.0.30
+Do so, and Lu Bu will be deeply grateful and serve you with his life.
+
+@204.0.31
+Lord Dong Zhuo,{R}return Diao Chan to Lu Bu?{R}Return her{R}Refuse
+
+@204.0.32
+...Very well. Diao Chan is not the only beauty, but there is only one warrior like Lu Bu!
+
+@204.0.33
+Send Diao Chan to Lu Bu. Summon him at once.
+
+@204.0.34
+A wise decision, my lord! I will call him in at once.
+
+@204.0.35
+What? You truly mean to give Diao Chan back to me?
+
+@204.0.36
+Yes. I did not know that you and Diao Chan were close.
+
+@204.0.37
+Ah, so that was it...
+
+@204.0.38
+I gave you cause to doubt me. Forgive me! Wang Yun, you heard: Diao Chan goes to Lu Bu. You have no objection?
+
+@204.0.39
+None...
+
+@204.0.40
+Good. Prepare the wedding of Lu Bu and Diao Chan at once.
+
+@204.0.41
+Lu Bu is like a son to me. I will hold a grand banquet myself.
+
+@204.0.42
+That you should treat me so kindly, my lord...
+
+@204.0.43
+It is I who should ask forgiveness.
+
+@204.0.44
+I doubted you only for a moment, yet I am ashamed beyond words.
+
+@204.0.45
+From now on I am a changed man, and will serve you with all my strength, at the cost of my life.
+
+@204.0.46
+Diao Chan, after all that has happened, {0561} has given us his blessing.
+
+@204.0.47
+Let me ask you once more: will you share my struggles with me?
+
+@204.0.48
+Of course. Let me stay by your side all my life!
+
+@204.0.49
+So, through Dong Zhuo's good offices, Lu Bu took Diao Chan as his wife. From then on the tie between Lu Bu and Dong Zhuo grew stronger still.
+
+@204.0.50
+Lu Bu married Diao Chan.
+
+@204.0.51
+Lu Bu's and Dong Zhuo's Fame rose by 100.
+
+@204.0.52
+Lu Bu is my subordinate. Why should a lord humble himself before his retainer!?
+
+@204.0.53
+But as things stand, Lu Bu will never accept it. He is sure to try to take Diao Chan back...
+
+@204.0.54
+Then I will strike the traitor down with my own hands.
+
+@204.0.55
+Say no more. Keep Lu Bu away from the mansion, and that is the end of it!
+
+@204.0.56
+...
+

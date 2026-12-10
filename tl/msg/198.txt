@@ -1,0 +1,123 @@
+@198.0.0
+Husband, it has been many years since we became man and wife.
+
+@198.0.3
+It has been many years since we married.
+
+@198.0.4
+Mm, how time flies. I am always a worry to you. I truly am sorry.
+
+@198.0.5
+What are you saying? If I can be of help to you, my lord, I am quite content.
+
+@198.0.6
+By the way, do you know the {01d7:02000000} called "{01d7:01000000}", my lord?
+
+@198.0.7
+Not at all.
+
+@198.0.8
+To help you, {00ce:"N"},
+
+@198.0.9
+To be of help to you, {00ce:"N"},
+
+@198.0.10
+{s}is my dearest wish.
+
+@198.0.11
+{00ce:"N"}, do you know
+
+@198.0.12
+By the way, {00ce:"N"}, do you know
+
+@198.0.13
+{s}the {01d7:02000000} called "{01d7:01000000}"?
+
+@198.0.14
+No, sadly I have not learned it yet.
+
+@198.0.15
+In truth, "{01d7:01000000}" has been handed down in my family for generations.
+
+@198.0.16
+I too have mastered it at last.
+
+@198.0.17
+In truth, the art of "{01d7:01000000}" has been handed down in my family for generations.
+
+@198.0.18
+I too have mastered it at last.
+
+@198.0.19
+If you like, I will teach it to you too, my lord!
+
+@198.0.20
+If you like,
+
+@198.0.21
+If you like,
+
+@198.0.22
+{s}I will teach it to you too, {00ce:"N"}!
+
+@198.0.23
+Ah, you have done so much for me...
+
+@198.0.24
+My dear wife, you are a better person than I.
+
+@198.0.25
+Come, teach me at once!
+
+@198.0.28
+It has been many years since we married.
+
+@198.0.29
+So it has. I am always a worry to you. I truly am sorry.
+
+@198.0.30
+Not at all.
+
+@198.0.31
+To help you, {00ce:"N"},
+
+@198.0.32
+To help you, {00ce:"N"},
+
+@198.0.33
+{s}is all I wish.
+
+@198.0.34
+{00ce:"N"}, do you know
+
+@198.0.35
+By the way, do you know
+
+@198.0.36
+{s}the {01d7:02000000} called "{01d7:01000000}"?
+
+@198.0.37
+No, sadly I have not learned it yet.
+
+@198.0.38
+In truth, the art of "{01d7:01000000}" has been handed down in my family for generations.
+
+@198.0.39
+Lately I too have mastered it at last.
+
+@198.0.40
+If you like,
+
+@198.0.41
+If you like,
+
+@198.0.42
+{s}I will teach it to you too!
+
+@198.0.43
+Oh, you have done so much for me! Please teach me!
+
+@198.0.44
+Guided by {00cf:"N"}, {00ce:"N"} learned the {01d7:02000000} "{01d7:01000000}".
+

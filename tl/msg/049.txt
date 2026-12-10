@@ -1,0 +1,171 @@
+@49.0.0
+Cao Cao and the state of Wei he founded. Five scenarios: "Cao Cao Raises an Army", with one city, joining the lords against Dong Zhuo; "Battle of Guandu", against Yuan Shao for the north; "Battle of Chibi", against Sun Quan of Wu with the realm almost his; "Battle for Jingzhou", as the land splits in three; and "First Northern Campaign", against Zhuge Liang of Shu.
+
+@49.1.0
+Liu Bei and the state of Shu he founded. Five scenarios: "Oath of the Peach Garden", where Liu Bei, Guan Yu and Zhang Fei become sworn brothers; "Battle of Chibi", allied with Sun Quan against Cao Cao; "Battle for Jingzhou", with Shu at its greatest; "Prelude to Yiling", Liu Bei's revenge on Sun Quan; and "First Northern Campaign", Zhuge Liang's war on Wei.
+
+@49.2.0
+The story of Sun Quan, ruler of Wu, and his elder brother Sun Ce, who laid its foundations. Four scenarios: "The Little Conqueror Marches", where Sun Ce and his sworn brother Zhou Yu take Jiangdong; "Battle of Chibi", where Zhou Yu meets Cao Cao's fleet; "Battle for Jingzhou", to seize the province held by Guan Yu; and "Prelude to Yiling", against the army of Liu Bei, enraged by the loss of Guan Yu and Zhang Fei.
+
+@49.3.0
+In 190, Dong Zhuo holds the young Emperor and rules with cruelty. To bring him down, Cao Cao raises an army in his home of Chenliu, and with Yuan Shao, Sun Jian, Liu Bei and the other lords who answer his call he forms the "Coalition against Dong Zhuo". The war against Dong Zhuo's army begins.
+
+@49.4.0
+In 194, Cao Cao of Yanzhou attacks Tao Qian of Xuzhou to avenge his father Cao Song. Lu Bu, the hero who slew the tyrant Dong Zhuo but holds no land, seizes Chenliu while Cao Cao is away and reaches for all of Yanzhou. Hearing of the attack, Cao Cao abandons Xuzhou and turns to face Lu Bu. The greatest warrior and the greatest mind of the age will clash in Yanzhou.
+
+@49.5.0
+In 200, Cao Cao holds the Emperor and real power, has defeated Lu Bu and Yuan Shu, and rules the Central Plains. Yuan Shao has crushed Gongsun Zan and taken Hebei. Yuan Shao has more men, but Cao Cao has abundant talent and a gift for tactics. Once allies against Dong Zhuo, the two now meet at Guandu to decide who will rule. One of the great moments of the era begins.
+
+@49.6.0
+In 208, Cao Cao has destroyed his old foe Yuan Shao and his clan, taken the north and swallowed Jingzhou. No one can match his strength, and the realm is nearly his. His next target is Sun Quan of Jiangdong, heir of Sun Ce, the "Little Conqueror". Sun Quan allies with Liu Bei, driven to Jiangxia by Cao Cao, and gives command to Zhou Yu, Sun Ce's sworn brother, to stop Cao Cao's ambition.
+
+@49.7.0
+In 211, Cao Cao, crushed at Chibi, waits for a chance to march south again, but first he must remove Ma Teng of Liangzhou. He summons Ma Teng with a false imperial edict and has him killed. Ma Teng's furious son Ma Chao vows revenge and declares war. His army takes Chang'an in a tidal wave of attacks, and the decisive battle with Cao Cao begins across the Wei River.
+
+@49.8.0
+In 219, Liu Bei of Yizhou takes Hanzhong from Cao Cao, names himself "King of Hanzhong" and orders his sworn brother Guan Yu, who holds southern Jingzhou, to govern all of it. Cao Cao, bracing for Guan Yu's advance north, secretly allies with Sun Quan, long eager to enter Jingzhou. Sun Quan sends Lu Meng to strike Guan Yu from behind as he marches north.
+
+@49.9.0
+In 222. Liu Bei, Guan Yu and Zhang Fei swore in the Peach Garden to "die on the same day", but Guan Yu was slain by Lu Meng of Wu, and Zhang Fei was murdered by his men, his head sent to Sun Quan. The enraged Liu Bei, with Guan Xing and Zhang Bao, attacks Jingzhou. In Wu, Lu Meng has died of illness, and after losing the first clash Sun Quan entrusts Wu's fate to Lu Xun, whom Lu Meng recommended.
+
+@49.10.0
+In 225, Liu Bei has died after the defeat at Yiling, and Liu Chan has become the second Emperor of Shu. As the new Emperor is young, Zhuge Liang serves him as Chancellor. Seeing Shu weakened, Meng Huo, King of the Nanman, rebels at once, and the prefects of southern Yizhou join him against Shu. Zhuge Liang seizes the chance to subdue the Nanman and goes to war against Meng Huo.
+
+@49.11.0
+In 228, Zhuge Liang, carrying on Liu Bei's wish, resolves to take Chang'an and win back the Central Plains. He presents the "Chu Shi Biao", marches from Hanzhong and defeats Xiahou Mao and Cao Zhen of Wei. With Chang'an in danger, Emperor Cao Rui of Wei recalls Sima Yi, who leads an army to Shangyong to strike Zhuge Liang from the flank. So begin Zhuge Liang's five "Northern Campaigns".
+
+@49.12.0
+In "Recommended scenarios" you can pick a scenario by its famous officers and great moments.
+
+@49.12.1
+Under "Cao Wei", "Shu Han" and "Sun Wu" you can choose from more scenarios.
+
+@49.12.2
+Each scenario offers several officers who stand for it.
+
+@49.12.3
+First, choose the kind of scenario you like.
+
+@49.12.4
+Your registered new officers can also appear in the "Recommended scenarios",
+
+@49.12.5
+but you cannot play as one, nor create a new force.
+
+@49.13.0
+Cao Cao is part of the "Coalition against Dong Zhuo", but his land of Chenliu borders his strong foe Dong Zhuo, a hard position. His adviser Chen Gong serves as Tactician, while Xiahou Dun, Xiahou Yuan and Cao Ren are mighty warriors.
+
+@49.14.0
+Cao Cao holds more land than Yuan Shao, but Yuan Shao's army is larger: a hard fight is certain. Xun Yu and Guo Jia are among Cao Cao's finest minds, and all his officers are highly intelligent. Xiahou Dun and Zhang Liao are generals of both wisdom and courage.
+
+@49.15.0
+Cao Cao's army far outstrips the other lords, and unifying the realm is within reach. Xun You is his Tactician at the front; Zhang Liao and Xu Huang are trusted generals of wisdom and courage. Xu Chu is the strongest warrior in Cao Cao's army, but weak at domestic affairs.
+
+@49.16.0
+To guard against Guan Yu in Jiangling, Cao Cao holds Xinye with the famous general Xu Huang. Cao Ren is Prefect of Xiangyang, on the front line next to Jiangling, backed by Yu Jin and Pang De. Yu Jin is able in every way; Pang De is a warrior of great strength.
+
+@49.17.0
+Cao Rui, second Emperor of Wei, faces Zhuge Liang of Shu as he nears Chang'an. Cao Zhen and Guo Huai lost to Zhuge Liang but still hold Chang'an. Sima Yi leads a new corps formed to oppose Zhuge Liang, with the famous general Xu Huang under him.
+
+@49.18.0
+Grieved that the Yellow Turban Rebellion is ruining the land, Liu Bei, Guan Yu and Zhang Fei become sworn brothers, vowing to "die on the same day". The government army is raising volunteers to crush the revolt, and the three follow Liu Bei's teacher Lu Zhi to Bohai.
+
+@49.19.0
+Liu Bei won the great Tactician Zhuge Liang with "three visits to the thatched cottage", yet Cao Cao has driven him to Jiangxia, and even allied with Sun Quan the war goes badly. But he has Guan Yu and Zhao Yun, generals of wisdom and courage, and the mighty Zhang Fei.
+
+@49.20.0
+Liu Bei has taken Hanzhong from Cao Cao and become "King of Hanzhong". He orders Guan Yu, corps commander in Jiangling, to govern all of Jingzhou. Guan Ping, Guan Yu's son, is a leading general of the corps, and Ma Liang serves as Tactician.
+
+@49.21.0
+Having lost his sworn brothers Guan Yu and Zhang Fei, Liu Bei leads his army against Sun Quan for revenge. Ma Liang follows as Tactician, with Huang Zhong, one of the Five Tiger Generals. In the vanguard are Guan Xing and Zhang Bao, fighting to avenge their fathers.
+
+@49.22.0
+Zhuge Liang's corps, marching on Wei, has reached Tianshui and will soon take Chang'an. Jiang Wei is the young Tactician Zhuge Liang discovered; Zhao Yun is Shu's famous general of wisdom and courage. Tianshui is held by Ma Su, whose talent Zhuge Liang prizes, with Wang Ping as his Tactician.
+
+@49.23.0
+Sun Ce gives up the Imperial Seal left by his father Sun Jian, breaks from Yuan Shu and sets out to rule Yangzhou. Zhou Yu, his sworn brother and a great Tactician of the age, joins him on hearing the news. With them are Cheng Pu, Huang Gai and Han Dang, veterans who have served the Sun family since Sun Jian.
+
+@49.24.0
+Sun Quan allies with Liu Bei, who fled to Jiangxia, but against Cao Cao's mighty army a hard fight is certain. The corps commander against Cao Cao is the peerless Zhou Yu; Gan Ning and Taishi Ci are among Sun Quan's best warriors, and Huang Gai is famed for the "self-inflicted wound" ruse.
+
+@49.25.0
+Learning that Guan Yu in Jiangling is marching north, Sun Quan orders his corps commander Lu Meng to strike him from behind. Lu Xun lowers Guan Yu's guard with a humble letter, opening the way to Jingzhou. Gan Ning is the mightiest warrior in Sun Quan's army.
+
+@49.26.0
+Sun Quan faces Liu Bei, who seeks to retake Jingzhou. Lu Meng, who won Jingzhou, has died; Sun Huan succeeds him as corps commander, aided by Gan Ning, Sun Quan's fiercest warrior, and Pan Zhang, who captured Guan Yu. Lu Xun, who will later defeat Liu Bei, is not yet famous.
+
+@49.27.0
+Dong Zhuo, facing the "Coalition against Dong Zhuo", has a larger army than all the lords and the mightiest warrior, Lu Bu, making Hulao Pass, guarding Luoyang, a wall of iron. Cao Cao, Yuan Shao, Sun Jian or Liu Bei alone could hardly win: the coalition must work together.
+
+@49.28.0
+Lu Bu, the strongest of all officers, is now a ruler, aided by the Tactician Chen Gong and Zhang Liao, a general of wisdom and courage. Cao Cao excels in every ability but war; making up for this is Xiahou Dun, the finest warrior in Cao Cao's army.
+
+@49.29.0
+Yuan Shao holds Youzhou, Jizhou and all of Hebei, with far more troops than Cao Cao; Yan Liang and Wen Chou are his two fierce generals. Cao Cao, with Sun Ce and Liu Biao at his back, is in a very bad position. But now Guan Yu, Liu Bei's sworn brother, has come over to Cao Cao...
+
+@49.30.0
+Cao Cao, with his mighty army, enters Jiangling himself to attack Wu. Liu Bei and Sun Quan are allied, but still far outnumbered. Victory will depend on Zhuge Liang and Zhou Yu, the cleverest of all officers.
+
+@49.31.0
+Ma Chao makes Han Sui, sworn brother of his late father Ma Teng, his Tactician and marches on Chang'an. In the novel, the two fall for Jia Xu's "sow discord" ruse and split, and Ma Chao's army is crushed. This battle also sees a fierce duel between Ma Chao and Xu Chu.
+
+@49.32.0
+To take northern Jingzhou from Cao Cao, Guan Yu of Jiangling attacks as corps commander. Facing him are Cao Ren, Prefect of Xiangyang, and Pang De, who comes to his aid. Meanwhile Lu Meng, with the still unknown Lu Xun, is to strike Guan Yu from behind.
+
+@49.33.0
+To avenge his sworn brother and retake Jingzhou, Liu Bei leads a great army against Wu himself. Guan Xing and Zhang Bao, worthy sons of their fathers, lead the Shu vanguard. On the other side, Sun Quan's choice Lu Xun is as brilliant as Zhou Yu, who crushed Cao Cao at Chibi.
+
+@49.34.0
+Meng Huo, King of the Nanman, can form Nanman troops. On the Shu side, Zhuge Liang commands the expedition, with Ma Su, whom he trusts deeply, as Tactician. Zhao Yun, a fine general of wisdom and courage, is the pillar of Shu's army. Guan Suo, heir to Guan Yu's martial art, also volunteers.
+
+@49.35.0
+Zhuge Liang, commander of the Shu corps, has made Ma Su Prefect of Tianshui; Jiang Wei, aiding him in Hanzhong, is a Tactician of wisdom and courage. For Wei, if Cao Zhen, guarding Chang'an, and Sima Yi, attacking Hanzhong, work together, they can match Shu's army.
+
+@49.36.0
+Next, choose the officer you will play.
+
+@49.36.1
+Choose the officer you like.
+
+@49.36.2
+If there are other scenarios,{R}click the arrows by the scenario name{R}to choose another.
+
+@49.37.0
+If you change the scenario,{R}your chosen officer is cancelled.{R}Continue?
+
+@49.38.0
+The new officer data has changed.{R}Save it?
+
+@49.39.0
+Your changes to the new officer data{R}will be lost.{R}Continue?
+
+@49.40.0
+{01d7:01000000} has children.{R}This will cut the blood ties.{R}Continue?
+
+@49.41.0
+Enter the family name,{R}at most 2 full-width characters.
+
+@49.42.0
+Enter the given name,{R}at most 2 full-width characters.
+
+@49.43.0
+Enter the style name,{R}at most 2 full-width characters.
+
+@49.44.0
+Enter the reading,{R}at most 10 characters.
+
+@49.45.0
+A parent must be at least 15{R}and older than the child.
+
+@49.46.0
+That name is already registered.{R}Please choose another.
+
+@49.47.0
+Enter the family name,{R}at most 2 full-width characters.
+
+@49.48.0
+Enter the given name,{R}at most 2 full-width characters.
+
+@49.49.0
+Biographies may use full-width Chinese characters only.
+

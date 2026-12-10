@@ -1,0 +1,255 @@
+@86.0.0
+View the situation in 197?
+
+@86.0.1
+Emperor Xian, fourteenth of the Later Han, sat on the throne. The Han dynasty, 160 years after Emperor Guangwu restored it, lived on in name only. The Emperor had no strong lord behind him and could hardly keep even his capital. As the dynasty fell apart, the lords carved up the land, and an age of war and mutual slaughter began.
+
+@86.0.2
+Since Dong Zhuo's assassination in the 3rd year of Chuping (192), the Court had been in the grip of Li Jue, Guo Si and his other former retainers.
+
+@86.0.3
+Emperor Xian, with no army of his own, could not resist the brutal Li Jue and his kind. The capital Chang'an became a den of traitors and fell into ruin.
+
+@86.0.4
+But in the 2nd year of Xingping (195), Li Jue and Guo Si began to fight for power. Emperor Xian seized the chance, left Chang'an and fled to old Luoyang.
+
+@86.0.5
+Emperor Xian sought the protection of the lords. Cao Cao of Yanzhou answered first and led a great army to his side.
+
+@86.0.6
+At this, Li Jue and Guo Si made peace and challenged Cao Cao to win back the Emperor, but Cao Cao defeated them.
+
+@86.0.7
+Cao Cao, now the Emperor's protector, moved the capital from ruined Luoyang to Xuchang, gave his retainers the high posts and took hold of the government. His power grew at once.
+
+@86.0.8
+At this time, in the south, another man sought to extend his power: Yuan Shu of Huainan.
+
+@86.0.9
+In the spring of the 2nd year of Jian'an (197), Yuan Shu, holding the Imperial Seal ceded to him by Sun Ce, declared himself emperor of a state named "Cheng".
+
+@86.0.10
+Yuan Shu had taken the title without the Court's leave. Cao Cao received an edict to punish him and called on the neighboring lords for aid.
+
+@86.0.11
+Liu Bei of Yuzhou,
+
+@86.0.12
+Lu Bu of Xuzhou,
+
+@86.0.13
+and Sun Ce of Jiangdong answered the call, and a punitive army against Yuan Shu was formed.
+
+@86.0.14
+But among the lords of the punitive army, relations between Liu Bei and Lu Bu were delicate.
+
+@86.0.15
+Liu Bei had once ruled Xuzhou, but Lu Bu seized his castle while he was away. Only by asking Cao Cao for help had he been able to enter Yuzhou.
+
+@86.0.16
+At Cao Cao's call their feud was over on the surface, but beneath it dark currents ran.
+
+@86.0.17
+So the neighboring lords were drawn in one after another, and the struggle between Cao Cao, protector of the Emperor, and Yuan Shu, the self-made emperor, began in earnest.
+
+@86.0.18
+What!? Cao Cao has raised a punitive army against me?
+
+@86.0.19
+Yes. Cao Cao has received an edict and has asked Lu Bu, Liu Bei, Sun Ce and others to send troops.
+
+@86.0.20
+That lout Cao Cao holds a powerless emperor hostage and calls it an edict. Laughable.
+
+@86.0.21
+And that whelp Sun Ce! Where would he be today if he had not borrowed troops from me?
+
+@86.0.22
+So be it. I will slaughter every last one of the rats who defy me!
+
+@86.0.23
+{055b}, Cao Cao alone would be one thing, but this time the enemies are too many. The odds are against us.
+
+@86.0.24
+It would be best to mend ties with Lu Bu of Xuzhou and make him our comrade in arms.
+
+@86.0.25
+Silence! How many times has Lu Bu betrayed me already?
+
+@86.0.26
+That brute's forces are no match for my army now. I will take Xuzhou first!
+
+@86.0.27
+Zhang Xun, I leave the attack on Xuzhou to you. Fail, and you bring me your head!
+
+@86.0.28
+Yes! As you command.
+
+@86.0.29
+Ji Ling and the rest, each take a mobile force and guard against Cao Cao's attack.
+
+@86.0.31
+Cao Cao, come if you dare. You will find a road in and no gate out!
+
+@86.0.32
+Oh? Lu Bu, Liu Bei and Sun Ce have all answered the edict?
+
+@86.0.33
+{055b}, Lu Bu and the others may only pretend to obey and send no troops at all.
+
+@86.0.34
+You must not grow careless over this, my lord. It is too soon.
+
+@86.0.35
+I never counted on the troops of Lu Bu and the others. It is enough that they do not join Yuan Shu.
+
+@86.0.36
+Now that they have answered the edict, Yuan Shu is sure to hate them. A break cannot be avoided.
+
+@86.0.37
+Great deeds are not won by the side with the most men and horses.
+
+@86.0.38
+The failure of the "Coalition against Dong Zhuo" is proof enough of that.
+
+@86.0.39
+Exactly. In the end, one can rely only on one's own army.
+
+@86.0.40
+Some years ago Zhang Xiu took me by surprise, and I lost Dian Wei and my eldest son Cao Ang.
+
+@86.0.41
+Cao Ang I can bear, but the loss of Dian Wei pains me deeply.
+
+@86.0.42
+I hope you will all follow Dian Wei's example and fight this war well for me.
+
+@86.0.43
+{055b}, I hear you have accepted the edict to punish Yuan Shu. Is it true?
+
+@86.0.44
+Mm, it is.
+
+@86.0.45
+And if it angers Yuan Shu into attacking us, what then?
+
+@86.0.46
+We fight him, of course. It was I who ceded the Imperial Seal to Yuan Shu,
+
+@86.0.47
+so I too bear the blame for his calling himself emperor.
+
+@86.0.48
+Then will you truly send out the army over this?
+
+@86.0.49
+Sooner or later Yuan Shu will stand in the way of our rule over Jiangdong.
+
+@86.0.50
+Under his misrule the people of Huainan can barely live.
+
+@86.0.51
+Edict or no edict, I will strike that lout down and bring peace back to all of Jiangdong.
+
+@86.0.52
+Well said, my lord! Worthy of the "Little Conqueror of Jiangdong".
+
+@86.0.53
+Good! Order the whole army to ready men and horses at once. We will punish Yuan Shu with our own hands!
+
+@86.0.54
+As you all surely know, an edict to punish Yuan Shu has come from the capital.
+
+@86.0.55
+How did you answer, my lord?
+
+@86.0.56
+I accepted it with respect, of course. I hear Lu Bu of Xuzhou and Sun Ce of Jiangdong have accepted as well.
+
+@86.0.57
+Then we have to fight side by side with that Lu Bu?
+
+@86.0.58
+You must be joking! He is the enemy who stole our Xuzhou!
+
+@86.0.59
+Calm down, {055b}. It was you who forgot {0561}'s orders,
+
+@86.0.60
+got drunk and brought that upon us!
+
+@86.0.61
+That... I am ashamed...
+
+@86.0.62
+Zhang Fei, next to Lord Cao Cao or Yuan Shu we are only a small force.
+
+@86.0.63
+This is no time to fight Lu Bu. Do you understand?
+
+@86.0.64
+If you say so, {055b}, I will obey.
+
+@86.0.65
+But that cur Lu Bu will not get off lightly. Sooner or later I will have his dog's life!
+
+@86.0.66
+{055b}, our army alone cannot beat Yuan Shu's host now. First we must build up our forces.
+
+@86.0.67
+His Majesty has given us a rare order. If the chance comes, I would cut down Yuan Shu with my own hand.
+
+@86.0.68
+Officers, hear my order! Drill the soldiers as hard as you can and prepare to punish the traitor!
+
+@86.0.69
+You may have heard already: the Court has ordered us to punish the "false emperor" Yuan Shu.
+
+@86.0.70
+From today our army gathers its men and horses and marches on Huainan against Yuan Shu! Make ready at once!
+
+@86.0.71
+Please wait. Yuan Shu has a host far beyond anything we can match.
+
+@86.0.72
+He now sees us as enemies, and we may well be the first he attacks.
+
+@86.0.73
+So we should first strengthen our defenses, watch what Cao Cao and Yuan Shu do, and then act.
+
+@86.0.74
+What? Would that not be defying the edict?
+
+@86.0.75
+This time not only Cao Cao but Sun Ce and Liu Bei will attack Yuan Shu too. I cannot be outdone by them.
+
+@86.0.76
+Cao Cao's aim is for us to march on Huainan and perish together with Yuan Shu.
+
+@86.0.77
+Besides, we took Xuzhou, and Liu Bei hates us for it.
+
+@86.0.78
+If we rush off to attack Huainan, we may well lose Xuzhou instead!
+
+@86.0.79
+Hmm...
+
+@86.0.80
+{055b}, why hesitate? Yuan Shu's army is large, but it is only a rabble.
+
+@86.0.81
+Split them apart with a plot, and none can stand against you, {055b}, matchless under heaven.
+
+@86.0.82
+Mm, quite so. Good! Once the whole army is ready, follow me against Yuan Shu.
+
+@86.0.83
+But beware of a surprise attack on Xuzhou while we are away.
+
+@86.0.84
+So keep the closest watch you can on Liu Bei in Xiaopei. Understood?
+
+@86.0.86
+............
+

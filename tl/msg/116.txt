@@ -1,0 +1,153 @@
+@116.0.0
+View the situation in 227?
+
+@116.0.1
+In the Three Kingdoms era after the Eastern Han, three mighty powers divided China.{R}Wei held the north, half the land.{R}Shu held Sichuan in the southwest.{R}Wu ruled Jiangdong in the southeast.{R}The bloody wars showed no sign of ending. No dynasty united the land, and the age of chaos went on.
+
+@116.0.2
+In the 7th year of Huangchu (226), Cao Pi, first emperor of Wei, died of illness, and his son Cao Rui succeeded him.
+
+@116.0.3
+Cao Rui gave Sima Yi command of the army of Yongzhou to guard against a northern campaign by Shu.
+
+@116.0.4
+By then Shu had pacified the Nanman, and Chancellor Zhuge Liang was watching for a chance to march north on Chang'an.
+
+@116.0.5
+To Zhuge Liang, Sima Yi was a great enemy not to be taken lightly, a foe he did not wish to meet head on.
+
+@116.0.6
+So Zhuge Liang conferred with Ma Su and spread a false report that Sima Yi was plotting rebellion in the west.
+
+@116.0.7
+The young Cao Rui grew suspicious and, urged on by his chief ministers, stripped Sima Yi of his command.
+
+@116.0.8
+Seeing this, Zhuge Liang resolved to strike Wei and gathered his whole army to take Chang'an while Sima Yi was away.
+
+@116.0.9
+So began the famed Northern Campaign of Zhuge Liang.
+
+@116.0.10
+I still cannot believe it. Was Sima Yi truly plotting treason?
+
+@116.0.11
+Your Majesty, there is no use regretting what is done.
+
+@116.0.12
+We must now take steps against Shu, which means to march north.
+
+@116.0.13
+Mm, well said. Then who will guard against Zhuge Liang?
+
+@116.0.14
+Your Majesty, my father Xiahou Yuan fell in Hanzhong, and that blood debt is still unpaid.
+
+@116.0.15
+Please let me meet the army of Shu!
+
+@116.0.16
+Oh? Then Xiahou Mao shall take command of the defense.
+
+@116.0.17
+Wait, Your Majesty. Zhuge Liang is a famed commander, skilled in plots and versed in the art of war.
+
+@116.0.18
+We should send a veteran commander with ample experience of battle.
+
+@116.0.19
+Your Majesty, since childhood I studied the art of war under my late foster father Xiahou Dun.
+
+@116.0.20
+I may be young, but I cannot keep silent when I am slighted so.
+
+@116.0.21
+I swear not to come before you again without Zhuge Liang's head. Please leave it all to me!
+
+@116.0.22
+Very well, I believe your words. I leave it to you. I am counting on you.
+
+@116.0.23
+Yes, sire!
+
+@116.0.24
+Seeing Sima Yi dismissed, Zhuge Liang at once drew up a plan of campaign and presented it to Liu Chan.
+
+@116.0.25
+History calls it the "Chu Shi Biao", the memorial on sending out the army.
+
+@116.0.26
+Chancellor, it is only days since the southern campaign. Must you attack again?
+
+@116.0.27
+Your Majesty, the late emperor charged me to win back the Central Plains from Cao's Wei.
+
+@116.0.28
+The south is pacified and the troubles at home are gone. Now is the time to attack Wei.
+
+@116.0.29
+I hear the enemy general Sima Yi has been dismissed, and his place taken by Xiahou Mao, who has never seen battle.
+
+@116.0.30
+We must not miss this chance. Please leave it to me!
+
+@116.0.31
+If you put it so, Chancellor, I cannot object. I leave it all to you!
+
+@116.0.32
+Yes, sire. With Your Majesty's leave I will form the army at once!
+
+@116.0.33
+Wait. My name is not in this plan of campaign.
+
+@116.0.34
+I too wish to fight in the vanguard.
+
+@116.0.35
+You are advanced in years, General. If anything befell you, it would touch the morale of the whole army.
+
+@116.0.36
+Yet a true man's wish is to die on the battlefield. Please let me join!
+
+@116.0.37
+After such words I can hardly stop you. Chancellor, may he?
+
+@116.0.38
+If that is Your Majesty's wish, I have no objection.
+
+@116.0.39
+Very well. I accept the Chancellor's memorial and order the attack on Chang'an!
+
+@116.0.40
+All of you, prepare to march at once!
+
+@116.0.41
+You have all heard, I think: Zhuge Liang of Shu is moving on Chang'an.
+
+@116.0.42
+He seems to have timed his march to Sima Yi's dismissal.
+
+@116.0.43
+Perhaps the Sima Yi affair itself was Zhuge Liang's doing.
+
+@116.0.44
+That may well be. Then what are we to do?
+
+@116.0.45
+Xiahou Mao has gone to Yongzhou in Sima Yi's place, but his talent cannot stop Zhuge Liang.
+
+@116.0.46
+If Zhuge Liang wins, Wei will have to muster its corps and turn against him.
+
+@116.0.47
+If we wait and attack then, I believe we too can extend our power northward.
+
+@116.0.48
+Mm, Lu Xun is quite right. Xiahou Mao cannot stop Zhuge Liang.
+
+@116.0.49
+If the army of Wei gives us an opening, strike at once. Acting together with Zhuge Liang, we could take the capital of Wei.
+
+@116.0.50
+We too must make ready so that we do not miss the chance.
+

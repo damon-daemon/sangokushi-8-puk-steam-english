@@ -1,0 +1,48 @@
+@142.0.0
+{055b}, half of the land is now in our hands.
+
+@142.0.4
+{00ce:"N"}, half of the land is now in our hands.
+
+@142.0.13
+Then, to answer the will of Heaven and the hearts of men, why not name yourself {01d7:02000000},
+
+@142.0.15
+Then, to heed the will of Heaven and the hearts of men, why not name yourself {01d7:02000000},
+
+@142.0.17
+Then, to heed the will of Heaven and the hearts of the people, why not name yourself {01d7:02000000},
+
+@142.0.20
+In that case, let us demand of the Han Emperor that he grant me the rank of {01d7:02000000}!
+
+@142.0.23
+Mm. Perhaps now is the time to show the land my just cause.
+
+@142.0.24
+In that case, let us petition His Majesty at once to grant me the rank of {01d7:02000000}!
+
+@142.0.25
+Oh? You would call yourself {01d7:02000000}?
+
+@142.0.26
+The times have come to this. I ask Your Majesty's understanding.
+
+@142.0.28
+Your subject is being bold, but this too follows the times. I ask Your Majesty's understanding.
+
+@142.0.29
+I no longer have any power at all. Have no scruples, and do as you see fit.
+
+@142.0.30
+Your Majesty is wise. Leave all the affairs of the land to me!
+
+@142.0.32
+I thank Your Majesty. I will strive to be worthy of the name of {01d7:02000000}.
+
+@142.0.33
+{00ce:"N"} assumed the title of {01d7:02000000}.
+
+@142.0.34
+{00ce:"N"}'s Fame rose by 1000.
+

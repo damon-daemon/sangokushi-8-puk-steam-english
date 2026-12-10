@@ -1,0 +1,75 @@
+@236.0.0
+Corps Commander {00ce:"N"}, afterwards
+
+@236.0.1
+{055b}, I have come as summoned.
+
+@236.0.2
+{055b}, I have called you so suddenly for one reason only.
+
+@236.0.3
+You know that our western expedition is hard pressed.
+
+@236.0.4
+So I have heard.
+
+@236.0.5
+May I go to reinforce them?
+
+@236.0.6
+You know my mind well indeed.
+
+@236.0.7
+But this time I want the utmost care.
+
+@236.0.8
+Join forces with the vanguard and turn the tide.
+
+@236.0.9
+I await good news from you.
+
+@236.0.10
+Yes! I will bear my duty in mind and bring back good news.
+
+@236.0.11
+{00ce:"N"}!
+
+@236.0.12
+Oh! You trouble yourself to see me off in person...
+
+@236.0.13
+{00ce:"N"}, the governing of the Western Regions will need great care.
+
+@236.0.14
+To speak of governing before we have won is surely too soon.
+
+@236.0.15
+If you go, {00ce:"N"}, victory is certain.
+
+@236.0.16
+And governing after the victory can be left to the brave and resourceful {00ce:"N"}.
+
+@236.0.17
+No, no, that is not for me to do.
+
+@236.0.18
+My task is to support the vanguard as reinforcements.
+
+@236.0.19
+...{00ce:"N"}, as modest and careful as ever.
+
+@236.0.20
+I merely know my own measure.
+
+@236.0.21
+Well then, I am off.
+
+@236.0.22
+{00ce:"N"} marched for the Western Regions to reinforce the expedition.
+
+@236.0.23
+On reaching the battlefield, {00ce:"N"} became the support of the vanguard in its desperate fight.
+
+@236.0.24
+With the help of {00ce:"N"}, the expedition recovered its spirit, beat the enemy in one push and brought {00cf:"N"} the glad news of victory.
+

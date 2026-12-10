@@ -1,0 +1,168 @@
+@207.0.0
+When {00ce:"N"} returned home, an old man in rags was in the room.
+
+@207.0.1
+Hm hm, you must be {00ce:"N"}. Pardon the intrusion.
+
+@207.0.2
+Forgive my rudeness, but who might you be, old sir?
+
+@207.0.3
+Hm. I am Zuo Ci, styled Yuanfang, an immortal.
+
+@207.0.4
+An immortal? What do you want with me, Master Zuo Ci?
+
+@207.0.5
+Nothing much. There is a village at the foot of Mount Emei, where I train.
+
+@207.0.6
+A storm struck it some days ago. Many houses are flooded, and the villagers are trapped by the water.
+
+@207.0.7
+You are a great ruler who holds more than half the land. You must have plenty of money!
+
+@207.0.8
+For the villagers' sake, could you donate 3000?
+
+@207.0.9
+{00ce:"N"},{R}grant Zuo Ci's request?{R}Give 3000 gold.{R}Drive him out.
+
+@207.0.10
+Hm, then I will give them aid!
+
+@207.0.11
+Heh, how generous of you.
+
+@207.0.12
+Good. In return, I will teach you a secret art!
+
+@207.0.13
+{00ce:"N"} learned the skill "{01d7:01000000}".
+
+@207.0.14
+Well then, I will take the relief money with me.
+
+@207.0.15
+{00ce:"N"} lost 4000 gold.
+
+@207.0.16
+What!? Was it not 3000 gold?
+
+@207.0.17
+Hee hee, the rich should not fuss over trifles!
+
+@207.0.18
+Now I must get back to the village. Excuse me. Farewell.
+
+@207.0.19
+Well then, I will take the money with me.
+
+@207.0.20
+{00ce:"N"} lost 3000 gold.
+
+@207.0.21
+Heh heh. A good deed feels fine, does it not!
+
+@207.0.22
+Now I must get back to the village. Excuse me. Farewell.
+
+@207.0.23
+A strange fellow. I have heard of no storm at Mount Emei.
+
+@207.0.24
+You mean to swindle my money into your own pocket. Get out, now.
+
+@207.0.25
+Hm, you miser. Never mind.
+
+@207.0.26
+Still, I should at least get my travel money for coming here!
+
+@207.0.27
+{00ce:"N"} lost 100 gold.
+
+@207.0.28
+If you have a heart, you must do good and build up virtue. Farewell.
+
+@207.0.29
+When {00ce:"N"} returned home, a strange old man who looked familiar had come into the room.
+
+@207.0.30
+Hey, {00ce:"N"}. You are looking well.
+
+@207.0.31
+Ah, if it isn't Master Zuo Ci. What is it today?
+
+@207.0.32
+It is the village below Mount Emei, where I train.
+
+@207.0.33
+A storm struck it some days ago. Most of the houses are flooded, and the villagers are trapped.
+
+@207.0.34
+You are a great ruler who holds more than half the land. Surely you have plenty of money!
+
+@207.0.35
+Could you donate 3000 gold for the villagers?
+
+@207.0.36
+{00ce:"N"},{R}give Zuo Ci the money?{R}Give 3000 gold.{R}No. Throw him out.
+
+@207.0.37
+Master Zuo Ci, I have heard of no storm at Mount Emei.
+
+@207.0.38
+A joke should not go too far.
+
+@207.0.39
+Ah, how hard-hearted. Never mind.
+
+@207.0.40
+Pardon me, but I should at least get my travel money for coming here!
+
+@207.0.41
+{00ce:"N"} lost 100 gold.
+
+@207.0.42
+Hey, it has been a long while. Are you keeping well?
+
+@207.0.43
+Hah! You never learn. Here again! What is it this time?
+
+@207.0.44
+Hey, do not be so harsh.
+
+@207.0.45
+It is the village below Mount Emei, where I train.
+
+@207.0.46
+A storm struck it some days ago. Most of the houses were flooded, and the villagers are trapped by the water.
+
+@207.0.47
+You are a great ruler who holds more than half the land. You should have plenty of money!
+
+@207.0.48
+Could you donate 3000 gold for the villagers?
+
+@207.0.49
+{00ce:"N"},{R}give it to Zuo Ci?{R}Give 3000 gold.{R}Drive him out.
+
+@207.0.50
+Scoundrel! I have heard of no storm at Mount Emei.
+
+@207.0.51
+You mean to swindle my money into your own purse. Get out, now!
+
+@207.0.52
+Ah, you miser. Never mind.
+
+@207.0.53
+Pardon me, but you should at least pay my way for coming here!
+
+@207.0.54
+{00ce:"N"} lost 100 gold.
+
+@207.0.55
+If you have a heart, you should know to do good and build up virtue. Well, farewell.
+

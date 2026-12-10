@@ -1,0 +1,33 @@
+@154.0.0
+{00ce:"N"} and {00cf:"N"} burned incense and set out offerings in {00cf:"N"}'s courtyard, and worshipped the gods of heaven and earth.
+
+@154.0.1
+{055b}, all is ready.
+
+@154.0.2
+Mm. This is a fitting place for us to become sworn brothers.
+
+@154.0.3
+Let us now swear our oath, to be of one heart and to help each other!
+
+@154.0.4
+Yes.
+
+@154.0.5
+Gods of heaven and earth, be our witnesses! Though we bear different names,
+
+@154.0.6
+we would be brothers in all but name, sharing life and death, joy and hardship!
+
+@154.0.7
+We two do not ask to be born in the same year, month and day,
+
+@154.0.8
+but we ask to die in the same year, month and day!
+
+@154.0.9
+Here {00ce:"N"} and {00cf:"N"} swear before Heaven! Though we were not born on the same day,
+
+@154.0.10
+may we die on the same day, in the same hour!
+

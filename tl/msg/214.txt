@@ -1,0 +1,63 @@
+@214.0.0
+One day, at Sima Hui's invitation, Liu Bei visited his thatched cottage with Guan Yu and Zhang Fei.
+
+@214.0.1
+Master Shuijing, what is this sudden invitation about?
+
+@214.0.2
+Forgive my meddling, but today I wish to recommend a friend to you, my lord.
+
+@214.0.3
+What, that is splendid. What is his name?
+
+@214.0.4
+His surname is Zhuge, his name Liang, his style Kongming. To my knowledge he is the genius of our time.
+
+@214.0.5
+He likens his own gifts to those of Guan Zhong and Yue Yi, the famed ministers of old.
+
+@214.0.6
+In my view, only Taigong Wang and Zhang Liang can be compared with him.
+
+@214.0.7
+Taigong Wang and Zhang Liang? The famous strategists who aided King Wen of Zhou and Emperor Gaozu of Han?
+
+@214.0.8
+With Kongming's help, my lord, you would gain matchless strength for your cause.
+
+@214.0.9
+He lives in seclusion in a hut in a village at Longzhong, west of Xiangyang. Why not call on him?
+
+@214.0.10
+{00ce:"N"},{R}go to Longzhong in person to hire Zhuge Liang?{R}Go{R}Give up
+
+@214.0.11
+If you recommend him, Master Shuijing, he must be all you say. I would dearly like to meet him.
+
+@214.0.12
+I will visit Longzhong next month.
+
+@214.0.13
+Thank you for taking the trouble to tell me of him.
+
+@214.0.14
+No need for thanks. I am glad if I can be of help.
+
+@214.0.15
+So the "Sleeping Dragon" finds his lord at last. Good, good.
+
+@214.0.16
+I value your recommendation, but affairs of state bind me all day, and I truly have no time to go to Longzhong.
+
+@214.0.17
+I must decline. I have retainers I can rely on, such as Guan Yu and Zhang Fei.
+
+@214.0.18
+I ask for nothing more.
+
+@214.0.19
+Hm, is that so? It seems I spoke of something needless!
+
+@214.0.20
+The "Sleeping Dragon" still has no lord. So be it, for now!
+

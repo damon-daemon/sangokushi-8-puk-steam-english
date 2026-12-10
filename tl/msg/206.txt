@@ -1,0 +1,153 @@
+@206.0.0
+When {00ce:"N"} came home, an old man in rags was waiting in the house.
+
+@206.0.1
+Hm, you must be {00ce:"N"}. Pardon the intrusion.
+
+@206.0.2
+He gave a strange name.
+
+@206.0.3
+Hee hee. I am Zuo Ci, styled Yuanfang, an immortal.
+
+@206.0.4
+An immortal? What brings you to me, Master Zuo Ci?
+
+@206.0.5
+Nothing much. The other day's heavy snow buried my hut.
+
+@206.0.6
+I took it as a good chance to build myself a fine new house.
+
+@206.0.7
+You look like someone with considerable savings, so I have come to borrow.
+
+@206.0.8
+If you have pity on an old man, could you spare 3000 gold?
+
+@206.0.9
+{00ce:"N"},{R}grant Zuo Ci's request?{R}Give 3000 gold.{R}Absurd. Drive him out.
+
+@206.0.10
+Ah, very well. You came all this way to ask; I cannot turn you away.
+
+@206.0.11
+Heh... How generous. I was only saying it.
+
+@206.0.12
+Well then, since I have come, let me give you a treasure I have kept hidden!
+
+@206.0.13
+{00ce:"N"} obtained the Dunjia Tianshu.
+
+@206.0.14
+Now then, I will take this money with me.
+
+@206.0.15
+{00ce:"N"} lost 3000 gold.
+
+@206.0.16
+Heh... Now to build a fine mansion with these funds!
+
+@206.0.17
+{00ce:"N"}, sorry for the trouble. We will meet again if fate allows. Farewell.
+
+@206.0.18
+You must be joking! Why would I hand so much gold to a stranger?
+
+@206.0.19
+Be off with you!
+
+@206.0.20
+Hmph! What a mean fellow. Never mind!
+
+@206.0.21
+Pardon me, but I should at least get my travel money for coming here!
+
+@206.0.22
+{00ce:"N"} lost 100 gold.
+
+@206.0.23
+If you are human, how can you watch someone in need and do nothing? Enough. Farewell.
+
+@206.0.24
+When {00ce:"N"} returned home, an old man who looked familiar was in the room.
+
+@206.0.25
+Hey, {00ce:"N"}. Keeping well, I hope!
+
+@206.0.26
+Ah, if it isn't Master Zuo Ci. What brings you here today?
+
+@206.0.27
+Nothing much. The other day's heavy snow buried this old man's hut.
+
+@206.0.28
+I took it as a good chance to build myself a fine new home.
+
+@206.0.29
+I think you must have considerable savings, so I have come to ask for alms.
+
+@206.0.30
+If you pity an old man, could you help me with 3000 gold?
+
+@206.0.31
+{00ce:"N"},{R}give Zuo Ci the money?{R}Give 3000 gold.{R}Nonsense. Drive him out.
+
+@206.0.32
+Master Zuo Ci, a house does not cost as much as 3000 to build!
+
+@206.0.33
+Do not carry the joke too far.
+
+@206.0.34
+Hm, how cold and heartless. Never mind.
+
+@206.0.35
+Still, I should at least get my travel money for the visit!
+
+@206.0.36
+{00ce:"N"} lost 100 gold.
+
+@206.0.37
+Ha ha! Then I will trouble you no longer. Take care!
+
+@206.0.38
+...You never learn. Here again? What is it this time?
+
+@206.0.39
+Hey, do not be so harsh.
+
+@206.0.40
+It is nothing much. The heavy snow the other day buried my house.
+
+@206.0.41
+I took it as a good chance to build myself a fine new home.
+
+@206.0.42
+I think you must have a good deal saved, so I have come for help.
+
+@206.0.43
+If you pity an old man, could you help me with 3000 gold?
+
+@206.0.44
+{00ce:"N"},{R}grant Zuo Ci's request?{R}Give 3000 gold.{R}What a joke. Drive him out.
+
+@206.0.45
+Stop joking. Why should I give you so much money?
+
+@206.0.46
+Even a swindle should know its limits!
+
+@206.0.47
+Hmph, what a petty, small-minded fellow. Never mind.
+
+@206.0.48
+Still, I should at least get my travel money for walking here!
+
+@206.0.49
+{00ce:"N"} lost 100 gold.
+
+@206.0.50
+If you had a heart, you would not leave an old man in need. Enough. Farewell.
+

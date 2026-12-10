@@ -1,0 +1,1146 @@
+@10.0.0
+{00df:"N"},{R}some farmers in festive dress are coming this way, looking merry.{R}Ask what is going on{R}Scold the lazy peasants{R}Ignore them
+
+@10.1.0
+We are about to hold a festival for the good harvest. Will you join us, {00df:"N"}?
+
+@10.2.0
+{00df:"N"},{R}what will you do?{R}Join the festival{R}Stop the festival
+
+@10.3.0
+Idling at such nonsense instead of working... A festival? I forbid it!
+
+@10.3.1
+If you have food to spare, bring it to the castle as army provisions!
+
+@10.4.0
+Ah, {00df:"N"}! We are about to hold a festival for the good harvest. Won't you join us?
+
+@10.5.0
+The farmers passed by merrily.
+
+@10.6.0
+{00df:"N"} enjoyed the festival with the people.
+
+@10.7.0
+The festival was ended on {00df:"N"}'s orders.
+
+@10.8.0
+I have no money for food and can hardly get by. I am at my wits' end... please show me kindness.
+
+@10.9.0
+{00df:"N"},{R}give him {01d7:00000000} gold?
+
+@10.10.0
+Mm, very well!
+
+@10.10.1
+Mm, very well!
+
+@10.10.2
+Oh...
+
+@10.10.3
+You poor soul...
+
+@10.10.4
+Oh...
+
+@10.10.5
+You poor soul...
+
+@10.10.6
+Here, take this and buy yourself a meal!
+
+@10.11.0
+{00df:"N"} gave {01d7:00000000} gold in alms.
+
+@10.12.0
+Forgive me, I am short of money myself just now...
+
+@10.13.0
+{00df:"N"} hurried away in embarrassment.
+
+@10.14.0
+Prefect {01d7:00000000} seems to trust {01d7:01000000} a great deal.
+
+@10.15.0
+Prefect {01d7:00000000} does not seem to trust {01d7:01000000} very much.
+
+@10.16.0
+Your standing, {00df:"N"}, seems to be higher than that of Prefect {00ef:"N"}.
+
+@10.16.1
+Even if a rebellion came some day... Oh dear, that is only a commoner's idle talk. Please pretend you did not hear it.
+
+@10.17.0
+The standing of Prefect {00ef:"N"} is unshakable here in {011e:"N"}.
+
+@10.18.0
+Why... {00df:"N"}! What brings you to my humble house today?
+
+@10.19.0
+No, nothing in particular.
+
+@10.20.0
+Is that so? I often hear talk of you from the officers under you.
+
+@10.20.1
+They all seem to trust you deeply, {00df:"N"}. That is a fine thing indeed.
+
+@10.21.0
+Is that so? By the way, the officers under you do not seem to trust you all that much.
+
+@10.21.1
+A banquet now and then might bring you closer.
+
+@10.22.0
+Is that so? By the way, have you ever met someone many times and still failed to grow close?
+
+@10.22.1
+Give such a person something fine. A sincere gift will show what is in your heart.
+
+@10.23.0
+I was in {01d7:00000000} a while ago and saw {01d7:01000000} for sale in the market!
+
+@10.24.0
+Someone is beckoning from inside the Guard Post.
+
+@10.25.0
+...Could you draw the soldiers' attention away for me? I will pay you.
+
+@10.26.0
+{00df:"N"},{R}help the thief escape?
+
+@10.27.0
+It seems you do not know who I am. So much the worse for you! Guards! Seize this one!
+
+@10.27.1
+What!? You insolent thief! Guards! Seize this one!
+
+@10.28.0
+...Very well. Wait a moment.
+
+@10.28.1
+...Very well. I will draw the guards off, and then you can run.
+
+@10.29.0
+{00df:"N"} walked toward the crowded street.
+
+@10.30.0
+Guards! There is a suspicious man over there. Seize him!
+
+@10.31.0
+The guards swarmed toward the man {00df:"N"} had pointed out.
+
+@10.32.0
+Heh heh, many thanks. You did that nicely.
+
+@10.33.0
+{00df:"N"} received {01d7:00000000} gold.
+
+@10.34.0
+{00df:"N"} and the thief parted and slipped away into the crowd.
+
+@10.35.0
+However, a few guards still remained at the Guard Post.
+
+@10.36.0
+Damn, I can't get away like this.
+
+@10.37.0
+{00df:"N"} slipped into the crowd and left before the remaining guards noticed.
+
+@10.38.0
+They say a bandit chief called {01d7:00000000} has appeared lately.
+
+@10.39.0
+{01d7:00000000} boasts of having the most advanced Tech in the land.
+
+@10.40.0
+Perhaps {01d7:00000000} does not wish Tech to advance beyond this level.
+
+@10.41.0
+When Tech reaches {01d7:00000000}, heavy infantry can be formed.
+
+@10.41.1
+They wear iron armor, so they march a little slower than light infantry, but their defense is one grade higher.
+
+@10.42.0
+When Tech reaches {01d7:00000000}, heavy cavalry can be formed.
+
+@10.42.1
+Man and horse both wear iron armor, so they march a little slower than light cavalry, but their defense is one grade higher.
+
+@10.43.0
+When Tech reaches {01d7:00000000}, rams can be built.
+
+@10.43.1
+A weapon that batters walls with a great stake. In a siege it can break down the castle gate.
+
+@10.44.0
+When Tech reaches {01d7:00000000}, catapults can be built.
+
+@10.44.1
+A weapon that hurls great rocks with a lever. It can deal a crushing blow to gates and to the soldiers inside a castle.
+
+@10.45.0
+When Tech reaches {01d7:00000000}, siege towers can be built.
+
+@10.45.1
+A weapon for shooting arrows from a tower higher than the walls. It can wipe out the defenders inside a castle.
+
+@10.46.0
+When Tech reaches {01d7:00000000}, tower ships can be built.
+
+@10.46.1
+A tower ship has thicker armor and more striking power than an assault ship, so it is a great help in battles on water.
+
+@10.47.0
+When Tech reaches {01d7:00000000}, repeating crossbow carts can be built.
+
+@10.47.1
+A weapon that shoots many huge, spear-like bolts at once. It can cut down enemy soldiers without pause.
+
+@10.48.0
+You know of {01d7:00000000}, surely! One who boasts of being the finest warrior under heaven.
+
+@10.49.0
+You know of {01d7:00000000}, surely! Skilled with pen and sword alike, a great general without equal.
+
+@10.50.0
+You know of {01d7:00000000}, surely! One whose valor would cow lions and tigers.
+
+@10.51.0
+You know of {01d7:00000000}, surely! A most accomplished warrior.
+
+@10.52.0
+{00df:"N"},{R}do you know the {01d7:00000000} Tactic?
+
+@10.52.1
+It is something like {01d7:01000000}.
+
+@10.53.0
+{00df:"N"},{R}do you know the Charge Tactic?
+
+@10.53.1
+A Tactic that deals heavy losses to the enemy if it succeeds.
+
+@10.54.0
+{00df:"N"},{R}do you know the Flurry Tactic?
+
+@10.54.1
+A Tactic that deals losses to the enemy several times over if it succeeds.
+
+@10.55.0
+{00df:"N"},{R}do you know the Disrupt Tactic?
+
+@10.55.1
+A Tactic that throws the enemy into confusion and then deals losses if it succeeds.
+
+@10.56.0
+{00df:"N"},{R}do you know the Surprise Tactic?
+
+@10.56.1
+A Tactic that throws the enemy into panic and then deals losses if it succeeds.
+
+@10.57.0
+{00df:"N"},{R}do you know the Spear Wall Tactic?
+
+@10.57.1
+If it succeeds, it panics the enemy and then deals heavy losses. It is the strongest Tactic of the infantry.
+
+@10.58.0
+{00df:"N"},{R}do you know the Wheel Tactic?
+
+@10.58.1
+If it succeeds, it confuses the enemy and then deals heavy losses. It is the strongest Tactic of the cavalry.
+
+@10.59.0
+{00df:"N"},{R}do you know the Fire Arrow Tactic?
+
+@10.59.1
+A Tactic that looses fire arrows and, if it succeeds, wraps the enemy in flames.
+
+@10.60.0
+{00df:"N"},{R}do you know the Salvo Tactic?
+
+@10.60.1
+All loose their arrows at once. They say that if the men shoot as one, it deals heavy losses to the enemy.
+
+@10.61.0
+{00df:"N"},{R}do you know the Volley Tactic?
+
+@10.61.1
+Arrow after arrow, loosed without pause. They say that if it succeeds, it deals losses to the enemy several times over.
+
+@10.62.0
+{00df:"N"},{R}do you know the Arrow Storm Tactic?
+
+@10.62.1
+A Tactic of shooting again and again that, used well, throws the enemy into confusion.
+
+@10.63.0
+{00df:"N"},{R}do you know the Torrent Tactic?
+
+@10.63.1
+A Tactic that throws an enemy aboard ships into confusion if it succeeds.
+
+@10.64.0
+{00df:"N"},{R}do you know the Blaze Tactic?
+
+@10.64.1
+A Tactic that wraps the enemy in flames and deals losses if it succeeds.
+
+@10.65.0
+{00df:"N"},{R}do you know the Rockfall Tactic?
+
+@10.65.1
+Huge rocks are hurled into the enemy unit. If it succeeds, it confuses the enemy and deals losses.
+
+@10.66.0
+{00df:"N"},{R}do you know the Witchcraft Tactic?
+
+@10.66.1
+A Tactic that confuses the enemy and strikes a blow if it succeeds.
+
+@10.67.0
+{00df:"N"},{R}do you know the Siege Tactic?
+
+@10.67.1
+It strikes where the wall is weak. If it succeeds, it deals heavy losses to the enemy.
+
+@10.68.0
+The soldiers are taken up with some rumor.
+
+@10.69.0
+Do you know of {00df:"N"}?
+
+@10.70.0
+What of it? There is no one finer.
+
+@10.70.1
+That may be the one who will bear the great task of uniting the land.
+
+@10.71.0
+Oh, is that so? Such an outstanding person!
+
+@10.72.0
+Ah, I know. No great success yet, but a remarkable person all the same, they say.
+
+@10.72.1
+We will surely hear much more from now on.
+
+@10.73.0
+Mm, indeed! Then I should like a meeting!
+
+@10.74.0
+What of it? There is no one more terrible.
+
+@10.74.1
+If that one ever takes the land, it will be a great disaster for us.
+
+@10.75.0
+Hush, you can't say such things out loud. If anyone heard...
+
+@10.76.0
+Ah, I have heard. Someone without much of a good name.
+
+@10.76.1
+If only there were good deeds from now on, and strength lent to our side, that would do.
+
+@10.77.0
+Mm, is that so? I hope the rumors are wrong.
+
+@10.78.0
+Ah, I have heard. I don't know much, though. A flustered sort, it seems.
+
+@10.79.0
+Well, shall we see what the future brings?
+
+@10.80.0
+Oh my! At this rate the land will belong to {01d7:00000000}.
+
+@10.81.0
+I traveled to {01d7:00000000} lately. Let me tell you how things are there!
+
+@10.82.0
+{00df:"N"} learned about the following city.{R}{01d7:00000000}
+
+@10.83.0
+Oh, I see. It seems my WAR still has room for training.
+
+@10.84.0
+Oh, I see. It seems my INT still has room for training.
+
+@10.85.0
+Oh, I see. It seems my POL still has room to grow.
+
+@10.86.0
+Oh, I see. It seems my CHA still has room to grow.
+
+@10.87.0
+Oh, so there is a knack to scolding and rousing the soldiers.
+
+@10.88.0
+Oh, I see. Now I understand how the farmers feel.
+
+@10.89.0
+Oh, yes. Now I understand how the merchants feel.
+
+@10.90.0
+Oh, I see. Now I have the knack of strengthening the walls.
+
+@10.91.0
+Oh, yes. Now I have the knack of keeping the peace.
+
+@10.92.0
+Oh, I see. Now I know the knack of developing new techniques.
+
+@10.93.0
+{00df:"N"} learned the skill "{01d7:00000000}".
+
+@10.94.0
+{00df:"N"}, while I was working my field I found a stray horse.
+
+@10.94.1
+It is a splendid beast, far beyond my handling, so I offer it to you, {00df:"N"}.
+
+@10.94.2
+{00df:"N"}, while I was working my field I found this.
+
+@10.94.3
+I brought it here on purpose to offer it to you, {00df:"N"}. Please keep it.
+
+@10.95.0
+This is all to repay your daily kindness, {00df:"N"}.
+
+@10.95.1
+Please go on protecting our precious land!
+
+@10.96.0
+{00df:"N"}, this is my family's heirloom.
+
+@10.96.1
+You always look after us, so please accept it.
+
+@10.97.0
+This is all to repay your constant kindness, {00df:"N"}.
+
+@10.97.1
+Please go on protecting our daily trade!
+
+@10.98.0
+{00df:"N"}, we found this in the Barracks storehouse.
+
+@10.98.1
+It should belong to you, {00df:"N"}. Please take it.
+
+@10.99.0
+You always look after us. We gathered this little by little from all quarters. Please accept it.
+
+@10.100.0
+{00df:"N"},{R}accept the gift?
+
+@10.101.0
+Then I accept it gladly!
+
+@10.102.0
+{00df:"N"} received {01d7:00000000}.
+
+@10.103.0
+Your kindness is welcome, but I truly cannot accept this.
+
+@10.104.0
+Alas, {00de:"N"}, the locusts have eaten everything.
+
+@10.104.1
+Until the locusts are gone, there can be no cultivating.
+
+@10.104.2
+You may want to cultivate, but in this blizzard...
+
+@10.104.3
+In snow this heavy, nothing can be done.
+
+@10.104.4
+Cultivate and add farmland, and the Food harvest in July will grow.
+
+@10.104.5
+For working the fields together, a cheerful, charming person is best.
+
+@10.104.6
+Want to know the knack of cultivating? Come and look in on us often and you will learn it.
+
+@10.104.7
+They say 1 Food feeds 10 soldiers for 30 days.
+
+@10.104.8
+A farming city is one with very wide fields.
+
+@10.104.9
+If someone who often comes to the Farm oversees the cultivating, we work with a will too.
+
+@10.104.10
+As the city's Population grows, the land fit for fields grows too.
+
+@10.104.11
+This was once a battlefield, was it not? When we plow we often turn up buried swords and other arms.
+
+@10.104.12
+If a battle breaks out nearby, the fields we worked so hard on go to waste.
+
+@10.104.13
+July is the happiest month of the year. After the harvest we celebrate it merrily.
+
+@10.104.14
+When a typhoon comes, well-tilled fields are left in ruins.
+
+@10.104.15
+If there is a flood, the farms are buried in mud and must be planted anew.
+
+@10.104.16
+A plague of locusts is a terrible thing. They eat up everything.
+
+@10.104.17
+Without enough Food to feed the soldiers, they will desert however many you conscript.
+
+@10.104.18
+Even if the people rise up, with enough food you can talk them into calming down.
+
+@10.104.19
+At the Tavern, ronin often gather in bands.
+
+@10.104.20
+The other day a fortune-teller who reads faces was staying at the Inn.
+
+@10.104.21
+If you think only of cultivating, Safety gets a little worse, so take care.
+
+@10.104.22
+Even with low CHA, you can gain virtue by often visiting the Farm to learn how the people live.
+
+@10.104.23
+They say Tactic training in Qingzhou can teach you a skill for commanding infantry.
+
+@10.104.24
+They say Tactic training in Yanzhou can teach you a skill for commanding infantry.
+
+@10.104.25
+They say Tactic training in Liangzhou can teach you a skill for commanding cavalry.
+
+@10.104.26
+They say Tactic training in Youzhou can teach you a skill for commanding cavalry.
+
+@10.104.27
+They say Tactic training in Jingbei can teach you a skill for commanding crossbowmen.
+
+@10.104.28
+They say Tactic training in Jizhou can teach you a skill for commanding crossbowmen.
+
+@10.104.29
+They say Tactic training in Yangzhou can teach you a skill for commanding the navy.
+
+@10.104.30
+They say Tactic training in Jingnan can teach you a skill for commanding the navy.
+
+@10.104.31
+If you shirk your work, the Prefect will be angry.
+
+@10.104.32
+If you shirk your work too much, you may even be demoted.
+
+@10.104.33
+In a year of Bounty, the harvest is half again as large as usual.
+
+@10.104.34
+Once the farmland is fully opened up, the Prefect will not be angry even if the cultivating stops.
+
+@10.105.0
+In snow this heavy no goods come in. These are hard times!
+
+@10.105.1
+In snow this heavy there is not a customer in sight. Business has come to a halt.
+
+@10.105.2
+If the money does not come in at the turn of the season, we are in trouble.
+
+@10.105.3
+For doing business together, a lively person with a ready tongue is best.
+
+@10.105.4
+Want to know the knack of commerce? Look in on our daily business often and you will understand.
+
+@10.105.5
+The rate changes every month. 1 Gold is worth about 5 Food.
+
+@10.105.6
+In what they call a trade city, the Market seems to thrive.
+
+@10.105.7
+If someone who often comes to the Market oversees commerce, we merchants work with a will too.
+
+@10.105.8
+As the city's Population grows, the Market grows too.
+
+@10.105.9
+I happened to find an old book at the back of the storehouse.
+
+@10.105.10
+If war breaks out nearby, the Market we worked so hard to make thrive falls on hard times.
+
+@10.105.11
+There are often poor folk begging for money. It is a pitiful sight.
+
+@10.105.12
+Once heavy snow falls, there is no business to be done.
+
+@10.105.13
+Even a flood does not ruin the Market.
+
+@10.105.14
+Even a plague of locusts does not hurt business.
+
+@10.105.15
+Without funds you cannot field strong unit types and engines of war when you march.
+
+@10.105.16
+If the people rise up, the Market gets wrecked. A very bad business.
+
+@10.105.17
+Now and then an officer who lives free turns up at the Inn.
+
+@10.105.18
+I think I saw a romantic poetess at the Inn the other day.
+
+@10.105.19
+With more Inns, more people of all sorts come and go, so Safety seems to get a little worse.
+
+@10.105.20
+Even with low POL, you can gain a grasp of government by often learning what goes on in the Market.
+
+@10.105.21
+Long ago, Food was once so dear that 1 Gold bought 1 Food.
+
+@10.105.22
+Long ago, Food was once so cheap that 1 Gold bought 9 Food.
+
+@10.105.23
+Whoever holds the Imperial Seal can become Emperor... What a precious treasure that is!
+
+@10.105.24
+There is a treasure called the Jade of He. They say it is a perfect jade disc, superb and without a flaw.
+
+@10.105.25
+If the Tactician trusts you, you can get advice even without being Prefect.
+
+@10.105.26
+They say officials sometimes do crooked things. That must be set right at once.
+
+@10.105.27
+Even if you become Tactician for a time, you may be replaced if another officer has better INT.
+
+@10.105.28
+If you fall out with the Tactician, you may get no more advice.
+
+@10.105.29
+A valuable treasure can be sold at the Market for a high price.
+
+@10.105.30
+At the turn of the season, we are in trouble if the funds do not come in.
+
+@10.105.31
+Once the Market is thriving enough, the Prefect will not be angry even if no commerce work is done.
+
+@10.106.0
+With good Safety the people are less uneasy, and the income of Gold and Food grows.
+
+@10.106.1
+For patrolling together, a capable fighter is best.
+
+@10.106.2
+Do you know the knack of patrolling? Look in on us often and you will understand.
+
+@10.106.3
+With good Safety there are hardly any bandits.
+
+@10.106.4
+What they call a Ranch city seems to have many fine steeds.
+
+@10.106.5
+If someone who often comes to the Guard Post oversees Safety, we guards work with a will too.
+
+@10.106.6
+The Population grows and the city gets bigger. But unless Safety rises too, the income will not grow.
+
+@10.106.7
+There are horses in this world known as famous steeds. I wish I could ride one just once in my life.
+
+@10.106.8
+If war breaks out nearby, the people grow restless and Safety gets worse.
+
+@10.106.9
+The other day a villain we should have arrested got away before we knew it.
+
+@10.106.10
+When bandits appear, Safety gets steadily worse unless they are put down at once.
+
+@10.106.11
+Even a flood, though, does not make Safety worse.
+
+@10.106.12
+A plague of locusts is a terrible thing! The townsfolk fall into disorder and Safety gets worse.
+
+@10.106.13
+When a plot stirs up the people, a rebellion breaks out easily if Safety is poor.
+
+@10.106.14
+If the people rise up, Safety gets worse still.
+
+@10.106.15
+Spirit spent in a duel can be recovered during the battle.
+
+@10.106.16
+Cultivating and commerce make the city grow, so there come to be places the watch cannot reach.
+
+@10.106.17
+Learn what goes on at the Guard Post and you may find out how to raise your WAR.
+
+@10.106.18
+A Shout in a duel startles and shakes the opponent, slowing the attack for a while.
+
+@10.106.19
+A Taunt in a duel should be used on an opponent who lacks calm.
+
+@10.106.20
+They say that using a special move over and over in a duel can sometimes turn against you.
+
+@10.106.21
+Hard work matters, but so does being close to the people and learning how they live.
+
+@10.106.22
+A growing Population and prosperity are fine things. But Safety starts to get worse, and that is a real worry.
+
+@10.106.23
+Bandits are only a rabble, but sometimes an outstanding man leads them.
+
+@10.106.24
+In a duel, you can hold out as long as you have spirit to spend.
+
+@10.106.25
+Once Safety is good enough, the Prefect will not be angry even if no Safety work is done.
+
+@10.107.0
+A man they call an immortal comes to the Inn now and then.
+
+@10.107.1
+Raise Tech, and forming unit types for battle costs less.
+
+@10.107.2
+For working together, a clever person is best after all.
+
+@10.107.3
+Want to know the knack of inventing? Look in on us often and you will learn it all.
+
+@10.107.4
+If the engines of the unit types you formed for a march are not destroyed, they can be turned back into funds after the battle.
+
+@10.107.5
+In what they call a tech city, the Workshops are well equipped and Tech is especially high.
+
+@10.107.6
+If someone who often comes to the Workshop oversees Tech, we craftsmen work with a will too.
+
+@10.107.7
+As the city's Population grows, so does the number of craftsmen, and higher techniques can be invented.
+
+@10.107.8
+Farmers often dig very fine weapons out of their fields.
+
+@10.107.9
+Even if war breaks out nearby, our Tech does not fall.
+
+@10.107.10
+Raise the Tech of our whole force, and new weapons can be developed.
+
+@10.107.11
+The Tech of a force is the sum of the Tech of all the cities in it.
+
+@10.107.12
+As a city grows in size, the limits of its domestic values rise.
+
+@10.107.13
+The limits of the domestic values differ with the type of city.
+
+@10.107.14
+Without funds you cannot form strong unit types and engines when you march.
+
+@10.107.15
+Even if the people rise up, Tech does not fall.
+
+@10.107.16
+Officers of the force that rules a city can be met at the Palace.
+
+@10.107.17
+A pity! The special famous swords sold at the Market cannot be made in a Workshop.
+
+@10.107.18
+Even if you feel your INT has reached its limit, learning what goes on at the Workshop may give you wisdom.
+
+@10.107.19
+If you become a good friend of the Tactician, even a subordinate officer can get advice.
+
+@10.107.20
+They say a plot that succeeds earns the Prefect's praise.
+
+@10.107.21
+They say the Prefect values a plot to stir up the people more highly than one to destroy.
+
+@10.107.22
+They say the Prefect values a plot to sow discord more highly than one to stir up the people.
+
+@10.107.23
+They say the Prefect values an ambush plot more highly than one to sow discord.
+
+@10.107.24
+They say the Prefect values a plot to win over a traitor even more highly than an ambush plot.
+
+@10.107.25
+They say the Prefect values a plot to hire talent even more highly than one to win over a traitor.
+
+@10.107.26
+They say the Prefect values annexing an enemy state more highly than hiring talent.
+
+@10.107.27
+Propose with care. If you fail many times, you may well be demoted.
+
+@10.107.28
+A transport is sometimes attacked by bandits, so things turn serious if the officer lacks experience.
+
+@10.107.29
+If the Prefect asks the Tactician's opinion and then merely lets it pass, that is surely a test of the Tactician's ability.
+
+@10.107.30
+Tech has its limits too. So the Prefect will not be angry if the work can go no further.
+
+@10.107.31
+Elephants are very strong, but they cannot show their full power on battlefields outside Nanzhong.
+
+@10.107.32
+My grandfather used to say that Elephants are best commanded by the officers of Nanman.
+
+@10.108.0
+The walls must always be kept in good repair, ready to meet an attack at any time.
+
+@10.108.1
+For working together, a clever person is best after all.
+
+@10.108.2
+Want to know the knack of building walls? Look in on us often and you will learn it all.
+
+@10.108.3
+Funds can go to fortifying the walls. But see to it that the soldiers keep growing in number too.
+
+@10.108.4
+A city they call a fortress is a place well suited to building strong walls.
+
+@10.108.5
+If someone who often comes to the Gate oversees the fortifying, we work with a will too.
+
+@10.108.6
+As the city's Population grows there are more laborers, so stronger walls can be built.
+
+@10.108.7
+If you have studied a book called the Mozi, fortifying the walls goes well.
+
+@10.108.8
+When the walls are damaged in an attack, they must be fortified at once after the fighting ends.
+
+@10.108.9
+Even under attack, the walls are not damaged if you can hold the enemy at the forts.
+
+@10.108.10
+When a great typhoon comes, even walls that look strong are damaged.
+
+@10.108.11
+Once a flood comes, even the strongest walls suffer. Such is the menace of nature's might.
+
+@10.108.12
+Mind you, however high the walls, they cannot keep out a plague of locusts.
+
+@10.108.13
+You need Gold and Food, but with no merchant around you cannot trade. Do keep that in mind.
+
+@10.108.14
+If the people rise up during a war, the gate is opened to the enemy and the city falls easily.
+
+@10.108.15
+If the soldiers have no Morale in a siege, the enemy castle will not fall however long you fight.
+
+@10.108.16
+Explore other cities and you will learn many things.
+
+@10.108.17
+Traveling merchants often gather where Safety is good.
+
+@10.108.18
+The goods sold in town markets are not the same from town to town.
+
+@10.108.19
+Meet the doctor who is somewhere about, and sickness and wounds alike can be healed.
+
+@10.108.20
+Talk with a fortune-teller, and you can learn which officers are congenial to you.
+
+@10.108.21
+The man they call an immortal has the art of commanding the weather.
+
+@10.108.22
+They say that if you become good friends with a congenial person, you can become sworn brothers.
+
+@10.108.23
+They say that when your Fame rises, someone will come to propose a match.
+
+@10.108.24
+They say some seek revenge because a relative or sworn brother was killed.
+
+@10.108.25
+They say buying weapons raises WAR, and buying books raises INT and POL.
+
+@10.108.26
+They say bandits hide their money away after a job.
+
+@10.108.27
+Even with someone hard to befriend, keep going to visit and your sincerity may get through.
+
+@10.108.28
+They say some officers will not receive you if your Fame is not high.
+
+@10.108.29
+One who makes no friends in other forces must set great store by honor.
+
+@10.108.30
+Even one who is hard to befriend can sometimes become a good friend, given some occasion.
+
+@10.108.31
+If nothing needs mending, the Prefect will not be angry even if no fortifying is done.
+
+@10.109.0
+A famous doctor who can cure any plague seems to be staying at the Inn.
+
+@10.109.1
+Merely learning a Tactic is not enough. It takes hard drill to master it.
+
+@10.109.2
+It seems the more Tactics you know and the higher your mastery, the harder it is to advance.
+
+@10.109.3
+Commanding soldiers takes authority. Look in on us often and you will understand it all.
+
+@10.109.4
+Did you know that conscripting 1 man takes 1 Food?
+
+@10.109.5
+They say Tactics differ from person to person, and the better one suits you, the easier it is to learn.
+
+@10.109.6
+In truth, the better a Tactic suits you, the easier it is to learn.
+
+@10.109.7
+When the Population is small, a Conscript order raises few soldiers.
+
+@10.109.8
+Now and then ancient weapons turn up at the back of the Barracks storehouse.
+
+@10.109.9
+Recruits are drilled by the veterans, and in the end they are strong or weak according to who commands.
+
+@10.109.10
+The defeated bandit soldiers have joined us. They are not much different from the other men who were conscripted.
+
+@10.109.11
+Once a plague breaks out, not only the Population but the Troops too are reduced.
+
+@10.109.12
+A well-practiced Tactic succeeds more easily.
+
+@10.109.13
+When a charming person goes recruiting, more soldiers can be raised.
+
+@10.109.14
+Did you know that conscripting 10 men takes 1 Gold?
+
+@10.109.15
+When the people rise up, the Troops are reduced.
+
+@10.109.16
+When you want to learn a Tactic, ask someone who knows it.
+
+@10.109.17
+If there is no work to be done, you will not be scolded either.
+
+@10.109.18
+Without funds you can only march with poor unit types, so savings matter a great deal.
+
+@10.109.19
+The Spear Wall Tactic cannot be learned unless you have fully mastered Charge and Disrupt.
+
+@10.109.20
+The Wheel Tactic cannot be learned unless you have fully mastered Charge and Surprise.
+
+@10.109.21
+The Arrow Storm Tactic cannot be learned unless you have fully mastered Salvo and Disrupt.
+
+@10.109.22
+War Manuals are sometimes sold at the Market.
+
+@10.109.23
+Tactic training earns more experience when it succeeds than when it fails.
+
+@10.109.24
+They say that even a trained Tactic will not show its full worth until you are used to it in real battle.
+
+@10.109.25
+No half-hearted training: a fine Tactic must be practiced to a very high level.
+
+@10.109.26
+Even if you ask another city for reinforcements, they need 5 days or more to reach the field.
+
+@10.109.27
+If you march in a blizzard, the advance to the battlefield takes longer than usual.
+
+@10.109.28
+If you march in a typhoon or a flood, the advance to the battlefield takes longer than usual too.
+
+@10.109.29
+They say that if you learn the Confusion skill, the enemy's attempts to confuse you rarely work.
+
+@10.109.30
+They say that if you learn the Majesty skill, the enemy's Shout rarely works on you.
+
+@10.109.31
+They say that if you learn the Provoke skill, the enemy's provocations rarely work on you.
+
+@10.109.32
+When the way to the battlefield goes by water, Morale falls. With Tower Ships, though, that is no trouble.
+
+@10.109.33
+Once an officer has the Navy skill, Morale holds even in battles on water.
+
+@10.109.34
+Fighting in the mountains lowers a unit's Morale, and is mostly a hard fight forced upon you.
+
+@10.110.0
+Visit other cities and you will learn of all sorts of things.
+
+@10.110.1
+Traveling merchants often gather where Safety is good.
+
+@10.110.2
+The goods sold at the Market are not the same from town to town.
+
+@10.110.3
+They say that if you meet a famous doctor, plague and wounds alike can be cured.
+
+@10.110.4
+Once you meet a fortune-teller, you can learn which officers are congenial to you.
+
+@10.110.5
+The immortal of legend has mastered the art of commanding the weather.
+
+@10.110.6
+Even good friends cannot become sworn brothers if their natures do not agree.
+
+@10.110.7
+They say that when your Fame rises, someone will come to propose a match.
+
+@10.110.8
+They say some seek revenge because one of their kin or a sworn brother was killed.
+
+@10.110.9
+Buying weapons raises WAR. Buying books raises INT and POL.
+
+@10.110.10
+They say the bandits of the streets sometimes hoard their money.
+
+@10.110.11
+Even one who is hard to befriend may become a good friend if you keep visiting and show your sincerity.
+
+@10.110.12
+They say some officers will refuse to see you if your Fame is not high.
+
+@10.110.13
+A person who makes no friends in other forces must set great store by honor.
+
+@10.110.14
+One who is hard to befriend can sometimes become a good friend, given the chance.
+
+@10.111.0
+I have seen {01d7:00000000} around here lately. Not today, it seems.
+
+@10.111.1
+Come again and you may meet.
+
+@10.111.2
+{01d7:00000000}? Mm, often comes around here.
+
+@10.111.3
+Not today, though, it seems.
+
+@10.112.0
+Found {01d7:00000000}.
+
+@10.113.0
+{00df:"N"},{R}what will you do?{R}Hire{R}Talk
+
+@10.114.0
+I have heard no talk of hidden talent lately.
+
+@10.115.0
+{01d7:00000000}? Not around here!
+
+@10.115.1
+{01d7:00000000}? ...Yes, I believe I saw someone like that around {01d7:01000000}.
+
+@10.116.0
+{01d7:00000000}? Not in {011f:"N"}!
+
+@10.116.1
+{01d7:00000000}? I hear that one is sometimes in {01d7:01000000}.
+
+@10.117.0
+Near {01d7:00000000} I came upon someone with a keen, bright gaze.
+
+@10.118.0
+Word has it there is a person of striking looks in {01d7:00000000}.
+
+@10.119.0
+Lately {01d7:00000000} often appear around the town and trouble the people. Could you wipe them out for us?
+
+@10.120.0
+{00df:"N"},{R}wipe out {01d7:00000000}?
+
+@10.121.0
+Very well, leave this to me!
+
+@10.122.0
+{00df:"N"} wiped out {01d7:00000000} completely.
+
+@10.123.0
+{00df:"N"} failed to wipe out {01d7:00000000}.
+
+@10.124.0
+I have no time for such things. Some other day!
+
+@10.125.0
+{00df:"N"} refused the request to wipe out {01d7:00000000}.
+
+@10.126.0
+{00df:"N"} was wounded while wiping out {01d7:00000000}.
+
+@10.127.0
+We can bear the tyranny of {01d7:00000000}, who rules this city, no longer.
+
+@10.127.1
+{00df:"N"}, we offer you this. Please drive {01d7:00000000} out.
+

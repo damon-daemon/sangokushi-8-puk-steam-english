@@ -1,0 +1,510 @@
+@44.0.0
+Order {00df:"N"} to send spies into the enemy castle and spread rumors!
+
+@44.0.1
+Order {00df:"N"}'s unit to spread rumors in the castle!
+
+@44.1.0
+Spread false reports in the castle and throw the enemy into confusion!
+
+@44.1.1
+Send spies into the castle! Spread rumors and sow confusion!
+
+@44.2.0
+These are the commander's orders: spread rumors and confuse the enemy in the castle.
+
+@44.2.1
+The order is to send spies into the castle and spread rumors. See to it at once!
+
+@44.3.0
+Hmph, too clever by half... We are not the kind to be moved by rumors!
+
+@44.3.1
+What were you thinking... Did you believe rumors like these would lead us astray!
+
+@44.4.0
+Hm, it is not that simple.
+
+@44.4.1
+Oh no! It seems we were seen through...
+
+@44.5.0
+Do not panic! Do not be misled by false reports!
+
+@44.5.1
+Why this panic! Is this not just what the enemy wants!
+
+@44.6.0
+The soldiers in the castle are wavering. Well done!
+
+@44.6.1
+The troops in the castle are showing signs of confusion. Those spies did fine work!
+
+@44.7.0
+Hahaha, stirred up by false reports, the enemy is in utter confusion!
+
+@44.7.1
+Finely done! The false reports have thrown the whole castle into confusion!
+
+@44.8.0
+Send word: as secretly agreed, the people are to tear down the walls from within!
+
+@44.8.1
+Send word: as agreed with the people in the castle, tear it down from within!
+
+@44.9.0
+Now, as agreed with the people, start the riot!
+
+@44.9.1
+We must not miss this moment! Have the people in the castle rise in riot.
+
+@44.10.0
+Now is the perfect moment. Send a secret envoy at once and tell the people in the castle to strike the enemy from within.
+
+@44.10.1
+Now is the perfect moment. Have the people in the castle make ready to riot.
+
+@44.11.0
+So you tried to stir up the people. A useless effort!
+
+@44.11.1
+Haha, what are you doing! Our people will not be led astray by such rumors!
+
+@44.12.0
+Hm, it would not be that simple!
+
+@44.12.1
+The people have not wavered... It seems to have failed.
+
+@44.13.0
+The people are rioting! Put it down quickly, and do not let the enemy gain from it!
+
+@44.13.1
+The people are rioting? Deal with it quickly and keep the damage as small as we can!
+
+@44.14.0
+Very good! Ride the tide and take the castle in one push!
+
+@44.14.1
+The people have risen as agreed. Now is the best moment. Take it in one push!
+
+@44.15.0
+What! The people have opened the gate. Is this the end...
+
+@44.15.1
+The people have opened the gate? Is this castle finished...?
+
+@44.16.0
+The gate has been opened, thanks to the help of the people of {0123:"N"}!
+
+@44.16.1
+The people have opened the gate. With this, the castle is ours!
+
+@44.17.0
+Tell the people in the castle to act as agreed!
+
+@44.17.1
+Tell the people of {0123:"N"} to welcome us into the castle.
+
+@44.18.0
+Tell them to open the gate as agreed.
+
+@44.18.1
+Tell the people in the castle to welcome our army in.
+
+@44.19.0
+Defense is now {01d7:00000000} (-{01d7:01000000})
+
+@44.20.0
+Strengthen the walls quickly, before the enemy attacks!
+
+@44.20.1
+Tighten the defense of the walls against the enemy's attack!
+
+@44.21.0
+Very good! This will hold off the enemy's attack for a while.
+
+@44.21.1
+Good! This will blunt the enemy's attack somewhat.
+
+@44.22.0
+Hm, the enemy's movements look a little suspicious. Send troops to stop them!
+
+@44.22.1
+Hm! The enemy's movements are very suspicious. Good, disrupt them!
+
+@44.23.0
+The enemy interfered... We must think of something else!
+
+@44.23.1
+What bad luck... We were noticed. It failed...
+
+@44.24.0
+The walls are firm: the castle's defense is raised for {01d7:00000000} turns.
+
+@44.25.0
+Fall back into the castle at once. Escape from the fort by the shortcut.
+
+@44.25.1
+It has turned into a siege. Take the shortcut from the fort and escape into the castle.
+
+@44.26.0
+What! {0143:"N"}'s army has vanished from the fort!?
+
+@44.26.1
+The fort is an empty shell? So they got away after all?
+
+@44.27.0
+A neatly done retreat! The enemy must be astonished too!
+
+@44.27.1
+Good! Now all our fighting strength is gathered in the castle.
+
+@44.28.0
+Th-this is...! The shortcut is gone!
+
+@44.28.1
+Th-this is...! The shortcut has been blocked. Who has done this...
+
+@44.29.0
+Ah! Our way back is blocked. We cannot escape!
+
+@44.29.1
+Ha! Did you think we had not noticed your way out?
+
+@44.30.0
+Send spies to chain the enemy's fleet together with iron chains!
+
+@44.30.1
+Pin down the enemy's navy! Bind the ships with iron chains so that they cannot move!
+
+@44.31.0
+Chaining the ships together stops them from rocking. A fine scheme indeed.
+
+@44.31.1
+Link the ships with iron chains? Good, let us try it!
+
+@44.32.0
+Well done! Now the enemy cannot move.
+
+@44.32.1
+Look! The enemy's fleet is locked in iron chains and cannot move.
+
+@44.33.0
+Link the ships with chains? This looks like an enemy plot. Do not fall for it!
+
+@44.33.1
+Chaining the ships together stops the rocking? If we did that, we could not move at all!
+
+@44.34.0
+Ah! I can tell already that it has failed.
+
+@44.34.1
+That went badly! The enemy seems to have noticed something.
+
+@44.35.0
+This is the decisive moment! Fight well, and rewards and honors will be yours in plenty!
+
+@44.35.1
+Men, if you want your names to live on, this battle is your best chance. The rewards are rich, too!
+
+@44.36.0
+Good, give it your all! This battle we must win!
+
+@44.36.1
+He who does not fight well is no true man. Let us have at them!
+
+@44.37.0
+Now that is the kind of talk that puts some fight into a man.
+
+@44.37.1
+For my mother's sake, I will put some heart into it.
+
+@44.38.0
+Good! The soldiers' morale has shot up. We can manage like this!
+
+@44.38.1
+Good, our army has its vigor back!
+
+@44.39.0
+Good! The soldiers' morale has returned!
+
+@44.39.1
+That looks good! Now we can hold out for a while longer.
+
+@44.40.0
+Even so, we do not seem to have much chance of winning. Better to run!
+
+@44.40.1
+Even if we win this battle, our lives will not change. What is the use!
+
+@44.41.0
+{010f:"N"}'s army seems to have lost its will to fight. Now is our chance!
+
+@44.41.1
+The soldiers of {010f:"N"} seem to have no life left in them. Do not miss this moment!
+
+@44.42.0
+For the soldiers to lack spirit at a time like this...
+
+@44.42.1
+They will not listen... How hard it is to move men's hearts...
+
+@44.43.0
+O wind... blow no more. Be still!
+
+@44.43.1
+Good, I will stop the wind. Let me pray for Heaven's aid!
+
+@44.44.0
+O winds that blow across the sky, hear our wish!
+
+@44.44.1
+Good, I will now command the wind. Silence, everyone!
+
+@44.45.0
+Good! The wind is under control.
+
+@44.45.1
+It worked! The wind has stopped.
+
+@44.46.0
+Good, the wind has turned! Do not let this chance slip!
+
+@44.46.1
+Well done! The wind blows wherever we wish!
+
+@44.47.0
+Look, the wind has turned! Strike now!
+
+@44.47.1
+Good, our wish has been granted. Do not miss the moment!
+
+@44.48.0
+Look! The wind has stopped!
+
+@44.48.1
+The wind has stopped! My prayer was answered.
+
+@44.49.0
+Good, the wind has turned! Do not miss this moment!
+
+@44.49.1
+Oh! The wind has turned. Now is the time to attack!
+
+@44.50.0
+Hm? Has the wind stopped? Something is odd... Do not move!
+
+@44.50.1
+It is strangely quiet... Hm, this is... We cannot move...
+
+@44.51.0
+The wind has not changed... My prayer does not seem to have worked...
+
+@44.51.1
+No good... Nothing is harder than to command Heaven!
+
+@44.52.0
+O Heaven, hear our voices and change your face!
+
+@44.52.1
+Silence, everyone! I will pray now and show you how the heavens are made to change!
+
+@44.53.0
+O Heaven, hear our wish and give light to the earth!
+
+@44.53.1
+Good, now I will clear the sky.
+
+@44.54.0
+Good, from this moment let dark clouds cover the sky!
+
+@44.54.1
+Watch closely! From now on it will be cloudy!
+
+@44.55.0
+...O Heaven, send some rain upon this land!
+
+@44.55.1
+Silence, everyone! I will pray now and call the rain for you!
+
+@44.56.0
+O Heaven, let this storm cease!
+
+@44.56.1
+Good, watch closely, everyone. I will stop this storm!
+
+@44.57.0
+O Heaven, hear our wish and send the storm no more.
+
+@44.57.1
+I begin my prayer: let the storm fall on this land no more!
+
+@44.58.0
+O Heaven, let the earth be covered with snow!
+
+@44.58.1
+Good, I will show you this land covered in white snow!
+
+@44.59.0
+Good, Heaven has taken the side of our army!
+
+@44.59.1
+Good! Our wish has been granted. Heaven itself answers us.
+
+@44.60.0
+Did nothing happen... It seems to have failed.
+
+@44.60.1
+Ah! Is Heaven not on our side?
+
+@44.61.0
+Let me give you a taste of the power of my sorcery. There is still time to repent!
+
+@44.61.1
+I will bewilder the enemy with sorcery. Brace yourselves!
+
+@44.62.0
+Th-this is! A great enemy army before our eyes, so soon!
+
+@44.62.1
+What is this! Fog, all of a sudden... I cannot see a thing!
+
+@44.63.0
+As if a trick to fool children could deceive me!
+
+@44.63.1
+Do not be bewildered! This is only sorcery worked by the enemy!
+
+@44.64.0
+It failed... It seems they saw through it.
+
+@44.64.1
+Hm, no effect? This is not going well!
+
+@44.65.0
+O Heaven! Turn your wrath into lightning and strike this place!
+
+@44.65.1
+O Heaven! Strike our foes with your thunderbolts!
+
+@44.66.0
+Waah! A clap of thunder, and in an instant the unit...
+
+@44.66.1
+What is happening... A direct hit by lightning...
+
+@44.67.0
+Did you see it? The power of Heaven! All who dare defy our army will bring Heaven's punishment upon themselves!
+
+@44.67.1
+Heaven protects us. Whoever dares stand in our way is sure to suffer for it!
+
+@44.68.0
+What!! The lightning struck our own ranks!
+
+@44.68.1
+Blast! Why would the thunderbolt fall on our own ranks...!!
+
+@44.69.0
+What is this! We have angered Heaven...
+
+@44.69.1
+All is lost! Heaven is not on our side...
+
+@44.70.0
+Tamper with the walls so that they break easily. Do not let the enemy notice.
+
+@44.70.1
+Put cracks in the walls! One shock and they will give way!
+
+@44.71.0
+Good, the walls are cracked. Now is a good chance to storm the castle!
+
+@44.71.1
+There are cracks in the walls now! Attack that spot and the walls will come down by themselves!
+
+@44.72.0
+The walls have crumbled: the castle's defense is lowered for {01d7:00000000} turns.
+
+@44.73.0
+No effect...? Do not make a fool of me.
+
+@44.73.1
+Cracked, and yet they do not budge... The walls are stronger than expected.
+
+@44.74.0
+Dig a shortcut into the castle. Take the enemy by surprise.
+
+@44.74.1
+Good, dig a tunnel and slip into the castle.
+
+@44.75.0
+Orders to {00df:"N"}'s unit! Dig a tunnel into the castle and send picked troops through it!
+
+@44.75.1
+Tell {00df:"N"}! Dig a tunnel into the castle and open the gate from the inside!
+
+@44.76.0
+Good, the enemy has not noticed the tunnel yet. Storm the castle while we can!
+
+@44.76.1
+Well dug. Attack while the enemy has not noticed!
+
+@44.77.0
+Tunnel: attack against the units in the castle is raised for 1 turn.
+
+@44.78.0
+Hm? The enemy's movements are suspicious. Send scouts to stop them!
+
+@44.78.1
+That sound... The enemy must be digging! Deal with it at once!
+
+@44.79.0
+Blast! The enemy noticed...
+
+@44.79.1
+Ah! It seems we were found out. The enemy is no fool either!
+
+@44.80.0
+The tunnel failed: {01d7:00000000} soldiers were lost.
+
+@44.81.0
+There is no help for it. Pick the strong and able among the people and conscript them for now!
+
+@44.81.1
+We are short of troops! Quickly, pick the strong and able among the people and give them arms!
+
+@44.82.0
+{0162:"N"}! {01d7:00000000} of the people have been armed as soldiers.
+
+@44.83.0
+Send in spies and make them attack their own side, {0140:"N"}'s army.
+
+@44.83.1
+Use spies to deceive the enemy soldiers and make them kill one another!
+
+@44.84.0
+A useless effort! As if we would fall for that!
+
+@44.84.1
+Fools! As if our soldiers would fall for that!
+
+@44.85.0
+Hm, the enemy still stands united. There is no sign of wavering at all.
+
+@44.85.1
+It failed... The enemy seems to have seen through our plot.
+
+@44.86.0
+What is the matter with you! Are those soldiers over there not our own men!
+
+@44.86.1
+Calm down, everyone! Look who you are fighting. Those are our own men!
+
+@44.87.0
+Look! The enemy is fighting among themselves. Do not miss this chance!
+
+@44.87.1
+Our plot worked! The enemy has started fighting among themselves.
+

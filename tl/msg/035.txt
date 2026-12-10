@@ -1,0 +1,357 @@
+@35.0.0
+If you wander, you will be removed from the Coalition against {014e:"N"}. Are you sure?
+
+@35.1.0
+If you wander, the {01d7:00000000}-month alliance with {0110:"N"} will be annulled. Are you sure?
+
+@35.2.0
+Given our situation, I have decided to wander for a time.
+
+@35.2.1
+Those who wish to follow me, make ready at once. I force no one.
+
+@35.2.2
+It is a great pity, but there is no future for us even if we stay here any longer.
+
+@35.2.3
+So I mean to wander for a time and plan our return.
+
+@35.2.4
+Those who would follow me even so, come with me!
+
+@35.2.5
+Given our situation, I think we can only wander for a time and plan to rise again one day.
+
+@35.2.6
+I force no one! Let those who are willing come!
+
+@35.3.0
+Lord {00e0:"N"},{R}will you wander with {010e:"N"}?
+
+@35.4.0
+We will serve no one but you, {055b}. Wherever you go, we will follow.
+
+@35.4.1
+You and I are of one heart and mind, {055b}. Of course I will follow.
+
+@35.4.2
+Did we not swear to die on the same day, though we were not born on it? I am coming too.
+
+@35.4.3
+Why treat me like a stranger? Do not think of leaving me behind.
+
+@35.4.4
+I would lay down my life for you, {055b}. Let me go with you!
+
+@35.4.5
+After all this, I wish to serve only you, my lord. I am going with you.
+
+@35.4.6
+There is nowhere I want to be but with you, {055b}. I will follow wherever you go.
+
+@35.4.7
+I would lay down my life for you, {055b}. Please allow me to go with you.
+
+@35.4.8
+After all this, I do not wish to change the banner I raised. Please let me come along!
+
+@35.4.9
+I have resolved to serve you alone. I will follow you anywhere.
+
+@35.4.10
+Only those who share hardship can be called lord and retainer. Please allow me to go with you.
+
+@35.5.0
+{010e:"N"} set out to wander.
+
+@35.6.0
+The alliance between {010e:"N"} and {0110:"N"} was dissolved.
+
+@35.7.0
+{010e:"N"} left the Coalition against {014e:"N"}.
+
+@35.8.0
+The Coalition against {01d7:00000000} disbanded because its target {01d7:00000000} went wandering.
+
+@35.9.0
+{0560}, I can no longer turn a blind eye to your misdeeds.
+
+@35.9.1
+Whether I, {00de:"N"}, win or lose is for Heaven to decide. Prepare yourself.
+
+@35.9.2
+{0560}, your endless misdeeds and your contempt for the people's lives can never be forgiven again.
+
+@35.9.3
+Know that the sword of {00de:"N"} carries the anger of all the people under Heaven!
+
+@35.9.4
+{0560}, I thank you for all your kindness, but it ends here!
+
+@35.9.5
+I am taking over this castle. Please make up your mind!
+
+@35.9.6
+{0560}, I am taking over this castle.
+
+@35.9.7
+This too is the fate of troubled times. Please make up your mind!
+
+@35.9.8
+Under {0560}, the common people of the land cannot be saved.
+
+@35.9.9
+I, {00de:"N"}, will take over the rule in Heaven's name. Those who share my cause, follow me!
+
+@35.9.10
+If {0560} has no will to save the common people of the land, then I owe no such resolve either.
+
+@35.9.11
+I, {00de:"N"}, will carry out Heaven's will and set the land to rights. Who will follow me?
+
+@35.9.12
+Even if the rule were left to {0560} from now on, the land would hardly be united.
+
+@35.9.13
+Is there anyone who will join me in striking down {010e:"N"}?
+
+@35.9.14
+As I see it, {0560} has no talent for ruling the land.
+
+@35.9.15
+Is there no one who will open a new age together with me?
+
+@35.10.0
+The endless misdeeds of {0565} can never be forgiven again!
+
+@35.10.1
+I have taken over {011e:"N"}. Anyone who objects, step forward!
+
+@35.10.2
+{0565}'s endless misdeeds and contempt for the people's lives can never be forgiven again!
+
+@35.10.3
+Those who oppose {010e:"N"}, follow me!
+
+@35.10.4
+I am taking over this castle. Who will follow me?
+
+@35.10.5
+{011e:"N"} now belongs to me, {00de:"N"}. Anyone who objects, step forward!
+
+@35.10.6
+As I see it, under {0565} the common people of the land cannot be saved.
+
+@35.10.7
+In Heaven's name, {00de:"N"} has taken over {011e:"N"}. Those who share my cause, follow me!
+
+@35.10.8
+If {0565} has no will to save the poor people of the land, then I owe no such resolve either.
+
+@35.10.9
+I will rule {011e:"N"}. Is there anyone who will follow me?
+
+@35.10.10
+From now on I am taking over {011e:"N"}. Is there anyone who will follow me?
+
+@35.10.11
+To open a new age, I am taking over {011e:"N"}.
+
+@35.10.12
+Let those who truly care for the state and its people gather under my banner!
+
+@35.11.0
+Lord {00e1:"N"},{R}{00de:"N"} has started a rebellion.{R}Will you join the rebels?
+
+@35.12.0
+You and I are of one heart and mind, {055b}. Of course I will follow.
+
+@35.12.1
+We are bound by the oath to die on the same day, though we were not born on it. I will go and do my part.
+
+@35.12.2
+Why did you not tell me beforehand? You treat me like a stranger.
+
+@35.12.3
+{055b}, now that I, {00e1:"N"}, am here, you need not worry.
+
+@35.12.4
+My life is in your hands, {055b}. Let me fight alongside you!
+
+@35.12.5
+{055b}, you have come at the right time. You can help us.
+
+@35.12.6
+My life is in your hands, {055b}. I will help you all I can!
+
+@35.12.7
+I believe in you, {055b}. Let us work together!
+
+@35.12.8
+{055b}, I will work with you too!
+
+@35.12.9
+{055b}, I too have waited for this day. Let me join you!
+
+@35.13.0
+Why did you not tell me beforehand? You treat me like a stranger.
+
+@35.13.1
+{055b}, now that I, {00e1:"N"}, am here, you need not worry.
+
+@35.13.2
+I too wish to follow you, {055b}. Whatever it is, give me your orders!
+
+@35.13.3
+I too have been waiting for this day. Let me work with you!
+
+@35.13.4
+{055b}, I, {00e1:"N"}, will help you too.
+
+@35.13.5
+For you, {055b}, I would go through fire and water. Please let me help!
+
+@35.14.0
+Without this outrage I could not have made up my mind. Very well! Seize the traitors!
+
+@35.14.1
+Fool! Such folly will not be lightly forgiven!
+
+@35.15.0
+{055b}, have you gone mad?!
+
+@35.15.1
+Curse you! I never thought you would betray me, {055b}...
+
+@35.15.4
+{055b}, have you gone mad?!
+
+@35.15.6
+You! Acting like a common bandit! The day will come when I wipe out this shame!
+
+@35.15.7
+Hmph! For now I can only fall back, but this debt will be repaid!
+
+@35.16.0
+{00de:"N"}, a retainer of {010e:"N"}, rose in rebellion in {011e:"N"}.
+
+@35.17.0
+The rebels were put down and {00de:"N"} fled.
+
+@35.18.0
+The rebels were put down and {00de:"N"} was executed.
+
+@35.19.0
+The rebellion succeeded.
+
+@35.20.0
+{00de:"N"} founded a new force.
+
+@35.21.0
+{00e0:"N"} fled.
+
+@35.22.0
+{00e0:"N"} was captured and beheaded.
+
+@35.23.0
+I can bear the endless misdeeds of {0565} no longer.
+
+@35.23.1
+I hereby declare independence. Anyone who objects, step forward!
+
+@35.23.2
+{0565}'s endless misdeeds and contempt for the people's anger can never be forgiven!
+
+@35.23.3
+Is there anyone who will fight beside me and strike down {010e:"N"}?
+
+@35.23.4
+If we go on serving {0565}, this age will never change.
+
+@35.23.5
+I hereby declare independence. Those who follow me will be richly rewarded!
+
+@35.23.6
+{0565} has been good to me until now, but it ends today!
+
+@35.23.7
+I hereby declare independence. Is there no one who will rise up with me?
+
+@35.23.8
+As I see it, under {0565} the poor people of the land cannot be saved.
+
+@35.23.9
+Heaven and earth are changing. I, {00de:"N"}, will bring peace to this great chaos. Those who share my cause, follow me!
+
+@35.23.10
+If {0565} has no will to save the poor people of the land, then I owe no such resolve either.
+
+@35.23.11
+I hereby declare independence. Is there anyone who will follow me?
+
+@35.23.12
+Listen well, all of you! I hereby declare independence!
+
+@35.23.13
+Is there anyone who will save the state from its peril together with me?
+
+@35.23.14
+To open a new era, I hereby declare independence!
+
+@35.23.15
+Let those who truly fear for the state come under my banner!
+
+@35.24.0
+Lord {00e1:"N"},{R}{00de:"N"} has declared independence in {011e:"N"}.{R}Will you join the new force?
+
+@35.25.0
+{00de:"N"}, a retainer of {010e:"N"}...
+
+@35.26.0
+...declared independence in {011e:"N"}.
+
+@35.27.0
+{0191}, Prefect of {0192} under {010e:"N"}, went over to {00de:"N"}.
+
+@35.28.0
+{0191}, Prefect of {0192} under {010e:"N"}, did not defect.
+
+@35.29.0
+{0191} of {0192} went over to {00de:"N"}'s side.
+
+@35.30.0
+You and I are of one heart and mind, {055b}. Of course I will follow you!
+
+@35.30.1
+Did we not swear to live and die together? I will surely follow.
+
+@35.30.2
+Why treat me like a stranger? Did you mean to leave me behind?
+
+@35.30.3
+For you, {055b}, I would go through fire and water without a second thought!
+
+@35.30.4
+For you, {055b}, I will gladly follow even at the cost of my life.
+
+@35.30.5
+There is nowhere I wish to go but with you, {055b}. I am resolved to follow you closely wherever you go.
+
+@35.30.6
+I would lay down my life for you, {055b}. Please let me go with you!
+
+@35.30.7
+I wish to follow you, {055b}. Please let me go with you!
+
+@35.30.8
+I too wish to follow you, {055b}. Whatever it may be, give me your orders!
+
+@35.30.9
+I have been waiting for this very day. Let me do my part too!
+
+@35.30.10
+{055b}, I, {00e1:"N"}, will help you with all my strength!
+
+@35.31.0
+{00e1:"N"} escaped from {0121:"N"} and fled to {01d7:00000000}.
+

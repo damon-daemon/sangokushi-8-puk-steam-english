@@ -1,0 +1,39 @@
+@162.0.0
+Three envoys of the northern nomads came to {00ce:"N"}'s seat in {008e:"N"}.
+
+@162.0.1
+{00ce:"N"}, we are most grateful that Your Excellency receives us in person.
+
+@162.0.2
+I am a chief who rules the people north of the Great Wall.
+
+@162.0.3
+Hm. Then... what is it
+
+@162.0.4
+{s}you want of me?
+
+@162.0.5
+{s}you want of me?
+
+@162.0.6
+We hear that {00ce:"N"} has need of strong and sturdy cavalry.
+
+@162.0.7
+Marching and fighting in mountain country is what we northern horsemen do best.
+
+@162.0.8
+We are sure we can be of help to {00ce:"N"}, and so we have come.
+
+@162.0.9
+From now on, we the "Mountain Cavalry" are at Your Excellency's command!
+
+@162.0.10
+Good! My sincere thanks! I will be counting on you from now on!
+
+@162.0.11
+I could ask for nothing better. Splendid! To think I would gain such fierce troops!
+
+@162.0.12
+{00ce:"N"}'s force can now form "Mountain Cavalry".
+

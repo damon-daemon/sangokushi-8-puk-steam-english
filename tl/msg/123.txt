@@ -1,0 +1,192 @@
+@123.0.0
+View the situation in 234?
+
+@123.0.1
+It was the age of the Three Kingdoms at the end of the Later Han, and three great powers had carved up China.{P}"Wei" ruled the north of China.{R}"Shu" ruled the southwest, the land of Shu.{R}"Wu" ruled the southeast, the land of Jiangdong.{P}The history of war, blood washed away with blood, showed no sign of pausing.{P}China lay in chaos, with no dynasty to unite it.
+
+@123.0.2
+In the 5th year of Shu's Jianxing (227), Zhuge Liang presented his memorial "On Sending Out the Army" to Liu Chan and attacked Wei to take Chang'an: the "Northern Campaign" began.
+
+@123.0.3
+After that, Zhuge Liang went north four times, trying to enter the Central Plains.
+
+@123.0.4
+The first Northern Campaign, from the 5th year of Jianxing (227) to the 6th (228), advanced by Mount Qi to Jieting.
+
+@123.0.5
+The second, in the 6th year of Jianxing (228), marched through Xie Valley to Chencang.
+
+@123.0.6
+The third, in the 7th year of Jianxing (229), advanced into Wudu and Yinping commanderies and occupied them.
+
+@123.0.7
+The fourth, in the 9th year of Jianxing (231), entered Mount Qi once again.
+
+@123.0.8
+Yet each one failed, for want of food and against the resistance of Wei's Cao Zhen and Sima Yi, and Chang'an was not taken.
+
+@123.0.9
+In the 12th year of Jianxing (234), Zhuge Liang massed his troops in Hanzhong and began the fifth Northern Campaign.
+
+@123.0.10
+Cao Rui of Wei ordered Sima Yi to meet him. Sima Yi gathered the forces west of the passes to counter Zhuge Liang's attack.
+
+@123.0.11
+Zhuge Liang and Sima Yi, the two great commanders of their time, met on the battlefield once more.
+
+@123.0.12
+Your Majesty, the time is ripe. After three years of drill the army is in good order and the food stores are full.
+
+@123.0.13
+Now is the time to carry on the late Emperor's will, subdue Wei and take the Central Plains.
+
+@123.0.14
+Chancellor, these last years neither Wei nor Wu attacked us, and we were spared the ravages of war.
+
+@123.0.15
+Would it not be better to leave them be and enjoy the peace?
+
+@123.0.16
+Your Majesty, Wei's goal is to unite the land.
+
+@123.0.17
+Even if we do not attack, Wei's army will invade our borders sooner or later. That is certain.
+
+@123.0.18
+And the late Emperor charged me to win back the Central Plains and restore the House of Han.
+
+@123.0.19
+A few days ago Guan Xing died too. Heaven's will cannot be defied.
+
+@123.0.20
+My own life is running out. I must spend my last strength to strike down Wei.
+
+@123.0.21
+I beg Your Majesty to grant my last wish, whatever else may be.
+
+@123.0.22
+Your Majesty, this must not be.
+
+@123.0.23
+I have read the stars: this expedition bodes ill for Shu.
+
+@123.0.24
+Hold back the army for now.
+
+@123.0.25
+Qiao Zhou thinks so too. Surely it is better not to march!
+
+@123.0.26
+Your Majesty, the great affairs of state must not be delayed for an ill omen.
+
+@123.0.27
+I swear I will not return to Chengdu until Wei is beaten.
+
+@123.0.28
+Heed your senior ministers, Your Majesty, listen to the people and rule with kindness.
+
+@123.0.29
+...I understand. I can stop you no longer. I leave everything in your hands, Chancellor.
+
+@123.0.30
+Officers, obey the Chancellor's orders and help him restore the Central Plains.
+
+@123.0.31
+Zhuge Liang has entered Hanzhong at last and prepares to begin his Northern Campaign.
+
+@123.0.32
+This time he moves after three years of rest and recovery. Shu has good hope.
+
+@123.0.33
+It is time our Wu acted too. What say you, my lords?
+
+@123.0.34
+Your Majesty, if keeping Wu at peace is enough, there is no need to join the quarrel of Shu and Wei.
+
+@123.0.35
+But if Your Majesty aspires to master the Central Plains, this chance must not be missed.
+
+@123.0.36
+Wei and Shu have spent themselves in constant war, while Wu has built up its strength.
+
+@123.0.37
+To act together with Shu's army would also serve our advance into the Central Plains well.
+
+@123.0.38
+Hm. You think as I do, my lords.
+
+@123.0.39
+Lu Xun, I put the advance into the Central Plains in your charge. What do you say?
+
+@123.0.40
+Your Majesty's will is set. I will give my all and attack Wei.
+
+@123.0.41
+Wei and Shu have both had three years to rebuild their armies.
+
+@123.0.42
+The fighting will be all the fiercer, and gaps will open in Wei's defense against us.
+
+@123.0.43
+We strike through the gap, straight at the Central Plains. I am certain of victory.
+
+@123.0.44
+Hm, very well! I leave Jingzhou to Lu Xun and return to Jianye to prepare.
+
+@123.0.45
+To hold Jiangdong as its king, or to unite the land and rule it all: the fate of Wu hangs on this.
+
+@123.0.46
+My lords, I count on you.
+
+@123.0.47
+Shu's army has moved at last. Troops are massing in Hanzhong one after another.
+
+@123.0.48
+Zhuge Liang's aim is to take Chang'an and then the Central Plains, no doubt.
+
+@123.0.49
+This advance comes after three years of drill. The morale of Shu's army must be high.
+
+@123.0.50
+Only Sima Yi can match him. Sima Yi, it all rests on you.
+
+@123.0.51
+Rest easy, Your Majesty. I will surely hold Shu's army back.
+
+@123.0.52
+I have read the heavens: the Central Plains are strong and the signs are against Xichuan.
+
+@123.0.53
+If Zhuge Liang attacks us at such a time, he goes to certain death.
+
+@123.0.54
+Ho, you are confident.
+
+@123.0.55
+Your Majesty, we have not wasted these three years.
+
+@123.0.56
+We will repel them, that goes without saying, and we may even win back Hanzhong.
+
+@123.0.57
+Hm. I leave the west to Sima Yi and to you.
+
+@123.0.58
+As you command. Await good news.
+
+@123.0.59
+Your Majesty, Shu is not alone in coveting the Central Plains. We must guard against Wu as well.
+
+@123.0.60
+I know. I will make ready against Wu myself.
+
+@123.0.61
+My lords, our Wei is the rightful master of the land.
+
+@123.0.62
+Vassal states like Wu and Shu shall not be allowed to violate the Central Plains.
+
+@123.0.63
+Now is the time for our Wei to show its might. Let all who stand against our arms bow their heads.
+

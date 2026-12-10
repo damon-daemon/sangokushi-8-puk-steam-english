@@ -1,0 +1,81 @@
+@251.0.0
+{00ce:"MIBUN"} {00ce:"N"}, afterwards
+
+@251.0.1
+{00ce:"MIBUN"} {00ce:"N"}, afterwards
+
+@251.0.2
+My dream is to collect rare weapons and books of every age.
+
+@251.0.3
+I obtained a few before China was united, but not nearly enough.
+
+@251.0.4
+Now that the realm is at peace, I think it a fine chance to search far and wide for unknown treasures.
+
+@251.0.5
+Beyond {011e:"N"} there must be rich and varied cultures unknown to us.
+
+@251.0.6
+I too would like to see the rare treasures of the world.
+
+@251.0.7
+I am sorry, but I mean to leave this house empty for a while.
+
+@251.0.8
+I will come back once the treasures are in my hands.
+
+@251.0.9
+I understand. I will look after the house for you, {00ce:"N"}.
+
+@251.0.10
+I am going east.
+
+@251.0.11
+At a port I may find word of treasures, and rare goods from across the sea.
+
+@251.0.12
+Then I shall wait in high hopes from now on.
+
+@251.0.13
+While you are away, I will keep watch over the treasures of the house.
+
+@251.0.14
+Good. Then I am off.
+
+@251.0.15
+Please take care on the road...
+
+@251.0.16
+Come, take a good look! All sorts of rarities gathered from beyond the sea!
+
+@251.0.17
+You there, traveler, are you looking for treasures? How about these?
+
+@251.0.19
+Do you think to deceive my eyes?
+
+@251.0.20
+The material of that thing comes from China.
+
+@251.0.21
+I am impressed! Traveler, you truly have an eye for telling real from fake.
+
+@251.0.22
+Even in a port city, goods from across the sea are hard to come by.
+
+@251.0.23
+If you truly want treasures, you should cross the sea yourself.
+
+@251.0.24
+Is that so... But I have no ship.
+
+@251.0.25
+You really mean to go! I admire that spirit of yours!
+
+@251.0.26
+Very well, let me ask a sailor I know.
+
+@251.0.27
+In search of unknown treasures, {00ce:"N"} crossed the wide sea and began a journey...
+

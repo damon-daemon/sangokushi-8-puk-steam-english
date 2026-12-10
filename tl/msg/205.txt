@@ -1,0 +1,54 @@
+@205.0.0
+One day Liu Bei, touring the city, came to the house of the magistrate Liu Mi. Sharing the name Liu, the two took to each other and talked happily.
+
+@205.0.1
+Liu Bei cared deeply for the people, and all the city was at peace.
+
+@205.0.2
+Be sure to govern the people well from now on.
+
+@205.0.3
+I will bear it in mind.
+
+@205.0.4
+Is that your son, Master Liu Mi?
+
+@205.0.5
+This is my nephew, Liu Feng.
+
+@205.0.6
+He was born to the Kou family, but lost his parents early, so I took him in.
+
+@205.0.7
+I am Liu Feng. I have long heard your great name, Master Liu Bei.
+
+@205.0.8
+I too study day and night, hoping to serve the land and its people as you do, Lord Liu Bei.
+
+@205.0.9
+Ah, that is splendid. Such devotion is rare.
+
+@205.0.10
+If I had a son, I would want one like young Liu Feng.
+
+@205.0.11
+Ah, in that case, would you take him as your adopted son, Lord Liu Bei?
+
+@205.0.12
+I could wish for nothing better. Liu Feng, will you become my adopted son?
+
+@205.0.13
+I am greatly honored. Please let me serve you!
+
+@205.0.14
+Good. Then from this day let us strive together for the realm!
+
+@205.0.15
+Yes. Your son will do his utmost to be worthy of your hopes, Father.
+
+@205.0.16
+Liu Feng became Liu Bei's adopted son.
+
+@205.0.17
+Liu Bei's and Liu Feng's Fame rose by 100.
+

@@ -1,0 +1,102 @@
+@185.0.0
+After driving off the bandits, {00ce:"N"} searched the mountain lodge that had been their stronghold.
+
+@185.0.1
+Villain, I have found you at last!
+
+@185.0.2
+This time I have not come in vain. I will avenge my father!
+
+@185.0.3
+Wait. Is there not some mistake?
+
+@185.0.4
+My name is {00ce:"N"}. I came to wipe out the bandits hiding in this lodge.
+
+@185.0.5
+Oh? Then where have the bandits here all gone?
+
+@185.0.6
+There are none left here. I have just wiped them out, every one.
+
+@185.0.7
+Is that so... I had wanted to avenge my father with my own hands, but...
+
+@185.0.8
+...Avenge? Was your father killed by the bandits?
+
+@185.0.9
+Yes. My name is {00cf:"N"}. My father was a master of arms in the neighboring city.
+
+@185.0.10
+When the bandits attacked the city, he fell fighting to defend it.
+
+@185.0.11
+I trained in arms to avenge him and went after the bandits, only to be caught by them...
+
+@185.0.12
+I see. Then what will you do from here on?
+
+@185.0.13
+I will tell my father at his grave that the bandits have been slain.
+
+@185.0.14
+I have not yet thought of what comes after.
+
+@185.0.15
+I see. A sad tale...
+
+@185.0.16
+{00ce:"N"},{R}what to do about {00cf:"N"}?{R}Propose marriage{R}Escort her to the city
+
+@185.0.17
+In times like these, it is dangerous for a woman to travel alone.
+
+@185.0.18
+If you do not mind, how about coming to my house, so that we may live together?
+
+@185.0.19
+What!?
+
+@185.0.20
+That is to say, I wish to take you as my wife.
+
+@185.0.21
+Do not mock me. We have only just met.
+
+@185.0.22
+Seeing you set out all alone to avenge your father, I was filled with admiration.
+
+@185.0.23
+A woman like you is just what I have been seeking. I dearly wish to make you my wife.
+
+@185.0.24
+...{00ce:"N"}, you are the benefactor who avenged my father. Perhaps this is my father's will.
+
+@185.0.25
+If you will have me, please let me stay at your side.
+
+@185.0.26
+Good. First let the two of us tell your father of this at his grave. Come!
+
+@185.0.27
+{00ce:"N"} took {00cf:"N"} as wife.
+
+@185.0.28
+You may yet run into bandits on the way.
+
+@185.0.29
+I will escort you to the city.
+
+@185.0.30
+Are you sure? The city is far from here.
+
+@185.0.31
+Guarding the people of our lands is our duty. Come!
+
+@185.0.32
+Thank you. I am in your care.
+
+@185.0.33
+{00ce:"N"} left the lodge and escorted {00cf:"N"} to the neighboring city.
+

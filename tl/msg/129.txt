@@ -1,0 +1,93 @@
+@129.0.0
+{055b}, today I wish to say a word on behalf of all the ministers.
+
+@129.0.1
+{055b}, today I wish to say a word on behalf of all the ministers.
+
+@129.0.2
+{00ce:"N"}, today I wish to say a word on behalf of all the ministers.
+
+@129.0.3
+{055b}, today I wish to say a word on behalf of all the ministers.
+
+@129.0.4
+So solemn! What is this about?
+
+@129.0.5
+The might and virtue of {00ce:"N"} move all the land, and the wars of the realm are nearing their end.
+
+@129.0.6
+Of all subjects past and present, not one has achieved so great a work as {00ce:"N"}.
+
+@129.0.7
+What is more, {00ce:"N"} is kin to the imperial house.
+
+@129.0.8
+This is the very moment to restore the House of Han and show the land the just cause.
+
+@129.0.9
+What is more, the wife of {00ce:"N"} is kin to the imperial house, so you too, my lord, may be counted among the imperial relatives.
+
+@129.0.10
+This is the very moment to restore the House of Han and show the land the just cause.
+
+@129.0.11
+Your might and virtue, {055b}, resound through all the land, and the wars of the realm are nearing their end.
+
+@129.0.12
+Of all subjects past and present, not one has achieved so great a work as you, {055b}.
+
+@129.0.13
+What is more, {055b}, you are kin to the imperial house.
+
+@129.0.14
+This is the very moment to restore the House of Han and show the land the just cause.{05ba}
+
+@129.0.15
+What is more, {055b}, your wife is kin to the imperial house, so you too may be counted among the imperial relatives.
+
+@129.0.16
+This is the very moment to restore the House of Han and show the land the just cause.
+
+@129.0.17
+What!? You mean I should become Emperor?
+
+@129.0.18
+I am sure His Majesty will gladly consent.
+
+@129.0.19
+Please succeed to the imperial line, my lord, restore order to the state and set the people's hearts at ease!
+
+@129.0.20
+I am sure His Majesty will gladly consent.
+
+@129.0.21
+Please succeed to the imperial line, my lord, restore order to the state and set the people's hearts at ease!
+
+@129.0.22
+I am sure His Majesty will gladly consent.
+
+@129.0.23
+Please succeed to the imperial line, my lord, restore order to the state and set the people's hearts at ease!
+
+@129.0.24
+...Very well! To restore the House of Han has been my lifelong wish too.
+
+@129.0.25
+Once we have His Majesty's consent, let the enthronement be held at once!
+
+@129.0.26
+In Month {01dd} of {01dc}, {01d7:01000000} {00ce:"N"} succeeded Emperor Xian on the throne and became the 15th Emperor of the Han.
+
+@129.0.27
+In Month {01dd} of {01dc}, {01d7:01000000} {00ce:"N"} succeeded Emperor Shao on the throne and became the 14th Emperor of the Han.
+
+@129.0.28
+In Month {01dd} of {01dc}, {01d7:01000000} {00ce:"N"} succeeded Emperor Ling on the throne and became the 13th Emperor of the Han.
+
+@129.0.29
+{00ce:"N"} received the Imperial Seal.
+
+@129.0.30
+{00ce:"N"}'s Fame rose by 2000.
+

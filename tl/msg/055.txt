@@ -1,0 +1,510 @@
+@55.0.0
+A man of letters, one of the Seven Masters of Jian'an. As Yuan Shao's secretary he drafted the call to arms against Cao Cao. Later captured by Cao Cao, who valued his talent and gave him high office.
+
+@55.1.0
+One of the Eight Riders of Han Sui. He helped Ma Chao take Chang'an, but fell together with his comrade Zhang Heng in the battle against Cao Cao at Weinan.
+
+@55.2.0
+A Wei retainer, son of Cheng Yu. As Xiahou Mao's adviser against Shu he said Zhao Yun was brave but witless and could be ambushed, and had him surrounded and attacked.
+
+@55.3.0
+A Wu retainer. He went as peace envoy to the Shu army that came to avenge Guan Yu, bringing Zhang Fei's head. But Liu Bei was set on war with Wu and the talks failed.
+
+@55.4.0
+A Wei general, grandnephew of Tian Chou. He joined Zhong Hui and Deng Ai against Shu. Bearing a grudge against Deng Ai, he killed him and his son Deng Zhong during Zhong Hui's revolt.
+
+@55.5.0
+A retainer of Yuan Shao. Cao Cao, seeking a man who knew the north, hired him to guide the army to the Wuhuan. For this service and his loyalty to the Yuan, he was made a court gentleman.
+
+@55.6.0
+A Shu retainer who followed Zhuge Liang on his southern and northern campaigns. He held Jiange with Jiang Wei against the Wei invasion, and after the fall of Shu died of grief.
+
+@55.7.0
+An officer of Liu Zhang and nephew of Meng Da. With Meng Da he went over to Liu Bei, then to Cao Pi. When Meng Da rebelled against Wei, he saw no hope and submitted to Sima Yi's army.
+
+@55.8.0
+A Wu general. He was sent to aid Zhuge Dan's revolt against the Sima. Defeated and captured, he submitted to Wei and later held high posts in its army.
+
+@55.9.0
+A Han general, Chariot Cavalry General and uncle of Emperor Xian. With the jade belt edict to slay Cao Cao he plotted against him, but his servant Qin Qingtong betrayed him and he was executed.
+
+@55.10.0
+A Wei general, son of Deng Ai. With his father he beat Jiang Wei at Duangu and fought him to a draw at Changcheng. Caught in Zhong Hui's scheme, he was seized and killed with his father.
+
+@55.11.0
+Dong Zhuo's younger brother. When Dong Zhuo seized power he became Left General. After Lu Bu turned on Dong Zhuo and killed him, he was executed as an accomplice and his head displayed.
+
+@55.12.0
+An officer of Zhang Yang. When Zhang Yang aided Lu Bu against Cao Cao, he killed Zhang Yang to join Cao Cao, but was slain by Sui Gu, another of Zhang Yang's men, before he could deliver the head.
+
+@55.13.0
+A retainer of Liu Bei, formerly of Liu Zhang. When Liu Bei's army attacked, he urged Liu Zhang to seek help from Zhang Lu. After Liu Bei entered Shu he became Army Leader.
+
+@55.14.0
+A Yellow Turban general who held Runan after the rebellion. He was captured alive by Xu Chu, then leading a band of volunteers, and executed by Cao Cao.
+
+@55.15.0
+A Shu retainer who took part in the southern and northern campaigns as a civil official. After the fall of Shu he was sent to Luoyang with Liu Chan, and Sima Zhao made him a marquis.
+
+@55.16.0
+A retainer of Guan Yu, serving as his steward. He governed well, but Wang Fu called him suspicious, greedy and untrustworthy. While Guan Yu was away, Wu attacked Jingzhou and he surrendered without a fight.
+
+@55.17.0
+An officer of Dong Zhuo. After Dong Zhuo's death he drove off Ma Teng and Han Sui. He let Han Sui go because they came from the same district, and Li Jue beheaded him for treason.
+
+@55.18.0
+An officer of Han Fu, Inspector of Jizhou. At Sishui Pass he rode out with a great axe to duel Hua Xiong, but he was no match and was cut down from his horse.
+
+@55.19.0
+An officer of Han Sui, one of the Eight Riders. When Ma Chao, deceived by Jia Xu's discord plot, attacked Han Sui, he died with one blow protecting his lord.
+
+@55.20.0
+Second son of Ma Teng. He went to Xuchang with his father at Cao Cao's summons, but their plot was exposed and Cao Cao captured and executed him.
+
+@55.21.0
+A Wei general, Prefect of Tianshui. Following Jiang Wei's plan he repelled the Shu army. But Jiang Wei, tricked by Zhuge Liang, defected, Yin Shang opened the gates, and he fled to the Hu.
+
+@55.22.0
+Third son of Ma Teng. He went to Xuchang with his father and his brother Ma Xiu. Their plot with Huang Kui was exposed; surrounded by Wei troops as he fled, he died fighting.
+
+@55.23.0
+A Wu general who guarded the right fort of Dongxing. When Wei's Hu Zun attacked with a great army, he held the fort with a handful of troops until Ding Feng's reinforcements arrived.
+
+@55.24.0
+A Wu retainer. He backed Sun Hao, son of Sun He, to succeed Sun Xiu. Made Chancellor under Sun Hao, he was killed after his remonstrations displeased the emperor.
+
+@55.25.0
+An officer of Gongsun Yuan. He lost to Sima Yi, who led the army against Gongsun Yuan. He regrouped and challenged the Wei army again, but Xiahou Ba cut him down within a few bouts.
+
+@55.26.0
+A Shu retainer, formerly of Liu Zhang. He soothed Guan Yu when Guan Yu refused to rank with old Huang Zhong. During the first Northern Campaign he stayed in Chengdu with Xi Zheng as secretary.
+
+@55.27.0
+A Shu general, deputy in the war to avenge Guan Yu. He surrounded Sun Huan of Wu but was routed by Lu Xun's fire attack, and died together with his comrade Zhang Nan.
+
+@55.28.0
+A Wu general under Sun Yi. When Sun Yi was murdered by Dai Yuan and others, he helped Sun Yi's widow Lady Xu behead the killers, and was made a gate general for this.
+
+@55.29.0
+An officer of Guan Yu stationed at Gong'an to guard his rear. He surrendered when Wu attacked. At Yiling he tried to return to Shu, but was refused and put to death.
+
+@55.30.0
+A Shu general, son of Fu Tong, who slew the Wei generals Li Peng and Wang Zhen. Holding Yangping Pass against Wei, he was betrayed when his deputy Jiang Shu surrendered, and fell in battle.
+
+@55.31.0
+A retainer of Liu Biao. He persuaded Liu Cong, Liu Biao's heir, to submit to Cao Cao, and for this Cao Cao made him Marquis Within the Pass.
+
+@55.32.0
+A Shu general who guarded the rear in the retreat from Yiling. Fighting the Wu army to the last, he cried, "How could a Han general submit to Wu dogs!" and died vomiting blood.
+
+@55.33.0
+An officer of Kong Rong. At Hulao Pass he bravely challenged Lu Bu. He fought over ten bouts with his iron hammer, but his wrist was cut, and he dropped the hammer and fled.
+
+@55.34.0
+A Yellow Turban general skilled with the meteor hammer, later serving Cao Cao at Yishui Pass. He laid an ambush in Zhenguo Temple for Guan Yu, but the monk Pujing warned Guan Yu, who slew him.
+
+@55.35.0
+A retainer of Liu Zhang who guarded against Zhang Lu of Hanzhong as Prefect of Baxi. After Liu Bei entered Shu he was given high office as camp marshal.
+
+@55.36.0
+An officer of Zhao Fan, army commandant of Guiyang, said to have shot two tigers dead with arrows. He feigned surrender to Zhao Yun, who attacked Guiyang, but was found out and beheaded.
+
+@55.37.0
+A Wu retainer and Chancellor. Ignoring the late Sun Xiu's wishes, he put the older Sun Hao on the throne. When he opposed Sun Hao's tyranny, he angered him and his whole clan was put to death.
+
+@55.38.0
+An officer of Liu Zhang, Viceroy guarding Baishui Pass. He plotted with Gao Pei to assassinate Liu Bei, but the plot was exposed before it was carried out, and Liu Bei captured and executed him.
+
+@55.39.0
+Prefect of Jianning. He rebelled against Shu with Meng Huo. Zhuge Liang set him against Gao Ding, Prefect of Yuexi, and he was killed by Gao Ding's man E Huan, ending the revolt.
+
+@55.40.0
+One of Han Sui's Eight Riders. First sent to Cao Cao to sue for peace, he later went to offer surrender when Han Sui fell out with Ma Chao. After Ma Chao fled, Cao Cao made him a marquis.
+
+@55.41.0
+An adviser of Zhang Lu, a petty man greedy for gold. Bribed by the enemy, he left Ma Chao without support and later drove Pang De away. Cao Cao executed him for selling out his lord.
+
+@55.42.0
+An officer of Gongsun Yuan who led the 80,000-strong vanguard with Bei Yan. He chose to wear down Sima Yi, but was lured out by a ruse, crushed and scattered.
+
+@55.43.0
+A Han retainer, Minister of the Masses and later Grand Commandant. He urged the homeless Emperor Xian to rely on Cao Cao. Jailed by Cao Cao as a kinsman of Yuan Shu, he was saved by Kong Rong.
+
+@55.44.0
+An officer of Yuan Shu. Losing faith in Yuan Shu's lust for the throne, he turned bandit on Mount Song with Chen Lan, and later robbed the defeated Yuan Shu of his treasure.
+
+@55.45.0
+A retainer of Sun Quan from Wushang in Kuaiji, known for his devotion to his mother and his honesty in office. He wanted to debate Zhuge Liang in Wu, but Huang Gai stopped him.
+
+@55.46.0
+Son of Liu Du, Prefect of Lingling. Captured alive by Zhang Fei in battle, he was released on condition that he won his father over. He kept his word, was pardoned and served Liu Bei.
+
+@55.47.0
+Han Inspector of Yanzhou who led the fourth contingent of the Coalition against Dong Zhuo. In the novel he served Cao Cao after Yanzhou fell to him, but was beaten by Liu Bei at Xuzhou and dismissed.
+
+@55.48.0
+A Shu retainer, formerly an adviser of Liu Zhang. Loyal to Liu Zhang, he at first refused office under Liu Bei, but served after Liu Bei visited him in person, and joined the Northern Campaign.
+
+@55.49.0
+An officer of Yuan Shao and deputy of Chunyu Qiong at the Wuchao granary. Cao Cao's army struck while Chunyu Qiong lay drunk, a failure that cost Yuan Shao the Battle of Guandu.
+
+@55.50.0
+One of Han Sui's Eight Riders. When Ma Chao, deceived by Jia Xu's discord plot, attacked, he went out to fight and was killed in an instant.
+
+@55.51.0
+A Shu general, formerly a retainer of Liu Zhang. He kept high office after Liu Bei entered Shu, and joined the Northern Campaign as deputy commander of the rear army.
+
+@55.52.0
+An officer of Cao Cao. Recommended by Liu Ye together with Man Chong, he became a Commandant, and often led a unit of the rearguard in several campaigns.
+
+@55.53.0
+An officer of Yuan Shang and younger brother of Lu Kuang, always at his side. After surrendering, they served Cao Ren and attacked Liu Bei at Xinye, where Zhang Fei killed him in a single bout.
+
+@55.54.0
+A Wu retainer of Lu Xun's clan, versed in the Book of Changes and the calendar. As a child visiting Yuan Shu, he is said to have hidden the oranges he was served to take home to his mother.
+
+@55.55.0
+A Shu official, son of Li Yan. When his father was dismissed for delaying the grain supply, he was made Chief Clerk in his place, in charge of the stores.
+
+@55.56.0
+An adviser of Gongsun Yuan. He tried to stop Gongsun Yuan rebelling against Wei and was beheaded. Sima Yi, who later crushed Gongsun Yuan, gave titles to his descendants.
+
+@55.57.0
+Younger brother of Shen Dan. He went over to Wei with Meng Da and became Prefect of Jincheng. When Meng Da planned to return to Shu, he and his brother warned Sima Yi and brought Meng Da down.
+
+@55.58.0
+An officer of Zhang Lu and younger brother of Yang Song. He watched over Ma Chao, who fought for Zhang Lu. When Ma Chao joined Liu Bei, he killed him to prove his resolve.
+
+@55.59.0
+A member of the Han imperial clan. For putting down Zhang Ju's revolt he became Governor of Youzhou. On Liu Hui's advice he took in the fugitive Liu Bei, and was made Grand Commandant.
+
+@55.60.0
+A retainer of Liu Biao. He told Liu Biao's son Liu Cong that now, as they surrendered to Cao Cao, was the moment to strike. He went with Liu Cong to Qingzhou and was killed with his lord on the way.
+
+@55.61.0
+An officer and senior retainer of Liu Biao, younger brother of Cai Mao. He surrendered to Cao Cao with his brother and was shot dead by Gan Ning of Wu at Sanjiangkou. Appears only in the novel.
+
+@55.62.0
+A general of Wei and Jin. He fought bravely leading an ambush against Zhuge Dan's revolt, and was later made Swift Cavalry General by Sima Yan of Jin.
+
+@55.63.0
+A Shu general in the war to avenge Guan Yu, who besieged Yiling with Wu Ban and Feng Xi. When fire routed the Shu army, he went to rescue Liu Bei and died caught between Wu forces.
+
+@55.64.0
+A retainer of Yuan Shao who withdrew when his plans were ignored. After Yuan Shao's defeat he served Cao Cao, but opposed Cao Cao becoming King of Wei and was jailed and killed in prison.
+
+@55.65.0
+Prefect of Wu. He tried to send Cao Cao a secret letter warning against Sun Ce, but Sun Ce found it and killed him. Later three of his retainers attacked Sun Ce and gravely wounded him.
+
+@55.66.0
+Father of Empress Fu. He advised Emperor Xian, oppressed by Cao Cao, to rely on Dong Cheng. Later he received the Empress's secret letter calling for Cao Cao's death, but was found out and his clan wiped out.
+
+@55.67.0
+A Wu retainer, Secretariat Aide. He urged the aggressive Sun Hao to be cautious, but was rebuked and driven from court. In retirement he still worried about the future of Wu.
+
+@55.68.0
+A son of Guan Xing by a concubine. As Guan Xing's heir Guan Tong had no son, he took over the family as Marquis of Hanshou, and was killed by Wei soldiers during Zhong Hui's revolt.
+
+@55.69.0
+A Wei general, son of the mighty Xu Chu. Serving Zhong Hui against Shu, he built roads with the vanguard, and was beheaded when a road gave way beneath Zhong Hui's feet.
+
+@55.70.0
+A retainer of Zhang Yang, Prefect of Henei. After Yang Chou killed Zhang Yang, he killed Yang Chou and joined Yuan Shao, but died when Cao Cao attacked his camp. In history he was a Heishan bandit.
+
+@55.71.0
+Younger brother of Yan Baihu. When Sun Ce came to crush Yan Baihu, he went as peace envoy and proposed splitting Jiangdong between them, and the furious Sun Ce killed him.
+
+@55.72.0
+A Wu general, Prefect of Jianping. Seeing wood chips drifting down the Yangtze, he guessed that Jin was building warships to attack. He held Jianping against Jin and surrendered only when Sun Hao did.
+
+@55.73.0
+A Wei retainer, Chief Clerk and confidant of Zhuge Dan. During the revolt he went to Wu as envoy for aid, and fulfilled his mission by taking Zhuge Dan's son Zhuge Jing there as a hostage.
+
+@55.74.0
+A Wu retainer, son of Xue Zong and Palace Minister. When Sun Hao wished to kill himself as Jin attacked, he urged him to surrender, as Liu Chan had done before.
+
+@55.75.0
+A Wu general, son of Quan Duan and grandson of Quan Cong. Sent to aid Zhuge Dan's revolt, he was surrounded by Sima Zhao's great army, surrendered and was made a Lieutenant General of Wei.
+
+@55.76.0
+A Wu general, son of Quan Cong and elder brother of Quan Yi. Sent by Sun Chen to Shouchun to aid Zhuge Dan, he fought Wei, then surrendered with Quan Yi when his son Quan Yi urged it.
+
+@55.77.0
+A Jin retainer, Assistant of the Archives. He was playing go with Emperor Sima Yan when a proposal to attack Wu arrived. He backed it against Jia Chong's caution and earned Jia Chong's hatred.
+
+@55.78.0
+A Wei retainer, Gentleman of the Yellow Gate. He fiercely opposed Sima Yan forcing Cao Huan from the throne, and in his anger Sima Yan had his soldiers beat him to death.
+
+@55.79.0
+A Wu general who captured Guan Yu in an ambush during the pursuit. He is said to have been given Red Hare as a reward, but the horse refused to eat and died following its master.
+
+@55.80.0
+An officer of Gao Ding, nineteen feet tall and skilled with the halberd. Leading the vanguard, he was captured fighting Wei Yan and others. He surrendered with Gao Ding and became a gate general.
+
+@55.81.0
+A Wei retainer and scholar. At Cao Rui's command he oversaw the building of the Chonghua Hall and other palaces. He was a gifted inventor of machines and weapons.
+
+@55.82.0
+A Wu general, son of Taishi Ci. After his father's death he was raised in Sun Quan's household, and later became Commandant of Yue Cavalry.
+
+@55.83.0
+Han Prefect of Shangdang, leading the fifteenth contingent of the Coalition against Dong Zhuo. As Prefect of Henei he aided Emperor Xian on his way to Luoyang. He helped Lu Bu against Cao Cao and was killed by Yang Chou.
+
+@55.84.0
+An officer of Zhang Yang, Prefect of Shangdang. At Hulao Pass he rode out alone against Lu Bu and was killed with one stroke. Not the same man as the eunuch Mu Shun who served Emperor Xian.
+
+@55.85.0
+Chanyu of the Xiongnu, father of Liu Bao, Wise King of the Left. He helped Yuan Shu against Cao Cao and was badly beaten. Appears in historical records.
+
+@55.86.0
+Younger brother of Yu Fuluo, Chanyu of the Xiongnu, whom he succeeded. In 216 (21st year of Jian'an) he visited Cao Cao and was kept at court. Appears in historical records.
+
+@55.87.0
+Yuan Shu's Prefect of Lujiang. He fled Lujiang when attacked by Sun Ce, lord of Jiangdong. In history he joined his old friend Cao Cao and became a confidant, but was purged for his arrogance.
+
+@55.88.0
+Han Prefect of Shanyang, leading the eighth contingent of the Coalition against Dong Zhuo. At Hulao Pass he rescued Wang Kuang after his defeat by Lu Bu. In history a cousin of Yuan Shao.
+
+@55.89.0
+Son of Yuan Shu, made crown prince when his father proclaimed himself emperor. After Yuan Shu's death he relied on Liu Xun, Prefect of Lujiang, and then on Sun Ce. Appears in historical records.
+
+@55.90.0
+A chieftain of the Wuhuan. He drew Zhang Chun, Prefect of Zhongshan, into revolt against the Han and ravaged the four provinces of Youzhou, Jizhou, Qingzhou and Xuzhou. Appears in historical records.
+
+@55.91.0
+A Wei general. Captured by the Wuhuan as a youth, he became their Commandant with the help of the Xianbei, then joined Cao Cao and fought the Wuhuan with him. Appears in historical records.
+
+@55.92.0
+A Wei retainer and confidant of Cao Shuang. After Cao Rui's death he became a secretary and was killed in Sima Yi's coup. In history a grandson of He Jin and known for his vanity.
+
+@55.93.0
+A retainer of Cao Cao, recommended by Xun Yu. A gifted planner held in high regard, he died young, and Xun Yu recommended Guo Jia to succeed him. Appears in historical records.
+
+@55.94.0
+Dong Zhuo's son-in-law, who guarded Shanxi when Dong Zhuo went to the capital. After Dong Zhuo's death he attacked Chang'an with Li Jue but was driven off by Lu Bu, and was killed by his man Hu Chi'er while fleeing with treasure.
+
+@55.95.0
+Not in the novel. In history a supporter of Liu Biao and Prefect of Cangwu, said to be an old friend of Liu Bei. Bu Zhi, Inspector of Jiaozhou sent by Sun Quan, beheaded him for disobedience.
+
+@55.96.0
+A Taoist who healed the sick around Wu and Kuaiji and was revered by the people. Sun Ce, who ruled Wu, beheaded him for misleading the people, but his ghost haunted Sun Ce to death.
+
+@55.97.0
+A legendary physician called the Divine Physician, said to use the anesthetic Mafeisan in surgery. Suspected of plotting against Cao Cao, he died in prison. He left his book Qing Nang Shu to a jailer, but it was burned.
+
+@55.98.0
+A diviner versed in astronomy and the Book of Changes who could see men's fates. Summoned by Cao Cao, he foretold the Shu offensive, the deaths of Xiahou Yuan and Lu Su, and the fire at Xuchang.
+
+@55.99.0
+A physiognomist, cousin of Xu Jing of Shu, and a master judge of men. He called the young Cao Cao "an able minister in peace, a villain in chaos." His monthly judgments gave rise to the phrase "monthly review."
+
+@55.100.0
+A sorcerer called Master Wujiao. Training on Mount Emei, he gained the Dunjia Tianshu. He appeared at Cao Cao's banquet, performed many illusions, and is said to have mocked Cao Cao and calmly left.
+
+@55.101.0
+A scholar called Master Shuijing, a famous man of Xiangyang who taught Zhuge Liang, Pang Tong and Xu Shu. He sheltered Liu Bei after his leap over the Tan and told him of the Sleeping Dragon and Young Phoenix.
+
+@55.102.0
+A Shu general who served Liu Bei from his days in Yuzhou. In fame and rank a loyal warrior second only to Zhao Yun. Under Liu Chan he became Viceroy of Yong'an and West-Conquering General. Only in historical records.
+
+@55.103.0
+A Shu official who served as Prefect and Palace Attendant. Later, as Commandant of Changshui, he voiced discontent with his post and was exiled. In exile he wept on hearing of Zhuge Liang's death.
+
+@55.104.0
+A Shu general, son of Guan Xing and grandson of Guan Yu. He inherited his father's title of Marquis of Hanshou, married a princess and became Tiger Guard Leader. Appears in historical records.
+
+@55.105.0
+A Wu retainer whose literary talent won Sun Hao's favour, but he was executed for his bad manners. Appears in historical records, where he is called Wei Yao to avoid the name of Sima Zhao.
+
+@55.106.0
+A Wu general under Sun Ce and Sun Quan. He won merit with Lu Xun against the Shanyue. Fond of luxury, he loved fine and splendid weapons, armour and warships. Appears in historical records.
+
+@55.107.0
+A general of Liu Yu from Youbeiping. When Liu Yu wanted to attack Gongsun Zan, he urged him to overlook small faults. Appears in historical records.
+
+@55.108.0
+A cousin of Gongsun Zan. When Gongsun Zan marched to avenge his brother Gongsun Yue, Yuan Shao gave this man the post of Prefect of Bohai to win Gongsun Zan over. Appears in historical records.
+
+@55.109.0
+Son of Gongsun Zan. He fought Yuan Shao alongside his father, and after the crushing defeat at Yijing took his own life with his parents in their burning tower. Appears in historical records.
+
+@55.110.0
+An officer of Gongsun Zan, Inspector of Yanzhou, who guarded against Yuan Shao. He was beaten by Cao Cao's army, which came to Yuan Shao's aid. Appears in historical records.
+
+@55.111.0
+A Wei general who won merit against the tribes, Inspector of Liangzhou during Zhuge Liang's first Northern Campaign. A lover of wine, he broke the ban on drink but talked his way out of punishment. Appears in historical records.
+
+@55.112.0
+Made Inspector of Qingzhou by Gongsun Zan. He fought well beside Liu Bei against Yuan Shao, and went with Liu Bei to rescue Tao Qian when Cao Cao attacked. Appears in historical records.
+
+@55.113.0
+A Wu general who married Sun Quan's daughter. He became Swift Cavalry General, but was framed by Sun Ba's faction and dismissed, then ordered to kill himself by a forged edict. Appears in historical records.
+
+@55.114.0
+A Han retainer. He advised Liu Yan of Youzhou to raise volunteers against the Yellow Turbans, and led Liu Bei and the others who answered the call to great victories over the rebels.
+
+@55.115.0
+A retainer of Cao Cao and son of Dian Wei. After his father died in Zhang Xiu's attack, Cao Cao made him a court gentleman, and he became one of Cao Cao's trusted men.
+
+@55.116.0
+Son of Pang De, who parted from his father in tears when Pang De set out to fight Guan Yu. When Zhong Hui and others attacked Shu, he marched with them under Zhong Hui's banner.
+
+@55.117.0
+An adviser of Yuan Shu. When Yuan Shu wanted to use the Imperial Seal to proclaim himself emperor, he reminded him that King Wen of Zhou held two-thirds of the realm yet still served the Yin.
+
+@55.118.0
+Yuan Shu's Registrar. When Yuan Shu, holding the Imperial Seal, sought the throne, he reminded him that King Wen of Zhou held two-thirds of the realm yet still served the Yin.
+
+@55.119.0
+Han Prefect of Henei. He answered the call of Yuan Shao and Cao Cao against Dong Zhuo with a large army. His officer Fang Yue rode out against Lu Bu and was cut down in under five bouts.
+
+@55.120.0
+A man without office from Julu and founder of the Way of Peace, who spread his teachings among the people. Amid the unrest he won wide support, formed the Yellow Turbans against the Han and began the Yellow Turban Rebellion.
+
+@55.121.0
+Younger brother of Zhang Jiao, with whom he rose against the Han in the Yellow Turban Rebellion. Calling himself General of Earth, he led the revolt with his brother's sorcery, but was stabbed by his man Yan Zheng.
+
+@55.122.0
+Younger brother of Zhang Jiao and Zhang Bao, with whom he rose against the Han. As General of Man he led the rebellion after Zhang Jiao's death, but lost to the government army and fell at Quyang.
+
+@55.123.0
+A Yellow Turban general who attacked Youzhou with 50,000 rebels. He met Liu Bei's volunteers at the foot of the Daxing Hills and was slain in one bout by Guan Yu in his first battle.
+
+@55.124.0
+A Yellow Turban general who took Wancheng with Sun Zhong and Zhao Hong. He fought the punitive army of Zhu Jun and Liu Bei and was killed by a stray arrow.
+
+@55.125.0
+A deputy of the Yellow Turban Zhang Bao who fought at Quyang. Liu Bei, leading the government vanguard, sent out Zhang Fei, who knocked Gao Sheng from his horse within a few bouts.
+
+@55.126.0
+A Yellow Turban general who took Wancheng with Han Zhong and Zhao Hong. Beaten by Zhu Jun, Liu Bei and the government army, he was shot from his horse by Liu Bei as he fled.
+
+@55.127.0
+A Yellow Turban general who took Wancheng with Han Zhong and Sun Zhong. Fighting Zhu Jun's government army, he was knocked from his horse and killed by Sun Jian, who came to their aid.
+
+@55.128.0
+A Yellow Turban general and deputy of Cheng Yuanzhi in the attack on Youzhou. He was killed in one bout by Zhang Fei of the volunteers, the first victim of Zhang Fei's serpent spear.
+
+@55.129.0
+An officer of the Yellow Turban Zhang Bao. Attacked by Zhu Jun's government army and Liu Bei, he held Yangcheng; sure that it would fall, he killed Zhang Bao and surrendered.
+
+@55.130.0
+A butcher whose sister became Emperor Ling's empress, raising him to power as her kinsman and to the high post of Grand General. He plotted to wipe out the Ten Attendants, but was found out and killed.
+
+@55.131.0
+A eunuch, head of the Ten Attendants who held power around Emperor Ling. He had He Jin murdered to keep his power, and when Yuan Shao and others drove him into a corner he drowned himself.
+
+@55.132.0
+Inspector of Bingzhou (Jingzhou in the novel). He came to Luoyang at He Jin's call and clashed with Dong Zhuo, who wanted to depose the young emperor. His adopted son Lu Bu betrayed and killed him.
+
+@55.133.0
+A Han court gentleman (Palace Attendant in history). He asked for rewards for those who fought the Yellow Turbans and denounced the crimes of the Ten Attendants, who shut him out and drove him from court.
+
+@55.135.0
+He rebelled at Yuyang and was defeated by Liu Yu, Governor of Youzhou, then killed by his own men. In history a Han Prefect of Zhongshan who revolted with Qiu Liju of the Wuhuan.
+
+@55.136.0
+In 184 he rebelled in Liangzhou with Han Sui and others. Like Han Sui, he had close ties with the Qiang. He died of illness not long after the revolt. Appears in historical records.
+
+@55.137.0
+A chief of the Qiang, nomads of Tibetan stock based in the northwest. He rebelled with Han Sui. Appears in historical records; the Zizhi Tongjian says Han Sui killed him and took his lands.
+
+@55.138.0
+Daughter of Sun Jian and Lady Wu, also called Sun Ren. She married Liu Bei, but was taken back to Wu when Sun Quan and Liu Bei fell out. Falsely told Liu Bei died at Yiling, she drowned herself.
+
+@55.139.0
+A local magnate of Yuyang. He rebelled with Zhang Chun and called himself Son of Heaven. After many hard battles with the army of Liu Yu, Governor of Youzhou, he saw defeat coming and hanged himself.
+
+@55.140.0
+He rebelled in Changsha and called himself general. Fighting the army of Sun Jian, the new Prefect of Changsha, he was utterly crushed within a month.
+
+@55.141.0
+A general of Yuan Shu, who joined him in the Coalition against Dong Zhuo at Sishui Pass. He boasted he could defeat Hua Xiong, the pass's commander, but was killed by him instead.
+
+@55.142.0
+An officer of Wang Kuang, Prefect of Henei, in the Coalition against Dong Zhuo. He challenged Lu Bu at Hulao Pass but was speared from his horse within five bouts.
+
+@55.143.0
+An officer of Cao Cao. Sent with Liu Dai against Liu Bei at Xuzhou, he was captured by Guan Yu. Released, he nearly lost his head to Cao Cao at Xuchang, but Kong Rong pleaded for him.
+
+@55.144.0
+An officer of Liu Zhang who fought Liu Bei with Zhang Ren and others. Even when cut off, he vowed to resist to the end, but was killed by his comrade Zhang Yi.
+
+@55.145.0
+An officer of Liu Zhang who fought Huang Zhong and Wei Yan with Deng Xian. Captured, he feigned surrender and fled, but was taken again and executed.
+
+@55.146.0
+An officer of Zhang Lu who held Yangping Pass with Zhang Wei against Cao Cao. He fought Xiahou Yuan and Zhang He hard, but after the pass fell he was killed by Xiahou Yuan.
+
+@55.147.0
+An officer of Zhang Lu who held Yangping Pass with Zhang Ying against Cao Cao. Ignoring Yang Ren's warning, he chased Cao Cao's main army into the fog, was caught between foes and killed by Zhang He.
+
+@55.148.0
+A Wei general who fought Zhuge Liang's second Northern Campaign under Cao Zhen. Suspecting Jiang Wei of treachery, he went out in Cao Zhen's place, was surrounded by Jiang Wei's ambush and took his own life.
+
+@55.149.0
+A Wu general. When Wei invaded soon after Sun Quan's death, Zhuge Ke sent him to Dongxing under Ding Feng; he was later killed by Sun Chen. In history the second son of Lu Fan.
+
+@55.150.0
+A local magnate of Liangzhou. He rebelled with Beigong Yu and made Han Sui and Bian Zhang their leaders. After Bian Zhang's death he urged Han Sui to keep fighting. Only in historical records.
+
+@55.151.0
+In league with Ou Xing's revolt in Changsha, he rose with Guo Shi in Lingling and Guiyang. Sun Jian crushed him after Ou Xing. Only in historical records.
+
+@55.152.0
+In league with Ou Xing's revolt in Changsha, he rose with Zhou Chao in Lingling and Guiyang, and was put down by Sun Jian, the Prefect of Changsha who had beaten Ou Xing. Only in historical records.
+
+@55.153.0
+A Wei general. With Cao Rui at Hefei he fought the Wu army that moved in support of Zhuge Liang's fifth Northern Campaign, and helped Man Chong burn Zhuge Jin's fleet and drive Wu back.
+
+@55.154.0
+A Wei general. When Wu marched north in support of Zhuge Liang's fifth Northern Campaign, Cao Rui sent him to reinforce Xiangyang. In the end Lu Xun's scheme failed and Wu withdrew.
+
+@55.155.0
+A Wei general. When Sun Quan attacked Wei in support of Zhuge Liang's fifth Northern Campaign, Cao Rui sent him to hold Jiangxia. He saw through Lu Xun's ruse, turned it back on him and made Sun Quan withdraw.
+
+@55.156.0
+A Wu general. Sun Quan ordered him to attack Huaiyin from Guangling with Sun Shao if Zhuge Liang of Shu launched his fifth Northern Campaign.
+
+@55.157.0
+A Wu general. When Wei invaded soon after Sun Quan's death, Zhuge Ke sent him to meet them. In history he was the father of Liu Lue, who then guarded the right fort of Dongxing.
+
+@55.158.0
+A Wu officer, son of Quan Cong, younger brother of Quan Duan and uncle of Quan Yi. Sun Chen sent him to aid Zhuge Dan's revolt in Wei. When Sun Chen fled to Jianye, he surrendered to Sima Zhao with Quan Yi.
+
+@55.159.0
+Han Minister of Works. He led Sun Jian, Dong Zhuo and others against the revolt of Bian Zhang and Han Sui in Liangzhou. Fearing his great army, Han Sui submitted for a time.
+
+@55.160.0
+A Wei general. Sent by Sima Yi as Zhang He's deputy to raid Zhuge Liang's camp, he was trapped and rescued by Zhang He. Later he was captured in the face-off between Zhuge Liang and Sima Yi, and disgraced.
+
+@55.161.0
+A Wei general, cousin of Cao Zhen. Ordered by Cao Zhen to raid the Shu camp by night with Zhu Zan, he was seen through by Zhuge Liang. Pursuing the Shu army that had beaten the Western Qiang, he was killed by Wei Yan.
+
+@55.162.0
+A Wei general, Cao Zhen's second vanguard. Sent to attack the Shu army at Mount Qi, he quarrelled with Cao Zun. He chased the Shu army withdrawing after its fight with the Western Qiang and was killed by Zhao Yun.
+
+@55.165.0
+The 14th emperor of the Later Han, named Liu Xie. Chosen by Dong Zhuo, he took the throne as a child, then was a puppet of Li Jue and Cao Cao. He yielded the throne to Cao Pi (in truth a usurpation) and became Duke of Shanyang.
+
+@55.166.0
+A singing girl, a peerless beauty and gifted singer and dancer at sixteen. Wang Yun treated her as his own daughter. In his chain stratagem she charmed both Dong Zhuo and Lu Bu and set them against each other.
+
+@55.194.0
+Son of Wen Qin and younger brother of Wen Yang. He fought with his father and brother in Zhuge Dan's revolt. When Wen Qin was beheaded for advising Zhuge Dan, he and Wen Yang climbed the walls and surrendered to Wei.
+
+@55.195.0
+An officer of Sun Quan skilled with the halberd. When Sun Quan attacked Hefei after Chibi, he met the Wei general Yue Jin as he closed on Sun Quan, and was shot dead by Li Dian.
+
+@55.196.0
+An officer of Sun Quan who fought at Hefei after Chibi. When Liu Bei met the Dowager Wu at Ganlu Temple, the ambush he had laid around them was discovered, and the Dowager rebuked him.
+
+@55.197.0
+An officer of Zhao Fan, army commandant of Guiyang, skilled with the flying fork. After Chibi he lost to Zhao Yun, who attacked Guiyang. He feigned surrender with Bao Long, was found out and beheaded.
+
+@55.198.0
+A Wei retainer, army supervisor against Shu. After Shu fell he arrested Deng Ai and his son for Zhong Hui. When Zhong Hui revolted, he brought down Zhong Hui and Jiang Wei and had Tian Xu kill the Deng pair.
+
+@55.199.0
+A Shu general. In the winter of 258 he followed Jiang Wei north and fell to Deng Ai's night attack at Mount Qi. When Zhong Hui invaded Shu he held Lecheng, and surrendered on hearing that Hanzhong had fallen.
+

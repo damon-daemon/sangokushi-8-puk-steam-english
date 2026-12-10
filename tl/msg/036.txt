@@ -1,0 +1,195 @@
+@36.0.0
+Proposer: {00de:"N"}{R}Leader: {010e:"N"}{R}Gold: {013e:"KIN"}{R}Food: {013e:"KOME"}{R}Soldiers: {013e:"HEISHI"}
+
+@36.1.0
+{055b}, how about founding a state here in {011e:"N"}?
+
+@36.1.1
+{055b}, I believe {011e:"N"} alone is fit to be our new base. What do you say?
+
+@36.1.2
+{055b}, is this not the perfect chance to found a state?
+
+@36.1.5
+{055b}, now is the perfect chance to found a state. Please make up your mind!
+
+@36.2.0
+I was thinking the very same. Let us found a state!
+
+@36.2.1
+I too have been waiting for this day. Proclaim the founding at once!
+
+@36.2.2
+Understood. We will make {011e:"N"} our new base.
+
+@36.3.0
+The time has not yet come!
+
+@36.3.1
+The day to found a state must be chosen with care. It is still too early!
+
+@36.3.2
+Even with this place as our base, there is little hope. How about somewhere else?
+
+@36.4.0
+People of {011e:"N"}, from now on I, {010e:"N"}, will govern {011e:"N"}.
+
+@36.4.1
+I believe there is no time to lose. To avoid strife, let us all do our utmost!
+
+@36.4.2
+People of {011e:"N"}, from this day on I, {010e:"N"}, will govern this land.
+
+@36.4.3
+To bring peace to the land by our own strength, I need your help. I am counting on you all!
+
+@36.5.0
+Oh! You have made up your mind at last? {010e:"N"}, be our savior.
+
+@36.5.1
+If {010e:"N"} governs us, we can live in peace.
+
+@36.5.2
+Oh! Now we can live our days in peace. How wonderful.
+
+@36.6.0
+{010e:"N"} founded a state in {011e:"N"}.
+
+@36.7.0
+At last we have won land to build upon. I owe it to all of you.
+
+@36.7.1
+At last we too have a base. I owe it to everyone.
+
+@36.8.0
+{055b}, our fight has only just begun.
+
+@36.8.1
+To hold this land, we must first build up enough fighting strength.
+
+@36.8.2
+First we must make our hold on the lands around {011e:"N"} firm as a rock.
+
+@36.9.0
+Understood. I count on your help from now on as well.
+
+@36.9.1
+Understood. Let us all work hand in hand and build a new era!
+
+@36.10.1
+I understand. Whatever it is, give me your orders!
+
+@36.10.2
+Yes. Whatever it is, give me your orders!
+
+@36.10.3
+I understand. Whatever it is, give me your commands!
+
+@36.11.0
+{010e:"N"} as our Prefect? We would not sleep at night. How can such a thing be allowed?
+
+@36.11.1
+Does {010e:"N"} understand how we feel? Get out of here, and quickly!
+
+@36.12.0
+Hm! The people of this land do not seem to take to me!
+
+@36.12.1
+Hm! If the people will not follow me, I cannot found a state!
+
+@36.13.0
+It cannot be helped. We can only wait and see for now, and rise again another day.
+
+@36.13.1
+I fear I was too hasty. We will come back another day!
+
+@36.14.0
+{010e:"N"} gave up founding a state in {011e:"N"}.
+
+@36.15.0
+Lord {010e:"N"},{R}will you raise an army here?
+
+@36.16.0
+Proposer: {00de:"N"}{R}Agent: All{R}Move to: {0120:"N"}
+
+@36.17.0
+{055b}, how about moving our base to {0120:"N"}?
+
+@36.17.1
+{055b}, would it not be better to move to {0120:"N"}?
+
+@36.18.0
+I was thinking the very same. Set out for {0120:"N"}!
+
+@36.18.1
+Indeed, {0120:"N"} suits us best. We move at once!
+
+@36.19.0
+I do not find {0120:"N"} so attractive at present. Let us watch how things go here for a while!
+
+@36.19.1
+The time has not yet come. Let us stay a little longer!
+
+@36.20.0
+Everyone, our army will now move its base to {0120:"N"}. Make ready at once!
+
+@36.20.1
+Everyone, our army is moving its base to {0120:"N"}. Go and make ready at once!
+
+@36.21.0
+Whoa, halt! Who goes there?
+
+@36.21.1
+Wait! Where do you think you are going?
+
+@36.22.0
+I am {010e:"N"}. Please allow my army to enter the castle.
+
+@36.22.1
+My name is {010e:"N"}. Please let my army enter the castle.
+
+@36.23.0
+I must report to {0110:"N"}. Please wait here a moment!
+
+@36.23.1
+No one may pass without orders from {0110:"N"}. Please wait a moment!
+
+@36.24.0
+Lord {0110:"N"},{R}what of {010e:"N"}'s request to enter the castle?{R}({010e:"N"}'s army: {01d7:00000000} soldiers){R}Admit unconditionally{R}Take half the soldiers
+
+@36.25.0
+Lord {010e:"N"}, Lord {0110:"N"} has agreed. Please enter the castle!
+
+@36.25.1
+{0110:"N"} permits you to enter the castle. Please come in!
+
+@36.26.0
+Lord {010e:"N"}, our lord {0110:"N"} agrees to let you in, but orders that half your soldiers be taken over.
+
+@36.26.1
+Lord {010e:"N"}, {0110:"N"} says you may enter only if you hand over half your soldiers.
+
+@36.27.0
+Lord {010e:"N"},{R}will you accept {0110:"N"}'s demand?{R}({010e:"N"}'s army: {01d7:00000000} soldiers){R}Accept, hand over half{R}Refuse, return to {011e:"N"}
+
+@36.28.0
+Understood. We will hand over half our soldiers!
+
+@36.28.1
+It cannot be helped! We will hand over half our soldiers. Please let us into the castle.
+
+@36.29.0
+It cannot be helped! We return to {011e:"N"} for now.
+
+@36.29.1
+We cannot accept such a demand. We return to {011e:"N"}.
+
+@36.30.0
+The wandering army of {010e:"N"} handed half its soldiers over to {0110:"N"} and moved to {0120:"N"}.
+
+@36.31.0
+The wandering army of {010e:"N"} moved to {0120:"N"}.
+
+@36.32.0
+Lord {010e:"N"},{R}will you move your base to {0120:"N"}?
+

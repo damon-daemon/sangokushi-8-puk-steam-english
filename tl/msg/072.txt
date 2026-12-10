@@ -1,0 +1,105 @@
+@72.0.0
+Guide to Battle
+
+@72.1.0
+I am a little afraid... The hoofbeats rumble like an earthquake... Please come back safely, and soon!
+
+@72.2.0
+　　　　　　　◆How victory is decided{R}　　　　　　　◆About food supply{R}　　　　　　　◆How units move{R}　　　　　　　◆How to attack{R}　　　　　　　◆Stratagems, plots, Tactics{R}　　　　　　　◆About terrain{R}　　　　　　　◆Field battle tips{R}　　　　　　　◆Siege tips
+
+@72.3.0
+How Victory Is Decided
+
+@72.4.0
+When either side can no longer fight, the battle is decided. Think about what comes after, too, and be the winner.
+
+@72.5.0
+ａ◆Victory conditions{R}　The battle is decided in these cases:{R}　ｂ●One side has no main army units leftｄ... the other side wins{R}　　The main army means the units that are not reinforcements, whether destroyed or retreated.{R}　ｂ●The castle's Defense falls to 0ｄ... the attacker wins{R}　　Make good use of siege weapons.{R}　ｂ●No turns remainｄ... the defender wins{R}　　Use traps, stratagems and the like to block the advance.{R}　　But winning is not always good in itself...
+
+@72.6.0
+ａ◆Think about after the battle too{R}　Say you destroy every enemy unit.{R}　But if your own side is nearly wiped out as well, you cannot hold if attacked right away.{R}{R}　Or if the walls are utterly broken, the castle is hard to guard once you move in, so raising its Defense is vital.{R}{R}{R}　The best way is to ｃdestroy the enemy with as few losses of your own as possibleｄ, and for that you must make full use of stratagems, Tactics and the like.
+
+@72.7.0
+ａ◆The commander's and Advisers' units{R}　Even if the commander's unit is destroyed or retreats, it is not over.{R}　But the remaining units lose their will to fight, and Morale falls sharply.{R}{R}{R}{R}　With no Adviser units left, stratagems cannot be used. Take care.
+
+@72.8.0
+About Food Supply
+
+@72.9.0
+No one fights on an empty stomach. Watch the supply range and do not let your food be cut off.
+
+@72.10.0
+ａ◆Supply range{R}　When you attack, a dotted line appears on the battlefield.{R}　It marks ｃthe limit of food supplyｄ.{R}　A unit that advances beyond it gets no food.{R}　Its Morale falls more and more, and its soldiers desert.{R}　Take a fort and you can be supplied up to the castle, so taking the forts comes first.{R}　When defending, hold the castle and lure the enemy beyond the line.{R}　Lure them in and cut off their way back with fire or other means: even better.
+
+@72.11.0
+How Units Move
+
+@72.12.0
+If you only go where the going is easy, you are more likely to fall into a trap. Take care.
+
+@72.13.0
+ａ◆Movement range and forced march{R}　Units take turns in order; the active unit shows its range in color.{R}　Click the destination, then click again to move there.{R}{R}　The range depends on the unit type and changes with the terrain.{R}　The tactic chosen in the war council also has an effect.{R}{R}　Oh, moving into the darker area is a forced march.{R}　You go far, but stragglers fall behind or Morale drops. Do not push too hard.
+
+@72.14.0
+ａ◆A unit's sight{R}　Each unit has a range of sight; enemies outside it cannot be seen.{R}　So if you move beyond your sight, you may run into an enemy unit and be attacked one-sidedly.{R}{R}　Sight changes with the weather and the chosen tactic.{R}　To advance safely, move within your sight, or send fast-moving light cavalry ahead as scouts. Think it over well.
+
+@72.15.0
+How to Attack
+
+@72.16.0
+There are many ways to attack. Tactics are strong, but you can only use so many, so take great care.
+
+@72.17.0
+ａ◆Kinds of normal attack{R}　Infantry and cavalry can attack enemies next to them.{R}　Crossbow units can shoot arrows at units farther away.{R}　Enemies within attack range are marked: click one and choose how to attack.{R}　The ways to attack are these:{R}　ｂ●Normalｄ: attack an adjacent enemy. Any unit type can.{R}　ｂ●Duelｄ: challenge to a duel. It may be refused.{R}　ｂ●Shootｄ: units with bows can shoot at distant enemies.{R}{R}　　Next, a short word on Tactics and plots.
+
+@72.18.0
+ａ◆About Tactics{R}　Tactics are special attacks such as Charge.{R}　ｃA Tactic's success rate and effect depend on its Masteryｄ: if you do not "Drill" at the city's "Barracks" in peacetime, they will be of no use on the battlefield.{R}{R}{R}　Tactics include "Charge" and "Flurry" for infantry and cavalry, "Fire Arrow" and "Volley" for bows, and special ones such as "Blaze" and "Torrent". When drilling and when using them, a description of the attack appears.
+
+@72.19.0
+ａ◆Plots versus stratagems{R}　Plots can be used by anyone with the ability and skills: "Confusion", "Provoke", "Douse" and more.{R}　If a "Turncoat" was arranged at the Council, "Defect", "Ambush" and the like can be used.{R}{R}　Stratagems are schemes of a higher order.{R}　They are decided at the war council and used by the commander when an Adviser is present.{R}　So if the units of the commander and Adviser retreat, they cannot be used. Take care.
+
+@72.20.0
+Stratagems, Plots, Tactics
+
+@72.21.0
+Stratagems and Tactics work well if used well. But they cannot be used at any time, so think carefully about when to use them.
+
+@72.22.0
+ａ◆Using them{R}　ｃThese commands appear when there is an enemy within rangeｄ.{R}　Move next to an enemy to charge, and the "Tactic" command can be used.{R}{R}ａ◆About Tactics{R}　Tactics are special attacks.{R}　They include "Charge" for foot and horse, "Fire Arrow" for bows, "Blaze" and more.{R}　Without "Drill" at the city's "Barracks" they are of no use in real battle.{R}　Each use spends the unit's Tactic points, which soon recover.
+
+@72.23.0
+ａ◆About plots{R}　Anyone can use them, but with low INT or without the right skills, success is hard.{R}　Learn which ones you can use.{R}{R}ａ◆About stratagems{R}　They need the units of the commander and Advisers.{R}　Only the kinds and numbers set at the war council can be used, by the commander alone.{R}　Still, counter-schemes such as "False report" or "Discord" can achieve great things.{R}　Using them well is the key to victory.
+
+@72.24.0
+About Terrain
+
+@72.25.0
+If you are outnumbered, make good use of the terrain: it helps in battle. What matters is luring the enemy onto bad ground while you hold good ground.
+
+@72.26.0
+ａ◆Effects of terrain{R}　A battlefield has plains, rivers, forests and more.{R}　Each has its own nature: easy to advance through, hard to defend, and so on.{R}　ｃAdvancing and deploying with the terrain in mind is especially importantｄ.{R}{R}　For example, if you have learned the "Navy" skill, meeting the enemy on water while advancing and fighting on there is a great advantage.{R}　Charging blindly ahead and fighting whatever you meet may win, but your losses will be heavy.
+
+@72.27.0
+Field Battle Tips
+
+@72.28.0
+Take good ground, surround the enemy without being surrounded, fight well around the forts, keep strength in reserve for the siege, and so on.
+
+@72.29.0
+ａ◆The importance of forts{R}　Attack and defense differ, but for both sides the forts matter.{R}{R}　An attacker who does not take the forts fast and secure supply runs out of time before the siege. A defender who holds the forts cannot lose the city.{R}{R}　When attacking, strike the units guarding the forts and stop their support.{R}{R}　When defending, hold the forts to the end; to fight near the castle, resist to buy time.
+
+@72.30.0
+ａ◆Fighting to a plan{R}　First decide how you mean to win, then work out how to do it. This is vital.{R}　Once used to it, think not only of winning but of reducing your losses.{R}{R}ａ◆Enemy tactics{R}　Remember: do not only push forward; lure the enemy too, and you may see a different result. For example, when the enemy stands in a line that is hard to attack, strike one unit and pull back a little: you may draw the enemy out and break their formation.
+
+@72.31.0
+Siege Tips
+
+@72.32.0
+In the art of war, attacking or defending a castle is the "worst plan", used only when there is no choice. Sieges take time and cost dearly, so treat them as a last resort.
+
+@72.33.0
+ａ◆Attacking a castle{R}　To attack a castle, "Attack" next to its walls.{R}　Siege weapons make it much easier.{R}　But ｃto build siege weapons, your force must raise its Tech levelｄ.{R}　This takes a long time and is important.{R}{R}　To use siege weapons, choose "Assemble", since the unit type changes.{R}　To return to the unit type, choose "Dismantle".{R}{R}　For a long siege, it is wise to use "Destroy" under "Plot" several times at the Council.
+
+@72.34.0
+ａ◆Defending a castle{R}　When defending, always remember that losing the city is the end: use stratagems, Tactics and the like and drive the enemy off quickly.{R}{R}　If the field battle cannot be held whatever you do, you can "Enter Castle" from the gate and defend the city.{R}　If the war council sets the tactic to "Hold castle", you defend the castle from the very start.
+

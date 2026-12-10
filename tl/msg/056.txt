@@ -1,0 +1,162 @@
+@56.0.0
+Son of Wang Lang. In Wu Qiujian's revolt he advised Sima Shi to treat the rebels' families well, which sapped the rebels' morale. After Sima Shi died he urged Cao Mao to give Sima Zhao real power.
+
+@56.1.0
+Prefect of Longxi for Wei. He joined Deng Ai's campaign against Shu and with Wang Qi led the ambush that crushed Zhuge Zhan's army at Mianzhu. After Shu fell, Deng Ai made him prefect in Yizhou.
+
+@56.2.0
+A general of late Wu. Following Zhang Ti's plan, he met Du Yu of Jin at Jiangling as Viceroy, but was captured and executed.
+
+@56.3.0
+A Shu general. He fought in Zhuge Liang's first Northern Campaign. In the winter of 258 he held Hanshou as rear guard of Jiang Wei's campaign. When Zhong Hui invaded Shu, he went to Chengdu for help.
+
+@56.4.0
+Head of the Palace Secretariat of Wu. With Palace Minister Xue Ying he urged Sun Hao, who wished to die as Jin closed in, to surrender as Liu Chan of Shu had done.
+
+@56.5.0
+Headquarters Commandant of Wei. He fought Shu under Deng Ai during Jiang Wei's campaigns, and led the vanguard with Deng Zhong in the conquest of Shu. Deng Ai then made him Inspector of Yizhou.
+
+@56.6.0
+Sixth son of Sima Yi, Grand East-Guarding General and Prince of Langya. In the conquest of Wu he led 50,000 men and, with Dragon-Prancing General Wang Jun, brought Wu to surrender.
+
+@56.7.0
+Inspector of Yongzhou for Wei. In Deng Ai's war on Shu he failed to cut off Jiang Wei's retreat. Zhong Hui wanted him put to death, but Wei Guan and others had him sent to Sima Zhao instead.
+
+@56.8.0
+A Shu general, son of Jiang Wan. In the winter of 258, after joining Jiang Wei's campaign, he held Hancheng. When he learned that Zhong Hui's army had taken Hanzhong, he surrendered.
+
+@56.9.0
+Left General of Wu. When Lu Kang lost his command for urging Sun Hao not to attack Jin, he was ordered to lead the army in Lu Kang's place.
+
+@56.10.0
+Front General of Wu. He led the navy against Wang Jun's Jin army as it neared Jianye, but most of his men had deserted. He surrendered and let Jin into Shitoucheng.
+
+@56.11.0
+A Wu general, younger brother of Ding Feng. When Zhuge Zhan, fighting Deng Ai at Mianzhu, called for help, he went with Sun Yi as Ding Feng's deputy, but came too late.
+
+@56.12.0
+Adviser to Deng Ai of Wei. When Jiang Wei beat Deng Ai in 263, he bribed Huang Hao of Shu to spread a false tale that Jiang Wei would defect, forcing Jiang Wei to withdraw.
+
+@56.13.0
+Cavalier Attendant of Wei, trusted by Sima Zhao, with whom he put down Zhuge Dan's revolt. He urged that Sima Yan be heir, and when Sima Yan became King of Jin, he and Jia Chong forced Cao Huan to abdicate.
+
+@56.14.0
+Prefect of Jincheng for Wei. In 263 he followed Deng Ai against Shu, fought Jiang Wei at Tazhong and burned the Shu camp at Gansong.
+
+@56.15.0
+A Wu general, second son of Lu Kang and grandson of Lu Xun. When Jin attacked Wu he met Du Yu's army at Jiangling. In the retreat he was killed by Zhang Shang of Jin.
+
+@56.16.0
+A Wu general, son of Liu Zan. He angered the tyrant Sun Hao by protesting his cruelty and was put to death.
+
+@56.17.0
+A Wu minister, Minister of Agriculture. One of the senior ministers put to death for protesting Sun Hao's tyranny.
+
+@56.18.0
+A Wu general, one of the ministers killed by Sun Chen when he took power after Sun Jun's death. The historical records say he plotted with Sun Xian to kill Sun Chen and was killed when it came out.
+
+@56.19.0
+Minister of the Masses of Wu, younger brother of Sun Hao's mother, Lady He. When Sima Yan sent his armies against Wu in 279, Sun Hao asked him for advice.
+
+@56.20.0
+A Wei general, nephew of Wang Yun, who appears only in the historical records. He fought Sun Quan under Zhang Liao and Cao Xiu. In 251 he plotted a coup; Sima Yi crushed it and he killed himself.
+
+@56.21.0
+A Wu general. In 258, when Sun Xiu discovered Sun Chen's plot, he and Ding Feng arrested Sun Chen and his whole family on Sun Xiu's order.
+
+@56.22.0
+A Wei general, Zhong Hui's confidant and once Hu Lie's subordinate. When Zhong Hui plotted revolt after Shu fell and locked up Hu Lie and others, he quickly warned Hu Lie's son Hu Yuan.
+
+@56.23.0
+Once a Shu general. In 249 he joined Jiang Wei's campaign with Li Xin, but Chen Tai's plan cut his supply line and he had to surrender. Later he fought for Wei in Zhong Hui's war on Shu.
+
+@56.24.0
+A Wei general, son of Hu Lie and grandson of Hu Zun. He joined Zhong Hui's war on Shu. After Shu fell he learned of Zhong Hui's revolt from his father and struck him down with Wei Guan.
+
+@56.25.0
+A Wei general, son of Hu Zun and younger brother of Hu Fen. He served as army inspector in Zhong Hui's war on Shu. Locked up by the rebel Zhong Hui after Shu fell, he reached his son Hu Yuan and they destroyed Zhong Hui.
+
+@56.26.0
+A guardsman of Wu. In 258, when Ding Feng struck at Sun Chen, he and Wei Miao seized Sun Chen's brothers.
+
+@56.27.0
+Son of Xun Yu and uncle of Chen Tai. In 260, after Sima Zhao had Cao Mao killed, he persuaded Chen Tai, who refused to attend court. Later Minister of Works, he urged Sima Zhao to name Sima Yan heir.
+
+@56.28.0
+Attendant Gentleman of Wei. When Jia Chong wanted Jiang Wei, farming at Tazhong, assassinated, he urged Sima Zhao to conquer Shu with its rotten court instead. With Jia Chong he opposed Yang Hu's plan to attack Wu.
+
+@56.29.0
+A Wei clerk. When Sima Zhao sent Zhong Hui against Shu, he warned that the ambitious Zhong Hui should not be given an army, but Sima Zhao had already seen through Zhong Hui.
+
+@56.30.0
+Palace Grandee of Wei and father of Empress Zhang. With Xiahou Xuan and Li Feng he was told of Cao Fang's plan to kill Sima Shi. The plan leaked and all three families were executed.
+
+@56.31.0
+Secretary of Shu, son of Zhang Bao and grandson of Zhang Fei. When Deng Ai crossed Yinping to attack Mianzhu, he defended it with Zhuge Zhan. After Zhuge Zhan and his son fell, he sallied out and died in battle.
+
+@56.32.0
+Gate General of Wei, guarding the new fort of Hefei. When Zhuge Ke of Wu besieged it and it was about to fall, he feigned surrender, repaired the walls meanwhile, and held out until Wu withdrew.
+
+@56.33.0
+Minister of Works of Wu. In 279, when Sima Yan sent a great army against Wu, Sun Hao asked him for advice.
+
+@56.34.0
+Wide-Valor General of Jin. In 279, on Sima Yan's order, he sailed down the Yangtze with Dragon-Prancing General Wang Jun and invaded Wu.
+
+@56.35.0
+A Shu general. In 249 he joined Jiang Wei's first Northern Campaign and with Gou An built and held forts at Mount Qu. Surrounded by Wei, he broke out to ask Jiang Wei for help.
+
+@56.36.0
+A Wei general. When Zhuge Liang began his Northern Campaign in 227, Xiahou Mao, in charge of the defense, called him to lead the vanguard. He and his four sons were all killed in battle by Zhao Yun.
+
+@56.37.0
+Prefect of Anding for Wei. He feigned surrender to Shu and went to Nan'an to win over its prefect Yang Ling, planning to lure Zhuge Liang there and kill him, but Shu saw through it and Zhang Bao killed him.
+
+@56.38.0
+A Wei general. He joined Zhong Hui's war on Shu as a common soldier. At Hanzhong he shot down Lu Xun, who was about to kill Zhong Hui, and was made army inspector. Later he took Jiang Bin's surrender at Hancheng.
+
+@56.39.0
+A Wei general. Wang Ping killed him as he carried army food with the wooden oxen and gliding horses copied by Sima Yi.
+
+@56.40.0
+A Wei general. He tried a night raid on Zhuge Liang's camp at Wuzhang Plains, but was killed himself.
+
+@56.41.0
+A Wei general. In 227 he and Dong Xi surrounded Zhao Yun, vanguard of Zhuge Liang's Northern Campaign, but in the end Zhang Bao killed him.
+
+@56.42.0
+A Wei general. In 227 he and Xue Ze surrounded Zhao Yun, vanguard of Zhuge Liang's Northern Campaign, but in the end Guan Xing killed him.
+
+@56.43.0
+Prefect of Nan'an for Wei, younger brother of Yang Fu. With Cui Liang, who had surrendered to Shu, he plotted to lure Zhuge Liang into Nan'an and kill him, but the plot was seen through and Guan Xing killed him.
+
+@56.44.0
+A Wei minister favored by Cao Shuang. Leaving to become Inspector of Jingzhou, he visited Sima Yi, who feigned illness and fooled him, so Cao Shuang grew careless. He was executed in Sima Yi's coup.
+
+@56.45.0
+Merit Officer of Tianshui for Wei and friend of Jiang Wei. After Zhuge Liang's ruse won Jiang Wei over, Xiahou Mao suspected him, so he and Yin Shang opened the gates to Shu. He was made Prefect of Tianshui.
+
+@56.46.0
+Chief Clerk to Gongsun Zan, who appears only in the historical records. When Gongsun Zan, besieged by Yuan Shao, killed himself, he followed his lord by charging into Yuan Shao's army and died fighting.
+
+@56.47.0
+A general under Sima Zhao and younger brother of Cheng Cui (the novel makes Cheng Cui the younger). On Jia Chong's order he killed Cao Mao, who plotted against Sima Zhao, and his whole family was executed for it.
+
+@56.48.0
+Gentleman of the Yellow Gate of Wu, son of Quan Shang. In 258 Sun Liang secretly ordered him to kill Sun Chen. He told his father, Sun Chen found out, and the whole family was executed.
+
+@56.49.0
+Father-in-law of the Wu emperor; his wife was Sun Chen's elder sister. Learning that his son Quan Ji was to kill Sun Chen for Sun Liang, he told his wife. She let the secret out and he was executed.
+
+@56.50.0
+Younger brother of Bao Xin. When the Coalition against Dong Zhuo attacked Sishui Pass, Bao Xin, eager for the first glory, sent him ahead of Sun Jian. He was killed by Hua Xiong, the pass's general.
+
+@56.51.0
+Adviser of Liangzhou. He turned on Ma Chao, who had taken Ji, and drove him out with Xiahou Yuan's help. He advised Cao Zhen to withdraw from Shu in the heavy rain, and protested Cao Rui's palace building.
+
+@56.52.0
+Head of the Palace Secretariat of Wei. In 254 he plotted with Cao Fang, Xiahou Xuan and Zhang Ji to kill Sima Shi, but Cao Fang's secret letter was found and all three families were executed.
+
+@56.53.0
+A Wu general. When Sun Liang plotted to kill Sun Chen, he was ordered to seize the city gates with Quan Ji, but the plan leaked and he was put to death.
+

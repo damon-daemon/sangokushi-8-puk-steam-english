@@ -1,0 +1,57 @@
+@148.0.0
+An envoy sent by the Court came to {00ce:"N"}.
+
+@148.0.1
+Imperial envoy, what brings you here today
+
+@148.0.2
+?
+
+@148.0.4
+{00ce:"N"}, in {01d7:01000000}, where His Majesty resides, the Court is in chaos under the tyranny of {01d7:02000000}.
+
+@148.0.5
+His Majesty fears for the survival of the House of Han. He cannot eat by day nor sleep by night.
+
+@148.0.6
+Our one hope now is that with your strength, {00ce:"N"}, {01d7:02000000} may be driven from {01d7:01000000} and His Majesty saved from the hands of a traitor.
+
+@148.0.7
+{00ce:"N"},{R}accept the task "Protect the Emperor"?{R}Accept{R}Refuse
+
+@148.0.8
+We subjects live on our sovereign's bounty. How could we abandon His Majesty?
+
+@148.0.9
+Please tell His Majesty that his subject is at his command.
+
+@148.0.10
+Then you accept, my lord? His Majesty will surely be glad to hear it.
+
+@148.0.11
+Then, {00ce:"N"}, we leave it all to you.
+
+@148.0.12
+{00ce:"N"}'s force goal became "Protect the Emperor".
+
+@148.0.13
+I am truly sorry, but my force
+
+@148.0.14
+{s}has no strength to spare for that.
+
+@148.0.15
+{s}has no strength to spare.
+
+@148.0.16
+I fear I can do nothing.
+
+@148.0.17
+What!? I never thought that even {00ce:"N"} would fear {01d7:02000000}.
+
+@148.0.18
+Ah, is there no man of ability left in the Han who can save His Majesty...?
+
+@148.0.19
+{00ce:"N"} refused the imperial order to "Protect the Emperor".
+

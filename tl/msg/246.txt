@@ -1,0 +1,63 @@
+@246.0.0
+The wandering army of {00ce:"N"}, afterwards
+
+@246.0.1
+The realm was united by {00cf:"N"}, and the fighting came to an end before {00ce:"N"} had won a firm base.
+
+@246.0.2
+Because we never stopped wandering, we lost the chances we could have seized.
+
+@246.0.3
+Thinking back now, there were good chances indeed...
+
+@246.0.4
+We can only blame Heaven for not helping us.
+
+@246.0.5
+It was never that our strength fell short.
+
+@246.0.6
+By now it has all come to nothing. We can only give up.
+
+@246.0.7
+{055b}, what will you do from now on?
+
+@246.0.8
+Let me see... With my skill at arms, how about becoming a hunter?
+
+@246.0.9
+Is that so...
+
+@246.0.10
+We have no land, and no fields either.
+
+@246.0.11
+Hunting is the better choice.
+
+@246.0.12
+Then let us go to the forest outside the city in a day or two.
+
+@246.0.13
+Good, understood. I will have the arrows ready.
+
+@246.0.14
+What fine weather! On a day like this the game is sure to show itself.
+
+@246.0.15
+Ah, a deer! Game so soon -- that is a good omen!
+
+@246.0.16
+{055b}, that was splendid!
+
+@246.0.17
+At this rate we are sure to take plenty of game.
+
+@246.0.18
+Yes. Let us share it with everyone when we return to the city.
+
+@246.0.19
+{00ce:"N"} forgot the mission of uniting the land that he had taken upon himself, and began the life of a hunter.
+
+@246.0.20
+As a commoner, {00ce:"N"} found happiness in an ordinary life and spent his days in ease ever after...
+

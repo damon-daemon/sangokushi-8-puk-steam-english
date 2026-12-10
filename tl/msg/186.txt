@@ -1,0 +1,75 @@
+@186.0.0
+One day, {00ce:"N"} was invited to call on {00cf:"N"}.
+
+@186.0.1
+{00ce:"N"}, welcome. Today there is someone who wishes to meet you.
+
+@186.0.2
+Come, come. This is {00ce:"N"}. Pay your respects.
+
+@186.0.4
+You seem close. Is she of your clan?
+
+@186.0.8
+I would like to give her to you as your wife. What do you say?
+
+@186.0.10
+I thank you. I am deeply honored.
+
+@186.0.12
+Though I am a distant relative of His Majesty, my family fell into ruin, and I have known every hardship since childhood.
+
+@186.0.13
+I believe I can fully do my duty as the wife of {00ce:"N"}.
+
+@186.0.15
+{00ce:"N"}, {00d0:"N"} says so as well. Do you consent?
+
+@186.0.16
+Yes, I consent.
+
+@186.0.17
+With this, you too become a member of the imperial family.
+
+@186.0.18
+Serve the house of Han from now on as well!
+
+@186.0.19
+Rest easy. As long as I live, I will see that the realm of Han does not waver.
+
+@186.0.22
+I am most grateful. But that she should lower herself to wed me is more than I dare accept.
+
+@186.0.23
+As long as I remain Your Majesty's subject, I beg leave to decline.
+
+@186.0.24
+{00ce:"N"}, there is no need for such modesty.
+
+@186.0.25
+Since ancient times, ties of marriage between subjects and the imperial house have been the root of corrupted power.
+
+@186.0.26
+This too is for the sake of the Han dynasty.
+
+@186.0.27
+Your Majesty, I think {00ce:"N"} is entirely right.
+
+@186.0.28
+It is a great pity, but let it be as though this had never been said.
+
+@186.0.29
+Is that so? If you say so too, then I must give it up.
+
+@186.0.30
+{00ce:"N"}, your care for the imperial house pleases me greatly.
+
+@186.0.31
+For the sake of the Han, I count on you from now on as well.
+
+@186.0.32
+Rest easy. As long as I live, the realm of Han will never waver.
+
+@186.0.33
+{00ce:"N"} declined to marry {00d0:"N"}.
+

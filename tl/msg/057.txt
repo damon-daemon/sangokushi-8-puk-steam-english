@@ -1,0 +1,195 @@
+@57.0.0
+Corps (Policy)
+
+@57.1.0
+This is a matter for the ruler. Set the goal of every corps. If you have no clear goal in mind, you may also delegate it.
+
+@57.2.0
+　　　　　　　◆Force goals{R}　　　　　　　◆Controls{R}{R}　　　　　　　◇Forming corps{R}{R}　　　　　　　■Details
+
+@57.3.0
+ａ◆What are force goals?{R}　Each corps is given a goal such as "Conquer Province" or "Defeat Force", and everyone works toward it.{R}　You command the 1st Corps yourself. ｃOnce a goal is setｃ, the corps ｃmoves toward itｄ even without detailed orders from you.{R}{R}{R}ａ◆Controls{R}　Press "Target Corps" to show the corps you want to direct, then press "Conquer Province" or "Defeat Force" and choose the target on the map.{R}　Without special orders, just press "Delegate".
+
+@57.4.0
+ｂ◇Forming corps{R}　Corps are formed and reorganized with "Organize" under "Policy".
+
+@57.5.0
+ａ■Details{R}{R}ｂ[Effects]{R}　‧Corps policy changes (Conquer Province, Defeat Force, Delegate){R}{R}ｂ[Cost]{R}　↓Issuer's strategy points
+
+@57.6.0
+City (Policy)
+
+@57.7.0
+Each city must be told which policy to follow: where to attack, how hard to work on domestic affairs, and so on...
+
+@57.8.0
+　　　　　　　◆City policy{R}　　　　　　　　●Domestic{R}　　　　　　　　●War{R}　　　　　　　　●Transport{R}　　　　　　　　●Delegate{R}　　　　　　　◆Controls{R}{R}　　　　　　　■Details
+
+@57.9.0
+ａ◆What is city policy?{R}　Sets the policy of the cities in your corps, including the city you are in. This is the task of the ruler and the corps commanders.{R}　The policies are explained below.{R}{R}　ｂ●Domestic{R}　　Covers Land, Commerce, Tech and Defense. ｃThe target values shown in the check view become the city's goalsｄ. Whether to work on several at once or focus on one depends on the situation.
+
+@57.10.0
+　ｂ●War{R}　　Names a city to attack.{R}　　Ordering this for a city whose domestic affairs are still weak may achieve nothing. It may be better to give it other orders first and wait until it is developed.{R}{R}　ｂ●Transport{R}　　Names a city to supply: funds are sent to that city.
+
+@57.11.0
+　ｂ●Delegate{R}　　Leaves matters to the Prefect's own judgment.{R}　　This may seem careless, so consider the Prefect's personality. A bold Prefect on the front line will build up the army.{R}{R}ａ◆Controls{R}　Press "Target City" and choose the city on the map.{R}　Then set the order: choose "Domestic", "War", "Transport" or "Delegate" as its goal.
+
+@57.12.0
+ａ■Details{R}{R}ｂ[Effects]{R}　‧City policy of a city in your corps changes{R}{R}ｂ[Cost]{R}　↓Issuer's strategy points
+
+@57.13.0
+Organize Corps
+
+@57.14.0
+Forming and changing corps is the ruler's most important task. Make use of cities with a strong army and good domestic affairs.
+
+@57.15.0
+　　　　　　　◆What is a corps?{R}　　　　　　　◆Forming a new corps{R}　　　　　　　◆Reorganizing a corps{R}{R}　　　　　　　◇Changing Prefects{R}　　　　　　　◇Setting corps policy{R}{R}　　　　　　　■Details
+
+@57.16.0
+ａ◆What is a corps?{R}　Once your force grows, a Prefect's authority is not enough for grand strategy. Then it is better to group several cities into a corps.{R}　ｃOne of their Prefects becomes the corps commanderｃ and governs the regionｄ.{R}{R}ａ◆Forming a new corps{R}　First choose a corps name, using a number not yet in use.{R}　Then choose the cities of the corps, with an eye to what you want it to do.{R}　Finally press "Corps Commander" to choose its commander.
+
+@57.17.0
+ａ◆Reorganizing a corps{R}　First choose the corps to reorganize.{R}　To change its cities, click the cities you want to add to it.{R}{R}　To remove a city, add it to another corps: choose that corps, then click the city.{R}{R}　To change the commander, choose the corps and press "Corps Commander". The commander is chosen from the corps' Prefects.
+
+@57.18.0
+ｂ◇Changing Prefects{R}　Corps commanders are chosen from the Prefects of the corps, so an officer must be a Prefect first.{R}　Prefects are changed with "Appoint" under "Personnel".{R}{R}ｂ◇Setting corps policy{R}　With "Corps" under "Policy" you can set a corps' policy, such as Conquer Province or Defeat Force.{R}　Without any order it is "Delegate".
+
+@57.19.0
+ａ■Details{R}{R}ｂ[Effects]{R}　‧Corps organization changes{R}{R}ｂ[Cost]{R}　↓Issuer's strategy points
+
+@57.20.0
+Transfer
+
+@57.21.0
+When you want to move officers to another city, where they can go depends greatly on your own Status.
+
+@57.22.0
+　　　　　　　◆As ruler{R}　　　　　　　◆As corps commander{R}　　　　　　　◆As Prefect{R}　　　　　　　◆As Tactician or officer{R}{R}　　　　　　　■Details
+
+@57.23.0
+ａ◆As ruler{R}　You can transfer any officer in your territory.{R}　Press "Destination" and choose the city to send the officer to.{R}　Then press "Agent" under "In Corps" and choose the officer.{R}{R}ａ◆As corps commander{R}　You may transfer within your corps on your own authority.{R}　Transfers outside the corps need a proposal approved by the ruler, and only 1 officer may be moved.{R}　If you move yourself to a city outside the corps, your Status becomes Officer.
+
+@57.24.0
+ａ◆As Prefect{R}　You may send 1 officer from your city to another city, or bring one from another city to yours, with the approval of your superior (ruler or corps commander).{R}　If you move to another city yourself, your Status falls to Officer.{R}{R}ａ◆As Tactician or officer{R}　You may move to another city with your superior's approval.{R}　A Tactician who moves keeps the post if the new city has no Tactician of its own.
+
+@57.25.0
+ａ■Details{R}{R}ｂ[Effects]{R}　‧Agent's city changes{R}　↑Agent's Fame and Deeds{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Issuer's (proposer's) privilege (if one is used){R}　↓Agent's AP: 50
+
+@57.26.0
+Hire
+
+@57.27.0
+If someone you know is a ronin or serves another force, why not talk it over with them?
+
+@57.28.0
+　　　　　　　◆About Hire{R}{R}　　　　　　　★Note{R}{R}　　　　　　　■Details
+
+@57.29.0
+ａ◆About Hire{R}　Wins over ronin in the city, or officers serving another force, to your side. A gift of gold or an item helps.{R}{R}　It goes well if your ruler has high charisma or good relations with the target. The skill "Eloquence" makes persuasion even easier.{R}{R}ａ★Note{R}　Officers in the territory of an ally or a coalition member cannot be hired.
+
+@57.30.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's CHA and skill "Eloquence"{R}　‧Agent's ruler's CHA{R}　‧Target's Loyalty (if the target is not a ronin){R}　‧Target's ruler's CHA (if the target is not a ronin){R}　‧Target's sworn foes
+
+@57.31.0
+ｂ[Factors]{R}　‧Bond between agent and target{R}　‧Kinship or sworn brotherhood between agent and target{R}　‧Kinship or sworn brotherhood between agent's ruler and target{R}　‧Kinship or sworn brotherhood between target and target's ruler{R}　‧Item given by the issuer (proposer) (if an item is given){R}{R}ｂ[Effects]{R}　↑Agent's CHA XP
+
+@57.32.0
+ｂ[On success]{R}　↑Officers of the agent's force{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↑Agent's Deeds and Fame{R}　↑Target's items (if an item is given){R}　↓Friendship between agent's force and target's force{R}　↓City gold (force gold for a wandering army){R}　↓Officers of the target's force (if not a ronin){R}　↓Issuer's (proposer's) items (if an item is given)
+
+@57.33.0
+ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Issuer's (proposer's) privilege (if one is used){R}　↓Agent's AP: 50
+
+@57.34.0
+Grant
+
+@57.35.0
+Give items to your retainers. They will be delighted.
+
+@57.36.0
+　　　　　　　◆About Grant{R}{R}　　　　　　　◇Obtaining items{R}{R}　　　　　　　■Details
+
+@57.37.0
+ａ◆About Grant{R}　Gives one of your items to a retainer, whose Loyalty rises.{R}　A ruler can give to anyone in the territory, a corps commander to anyone in the corps, a Prefect to anyone in the city.{R}　Items raise abilities simply by being owned. Weapons and horses suit warriors; books suit strategists.{R}{R}ｂ◇Obtaining items{R}　Items can be bought with "Buy" at the city's "Market".{R}　Items are sometimes confiscated from officers captured in battle.
+
+@57.38.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Items held by the Prefect (or ruler, corps commander){R}{R}ｂ[Effects]{R}　↑Issuer's Deeds and Fame{R}　↑Target's Loyalty{R}　↑Target's items{R}　↑Bond between issuer and target{R}　↓Issuer's items
+
+@57.39.0
+ｂ[Cost]{R}　↓Issuer's strategy points
+
+@57.40.0
+Confiscate
+
+@57.41.0
+Hmm... Taking items from your retainers... That is sure to dishearten them.
+
+@57.42.0
+　　　　　　　◆About Confiscate{R}{R}　　　　　　　■Details
+
+@57.43.0
+ａ◆About Confiscate{R}　Taking items from retainers lowers their Loyalty.{R}　A ruler can take from anyone in the territory, a corps commander from anyone in the corps, a Prefect from anyone in the city.{R}　Confiscated items can be sold with "Sell" at the city's "Market"...{R}　But why do that? If there is something you want, just buy it with "Buy" at the city's "Market".{R}　It is a little disappointing...
+
+@57.44.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Item held by the target{R}{R}ｂ[Effects]{R}　↑Issuer's items{R}　↓Target's Loyalty{R}　↓Target's items{R}{R}ｂ[Cost]{R}　↓Issuer's strategy points
+
+@57.45.0
+Appoint
+
+@57.46.0
+You are deciding who receives great authority, so be very careful. Watch their everyday character before you decide.
+
+@57.47.0
+　　　　　　　◆Who can be appointed{R}　　　　　　　◆Fit for corps commander{R}　　　　　　　◆Fit for Prefect{R}　　　　　　　◆Fit for Tactician{R}　　　　　　　◆Mind their personality{R}{R}　　　　　　　■Details
+
+@57.48.0
+ａ◆Who can be appointed{R}　It depends on your own Status.{R}　ｂRulerｄ: corps commanders, Prefects of the 1st Corps, your own Tactician.{R}　ｂCorps commanderｄ: Prefects of your corps, your own Tactician.{R}　ｂPrefectｄ: your own Tactician.{R}{R}ａ◆Fit for corps commander{R}　A commander leads a whole region, so all-round ability is needed, above all political talent.{R}　And of course ｃhigh Loyaltyｄ. Commanders are chosen from the corps' Prefects, so an officer must be a Prefect first.
+
+@57.49.0
+ａ◆Fit for Prefect{R}　A Prefect is entrusted with a city, so all-round ability is needed, above all political talent.{R}　Take care to appoint ｃa loyal officerｄ.{R}{R}ａ◆Fit for Tactician{R}　An INT of 70 or more befits a Tactician...{R}　There are several kinds of Tactician. The ruler's Tactician may advise on almost all of the ruler's affairs, while a Prefect's Tactician has no say in diplomacy.{R}　ｃThe more authority a post holds, the abler its Tactician should beｄ.
+
+@57.50.0
+ａ◆Mind their personality{R}　Whatever the post, ability and Loyalty must be high, but that is not enough. Everyone has a different personality.{R}　ｃPut a very ambitious officer in high office and one day they may suddenly betray youｄ.{R}　Put a timid officer on the front line and you may find they never attack at all. Such things often happen.{R}　You learn their personality through daily contact. If it is still unclear, see the officer's "Biography".
+
+@57.51.0
+ａ■Details{R}{R}ｂ[Effects]{R}　‧Target's Status changes{R}{R}ｂ[Cost]{R}　↓Issuer's strategy points
+
+@57.52.0
+Dismiss
+
+@57.53.0
+Oh... Driving out a retainer... Must it come to this?
+
+@57.54.0
+　　　　　　　◆Dismissed officers{R}{R}　　　　　　　■Details
+
+@57.55.0
+ａ◆Dismissed officers{R}　A dismissed officer loses the post and will surely bear a deep grudge, and may join another force and become your enemy. Is that wise?{R}{R}　A useless or harmful officer could be sent off to another force to weaken it...{R}　Or perhaps it is about not paying wages...?{R}　Such hard matters are beyond me. Please do as you wish...
+
+@57.56.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↓Officers of the agent's force{R}　↓Bond between agent and target{R}{R}ｂ[Cost]{R}　↓Issuer's strategy points
+
+@57.57.0
+Transport
+
+@57.58.0
+Sends supplies and soldiers to other cities. As your cities grow in number, the flow of supplies becomes vital.
+
+@57.59.0
+　　　　　　　◆What can be sent{R}　　　　　　　◆Who can send where{R}　　　　　　　　●Ruler, ruler's Tactician{R}　　　　　　　　●Corps commander, commander's Tactician{R}　　　　　　　　●Prefect, Prefect's Tactician, officer{R}{R}　　　　　　　★Note{R}{R}　　　　　　　■Details
+
+@57.60.0
+ａ◆What can be sent{R}　Gold, Food and Troops can be sent.{R}　To move officers, yourself included, use "Transfer" under "Personnel".{R}{R}ａ◆Who can send where{R}　It depends on your Status.{R}　ｂ●Ruler, ruler's Tactician{R}　　The ruler can send goods to any city in the territory.{R}　　Choose source, destination, contents, amount and escort.{R}　　The same for the Tactician, but the ruler must agree.
+
+@57.61.0
+　ｂ●Corps commander, commander's Tactician{R}　　Goods can only be sent from cities inside the corps, though they may go to cities outside it.{R}　　Choose source, destination, contents, amount and escort.{R}　　The same for the Tactician, but the commander must agree.{R}{R}　ｂ●Prefect, Prefect's Tactician, officer{R}　　Goods can go from your own city to other cities of the corps.{R}　　Tacticians and officers need the Prefect's consent.{R}　　An officer can carry out the transport in person.
+
+@57.62.0
+ａ★Note{R}　If there are bandits on the way or a disaster strikes, goods may be plundered and Troops lost.{R}　Even without disasters, an officer of low ability may fail.{R}　Only someone with both brains and courage delivers safely.
+
+@57.63.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Target's WAR and INT{R}{R}ｂ[Effects]{R}　‧↑Agent's WAR XP
+
+@57.64.0
+ｂ[On success]{R}　↑Gold, Food and Troops of the destination{R}　↑Issuer's (proposer's) Deeds and Fame{R}　↑Agent's Deeds and Fame{R}　↓Gold, Food and Troops of the source city{R}{R}ｂ[Cost]{R}　↓Issuer's (proposer's) strategy points{R}　↓Issuer's (proposer's) privilege (if one is used){R}　↓Agent's AP: 50
+

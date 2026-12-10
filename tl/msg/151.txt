@@ -1,0 +1,66 @@
+@151.0.0
+In Month {01dd} of {01dc}, Dong Zhuo entered the inner palace.
+
+@151.0.1
+Lord Dong Zhuo, you enter the palace without His Majesty's summons. What is your business?
+
+@151.0.2
+I have come about His Majesty. He is weak and incapable, lacks all dignity, and has no strength to rule the land.
+
+@151.0.3
+The late Emperor's other son, the Prince of Chenliu, is bright and eager to learn: fit for the throne.
+
+@151.0.4
+So His Majesty should yield at once to a worthier man and abdicate in favor of the Prince of Chenliu.
+
+@151.0.5
+What!? A subject who dares to depose his sovereign! This is the height of insolence!
+
+@151.0.6
+Do you think the other ministers will sit by and watch such an outrage?
+
+@151.0.7
+Empress Dowager He, you surely know better than anyone how things stand.
+
+@151.0.8
+No one dares defy me now. Who would oppose my will?
+
+@151.0.9
+I... I understand. I will yield the throne to the Prince of Chenliu. Please spare my life.
+
+@151.0.10
+That will not do. If Your Majesty lives, trouble will remain.
+
+@151.0.11
+Meet your death bravely, as an emperor should!
+
+@151.0.12
+Aaah!
+
+@151.0.13
+...Traitor! Cur! Heaven will punish you for this monstrous crime!
+
+@151.0.14
+Silence, sister of He Jin! Go down to the Yellow Springs and curse that fool of a brother of yours!
+
+@151.0.15
+Aah...
+
+@151.0.16
+So Emperor Shao was forced from the throne and lost his life together with Empress Dowager He.
+
+@151.0.17
+Dong Zhuo at once put Liu Xie, Prince of Chenliu, on the throne, and his own power stood unshaken.
+
+@151.1.0
+In Month {01dd} of {01dc},{s}
+
+@151.2.0
+Emperor Shao was murdered by Dong Zhuo.
+
+@151.3.0
+Dong Zhuo raised Emperor Shao's half-brother Liu Xie, Prince of Chenliu, to the throne as the new Emperor: Emperor Xian.
+
+@151.3.1
+By now no one at Court dared defy Dong Zhuo to his face, and his power grew firmer still.
+

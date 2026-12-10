@@ -1,0 +1,147 @@
+@99.0.0
+View the situation in 210?
+
+@99.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty had ruled the land for two centuries, but constant revolts and the rise of the warlords wore it down day by day.{R}The Court held power in name only, and the strong slaughtered one another for mastery of the Central Plains.
+
+@99.0.2
+In the 13th year of Jian'an (208), having united the north, Cao Cao led a great army into the south and soon swallowed up Jingzhou.
+
+@99.0.3
+Cao Cao meant to rule all China. His next aim was to conquer Sun Quan of Wu, lord of Jiangdong.
+
+@99.0.4
+Against this Sun Quan gave Zhou Yu command of his army, which joined hands with Liu Bei, driven out of Jingzhou, to meet Cao Cao's army.
+
+@99.0.5
+Cao Cao had over 200,000 men, the allies Sun Quan and Liu Bei 50,000. By numbers the allies had no prospect of victory.
+
+@99.0.6
+Judging that a land battle could hardly be won, Zhou Yu drew Cao Cao's army into the water battle he excelled at and toyed with it by stratagem.
+
+@99.0.7
+First he advanced and fell back by turns. Then, one night when the southeast wind rose, his fleet went up the Yangtze, fell on Cao Cao's ships and burned his great fleet with a fire attack.
+
+@99.0.8
+Cao Cao's army suffered a crushing blow, and Cao Cao himself barely escaped with his life. This is the famous "Battle of Chibi".
+
+@99.0.9
+Riding the victory at Chibi, Sun Quan ordered Zhou Yu to march on Jiangling in Nan Commandery of Jingzhou, to destroy Cao Cao's foothold for a new drive south.
+
+@99.0.10
+Under Zhou Yu's fierce assault Jiangling, Cao Cao's stronghold, fell. Its defender Cao Ren fled to Xiangyang.
+
+@99.0.11
+So Sun Quan broke free of his once poor position and in turn gained a foothold for winning back Jingzhou.
+
+@99.0.12
+Meanwhile Liu Bei occupied southern Jingzhou and took Sun Quan's younger sister as his wife, which bound him and Sun Quan in closer friendship still.
+
+@99.0.13
+He also won Pang Tong, a talent ranked beside Zhuge Kongming, and his power grew step by step.
+
+@99.0.14
+I am ashamed. It was all my own failing that let Zhou Yu take Jiangling!
+
+@99.0.15
+Hm. This defeat is not wholly your fault.
+
+@99.0.16
+I too have lost to Zhou Yu. And you faced many with few, so all the more.
+
+@99.0.17
+One defeat can be made good with one victory. Be more watchful and work harder than before.
+
+@99.0.18
+As you command! I thank you for your mercy, my lord!
+
+@99.0.19
+{055b}, Zhou Yu is not the only one to guard against. Liu Bei stands behind him.
+
+@99.0.20
+I hear Liu Bei has allied with Sun Quan by marriage and has won Master Pang Tong, a tactician to match Zhuge Kongming.
+
+@99.0.21
+Jingzhou may now be the hardest place of all for us to attack.
+
+@99.0.22
+There is much in what you say. Even if we attacked Jiangling now, Liu Bei would surely join the fight!
+
+@99.0.23
+But Sun Quan and Liu Bei each have their own designs. They cannot stay united forever.
+
+@99.0.24
+So when a crack shows in their alliance, we march in one stroke. Begin preparing now.
+
+@99.0.26
+You have done well, Zhou Yu. After Chibi, another great victory. Splendid! You are truly the great general of our Wu!
+
+@99.0.27
+When I heard you had been hit by an arrow, my heart was in my mouth. You are... not badly hurt?
+
+@99.0.28
+I am sorry to have troubled you so. But please do not worry.
+
+@99.0.29
+Cao Cao is strong, but the tide now runs our way. This is our chance to win back Jingzhou.
+
+@99.0.30
+To rule Jingzhou was your father's dying wish. We must not miss this chance. Let us take Jingzhou in one stroke.
+
+@99.0.31
+My lord, our house is now joined to Lord Liu Bei's by marriage, and we need not fear for our rear.
+
+@99.0.32
+If we work as one with Lord Liu Bei, we may well win back Jingzhou.
+
+@99.0.33
+Lord Lu Su, there you are wrong. Liu Bei is a man of ambition. Kin or not... we must not be careless!
+
+@99.0.34
+Better to take Jingzhou before Liu Bei can step in!
+
+@99.0.35
+There is reason in what you both say. But be that as it may, our enemy for now is Cao Cao.
+
+@99.0.36
+Once his strength is restored, Cao Cao is sure to attack. Do not neglect the defenses in the north.
+
+@99.0.38
+Long ago, when I first met Master Shuijing, he said this to me:
+
+@99.0.39
+"Sleeping Dragon or Young Phoenix: win either one, and you can win the realm."
+
+@99.0.40
+Now, besides Kongming, Pang Tong too has come to me. Heaven, I think, has taken pity on me.
+
+@99.0.41
+You honor me, newly come as I am. I will do my utmost to be worthy of your hopes.
+
+@99.0.42
+Pang Tong, in the last battle Cao Ren was beaten and Jiangling fell into Zhou Yu's hands.
+
+@99.0.43
+How do you think we should respond?
+
+@99.0.44
+Since Cao Cao means to take the realm, a clash with Sun Quan's army at Jiangling cannot be avoided.
+
+@99.0.45
+If you want Jingzhou, watch the two sides as they fight, and you can reap the fisherman's profit.
+
+@99.0.46
+If you want Shu in the west, you can march west while Lord Sun Quan is busy guarding against Cao Cao.
+
+@99.0.47
+Hm. And what is your view, Master Kongming?
+
+@99.0.48
+I think as Master Pang Tong does. Let us judge by how they move.
+
+@99.0.49
+You both speak well and with reason. But the house of Sun and I are kin now. I truly do not wish to do a thing so contrary to honor.
+
+@99.0.50
+So let us settle our course while guarding against Cao Cao coming south!
+

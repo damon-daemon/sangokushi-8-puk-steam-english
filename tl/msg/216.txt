@@ -1,0 +1,48 @@
+@216.0.0
+One day {00cf:"N"} came to call at the house of {00ce:"N"}.
+
+@216.0.1
+{055b}, what is this horse?
+
+@216.0.2
+A fine steed I came by the other day. What about it?
+
+@216.0.3
+I know a little of judging horses. This one is truly ill-omened.
+
+@216.0.4
+The white mark on its brow, running down between the tear furrows, is called "Dilu". It is said to bring harm to its master.
+
+@216.0.5
+Why not sell it before something happens?
+
+@216.0.6
+{00ce:"N"},{R}sell Dilu to a merchant?{R}Sell it soon{R}Keep it
+
+@216.0.7
+This is serious. Better to part with it soon.
+
+@216.0.8
+{055b}, thank you for telling me.
+
+@216.0.9
+It is nothing. I only did what I should.
+
+@216.0.10
+{00ce:"N"} sold Dilu and received 750 gold.
+
+@216.0.11
+Thank you for the advice, but a man's life and death are decided by heaven.
+
+@216.0.12
+If I feared a horse's looks, how could I stand firm in an age of war?
+
+@216.0.13
+Yes, perhaps that is truly so.
+
+@216.0.14
+As expected of you, {055b}. You see further!
+
+@216.0.15
+The Fame of {00ce:"N"} and {00cf:"N"} rose by 100.
+

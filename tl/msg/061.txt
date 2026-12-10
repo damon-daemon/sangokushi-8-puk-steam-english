@@ -1,0 +1,180 @@
+@61.0.0
+Commerce
+
+@61.1.0
+Make the city's trade flourish.{R}The taxes collected each season will grow.{R}But keep an eye on Safety too.
+
+@61.2.0
+　　　　　　　◆Commerce and its effects{R}　　　　　　　◆Watch the Safety{R}　　{R}　　　　　　　◇When to develop Commerce{R}　　{R}　　　　　　　■Details
+
+@61.3.0
+ａ◆Commerce and its effects{R}　Develops the city's Commerce.{R}　Higher Commerce brings more tax each season. The work costs money.{R}　You may do it even without a domestic task from the council,{R}　but then it hardly counts toward your Deeds.{R}{R}ａ◆Watch the Safety{R}　Developing only Commerce neglects Safety, which gets worse.{R}　If Safety falls too far, see to it yourself now and then.{R}　Safety work is "Safety" at the "Guard Post".
+
+@61.4.0
+ｂ◇When to develop Commerce{R}　Taxes come in Months 1, 4, 7 and 10: if you have nothing else to do, work on Commerce.{R}　If the city's Land lags behind, you may also Cultivate in spring and summer.{R}　Cultivation is "Cultivate" at the "Farm".
+
+@61.5.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's POL and "Trade" skill{R}　‧Helper's POL and "Trade" skill (if there is a helper)
+
+@61.6.0
+ｂ[Effects]{R}　↑Commerce of the target city{R}　↑Agent's POL XP{R}　↑Agent's Fame{R}　↑Helper's POL XP (if there is a helper){R}　↑Helper's Fame (if there is a helper){R}　↓Safety of the target city{R}{R}ｂ[Cost]{R}　↓Agent's AP: 60{R}　↓Agent's Money: 10
+
+@61.7.0
+Buy
+
+@61.8.0
+Any good items for sale?{R}If you don't buy now,{R}they may be gone next month.
+
+@61.9.0
+　　　　　　　◆Buying items{R}　　　　　　　◆What items do{R}　　{R}　　　　　　　■Details
+
+@61.10.0
+ａ◆Buying items{R}　You cannot buy unless a merchant comes to the city.{R}　Big cities often have merchants.{R}　Each merchant sells different items: in another city the wares may be quite different.{R}　To go to another city, use "Travel" at the "Gate".{R}{R}ａ◆What items do{R}　Weapons, horses, books and the like have special effects.{R}　ｃAnyone given an item as a gift will surely be pleasedｄ.
+
+@61.11.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's "Trade" skill{R}{R}ｂ[Effects]{R}　↑Item bought by the agent{R}　↓Agent's Money{R}{R}ｂ[Cost]{R}　↓Agent's AP: 20
+
+@61.12.0
+Sell
+
+@61.13.0
+Sell items you do not need.{R}If money is not tight,{R}giving them to friends is good too.
+
+@61.14.0
+　　　　　　　◆Selling items{R}　　{R}　　　　　　　◇Using items{R}　　{R}　　　　　　　■Details
+
+@61.15.0
+ａ◆Selling items{R}　You cannot sell unless a merchant comes to the city.{R}　Big cities always have merchants.{R}{R}ｂ◇Using items{R}　Weapons, books and other useful things: sell them carelessly and their effect is lost, skills included.{R}　ｃCheck the consequences before you sellｄ.{R}　If you do not need the money urgently, a gift deepens ties and raises loyalty to you.{R}　Gifts to friends: "Gift" at the "Palace", "Tavern" or "Inn"; to retainers: "Grant" under "Personnel" in the council.
+
+@61.16.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Agent's Money{R}　↓Item sold by the agent{R}{R}ｂ[Cost]{R}　↓Agent's AP: 20
+
+@61.17.0
+Safety
+
+@61.18.0
+A place where people can live in peace is best!{R}Step up the patrols!
+
+@61.19.0
+　　　　　　　◆What Safety affects{R}　　　　　　　◆Suppressing bandits{R}　　　　　　　◆High Safety{R}　　{R}　　　　　　　■Details
+
+@61.20.0
+ａ◆What Safety affects{R}　Strengthen the guard and improve the city's Safety.{R}　Low Safety cuts the income of gold and food and makes enemy plots succeed more easily: the results can be dire.{R}　When Safety slips, fix it first, at once.{R}　With the "Guard" skill you get better results.{R}{R}ａ◆Suppressing bandits{R}　When Safety falls, bandits appear in the city.{R}　Then Safety drops sharply: wipe them out quickly.{R}　To fight bandits, use "Suppress" at the "Guard Post".
+
+@61.21.0
+ａ◆High Safety{R}　Keep Safety good and the city's ｃPopulation will growｄ, and taxes and other income with it.{R}　Once the Population reaches a certain size, ｃthe city grows to a larger classｄ.{R}　Its domestic maximums rise, and the city will truly prosper.{R}　So Safety is the most important task of domestic affairs.
+
+@61.22.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's WAR and "Guard" skill{R}　‧Helper's WAR and "Guard" skill (if there is a helper){R}{R}ｂ[Effects]{R}　↑Safety of the target city{R}　↑Agent's Fame{R}　↑Agent's WAR XP{R}　↑Helper's Fame (if there is a helper){R}　↑Helper's WAR XP (if there is a helper)
+
+@61.23.0
+ｂ[Cost]{R}　↓Agent's AP: 60{R}　↓Agent's Money: 10
+
+@61.24.0
+Suppress
+
+@61.25.0
+Please wipe out these bandits!{R}No one can live in peace.{R}Root them out, I beg you!{R}But take care not to get hurt.
+
+@61.26.0
+　　　　　　　◆Wiping out bandits{R}　　　　　　　◆Officers turned bandit{R}　　{R}　　　　　　　◇Preventing bandits{R}　　{R}　　　　　　　■Details
+
+@61.27.0
+ａ◆Wiping out bandits{R}　Wipe them out completely and you seize the bandits' hoard, and your Deeds and Fame spread.{R}　Usually they cannot be wiped out in one go.{R}　But left alone they will ruin the city: even if you do nothing else, deal with the bandits first!{R}{R}ａ◆Officers turned bandit{R}　Now and then ｃa man of name has sunk to banditryｄ.{R}　Such men are very hard to defeat, but if you capture one, you can make him mend his ways and urge him to take office.
+
+@61.28.0
+ｂ◇Preventing bandits{R}　Wipe out bandits as soon as they appear.{R}　Bandits appear easily in cities where order is poor.{R}　So if you want no bandits, keep up the Safety work at all times.{R}{R}　Safety work is "Safety" at the "Guard Post".
+
+@61.29.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's WAR{R}{R}ｂ[Effects]{R}　↑Safety of the target city{R}　↑Agent's Fame{R}　↑Agent's WAR XP{R}　↓Bandit soldiers
+
+@61.30.0
+ｂ[Cost]{R}　↓Agent's AP: 60
+
+@61.31.0
+Tech
+
+@61.32.0
+Raise the city's Tech level.{R}With the "Invent" skill{R}it will be more effective.
+
+@61.33.0
+　　　　　　　◆What city Tech means{R}　　{R}　　　　　　　◇Raising the force's Tech{R}　　　　　　　◇Money needed to form units{R}　　{R}　　　　　　　■Details
+
+@61.34.0
+ａ◆What city Tech means{R}　Develops the city's Tech.{R}　How Tech works is a little complicated.{R}　Higher Tech gives you more unit types and weapons in battle.{R}　But this depends not only on ｃthe city's Tech, but on the Tech level of the whole forceｄ.{R}　So raising one city's Tech does not mean you can field many unit types and weapons at once.{R}{R}　It is work whose results do not show quickly, but if you neglect it, you will only have simple units: it needs long, steady effort.
+
+@61.35.0
+ｂ◇Raising the force's Tech{R}　Rulers and corps commanders set city policy via council "Policy".{R}　In a "tech city" the work is more efficient.{R}　A clever Tactician or Officer may ask to move to a Tech city.{R}{R}ｂ◇Money needed to form units{R}　Units with heavy gear or siege weapons cost a lot of money.{R}　But if the city you march from has high Tech, they cost less.{R}　What, so front-line cities should favor Tech over Land and Commerce?{R}　Then supplies must come by Transport... Oh, how hard it is...
+
+@61.36.0
+ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's INT and "Invent" skill{R}　‧Helper's INT and "Invent" skill (if there is a helper){R}{R}ｂ[Effects]{R}　↑Tech of the target city{R}　↑Agent's Fame{R}　↑Agent's INT XP{R}　↑Helper's Fame (if there is a helper){R}　↑Helper's INT XP (if there is a helper)
+
+@61.37.0
+ｂ[Cost]{R}　↓Agent's AP: 60{R}　↓Agent's Money: 10
+
+@61.38.0
+Drill
+
+@61.39.0
+Drill the Tactics you use in battle.{R}Tactics are Charge, Fire Arrow and so on.{R}However strong you are, you need Tactics.
+
+@61.40.0
+　　　　　　　◆About Tactics{R}　　　　　　　◆Which Tactics to drill{R}　　{R}　　　　　　　◇Learning new Tactics{R}　　　　　　　◇Kinds of Tactics{R}　　{R}　　　　　　　■Details
+
+@61.41.0
+ａ◆About Tactics{R}　First, a word about Tactics.{R}　Tactics are special attacks used in battle.{R}　Infantry and cavalry: Charge, Flurry, Disrupt; archers: Fire Arrow, Volley; plots: Blaze, Rockfall and more.{R}{R}　ｃKnowing a Tactic is not enough in warｄ: raise its Mastery by ｃdrilling at the Barracksｄ.{R}　You drill one Tactic at a time; with enough AP, several times a month.{R}　Drill raises Mastery and the success rate in real battle.
+
+@61.42.0
+ａ◆Which Tactics to drill{R}　In battle, one Tactic at level 4 is worth more than several at level 2.{R}　As for which: with high WAR, use infantry and cavalry units and drill their Tactics.{R}　If you win by wits instead, use more plot Tactics.{R}　But keep your battle skills in mind too.{R}ｂ◇Learning new Tactics{R}　If a Tactic's Mastery is "none", you do not know it and cannot drill it. To learn a new one, ｃbefriend someone who knows it and wait to be taughtｄ.
+
+@61.43.0
+ｂ◇Kinds of Tactics{R}　ｂ●Infantry and cavalry{R}Charge: more attack　　Flurry: hits adjacent units{R}Disrupt: may confuse　　Surprise: may cause panic{R}Spear Wall: Charge+ (infantry)　　Wheel: Charge+ (cavalry){R}　ｂ●Crossbow (bow){R}Fire Arrow: flaming arrows　　Salvo: more attack{R}Volley: hits units in range　　Arrow Storm: Salvo+{R}　ｂ●Plots{R}Blaze: fire around foes　　Torrent: units on water, confuses{R}Rockfall: units on hills, confuses　　Witchcraft: area, confuses
+
+@61.44.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Agent's Fame{R}　↑Agent's Tactic XP{R}{R}ｂ[Cost]{R}　↓Agent's AP: 50
+
+@61.45.0
+Recruit
+
+@61.46.0
+Gather soldiers willing to follow you.{R}The more, the better, of course.
+
+@61.47.0
+　　　　　　　◆What is Recruit?{R}　　　　　　　◆How to get more men{R}　　{R}　　　　　　　■Details
+
+@61.48.0
+ａ◆What is Recruit?{R}　Gathers soldiers willing to follow your wandering army.{R}　Leader or companion: if you want troops, you must recruit them yourself.{R}{R}ａ◆How to get more men{R}　How many come depends on the CHA and Fame of the one who calls.{R}　Besides, the larger the city's Population, the more soldiers join.
+
+@61.49.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Troops of the agent's force{R}　↑Agent's Fame{R}　↑Agent's CHA XP{R}　↓Population of the agent's city{R}{R}ｂ[Cost]{R}　↓Agent's AP: 50
+
+@61.50.0
+Deposit
+
+@61.51.0
+A wandering army has no base,{R}so this is necessary.
+
+@61.52.0
+　　　　　　　◆About Deposit{R}　　{R}　　　　　　　■Details
+
+@61.53.0
+ａ◆About Deposit{R}　Turns your own Money into funds of the wandering army.
+
+@61.54.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Funds of the agent's force{R}　↓Agent's Money{R}{R}ｂ[Cost]{R}　↓Agent's AP: 10
+
+@61.55.0
+Withdraw
+
+@61.56.0
+Oh, what do you need?{R}Better not to touch the wandering army's funds.
+
+@61.57.0
+　　　　　　　◆About Withdraw{R}　　{R}　　　　　　　■Details
+
+@61.58.0
+ａ◆About Withdraw{R}　Turns funds of the wandering army into your own Money.
+
+@61.59.0
+ａ■Details{R}{R}ｂ[Effects]{R}　↑Agent's Money{R}　↓Funds of the agent's force{R}{R}ｂ[Cost]{R}　↓Agent's AP: 10
+

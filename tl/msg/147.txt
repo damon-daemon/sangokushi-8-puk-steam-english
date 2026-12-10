@@ -1,0 +1,39 @@
+@147.0.0
+In Month {01dd} of {01dc}, {00ce:"N"}, having achieved "Protect the Emperor", went to the palace for an audience with {00cf:"N"}.
+
+@147.0.1
+{00ce:"N"}, you have helped me all this time. You have my heartfelt thanks.
+
+@147.0.2
+Your subject is humbled. Your Majesty praises me too highly.
+
+@147.0.3
+Mm. This is a small token of my regard. Accept it!
+
+@147.0.4
+{00ce:"N"} received a reward of 3000 gold.
+
+@147.0.5
+{00ce:"N"} received the gift of the Nine Bestowments.
+
+@147.0.6
+I thank Your Majesty for this great favor. From now on I will protect Your Majesty with all my strength.
+
+@147.0.7
+Mm. I rely on you.
+
+@147.0.11
+This is a small token of my regard. Accept it!
+
+@147.0.14
+{00ce:"N"}, from now on all depends on you. I leave everything in your hands.
+
+@147.0.23
+Mm. All depends on you.
+
+@147.0.24
+{00ce:"N"} achieved the force goal "Protect the Emperor".
+
+@147.0.25
+{00ce:"N"}'s Fame rose by 1000.
+

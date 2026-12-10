@@ -1,0 +1,546 @@
+@40.0.0
+Form up! Join with {00df:"N"}'s unit and attack {00e0:"N"}!
+
+@40.0.1
+Now! Fight alongside {00df:"N"}'s unit and surround {00e0:"N"}'s unit.
+
+@40.0.2
+Catch {00e0:"N"} in a pincer! Send the order to {00df:"N"}'s unit!
+
+@40.0.3
+Form up! Join with {00df:"N"}'s unit and attack {00e0:"N"}.
+
+@40.0.4
+Now! Fight alongside {00df:"N"}'s unit and surround {00e0:"N"}.
+
+@40.0.5
+Catch {00e0:"N"}'s unit in a pincer! Send the order to {00df:"N"}'s unit.
+
+@40.1.0
+Good! Do not fall behind {00de:"N"}'s unit.
+
+@40.1.1
+Understood! We will surround {00e0:"N"} and teach them a lesson!
+
+@40.1.2
+Leave it to me! The likes of {00e0:"N"} are no match for us!
+
+@40.2.0
+It worked! Our side has grown stronger for it.
+
+@40.2.1
+Good! That blow has broken part of the enemy army.
+
+@40.2.2
+Ha ha ha! Caught in our pincer, the enemy is in a panic.
+
+@40.3.0
+Finely commanded. Now let us not lose the moment: press the attack in one push!
+
+@40.3.1
+Now is our chance! Keep it up and take {00e0:"N"}.
+
+@40.3.2
+Keep it up, do not let go, and settle the fight in one push.
+
+@40.4.0
+Ah, it failed... Next time we will crush them!
+
+@40.4.1
+Hm. The enemy's defense is firmer than I ever imagined.
+
+@40.5.0
+That {00e0:"N"} is a stubborn one.
+
+@40.5.1
+Even surrounding them does no good. This foe is strong!
+
+@40.6.0
+All troops, charge! Let {00e0:"N"} crumble before our army's might!
+
+@40.6.1
+The time has come to prove our daily drill. Forward!
+
+@40.6.2
+All troops, form the arrowhead and charge at {00e0:"N"}!
+
+@40.7.0
+You see? The likes of {00e0:"N"} are nothing to fear.
+
+@40.7.1
+Ha ha ha! Now you know the force of our charge!
+
+@40.7.2
+Ha ha ha! Before our charge the enemy is in a panic!
+
+@40.8.0
+{00de:"N"}'s attack is all for show.
+
+@40.8.1
+That {00de:"N"}! As if such childish soldiering could work!
+
+@40.8.2
+Ha ha ha! A charge like that is laughable!
+
+@40.9.0
+Flurry! Smash everything that stands in our army's way!
+
+@40.9.1
+Move! Wipe out every enemy around us!
+
+@40.9.2
+Hah! Enemies as green as these? Wipe them out!
+
+@40.10.0
+You see? Nothing can stand against our Flurry!
+
+@40.10.1
+Our Flurry has cowed the enemy. Now is the time to attack!
+
+@40.10.2
+Ha ha ha! Now you know the strength of {00de:"N"}'s unit!
+
+@40.11.0
+Ha ha ha! What are you trying to do?
+
+@40.11.1
+Ha ha ha! Such a poor Flurry is truly a letdown.
+
+@40.11.2
+For all that boasting, it was nothing much.
+
+@40.12.0
+Oh, oh no. We are striking our own side!
+
+@40.12.1
+Fools! Those are our own units! What is this panic?
+
+@40.13.0
+Good! Disrupt {00e0:"N"}'s unit.
+
+@40.13.1
+Disrupt {00e0:"N"}'s unit now and give our army the upper hand.
+
+@40.13.2
+Slip our men into {00e0:"N"}'s unit and disrupt it from within.
+
+@40.14.0
+You see? Disrupting {00e0:"N"}'s unit is child's play.
+
+@40.14.1
+To fall for so simple a plot... {00e0:"N"} may be a poorer fighter than I thought.
+
+@40.14.2
+The Disrupt plot worked and the enemy ranks are in disorder. Do not miss the chance!
+
+@40.15.0
+Spare me these petty tricks. I am not so simple as to fall for that!
+
+@40.15.1
+Ha ha ha! You would disrupt me? You are far too green.
+
+@40.15.2
+Hmph! As if I would fall for that!
+
+@40.16.0
+This is our chance to catch them off guard. Launch the surprise attack!
+
+@40.16.1
+Draw the enemy's eye away and set up the surprise attack. Move!
+
+@40.16.2
+The enemy has left an opening. Now is the perfect time to strike.
+
+@40.17.0
+Ha ha ha! Our army strikes as swift as the wind!
+
+@40.17.1
+Struck out of nowhere, the enemy is at a loss. Do not ease the attack!
+
+@40.17.2
+Victory is in sight! Close in on {00e0:"N"} and destroy them in one push.
+
+@40.18.0
+You call that a surprise attack? I saw through it.
+
+@40.18.1
+Everything you do is just as I expected.
+
+@40.18.2
+Ha ha ha! That opening was only for show. I know my own strength.
+
+@40.19.0
+Taste the Spear Wall, the finest of my Tactics!
+
+@40.19.1
+Now is the time for the Spear Wall. Spearmen, form one line! Charge the enemy ranks in one push!
+
+@40.19.2
+Spearmen, line up in front and charge the enemy ranks. Move!
+
+@40.20.0
+Our Spear Wall has cowed the enemy. Do not slacken: charge to the end!
+
+@40.20.1
+Good! We have broken the enemy vanguard!
+
+@40.20.2
+Ha ha ha! Now you see the might of my Spear Wall!
+
+@40.21.0
+Ha ha ha! Gain some experience in drill before you try it in battle.
+
+@40.21.1
+Do you even know how to use a Spear Wall?
+
+@40.21.2
+Ha ha ha! This Spear Wall is child's play.
+
+@40.22.0
+Let not one soldier escape. Form the Wheel and attack in waves.
+
+@40.22.1
+We use the Wheel here. Each rank attacks in turn until the enemy is destroyed.
+
+@40.22.2
+Our chance has come! Form the Wheel and finish them!
+
+@40.23.0
+Hah! Where our army has passed, the enemy leaves only corpses!
+
+@40.23.1
+Ha ha ha! Now you know the might of our Wheel!
+
+@40.23.2
+The enemy has broken under our waves. Press on and destroy them!
+
+@40.24.0
+Ha ha ha! It seems to have failed. What an unexpected farce.
+
+@40.24.1
+You call that a Wheel? Ridiculous!
+
+@40.24.2
+So that is a Wheel. What a joke!
+
+@40.25.0
+Loose the fire arrows! Turn the enemy into living torches!
+
+@40.25.1
+Ready! Aim at the enemy ranks and loose the fire arrows!
+
+@40.25.2
+The moment is ripe. All troops, loose the fire arrows!
+
+@40.26.0
+A fine blaze. At this rate the enemy will burn to ash.
+
+@40.26.1
+Ha ha ha! Wrapped in flames, the enemy can no longer fight. Press on and destroy them!
+
+@40.26.2
+How do you like our fire arrows? Not pleasant to be swallowed by flames, is it?
+
+@40.27.0
+They cannot even shoot fire arrows... Their tears of regret have put the fire out.
+
+@40.27.1
+Hmph! Fire arrows like these could not light a candle!
+
+@40.27.2
+The fire arrows seem to have stopped. Could they ever set our camp alight?
+
+@40.28.0
+All troops, shoot together at {00e0:"N"}'s unit!
+
+@40.28.1
+Archers, make ready! The target is {00e0:"N"}'s unit. Now, loose!
+
+@40.28.2
+Three salvos in a row at {00e0:"N"}'s unit.
+
+@40.29.0
+Ha ha ha! That was only the beginning.
+
+@40.29.1
+True aim, and the enemy falls one after another. This is what hard drill brings!
+
+@40.29.2
+Our unbroken Salvo has left the enemy out of control. Press on and destroy them!
+
+@40.30.0
+That is a Salvo? Can such an attack do anything?
+
+@40.30.1
+Hmph, these feeble arrows of {00de:"N"}'s are no use at all!
+
+@40.30.2
+Ha ha ha! Archery this poor is all too easy to deal with.
+
+@40.31.0
+Good, begin the Volley. Wipe out every enemy that blocks our way!
+
+@40.31.1
+Attack the enemies around us one after another. Begin!
+
+@40.31.2
+Shoot at the enemy units around us in turn. Now, loose!
+
+@40.32.0
+Ha ha ha! The enemy all look like hedgehogs now.
+
+@40.32.1
+Hit by a heavy blow they never expected, the enemy is terrified. Now is the time to attack.
+
+@40.32.2
+Ha ha ha! Now you know the strength of {00de:"N"}'s unit!
+
+@40.33.0
+Ha ha ha! Miss, miss and miss again! Try as often as you like, it ends the same.
+
+@40.33.1
+At that level you can loose arrows, yes, but can you hit anything?
+
+@40.33.2
+Poor archers, but shoot enough and something will hit... No, that will not do!
+
+@40.34.0
+Oh, oh no! We have begun shooting our own side.
+
+@40.34.1
+Fools! Those are our own men! What is this panic?
+
+@40.35.0
+Begin! Rain arrows down on {00e0:"N"}'s unit.
+
+@40.35.1
+Shoot every arrow we have into the enemy ranks. Do not stop!
+
+@40.35.2
+Begin! Taste the Arrow Storm, the secret art of {00de:"N"}'s unit!
+
+@40.36.0
+Ha ha ha, look! Under our Arrow Storm the enemy runs with heads covered.
+
+@40.36.1
+This is the Arrow Storm. Not even {00e0:"N"}'s unit can escape it.
+
+@40.36.2
+Ha ha ha! Now you know the might of our Arrow Storm!
+
+@40.37.0
+Nothing but waste. This so-called Arrow Storm is laughable!
+
+@40.37.1
+Oh yes, the arrows do come down like rain, but not one of them hits!
+
+@40.37.2
+Arrows this poor cannot pierce our armor. They seem short of drill.
+
+@40.38.0
+Now, {00e0:"N"}! Learn how it feels to be swallowed by the Torrent.
+
+@40.38.1
+Ha ha ha! {00e0:"N"}, taste my Torrent!
+
+@40.38.2
+The time has come. Break the dike and loose the water! Drown the enemy in the Torrent!
+
+@40.39.0
+It worked. The enemy soldiers are being swept away one after another.
+
+@40.39.1
+Ha ha ha! {00e0:"N"}, now you know how fearsome my Torrent is!
+
+@40.39.2
+{00e0:"N"}'s camp is a sea of water. Press on against an enemy that cannot move.
+
+@40.40.0
+Ha ha ha! As if I would fall for a trick fit to fool children!
+
+@40.40.1
+That is the Torrent? I have no time to splash about with {00de:"N"}!
+
+@40.40.2
+Some Torrent that was! {00de:"N"}'s plot has failed!
+
+@40.41.0
+Ha ha ha! Set the fires and turn this place into a sea of flame!
+
+@40.41.1
+Hah! This ground suits a fire attack. All troops, make ready for it!
+
+@40.41.2
+A fire here could decide the battle. Good, use the Blaze!
+
+@40.42.0
+Ha ha ha! Good, very good!
+
+@40.42.1
+The fire has caught. All we need now is the wind.
+
+@40.42.2
+I am skilled with fire. This is child's play to me.
+
+@40.43.0
+Oh no. Has my fire plot failed?
+
+@40.43.1
+Hm. It failed for want of drill.
+
+@40.43.2
+The fire would not catch... What bad luck!
+
+@40.44.0
+Turn this place into a sea of flame with the Blaze. Now, set the fires!
+
+@40.44.1
+Now is a fine chance. Ring {00e0:"N"}'s camp with the Blaze.
+
+@40.44.2
+Now is the time to show the might of the Blaze. Bury the enemy camp in a sea of flame!
+
+@40.45.0
+I am skilled in fire plots. This is child's play to me.
+
+@40.45.1
+Good, burn! Burn {00e0:"N"}'s camp to ash.
+
+@40.45.2
+Now {00e0:"N"} too knows the terror of the Blaze!
+
+@40.46.0
+Ha ha ha! Try to do it properly next time.
+
+@40.46.1
+Ha ha ha! After that, I must say, the Blaze is truly a marvel.
+
+@40.46.2
+No time to play with fire with {00de:"N"}. Put out the smoking embers and make ready to strike back.
+
+@40.47.0
+Good, now hurl the rocks at the enemy camp!
+
+@40.47.1
+The time is right! Hurl the rocks we made ready at the enemy and crush them!
+
+@40.47.2
+The enemy has come to just the right ground. Come, take my Rockfall!
+
+@40.48.0
+It worked! Writhe beneath the rocks!
+
+@40.48.1
+Good, it worked. Pursue the fleeing enemy.
+
+@40.48.2
+Struck by great rocks, the enemy camp is in disorder. Use the chance and strike!
+
+@40.49.0
+Ha ha ha! As if I would fall for a trick fit to fool children!
+
+@40.49.1
+Steady! Keep calm and rocks this large are easy to see coming.
+
+@40.49.2
+Ha ha ha! A Rockfall of this sort? Watch me dodge it.
+
+@40.50.0
+Here is our secret art. Savor it well!
+
+@40.50.1
+No regrets, now. Let me show you our Witchcraft.
+
+@40.50.2
+Use Witchcraft and throw {00e0:"N"}'s unit into confusion!
+
+@40.51.0
+It worked. Press on and destroy the enemy.
+
+@40.51.1
+Ha ha ha! To see such things on a battlefield... You can hardly believe your eyes, can you?
+
+@40.51.2
+Those caught by our art lose their wits, and the soldiers can only scatter.
+
+@40.52.0
+Hm? Did you see something?
+
+@40.52.1
+Ha ha ha! I have seen through your art.
+
+@40.52.2
+Do not panic. It is an illusion. Do not let it fool you!
+
+@40.53.0
+Now, bring down the walls! Strike where the defenders are weakest.
+
+@40.53.1
+Sieges are our strength. All troops, attack!
+
+@40.53.2
+In one push, scale the walls at the defenders' blind spot. Go!
+
+@40.54.0
+Good, it worked. The enemy castle took a heavy blow and is about to fall.
+
+@40.54.1
+We have taken a corner of the enemy castle. They are a candle in the wind.
+
+@40.54.2
+Ha ha ha! A castle like this is nothing to us!
+
+@40.55.0
+Good, it worked! But do not slacken until the castle has fallen.
+
+@40.55.1
+Good! Hold on, stay sharp, and keep attacking until the castle falls.
+
+@40.56.0
+Good, it worked, but taking the castle will need more effort yet.
+
+@40.56.1
+Well done. Use this as a foothold and begin the all-out attack.
+
+@40.56.2
+We have dealt the enemy castle a blow. However strong a castle is, we will take it.
+
+@40.57.0
+Hm. The enemy is not pressing so hard, but will the defenses hold?
+
+@40.57.1
+The enemy's attack is flagging, yet the defenses still worry me.
+
+@40.57.2
+The trouble lies less with the enemy's attack than with our defenses.
+
+@40.58.0
+Ha ha ha! The enemy seems hard pressed. We can hold out a while yet!
+
+@40.58.1
+Ha ha ha! Drill harder and march again.
+
+@40.59.0
+No good. Attacking like this, the castle will not fall.
+
+@40.59.1
+Ha ha ha! This castle is too strong. They seem worn out from attacking it.
+
+@40.59.2
+Ha ha ha! Did you truly think such a method would work?
+
+@40.60.0
+{00de:"N"}'s Mastery of the Tactic "{01d7:00000000}" reached "{01d7:01000000}".
+
+@40.61.0
+{00e0:"N"} learned the Tactic "{01d7:00000000}".
+
+@40.62.0
+In any case, {0565}'s {01d7:00000000} seems to have failed. Use this lull to regroup the units.
+
+@40.62.1
+What luck! {0565}'s {01d7:00000000} seems to have failed.
+
+@40.62.2
+{0565}'s {01d7:00000000} did not succeed.
+

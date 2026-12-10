@@ -1,0 +1,246 @@
+@315.0.0
+{00d0:"N"}, child of {00ce:"N"}, had reached an age full of curiosity.
+
+@315.0.1
+Then, one day...
+
+@315.0.2
+How is {00d0:"N"} these days? Playing happily?
+
+@315.0.3
+How is {00d0:"N"} these days? Playing happily?
+
+@315.0.4
+How is {00d0:"N"} these days? Playing happily?
+
+@315.0.5
+Yes, playing very happily.
+
+@315.0.6
+Always up to mischief... but he is sure to grow into a sturdy child.
+
+@315.0.7
+She never seems to think of herself as a girl at all.
+
+@315.0.8
+She runs wild like a tomboy all day. It is quite a worry.
+
+@315.0.9
+And asking many questions that are hard to answer.
+
+@315.0.10
+"Why is the sky so blue?" "Why is summer so hot?"
+
+@315.0.11
+I have to rack my brains without rest.
+
+@315.0.12
+And lately saying things quite clearly:
+
+@315.0.13
+"I am going to be a great man."
+
+@315.0.14
+"I will carry on Father's work."
+
+@315.0.15
+"I will carry on Mother's work."
+
+@315.0.16
+"I will be the finest strategist in China."
+
+@315.0.17
+What kind of child will this one grow into? I can hardly wait.
+
+@315.0.18
+Lately he seems to have made quite a few friends.
+
+@315.0.19
+I hope he gets along well with them all.
+
+@315.0.20
+Lately she seems to have made a lot of friends.
+
+@315.0.21
+But I notice she has begun to care how she looks.
+
+@315.0.22
+Could there be a boy she likes?
+
+@315.0.23
+Often out playing with friends... very lively.
+
+@315.0.24
+Oh, running and jumping about happily every day.
+
+@315.0.25
+Always up to mischief, but he is sure to grow into a sturdy child.
+
+@315.0.26
+She never seems to think of herself as a girl.
+
+@315.0.27
+I do worry a little. I hope she does not grow up a tomboy.
+
+@315.0.28
+And asking many questions that are not easy to answer.
+
+@315.0.29
+"Why is the sky so blue?" "Why is summer so hot?"
+
+@315.0.30
+I have to rack my brains all the time.
+
+@315.0.31
+And lately saying things quite plainly:
+
+@315.0.32
+"I will never lose to a man."
+
+@315.0.33
+"I will carry on Father's work."
+
+@315.0.34
+"I will carry on Mother's work."
+
+@315.0.35
+"I will be the finest strategist in China."
+
+@315.0.36
+What kind of child will this one grow into? I can hardly wait.
+
+@315.0.37
+Lately he seems to have made a lot of friends.
+
+@315.0.38
+I hope he goes on getting along well with them all.
+
+@315.0.39
+Lately she seems to have made a lot of friends.
+
+@315.0.40
+But I notice she has begun to care about her looks.
+
+@315.0.41
+Perhaps there is a boy she likes.
+
+@315.0.42
+Often out playing with friends... a healthy, lively child.
+
+@315.0.43
+Ha ha ha, is that so?
+
+@315.0.44
+This may be the most mischievous age.
+
+@315.0.45
+Ha ha ha, is that so?
+
+@315.0.46
+This may be the most mischievous age.
+
+@315.0.47
+Ah, I see.
+
+@315.0.48
+This may be the most mischievous age.
+
+@315.0.49
+Where is {00d0:"N"} now?
+
+@315.0.50
+Where is {00d0:"N"} now?
+
+@315.0.51
+Where is {00d0:"N"} now?
+
+@315.0.52
+Outside.
+
+@315.0.53
+Outside, I think.
+
+@315.0.54
+Gone into town.
+
+@315.0.55
+Gone into town, I think.
+
+@315.0.56
+Gone somewhere nearby.
+
+@315.0.57
+Gone somewhere nearby, I think.
+
+@315.0.58
+In the study.
+
+@315.0.59
+In the study, I think.
+
+@315.0.60
+Ah, {00d0:"N"}. Well, have you been playing happily?
+
+@315.0.61
+Ah, {00d0:"N"}. How you have grown.
+
+@315.0.62
+Ah, {00d0:"N"}. Well, have you been playing happily?
+
+@315.0.63
+Yes, {055b}!
+
+@315.0.64
+Yes, {055b}!
+
+@315.0.65
+Oh, what a healthy and clever child.
+
+@315.0.66
+Ah, what a healthy, clever child.
+
+@315.0.67
+As a reward for today, let me teach you something.
+
+@315.0.68
+As a reward for today, let me teach you something.
+
+@315.0.69
+{00d0:"N"}, do you know about "{01d7:00000000}"?
+
+@315.0.70
+{00d0:"N"}, do you know about "{01d7:00000000}"?
+
+@315.0.71
+{00d0:"N"}, do you know about "{01d7:00000000}"?
+
+@315.0.72
+No, I don't.
+
+@315.0.73
+{055b}! Please teach me!
+
+@315.0.74
+Hm? You are interested? Good, good.
+
+@315.0.75
+Today I will teach you "{01d7:00000000}" properly.
+
+@315.0.76
+What? You are interested? Very well.
+
+@315.0.77
+Today I will teach you "{01d7:00000000}" properly.
+
+@315.0.78
+Well? Do you understand?
+
+@315.0.79
+Well? Do you understand?
+
+@315.0.80
+Yes! I understand! Thank you!!
+
+@315.0.81
+{00d0:"N"} learned the skill "{01d7:00000000}" from {00ce:"N"}.
+

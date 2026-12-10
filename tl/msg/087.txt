@@ -1,0 +1,165 @@
+@87.0.0
+View the situation in 198?
+
+@87.0.3
+Cao Cao, protector of Emperor Xian, received an edict to punish the self-made emperor Yuan Shu and called on the lords for support.
+
+@87.0.4
+Liu Bei of Yuzhou,
+
+@87.0.5
+Lu Bu of Xuzhou,
+
+@87.0.6
+and Sun Ce of Jiangdong answered the edict too. The punitive army, led by Cao Cao, poured into Huainan, where Yuan Shu stood ready.
+
+@87.0.7
+Short of food and facing stubborn resistance, Cao Cao was hard pressed. But in the end his men broke in at the risk of their lives and routed Yuan Shu's army.
+
+@87.0.8
+The crushing defeat swept away Yuan Shu's prestige, and he never recovered.
+
+@87.0.9
+Now Cao Cao had only one enemy left in the Central Plains: Lu Bu, who clung to Xuzhou.
+
+@87.0.10
+Cao Cao placed Liu Bei in Xiaopei to watch for a chance to strike at Lu Bu, but Lu Bu saw through the scheme at once.
+
+@87.0.11
+The enraged Lu Bu drove Liu Bei out, which brought Cao Cao's army down on him. Betrayed from within by Chen Gui and his son Chen Deng, he was driven from Xuzhou.
+
+@87.0.12
+So Lu Bu, matchless under heaven, was surrounded at last and left alone without help.
+
+@87.0.13
+Meanwhile, in Hebei, the last battle for the land was about to begin.
+
+@87.0.14
+Yuan Shao, marching north, and Gongsun Zan, who awaited him, faced each other at Yijing, waiting for the hour of the decisive battle.
+
+@87.0.15
+From this moment the struggle of the warlords of the Central Plains and Hebei entered a new phase.
+
+@87.0.16
+Chen Deng, you did very well!
+
+@87.0.17
+That we took Xiaopei so easily is all thanks to your help.
+
+@87.0.18
+I am a subject of the Han, not Lu Bu's man. To serve the Court is an honor to me.
+
+@87.0.19
+While our army's spirit is high, please take Xiapi castle in one stroke.
+
+@87.0.20
+Mm, that is my intent. We march on Xiapi at once!
+
+@87.0.21
+{055b}, I wish to go to the battle of Xiapi castle.
+
+@87.0.22
+Were you not wounded fighting Lu Bu? Rest for a while first!
+
+@87.0.23
+That is why I must avenge the eye I lost. Please let me go with the army!
+
+@87.0.24
+Very well, I grant it. But do not push yourself too far.
+
+@87.0.25
+{055b}, we too wish to join the battle of Xiapi!
+
+@87.0.26
+Oh? Excellent. I will call on you when I need you.
+
+@87.0.28
+Lu Bu has been beaten until he is helpless. This should be the last battle.
+
+@87.0.29
+But Lu Bu is sure to make a desperate last stand. Officers, do not grow careless!
+
+@87.0.30
+That dog Chen Deng dares to repay kindness with treachery!
+
+@87.0.31
+Cao Cao's great army is almost upon us. Our army must find an answer.
+
+@87.0.32
+I know that! Have you any good advice?
+
+@87.0.33
+All we can do now is ask Yuan Shu of Huainan for help.
+
+@87.0.34
+I fought Yuan Shu only last year. He would never help me.
+
+@87.0.35
+General, you met Yuan Shu in battle because of Cao Cao's scheme. Before that you were on friendly terms.
+
+@87.0.36
+If our army falls this time, Yuan Shu will likely be next. We can negotiate with him on that point.
+
+@87.0.37
+There is also Yuan Shao of Jizhou. We should try to win his help.
+
+@87.0.38
+You are right. If we dawdle any longer, Cao Cao's army will be upon us.
+
+@87.0.39
+But even with help, in the end we must rely on ourselves.
+
+@87.0.40
+First, readying men and horses is most urgent: to meet Cao Cao's attack and to strike back the moment a chance comes.
+
+@87.0.41
+Cao Cao has a great army, but his food is limited. We will fight to the death with all our strength!
+
+@87.0.43
+Cao Cao, come if you will! As long as I have my halberd and Red Hare, I will never lose!
+
+@87.0.44
+Diao Chan, why did you call me in such haste?
+
+@87.0.45
+You are so busy, General, and I should not disturb you, but... I am so afraid.
+
+@87.0.46
+I fear that once you ride out of the castle, I will never see you again.
+
+@87.0.47
+Do not worry. I am matchless under heaven. I cannot lose to Cao Cao.
+
+@87.0.48
+When have I ever gone to battle and not returned?
+
+@87.0.49
+I never thought you would lose, General. But the others are not like you.
+
+@87.0.50
+People are weak. In hard times they always grow uneasy.
+
+@87.0.51
+...What are you trying to say, Diao Chan?
+
+@87.0.52
+What I mean is that the other officers are uneasy too.
+
+@87.0.53
+Please understand their feelings, General, and hear their advice.
+
+@87.0.54
+Then they will fight beside you to the end and will not waver.
+
+@87.0.55
+...I understand. I will do as you say. Worry no more.
+
+@87.0.56
+Thank you for hearing me, General.
+
+@87.0.57
+I will say no more. Please give your all against the enemy!
+
+@87.0.58
+May victory be swift, General.
+

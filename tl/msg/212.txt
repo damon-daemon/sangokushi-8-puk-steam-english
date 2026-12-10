@@ -1,0 +1,99 @@
+@212.0.0
+A month after his second visit, Liu Bei, again with Guan Yu and Zhang Fei, called at Zhuge Liang's thatched cottage in Longzhong.
+
+@212.0.1
+Three visits to a poor cottage in the wilds... We are not worthy of it.
+
+@212.0.2
+Not at all. Is the master in?
+
+@212.0.3
+Yes. He came back yesterday and is taking his midday nap in his room.
+
+@212.0.4
+Ah, splendid. He is at home today.
+
+@212.0.5
+Please come in. I will go and wake my brother.
+
+@212.0.6
+No, there is no need. We will wait.
+
+@212.0.7
+...Is that so? Then please sit inside.
+
+@212.0.8
+Lord Liu Bei, you came three times, and today I was rude enough to sleep. Please forgive me.
+
+@212.0.9
+Not at all. It is I who called unannounced. Please do not mind it.
+
+@212.0.10
+I have read the letter you left.
+
+@212.0.11
+Your care for the land and its people, Lord Liu Bei, is truly admirable.
+
+@212.0.12
+But I am young and without talent, a mere plowman.
+
+@212.0.13
+I fear I can be of no help to you, Lord Liu Bei.
+
+@212.0.14
+You are too modest. I have heard from friends of your extraordinary gifts.
+
+@212.0.15
+You hold the plan that can save this age. How can you spend your days in these wilds?
+
+@212.0.16
+All this is not for Xuande alone. It is to save all the people under heaven.
+
+@212.0.17
+Please do not refuse. I beg for your guidance.
+
+@212.0.18
+Master Zhuge Liang,{R}accept Liu Bei's plea and serve?{R}Serve.{R}Refuse.
+
+@212.0.19
+I understand. Unworthy as I am, I will lend you my strength.
+
+@212.0.20
+To repay your three visits to my cottage, I will serve you faithfully.
+
+@212.0.21
+Ah, you will help us?
+
+@212.0.22
+Then the people of the realm can be saved. I cannot thank you enough.
+
+@212.0.23
+So Zhuge Liang, answering the courtesy of the three visits, left the cottage to his brother Zhuge Jun and departed from Longzhong to serve Liu Bei.
+
+@212.0.24
+The Ronin Zhuge Liang entered Liu Bei's service.
+
+@212.0.25
+Three times you have come... I am not worthy of it.
+
+@212.0.26
+But each man has his own measure of gifts. Forgive me, I cannot comply.
+
+@212.0.27
+The world holds men far abler than I. Please seek another!
+
+@212.0.28
+Is that so... Then it cannot be helped.
+
+@212.0.29
+I am without ability. When I think how far off the age of peace still is, I am filled with regret.
+
+@212.0.30
+Then I will take my leave.
+
+@212.0.31
+So Liu Bei failed to win Zhuge Liang, and left Longzhong empty-handed.
+
+@212.0.32
+Liu Bei failed to hire Zhuge Liang.
+

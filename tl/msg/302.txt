@@ -1,0 +1,102 @@
+@302.0.0
+{00ce:"N"}'s child {00d0:"N"} will soon turn five.
+
+@302.0.1
+One day...
+
+@302.0.2
+Oh, {00d0:"N"}, so this is where you were.
+
+@302.0.4
+Ah, {00d0:"N"}, so this is where you were.
+
+@302.0.5
+Oh no!
+
+@302.0.6
+{055b}!
+
+@302.0.7
+I was trying to catch the little birds... and they all flew away.
+
+@302.0.8
+Oh, is that so? I am sorry.
+
+@302.0.9
+So {00d0:"N"} has reached the age of taking an interest in all kinds of living things.
+
+@302.0.12
+Ah, is that so? I'm sorry, dear.
+
+@302.0.14
+Yes, {055b}.
+
+@302.0.15
+It is so interesting that even birds this small can live.
+
+@302.0.16
+Oh, is that so? What a good child.
+
+@302.0.17
+Well then...
+
+@302.0.20
+Ah, is that so? What a good child you are.
+
+@302.0.22
+Well then...{R}Let us catch birds together{R}Let me tell you about life{R}Let me tell you of carrier pigeons{R}Your clothes are dirty, change
+
+@302.0.23
+Well then...{R}Let us catch birds together{R}Let me teach you about life{R}Let me teach you of carrier pigeons{R}Your clothes are dirty, change
+
+@302.0.24
+How about catching birds while we take a walk?
+
+@302.0.26
+Shall we catch birds while we take a walk?
+
+@302.0.27
+Yes, {055b}!
+
+@302.0.29
+{00ce:"N"} and {00d0:"N"} spent the whole day catching little birds together.
+
+@302.0.30
+Let us study the life of living things together, you and your father!
+
+@302.0.32
+Let us study the life of living things together, you and your mother!
+
+@302.0.35
+{00ce:"N"} explained to {00d0:"N"} how precious life is.
+
+@302.0.36
+{00d0:"N"}, do you know about carrier pigeons?
+
+@302.0.37
+Let your father tell you about them.
+
+@302.0.39
+Let your father teach you.
+
+@302.0.41
+Shall your mother teach you?
+
+@302.0.42
+All right, {055b}!
+
+@302.0.44
+{00ce:"N"} told {00d0:"N"} a few things about carrier pigeons.
+
+@302.0.45
+Your clothes are dirty. Go and change them!
+
+@302.0.47
+Your clothes are dirty. Shall we change them?
+
+@302.0.48
+Very well, {055b}!
+
+@302.0.50
+{00ce:"N"} and {00d0:"N"} went back inside to change clothes.
+

@@ -1,0 +1,183 @@
+@66.0.0
+Test test test test test test{R}This is embossed printing.{R}Is it lined up neatly?{R}Test test test test test test
+
+@66.1.0
+Choose "Dictionary" from "Help" on the screen to look up terms easily!
+
+@66.1.1
+Items
+
+@66.2.0
+Weapons, horses, books, treasures and more. Buy them with "Buy" at a city's "Market". Items can raise an officer's stats or give special effects.
+
+@66.3.0
+A skill. Allows the battle plot "Heal" and a quick recovery of Health.
+
+@66.4.0
+A status. Serves a Ruler, corps commander or Prefect.
+
+@66.5.0
+A skill. Allows the battle plot "Shout". The unit also cannot be surrounded.
+
+@66.6.0
+Armies sent from neighboring cities of the same force, of allies, of coalition members or of a wandering army. They take some days to reach the field. In a coalition war, cities that are not neighbors can send armies too.
+
+@66.7.0
+An officer's rank within a force, from 1st Class (highest) down to 9th Class. It rises with Deeds, and a higher Class can lead more soldiers on a march.
+
+@66.8.0
+The roads that link cities. There are three kinds: "Normal", "Mountain" and "River". The kind of road affects a unit's Morale on a march.
+
+@66.9.0
+A work assignment. Raises a city's Land.
+
+@66.10.0
+How far a city's farmland is developed. The higher it is, the more Food comes in at the autumn harvest.
+
+@66.11.0
+A Ruler's rank: Governor (head of a province), King, Duke and so on. The higher the Court Rank, the more easily retainers' Loyalty rises.
+
+@66.12.0
+Two people vow to be brothers or sisters. Close Bond and like minds let them become sworn brothers or sisters. Even relatives can, unless they are father and son or brothers by birth. Sworn brothers always come to each other's aid.
+
+@66.13.0
+1) Domestic value: how far a city's tech is developed. The higher the total of the force's cities, the higher its Tech level.{R}2) Command: a work assignment that raises a city's Tech.
+
+@66.14.0
+The tech level of the whole force, from the total Tech of all its cities. As it rises, new unit types and siege weapons are invented.
+
+@66.15.0
+1) Unit type: mounted troops. Stronger than infantry in attack and mobility, weaker in defense. Three kinds: light cavalry, heavy cavalry and mountain cavalry.{R}2) Skill: gives an edge when leading cavalry units in battle.
+
+@66.16.0
+The size of a city. It grows with the population, and the caps on its domestic values rise to those of a metropolis.
+
+@66.17.0
+A hated enemy. When a relative or sworn brother is killed by an officer of another force, that officer becomes a sworn foe to be avenged.
+
+@66.18.0
+A skill. The council plot "Sow discord" succeeds more easily.
+
+@66.19.0
+Used to buy and sell Food and items and to pay officers' Wages. A Prefect or leader receives income from the people in months 1, 4, 7 and 10. The higher a city's Population, Commerce and Safety, the more income.
+
+@66.20.0
+The meeting before a battle. The commander and Adviser choose tactics and stratagems; other officers only see the information.
+
+@66.21.0
+Points for the stratagems used in battle, or for the traps the defender sets. The higher the INT of the commander and Adviser, the more points.
+
+@66.22.0
+An officer status. Assists the officer who rules a city (Ruler, corps commander or Prefect). The commands a Tactician can propose depend on whom they assist. An officer needs INT 70 or more to be Tactician.
+
+@66.23.0
+An officer status. The head of a force, who sets its policy. Also first corps commander and Prefect of the city where they are. Can give orders to all officers with strategy commands.
+
+@66.24.0
+A group of cities ruled by a corps commander. Its strategy policy is set with "Corps" under the council's "Policy".
+
+@66.25.0
+The officer who rules all the cities of a corps, also Prefect of the city where they are. Gives orders to the corps' officers with strategy commands.
+
+@66.26.0
+A skill. The domestic command "Safety" goes well.
+
+@66.27.0
+1) Council plots: Sow discord, Destroy, Stir up, Turncoat, Ambush.{R}2) Battle plots: Confusion, Shout, Provoke, Betrayal, Heal, Calm, Douse, Ambush.
+
+@66.28.0
+A vow to become husband and wife. A marriage alliance needs high Fame.
+
+@66.29.0
+A skill. The domestic command "Cultivate" goes well.
+
+@66.30.0
+Special machines that attack gates and guards in battle. A force with a high tech level can form them; forming them costs gold.
+
+@66.31.0
+How much an officer has done for the force, judged by strategy, work and awards. As Deeds build up, Class rises.
+
+@66.32.0
+The highest Court Rank. A force that protects the Han emperor has the upper hand in diplomacy.
+
+@66.33.0
+An officer of the same force or city who competes for merit. Officers of close Class become evenly matched rivals.
+
+@66.34.0
+The points needed to carry out commands. Each command costs a different amount. AP recovers each month, by an amount set by the officer's abilities and Health.
+
+@66.35.0
+The name of the state a force proclaims. The Ruler takes the title of emperor.
+
+@66.36.0
+A battle plot. Units in confusion cannot act at all.
+
+@66.37.0
+Locusts, typhoons, floods, plague and blizzards damage the cities they strike.{R}1) Locusts: a city's Land, Safety and Food fall.{R}2) Typhoon: a city's Land and Defense fall.{R}3) Flood: a city's Land and Defense fall.{R}4) Plague: a city's Population and Soldiers, and officers' Health, fall.{R}5) Blizzard: a city's Commerce falls.
+
+@66.38.0
+An officer status. Belongs to no force and acts alone.
+
+@66.39.0
+Clever schemes the commander uses in battle when there is an Adviser. The higher the INT of the commander and Adviser, the more council points and the more stratagems to choose from.
+
+@66.40.0
+A post in a battle unit. With an Adviser, schemes can be chosen at the war council and used on the field; the commander carries them out. The defender can also set traps. Suits officers with high INT.
+
+@66.41.0
+How far a unit can see in battle. Enemies outside it are hidden. Bad weather makes it smaller. Cities, forts and attack bases each have their own sight.
+
+@66.42.0
+The domestic work given to officers each season: Cultivate, Commerce, Tech, Fortify, Safety. The results of the 3 months are rewarded at the next council.
+
+@66.43.0
+The divisions of all China. When a Ruler unites a whole province, they can become its Governor.
+
+@66.44.0
+1) Domestic value: how far a city's commerce is developed. The higher it is, the more taxes come in (months 1, 4, 7 and 10).{R}2) Command: a work assignment that raises a city's Commerce.
+
+@66.45.0
+A skill. The domestic command "Commerce" goes well.
+
+@66.46.0
+People who buy and sell Food and items. Without one in the city there is no trade. Some cities have a resident merchant.
+
+@66.47.0
+The number of people living in a city, not counting soldiers. Conscription lowers it; the higher the Safety, the faster it grows.
+
+@66.48.0
+A skill. Raises the cap of CHA.
+
+@66.49.0
+An officer created by the player, who can appear in Sangokushi VIII.
+
+@66.50.0
+How close an officer is to another. Bond rises through talks, gifts and banquets. Officers with a close Bond can become sworn brothers.
+
+@66.51.0
+A skill. Morale does not fall in battle, even when fighting on water.
+
+@66.52.0
+An officer ability. It affects domestic work and diplomacy.
+
+@66.53.0
+A body of soldiers and retainers led by one Ruler or leader.
+
+@66.54.0
+The plan a unit follows in battle: how the attacker advances and how the defender meets it. Attacker tactics: "Blitz", "Normal", "Evasion". Defender tactics: "Sortie", "Intercept", "Hold castle". Skills of the commander and Adviser add more choices.
+
+@66.55.0
+A force attacks a city held by another force. If the attacker wins, it takes the city.
+
+@66.56.0
+Special attacks units use in battle, learned from other officers. Raising Mastery with "Drill" at a city's "Barracks" raises their success rate and effect.
+
+@66.57.0
+The number of commands an officer can carry out or propose at council. How many recover each council depends on the officer's status.
+
+@66.58.0
+The officer who leads the whole army in battle. Carrying out stratagems is also the commander's right.
+
+@66.59.0
+Bandits who appear in a city. Left alone, they lower its Safety. Wipe them out with "Suppress" at the "Guard Post". Sometimes an officer turns bandit; then it comes to a duel.
+

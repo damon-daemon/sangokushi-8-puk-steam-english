@@ -1,0 +1,231 @@
+@290.0.0
+{00d0:"N"}, child of {00ce:"N"}, will soon turn fifteen.
+
+@290.0.1
+One day...
+
+@290.0.2
+How is {00d0:"N"} lately? Grown up a little?
+
+@290.0.3
+How is {00d0:"N"} doing lately? Nearly of age now.
+
+@290.0.5
+Yes, quite grown up now.
+
+@290.0.6
+The swordplay has improved too, and seems to have won a little fame in town.
+
+@290.0.7
+But the young ladies are all admirers as well, which gives me many a needless worry.
+
+@290.0.8
+But the young folk are all admirers as well, which gives me many a needless worry.
+
+@290.0.9
+Reading very difficult books, it seems, and deep in study.
+
+@290.0.10
+I am no match for our child any more.
+
+@290.0.11
+Reading some very difficult books, it seems, and deep in study.
+
+@290.0.13
+Often out in town, it seems, listening to the voice of the people.
+
+@290.0.14
+These days I too enjoy the amusing tales {00d0:"N"} brings back from town.
+
+@290.0.15
+Ah, quite grown up now.
+
+@290.0.17
+But the young ladies are all fond of our child too, which gives me many a worry.
+
+@290.0.18
+But the young folk are all fond of our child too, which gives me many a worry.
+
+@290.0.19
+Reading books that are hard to follow, it seems, and deep in study.
+
+@290.0.24
+These days I too enjoy hearing the amusing tales {00d0:"N"} brings back from town.
+
+@290.0.25
+Oh my! Of course, nearly fifteen already...
+
+@290.0.26
+Soon able to stand alone.
+
+@290.0.27
+Hahaha, of course, the child is nearly fifteen.
+
+@290.0.28
+Soon able to stand alone, eh.
+
+@290.0.29
+Ah, of course! The child is nearly fifteen.
+
+@290.0.31
+Yes, I think so too.
+
+@290.0.33
+Where is {00d0:"N"}?
+
+@290.0.35
+Where is {00d0:"N"} now?
+
+@290.0.36
+Outside.
+
+@290.0.38
+Oh, {00d0:"N"}. You really have grown!
+
+@290.0.39
+Oh, {00d0:"N"}. You have grown beautiful.
+
+@290.0.42
+Oh my, {00d0:"N"}. You really have grown!
+
+@290.0.43
+Oh my, {00d0:"N"}. You are every bit a woman now.
+
+@290.0.44
+Why, {055b}!
+
+@290.0.45
+...{055b},
+
+@290.0.46
+every time I come here, I remember the day you scolded me, {055b}.
+
+@290.0.47
+I am still unripe, not fully grown yet.
+
+@290.0.48
+Oh... not fully grown yet...
+
+@290.0.49
+Then how do you mean to grow?
+
+@290.0.50
+Oh... not fully grown yet, you say...!
+
+@290.0.52
+Ah... not fully grown yet...
+
+@290.0.54
+The road of my life must be the road of arms.
+
+@290.0.55
+{055b}, please watch and see.
+
+@290.0.56
+I, {00d0:"N"}, will live by arms as you do, Father, and make my way through this troubled age by my own strength.
+
+@290.0.57
+I, {00d0:"N"}, will live by arms as you do, Mother, and make my way through this troubled age by my own strength.
+
+@290.0.58
+I, {00d0:"N"}, will live by matchless skill at arms, and make my way through this troubled age by my own strength.
+
+@290.0.59
+The road of {00d0:"N"}'s life must be to use every bit of wit and cunning.
+
+@290.0.60
+{055b}, please watch me.
+
+@290.0.61
+I, {00d0:"N"}, will use every bit of wit and cunning, as you do, Father, and make my way through this troubled age.
+
+@290.0.62
+I, {00d0:"N"}, will use every bit of wit and cunning as you do, Father, and make my way through this troubled age.
+
+@290.0.63
+I, {00d0:"N"}, will use every bit of wit and cunning, and make my way through this troubled age.
+
+@290.0.64
+I, {00d0:"N"}, will use every bit of wit and cunning as you do, Mother, and make my way through this troubled age.
+
+@290.0.66
+I, {00d0:"N"}, will use every bit of wit and cunning and make my way through this troubled age.
+
+@290.0.67
+The road of {00d0:"N"}'s life must be the road of government.
+
+@290.0.68
+{055b}, please watch and see.
+
+@290.0.69
+I, {00d0:"N"}, will do all I can for the people's happiness, as you do, Father, and be a shield to all under heaven.
+
+@290.0.71
+I, {00d0:"N"}, will do all I can for the people's happiness, as you do, Mother, and be a shield to all under heaven.
+
+@290.0.73
+I, {00d0:"N"}, will do all I can for the people's happiness, and be a shield to all under heaven.
+
+@290.0.75
+The road of {00d0:"N"}'s life must lie among the common multitude.
+
+@290.0.77
+I, {00d0:"N"}, will cross this troubled age with kindness and bring the people peace with virtue.
+
+@290.0.78
+I, {00d0:"N"}, will cross this troubled age with kindness, and bring the people peace with virtue.
+
+@290.0.79
+Oh, well said.
+
+@290.0.80
+Well said.
+
+@290.0.81
+Your father too thinks the road of arms suits you best.
+
+@290.0.83
+Your mother too thinks the road of arms suits you best.
+
+@290.0.84
+Your mother too thinks the road of wit and cunning suits you best.
+
+@290.0.85
+Your father too thinks the road of wit and cunning suits you best.
+
+@290.0.87
+Your father too thinks the road of government suits you best.
+
+@290.0.88
+Your father too thinks the road of public office suits you best.
+
+@290.0.89
+Your mother too thinks the road of government suits you best.
+
+@290.0.90
+Once you step out into the world, you have only yourself to lean on. Walk your road well!
+
+@290.0.91
+Once you step out into the world, you have only yourself to lean on. Walk your road well.
+
+@290.0.93
+Yes, {055b}.
+
+@290.0.94
+Watch closely as I, {00d0:"N"}, walk the road of my life!
+
+@290.0.95
+Mm, I shall be watching.
+
+@290.0.97
+Having come of age, {00d0:"N"} became an officer and set out into the troubled age.
+
+@290.0.98
+Switch to {00d0:"N"}?{R}(Once switched, you cannot return to the former officer.){R}Continue as {00d0:"N"}{R}Continue as {00ce:"N"}
+
+@290.0.99
+From now on you play as {00d0:"N"}.
+
+@290.0.100
+The game continues as before.
+

@@ -1,0 +1,768 @@
+@16.0.0
+Proposer: {00de:"N"}{R}Target force: {0110:"N"}{R}Agent: {00df:"N"}{R}Alliance term: {01d7:00000000} months{R}Gift: {01d7:01000000}
+
+@16.1.0
+Lord {00ee:"N"}, will you negotiate an alliance with {0110:"N"}?
+
+@16.1.1
+Lord {00ee:"N"}, do you agree to let {00df:"N"} negotiate an alliance with {0110:"N"}?
+
+@16.1.2
+Lord {00ee:"N"}, shall {00df:"N"} go as envoy to negotiate an alliance with {0110:"N"}?
+
+@16.2.0
+It is hard for me to say.
+
+@16.2.1
+I have no opinion to offer.
+
+@16.2.2
+Diplomacy rests on the talks. The outcome is hard to foresee.
+
+@16.2.3
+I have nothing much to say.
+
+@16.2.4
+I would rather offer no opinion.
+
+@16.2.5
+Diplomacy rests on the talks. The result is hard to foresee.
+
+@16.3.0
+{0569} surely wants an alliance with us too!
+
+@16.3.1
+Leave the alliance with {0569} to me!
+
+@16.3.2
+If it is you, {055b}, you will surely persuade {0569} to agree to an alliance!
+
+@16.3.3
+If it is {0561}, {0569} will surely be persuaded to agree to an alliance!
+
+@16.3.4
+{0569} surely wishes for an alliance with us too!
+
+@16.3.5
+Please leave the alliance with {0569} to me!
+
+@16.4.0
+I believe {0569} does not want an alliance with us.
+
+@16.4.1
+I am very sorry, but I have no confidence that I can win an alliance with {0569}.
+
+@16.4.2
+I am very sorry, but even for you, {055b}, an alliance with {0569} will be difficult.
+
+@16.4.3
+I am very sorry, but even for {0561}, an alliance with {0569} will be difficult.
+
+@16.5.0
+{0561} will not accept this task!
+
+@16.5.1
+I do not think {0561} will agree to serve as envoy.
+
+@16.6.0
+{055b}, an alliance with {0569} would surely be to our advantage.
+
+@16.6.1
+I would like to go as envoy and negotiate. Could it succeed?
+
+@16.6.2
+I would like to entrust the envoy's task to you. Are you confident you can persuade them?
+
+@16.6.3
+I would like to entrust the envoy's task to {0561}. Can they be persuaded?
+
+@16.6.4
+{055b}, it would be wise not to fight {0569} now.
+
+@16.6.5
+I would like to go and discuss an alliance. Will they agree?
+
+@16.6.6
+I would like you to be the envoy for the alliance talks. Are you confident you can persuade them?
+
+@16.6.7
+I would like {0561} to be the envoy for the alliance talks. Is there confidence they can be persuaded?
+
+@16.7.0
+{055b}, an alliance with {0569} would benefit our strategy.
+
+@16.7.1
+I would like to negotiate as envoy. Could it succeed?
+
+@16.7.4
+{055b}, it would be shrewd not to fight {0569} now.
+
+@16.7.6
+I would like you to be the envoy for the alliance talks. Are you resolved to persuade them?
+
+@16.7.7
+I would like {0561} to be the envoy for the alliance talks. Can they be persuaded?
+
+@16.8.0
+{055b}, an alliance with {0569} would serve our strategy well.
+
+@16.8.1
+I would like to negotiate as envoy. Can it succeed?
+
+@16.8.4
+{055b}, it would be shrewd not to go to war with {0569} now.
+
+@16.8.5
+If I go to discuss an alliance, will they agree?
+
+@16.8.6
+I would like you to go as envoy and negotiate an alliance. Are you confident you can persuade them?
+
+@16.8.7
+I would like {0561} to go as envoy and negotiate an alliance. Can they be persuaded?
+
+@16.9.0
+(...{0563} should want an alliance with us as well!)
+
+@16.9.1
+(...On these terms, the talks should succeed!)
+
+@16.10.0
+(...I believe {0563} does not want an alliance with us.)
+
+@16.10.1
+(...Persuading {0563} will be hard!)
+
+@16.11.0
+(...Whether an alliance can be made is a delicate question.)
+
+@16.12.0
+(...I do not think {0561} will accept this task.)
+
+@16.13.0
+Lord {0152:"N"},{R}an alliance with {0110:"N"}:{R}what is your counsel?{R}Approve{R}Oppose
+
+@16.14.0
+If you are in favor, {055b}, I feel sure of it. Go to {0569} at once.
+
+@16.14.1
+If you too are in favor, {055b}, I feel sure of it. Go to {0569} at once.
+
+@16.14.2
+With your approval, {055b}, I feel sure of it. Appoint {0561} as envoy at once!
+
+@16.15.0
+If you are against it, {055b}, there is nothing for it. Let us discuss it again!
+
+@16.15.1
+Understood. As you say, {055b}, we will drop the matter this time!
+
+@16.16.0
+Is that so? In that case, leave this to me!
+
+@16.16.1
+At least you do not object!
+
+@16.16.2
+In that case, hurry to {0569}.
+
+@16.16.3
+Is that so? In that case, send {0561} as planned!
+
+@16.17.0
+{055b}, order me to negotiate an alliance with {0569}!
+
+@16.17.1
+{055b}, an alliance with {0569} would be much to our advantage.
+
+@16.17.2
+How about sending me as envoy?
+
+@16.17.3
+{055b}, how about going yourself to discuss an alliance with {0569}?
+
+@16.17.4
+{055b}, an alliance with {0569} would surely be much to our advantage.
+
+@16.17.5
+Can you persuade {0569}?
+
+@16.17.7
+How about appointing {0561} as envoy?
+
+@16.17.8
+How about letting {0561} go and negotiate as envoy?
+
+@16.17.9
+{055b}, please order me to negotiate an alliance with {0569}!
+
+@16.17.11
+Please send me as envoy!
+
+@16.17.12
+{055b}, how about discussing an alliance with {0569} yourself?
+
+@16.17.13
+{055b}, an alliance with {0569} would be to our advantage as well.
+
+@16.17.14
+Could you go and persuade {0569}?
+
+@16.18.0
+A fine idea. Leave the talks to me!
+
+@16.18.1
+Understood. I will go to {0569} at once.
+
+@16.18.2
+Now that is a fine idea. I will prepare at once!
+
+@16.18.3
+Now that is a fine idea. Go to {0569} for me at once.
+
+@16.18.4
+I agree. I await your good news.
+
+@16.18.5
+A fine idea. Go and prepare at once!
+
+@16.18.6
+A fine idea. Appoint {0561} as envoy at once.
+
+@16.18.7
+Very well. Have {0561} go and negotiate at once!
+
+@16.18.8
+Now that is a fine idea. With {0561}, the alliance will surely be made!
+
+@16.19.0
+There are other things to do. This proposal is rejected!
+
+@16.19.1
+I am in no mood for it. We will speak of it another time!
+
+@16.19.2
+There is no need for that now.
+
+@16.19.3
+I have my own thoughts on this. The proposal is rejected.
+
+@16.20.0
+{055b}, an alliance with {0569} will widen our strategic reach.
+
+@16.20.1
+As envoy, can you bring our talks to a conclusion?
+
+@16.20.2
+{055b}, as things stand it is wise not to fight {0569}.
+
+@16.20.3
+Can you go to {0569} and persuade them to form an alliance?
+
+@16.21.0
+{055b}, an alliance with {0569} will make our strategic reach far wider.
+
+@16.21.1
+Will you be our envoy and bring our talks to a conclusion?
+
+@16.21.2
+{055b}, in this situation it is wise not to fight {0569}.
+
+@16.21.3
+Can you go to {0569} and persuade them to agree to an alliance?
+
+@16.22.0
+{055b}, if we can ally with {0569}, our strategic reach will widen.
+
+@16.22.1
+As envoy, will you bring our talks to a conclusion?
+
+@16.22.2
+{055b}, in this situation it is wise not to go to war with {0569}.
+
+@16.23.0
+Lord {00df:"N"}, will you accept the task of negotiating an alliance with {0110:"N"}?
+
+@16.24.0
+Leave it to me! I will go and negotiate at once.
+
+@16.24.1
+I understand. I will make sure it succeeds.
+
+@16.24.2
+I gladly accept. Wait for good news!
+
+@16.24.3
+Please leave it to me! I will go and negotiate at once.
+
+@16.24.4
+I understand. I will show you that it succeeds.
+
+@16.24.5
+I gladly accept. Please await good news.
+
+@16.25.0
+I have no confidence that I can persuade them. Send someone else!
+
+@16.25.1
+There are better choices for envoy than I. Send another!
+
+@16.25.2
+It is a heavy burden for me! Allow me to decline!
+
+@16.25.3
+I have my own thoughts on this. Allow me to decline this time!
+
+@16.25.4
+I have no confidence that I can persuade them. I refuse to go.
+
+@16.25.5
+There are better choices for envoy than I. Please order someone else to go!
+
+@16.25.6
+I find the burden too heavy. Please allow me to decline!
+
+@16.25.7
+I have my own thoughts on this. Please allow me to decline this time!
+
+@16.26.0
+That is a pity.
+
+@16.26.1
+It cannot be helped. We must think of another plan.
+
+@16.26.2
+Is that so? Then it cannot be helped.
+
+@16.27.0
+{055b}, I have come today because there is a matter to discuss.
+
+@16.27.1
+{055b}, we meet for the first time. My name is {00df:"N"}.
+
+@16.27.2
+I have come today because there is a matter to discuss in person.
+
+@16.27.3
+{055b}, I have come today because there is something we must discuss.
+
+@16.27.4
+{055b}, I have come today because there is an important matter to discuss.
+
+@16.27.5
+{055f}, today I come in the name of my lord {010e:"N"}{s}
+
+@16.27.6
+to discuss a matter.
+
+@16.27.7
+as an envoy.
+
+@16.27.8
+{055f}, we meet for the first time. My name is {00df:"N"}.
+
+@16.27.9
+Today I come in the name of our lord {010e:"N"}.
+
+@16.27.10
+{055b}, today I come in the name of our lord {010e:"N"}{s}
+
+@16.27.13
+{055f}, today I come in the name of our lord {010e:"N"}{s}
+
+@16.28.0
+Such courtesy. What brings you here, may I ask?
+
+@16.28.1
+You have come a long way. What is your business?
+
+@16.28.2
+{055b}, what is this urgent matter?
+
+@16.28.3
+Let me hear what this business of yours is.
+
+@16.29.0
+If you and I join hands, {055b}, none could stand against us.
+
+@16.29.1
+Our force and yours share the same interests, {055b}. We can live side by side.
+
+@16.29.2
+Only you and I are called heroes today, {055b}. If we join hands, none could stand against us.
+
+@16.29.3
+Will you form an alliance of {01d7:00000000} months with our force?
+
+@16.29.4
+If you agree, we wish to give {01da} {01db} as a token of friendship.
+
+@16.29.5
+Would you form an alliance of {01d7:00000000} months with our force?
+
+@16.29.6
+If you agree, we will give {01da} {01db} as a token of friendship.
+
+@16.29.7
+What is your answer?
+
+@16.29.8
+Let me hear your true mind, {055b}!
+
+@16.29.9
+If our lord and you join hands, {055b}, none could stand against you.
+
+@16.29.11
+Only our lord and you are called heroes today, {055b}. If we join hands, none could stand against us.
+
+@16.29.12
+So, would you form an alliance of {01d7:00000000} months with our force?
+
+@16.29.13
+If you agree, allow us to give {01da} {01db} as a token of friendship.
+
+@16.29.14
+May I ask what your answer is?
+
+@16.29.15
+Let me hear your true mind then, {055b}!
+
+@16.29.19
+So may I ask you to form an alliance of {01d7:00000000} months with our force?
+
+@16.29.20
+If you agree, please allow us to give {01da} {01db} as a token of friendship.
+
+@16.29.22
+Please allow us to hear your true mind!
+
+@16.30.4
+If you agree, I wish to give {01da} as a token of friendship.
+
+@16.30.5
+Might you form an alliance of {01d7:00000000} months with our force?
+
+@16.30.6
+If you agree, we will give {01da} as a token of friendship.
+
+@16.30.7
+What do you say?
+
+@16.30.8
+Let us hear your true mind!
+
+@16.30.12
+So, will you form an alliance of {01d7:00000000} months with our force?
+
+@16.30.13
+If you agree, allow us to give {01da} as a token of friendship.
+
+@16.30.14
+What do you say to this?
+
+@16.30.18
+Only our lord and you are called heroes today, {055b}. If we unite, none could stand against us.
+
+@16.30.19
+So may I ask you to form an alliance of {01d7:00000000} months with our force?
+
+@16.30.20
+If you agree, please allow us to give {01da} as a token of friendship.
+
+@16.30.22
+Please allow us to hear your frank opinion.
+
+@16.31.2
+Only you and I are called heroes today, {055b}. Should we join hands, none could stand against us.
+
+@16.31.4
+Would you not form an alliance of {01d7:00000000} months with our force?
+
+@16.31.6
+Please let us hear your true mind.
+
+@16.31.9
+Only our lord and you are called heroes today, {055b}. Should we join hands, none could stand against us.
+
+@16.31.13
+If our lord and you join hands, {055b}, none could ever stand against you.
+
+@16.31.16
+So may I ask you to form an alliance of {01d7:00000000} months with our force?
+
+@16.31.18
+Please let us hear your frank opinion.
+
+@16.32.0
+(...It is not a bad offer, but...)
+
+@16.32.1
+(...There is no need to refuse!)
+
+@16.32.2
+(...This alliance is much to our advantage too!)
+
+@16.33.0
+(...Can they truly be trusted?)
+
+@16.33.1
+(...There is no need to grant such a request!)
+
+@16.33.2
+(...This alliance brings us nothing.)
+
+@16.34.0
+Lord {0154:"N"},{R}{01d7:00000000} months' alliance with {010e:"N"}:{R}what is your counsel?{R}Accept{R}Refuse{R}No advice
+
+@16.35.0
+An alliance with {0568} would serve us well. There is no harm in agreeing.
+
+@16.35.1
+An alliance with {0568} is just what we could wish for. It would be splendid to agree.
+
+@16.35.2
+An alliance would spare us needless strife. There is no reason to refuse.
+
+@16.35.3
+An alliance with {0568} would serve us well. Please agree!
+
+@16.35.4
+An alliance with you is just what we could wish for. Please agree!
+
+@16.35.5
+An alliance would spare us needless strife. There is no reason to refuse it.
+
+@16.36.0
+To say such things at this late hour is far too selfish. We should turn them down.
+
+@16.36.1
+To say such things at this late hour is beyond belief. We should refuse.
+
+@16.36.2
+They are our sworn foe. To refuse them is beyond dispute.
+
+@16.36.3
+To say such things at this late hour is far too selfish. We ought to turn them down.
+
+@16.36.4
+It is truly beyond belief. Turn them down!
+
+@16.36.5
+They are our sworn foe. Refusing them is beyond dispute.
+
+@16.37.0
+We are short of troops, horses and provisions. It would be unwise to make too many enemies.
+
+@16.38.0
+I see no gain for us in it. Better to refuse them.
+
+@16.38.1
+Joining hands lightly will only narrow our strategy. Better to refuse them!
+
+@16.38.2
+We have no need of such an alliance. We should refuse.
+
+@16.38.3
+There is no gain for us in such an alliance. Please refuse!
+
+@16.38.4
+Joining hands lightly will only narrow our strategy. Please refuse them!
+
+@16.38.5
+We have no need of such an alliance. Please refuse.
+
+@16.39.0
+I have nothing in particular to say. I leave it to you, {055b}.
+
+@16.39.1
+I leave this to you.
+
+@16.39.2
+There is nothing I ought to say.
+
+@16.40.0
+Lord {0110:"N"}, will you conclude an alliance of {01d7:00000000} months with {010e:"N"}?
+
+@16.41.0
+An alliance with you, {055b}, is just what we hoped for. Let us gladly be allies!
+
+@16.41.1
+With you as a partner, {055b}, I feel greatly reassured. I count on your help!
+
+@16.41.2
+An alliance with {0568} is just what we hoped for.
+
+@16.41.3
+With {0568} as a partner, I feel reassured. Give my best regards.
+
+@16.41.4
+An alliance with {0568} is what we hoped for too. Let us gladly be allies!
+
+@16.41.7
+With {0568} as a partner, I feel reassured. Please give my best regards.
+
+@16.42.0
+{0560}, you killed my {0198} {0197}. You know that well!
+
+@16.42.1
+I will have your head before long. Wait for it!
+
+@16.43.0
+Do you think I could join hands with the foe who killed my {019a} {0199}?
+
+@16.43.1
+Tell your lord that I will have that head before long.
+
+@16.44.0
+I am very sorry, but we cannot accept this. Go home for now!
+
+@16.44.1
+An alliance with you, {055b}, brings us nothing. I cannot agree.
+
+@16.44.4
+It is a rare offer, but we cannot trust you, {055b}. Please go home this time!
+
+@16.44.5
+An alliance with you, {055b}, brings us nothing. I must decline.
+
+@16.44.7
+An alliance with {0568} brings us nothing. I can hardly agree.
+
+@16.44.9
+An alliance with {0568} brings us nothing.
+
+@16.44.10
+It is a rare offer, but {0568} cannot be trusted. Please go home this time!
+
+@16.44.11
+An alliance with {0568} brings us nothing. I must decline.
+
+@16.45.0
+Many thanks! From now on let us work together and prosper together.
+
+@16.45.1
+You are one who sees how things stand, {055b}. This is a great help to me. I count on you!
+
+@16.45.4
+I cannot thank you enough! Let us help each other as good friends from now on!
+
+@16.45.5
+You are one who sees how things stand, {055b}. This is a great help to me. I count on your favor from now on.
+
+@16.45.6
+I cannot thank you enough! Our lord will surely be overjoyed as well.
+
+@16.45.9
+You are one who sees how things stand, {055b}. This is a help to me. I count on your favor from now on.
+
+@16.45.10
+Words cannot express my gratitude. Our lord will surely be overjoyed as well.
+
+@16.45.11
+Thank you very much! My mission is done and I can be at ease.
+
+@16.45.12
+You are one who sees how things stand, {055b}. This is a great help to me. I am in your hands.
+
+@16.46.0
+Remember well the words you have spoken. May you not regret them!
+
+@16.46.1
+It cannot be helped. From now on we can only meet on the battlefield.
+
+@16.46.2
+I thought that you of all people, {055b}, would understand our meaning...
+
+@16.46.3
+So be it. From now on we can only meet on the battlefield.
+
+@16.46.4
+You of all people, {055b}, would understand our meaning, I thought...
+
+@16.46.6
+I believed this could spare us needless battles...
+
+@16.46.7
+Truly, so be it. From now on we can only meet on the battlefield.
+
+@16.47.0
+Is that so? Then truly it cannot be helped.
+
+@16.47.1
+I thought that you of all people, {055b}, would help us...
+
+@16.47.2
+I thought that you of all people, {055b}, would see the meaning of this alliance.
+
+@16.47.3
+Is that so? It cannot be helped.
+
+@16.47.7
+Is that how it is? Then truly it cannot be helped.
+
+@16.48.0
+{0568} has agreed to an alliance with us.
+
+@16.48.2
+The alliance talks with {0568} have succeeded.
+
+@16.49.0
+Most regrettably, the alliance talks with {0568} have broken down.
+
+@16.49.1
+I can hardly show my face. {0568} refused the alliance.
+
+@16.49.2
+I am truly sorry. {0568} refused the alliance.
+
+@16.50.0
+Well done, {055b}!
+
+@16.50.1
+As expected of you, {055b}! You can be relied on!
+
+@16.50.2
+Splendidly done! This service will be rewarded in time!
+
+@16.51.0
+To be taken so lightly...
+
+@16.51.1
+It seems my judgment was too careless...
+
+@16.51.2
+{055b}, the alliance you proposed has ended in failure.
+
+@16.51.3
+How do you mean to answer for it?
+
+@16.51.4
+Sooner or later you will make up for this blunder. Well?
+
+@16.51.5
+That I should be slighted like this...
+
+@16.51.7
+{055b}, the alliance that you proposed has ended in failure.
+
+@16.51.9
+Sooner or later you will make up for this blunder. Agreed?
+
+@16.51.12
+{055b}, most regrettably, the alliance you proposed was refused.
+
+@16.51.13
+Let there be no more of this. Think hard before you bring me a proposal!
+
+@16.51.14
+Sooner or later you will answer for this blunder.
+
+@16.52.0
+{010e:"N"} seems to have sent an envoy to {0110:"N"} to discuss an alliance.
+
+@16.53.0
+{0110:"N"} and {010e:"N"} formed an alliance of {01d7:00000000} months.
+
+@16.54.0
+{0110:"N"} refused the alliance offered by {010e:"N"}.
+

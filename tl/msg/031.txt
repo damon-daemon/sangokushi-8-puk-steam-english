@@ -1,0 +1,411 @@
+@31.0.0
+Proposer: {00de:"N"}{R}From: {011f:"N"}{R}To: {0120:"N"}{R}Agent: {00df:"N"}{R}Gold: {01d7:00000000}{R}Food: {01d7:01000000}{R}Soldiers: {01d7:02000000}
+
+@31.1.0
+Lord {00ee:"N"},{R}transport supplies to {0120:"N"}?
+
+@31.1.1
+Lord {00ee:"N"},{R}allow {00df:"N"} to transport supplies to {0120:"N"}?
+
+@31.1.2
+Lord {00ee:"N"},{R}order {00df:"N"} to transport supplies to {0120:"N"}?
+
+@31.2.0
+I have nothing to say.
+
+@31.2.1
+I have no particular opinion.
+
+@31.2.2
+I have nothing to offer.
+
+@31.3.0
+Leave it to me. I will see it safely delivered.
+
+@31.3.1
+{0120:"N"} is waiting for supplies too. Leave it to me!
+
+@31.3.2
+You, {055b}, could surely deliver it safely!
+
+@31.3.3
+Transport is an important task too. It can surely be entrusted to you, {055b}.
+
+@31.3.4
+{0561} could surely deliver it safely!
+
+@31.3.5
+Transport is an important task too. It can safely be left to {0561}.
+
+@31.3.7
+{0120:"N"} is waiting for supplies as well. Please leave it to me!
+
+@31.3.8
+You, {055b}, could deliver it safely!
+
+@31.3.9
+Transport is an important task too. It can safely be entrusted to you, {055b}.
+
+@31.3.11
+Transport is an important task as well. It can safely be left to {0561}.
+
+@31.4.0
+A pity, but I am not confident of reaching {0120:"N"} safely.
+
+@31.4.1
+This task is too great for me. Please reconsider.
+
+@31.4.2
+It is sure to fail. Better to find another way.
+
+@31.4.3
+I regret to say it is not likely to arrive safely.
+
+@31.4.4
+This task is sure to be difficult. Will you reconsider?
+
+@31.4.6
+I regret to say I am not confident of reaching {0120:"N"} safely.
+
+@31.4.10
+This task can hardly be done. Please call it off!
+
+@31.5.0
+{0561} will not accept this task!
+
+@31.5.1
+I think {0561} will not accept the transport.
+
+@31.6.0
+{055b}, I plan a transport from {011f:"N"} to {0120:"N"}.
+
+@31.6.1
+I would see to it myself. May I?
+
+@31.6.2
+{055b}, I would like to carry the supplies to {0120:"N"} myself.
+
+@31.6.4
+{055b}, I would like you to carry supplies to {0120:"N"}.
+
+@31.6.5
+Are you confident of success?
+
+@31.6.6
+{055b}, I wish to send a transport from {011f:"N"} to {0120:"N"}.
+
+@31.6.7
+I would like to leave the preparations to you, {055b}. Will you accept?
+
+@31.6.8
+{055b}, I would like to entrust the transport to {0120:"N"} to {0561}.
+
+@31.6.10
+{055b}, I plan to send supplies from {011f:"N"} to {0120:"N"}.
+
+@31.6.11
+I would like to leave the preparations to you, {055b}. Can you manage it?
+
+@31.7.0
+(...I am confident of success.)
+
+@31.7.1
+(...I am quite sure of success.)
+
+@31.7.2
+(...With {0561}, it will succeed.)
+
+@31.7.3
+(...There is every chance of success.)
+
+@31.8.0
+(...I have no confidence of success.)
+
+@31.8.1
+(...There is almost no chance of success.)
+
+@31.8.2
+(...I do not think it will succeed.)
+
+@31.8.3
+(...I do not think it will arrive safely.)
+
+@31.8.4
+(...It may well end in failure.)
+
+@31.9.0
+(...Whether it succeeds is hard to say.)
+
+@31.10.0
+(I do not think {0561} will accept this task.)
+
+@31.11.0
+Lord {0152:"N"},{R}what of the transport from {011f:"N"} to {0120:"N"}?{R}Approve{R}Oppose
+
+@31.12.0
+Your approval puts my mind at ease, {055b}. I shall transport at once, as planned!
+
+@31.12.1
+Your approval puts my mind at ease, {055b}. Please make ready for the transport at once.
+
+@31.12.2
+Your approval puts my mind at ease, {055b}. Please have {0561} make ready for the transport at once.
+
+@31.13.0
+If you oppose it, {055b}, there is no help for it. Let us call it off!
+
+@31.13.1
+Understood. As you say, {055b}, let us leave it there this time!
+
+@31.14.0
+Is that so? Then leave this to me!
+
+@31.14.2
+Then please make ready for the transport at once.
+
+@31.14.3
+Is that so? Then I shall give {0561} the order, as planned!
+
+@31.14.4
+There seems to be no objection. Then I shall order {0561} to transport at once.
+
+@31.15.0
+{055b}, please let me transport {01d7:00000000} to {0120:"N"}.
+
+@31.15.1
+{055b}, {0120:"N"} seems to be short of {01d7:00000000}.
+
+@31.15.2
+I would like to take it there. What do you say?
+
+@31.15.3
+{055b}, I plan to transport {01d7:00000000} to {0120:"N"}.
+
+@31.15.4
+Will you permit it?
+
+@31.15.5
+{055b}, could you transport {01d7:00000000} to {0120:"N"}?
+
+@31.15.6
+{055b}, {0120:"N"} seems to lack {01d7:00000000}.
+
+@31.15.7
+How about taking it there yourself, {055b}?
+
+@31.15.9
+I think only you can get it there, {055b}.
+
+@31.15.11
+How about ordering {0561} to take it?
+
+@31.15.13
+I think only {0561} can get it there.
+
+@31.16.0
+Very well. Leave this to me!
+
+@31.16.1
+A fine plan. Please send the supplies at once!
+
+@31.16.2
+Splendid. I leave it all to you, {055b}!
+
+@31.16.3
+Granted. I await your good news.
+
+@31.16.4
+Splendid. I order you to transport at once.
+
+@31.16.5
+Splendid! I shall order {0561} to transport at once.
+
+@31.16.6
+Understood. I shall order {0561} to transport at once.
+
+@31.16.7
+A fine plan. {0561} will deliver it safely.
+
+@31.17.0
+There are other things that must be done. I cannot agree to this.
+
+@31.17.1
+I have no interest in it. Another time.
+
+@31.17.2
+There is no need for that.
+
+@31.17.3
+I have other plans. I cannot agree to this proposal.
+
+@31.18.0
+{055b}, {0120:"N"} seems to be short of supplies.
+
+@31.18.1
+In view of my past service, will you agree to a transport to {0120:"N"}?
+
+@31.18.2
+{055b}, I have an earnest request.
+
+@31.18.3
+Will you put me in charge of the transport to {0120:"N"}?
+
+@31.19.0
+Since you go so far, I agree. I look forward to good news.
+
+@31.19.1
+If it is your earnest wish, I cannot ignore it. I agree.
+
+@31.20.0
+{055b}, {0561} proposes a transport to {0120:"N"}.
+
+@31.20.1
+What do you think?
+
+@31.21.0
+Quite right. Then let us send {0561} this time. It is sure to succeed.
+
+@31.22.0
+You, {055b}, can deliver it safely to {0120:"N"}.
+
+@31.22.1
+For you, {055b}, a transport to {0120:"N"} is no trouble at all.
+
+@31.23.0
+Reaching {0120:"N"} safely would be hard even for you, {055b}!
+
+@31.23.1
+It is sure to fail. Better to find another way!
+
+@31.23.2
+As things stand, this task is sure to be difficult.
+
+@31.25.0
+{055b}, I wish to transport supplies from {011f:"N"} to {0120:"N"}.
+
+@31.25.1
+Will you help me?
+
+@31.25.2
+{055b}, {0120:"N"} seems short of supplies.
+
+@31.25.3
+Could you take them there yourself?
+
+@31.26.0
+Lord {00df:"N"},{R}accept the transport to {0120:"N"}?
+
+@31.27.0
+Understood. I will not fail.
+
+@31.27.1
+A fine chance to show my worth. I shall see to it at once.
+
+@31.27.2
+Gladly. Please await good news.
+
+@31.27.3
+Understood. I shall repay you with success.
+
+@31.28.0
+I am not confident of success. Please order someone else.
+
+@31.28.1
+There is surely someone better suited than I. Please order someone else.
+
+@31.28.2
+The duty is too heavy for me. Please allow me to decline.
+
+@31.28.3
+I have other plans. Allow me to decline this time.
+
+@31.28.4
+I am not confident of success. I cannot obey.
+
+@31.28.7
+I too have other plans. Please allow me to decline this time.
+
+@31.29.0
+What a pity.
+
+@31.29.1
+No help for it. Let us find another way!
+
+@31.29.2
+Is that so? Then it cannot be helped.
+
+@31.30.0
+{055b}, {0120:"N"} is short of {01d7:00000000}.
+
+@31.30.1
+{055b}, I wish to supply {0120:"N"} with {01d7:00000000}.
+
+@31.30.2
+Could you transport it from {011f:"N"} yourself, {055b}?
+
+@31.30.3
+Could you order {0561} to transport it from {011f:"N"}?
+
+@31.31.0
+The supplies seem to have reached {0120:"N"} safely.
+
+@31.32.0
+Because of the {01d7:00000000}, some supplies seem damaged!
+
+@31.33.0
+Because of the {01d7:00000000}, all the supplies were lost!!
+
+@31.34.0
+Bandits attacked and plundered some of the supplies!
+
+@31.35.0
+Bandits attacked and plundered all the supplies!
+
+@31.36.0
+Some of the supplies seem to have been robbed by brigands!
+
+@31.37.0
+All the supplies were robbed by brigands!
+
+@31.38.0
+{055b}, the supplies have been delivered as ordered.
+
+@31.38.1
+{055b}, I have brought supplies from {011f:"N"}.
+
+@31.38.2
+{055b}, by order of {0561}, I have brought supplies from {011f:"N"}.
+
+@31.39.0
+Hmm, could I have chosen the wrong person...
+
+@31.39.1
+Hmm, my judgment was too naive...
+
+@31.39.2
+{055b}, how do you mean to answer for this?
+
+@31.39.3
+{055b}, you will make good this loss one way or another. Understood?
+
+@31.39.4
+Hmm, could I have picked the wrong person...
+
+@31.39.5
+Hmm, my judgment was far too naive...
+
+@31.39.8
+That was a blunder. I made too light of the transport...
+
+@31.39.9
+Hmm, my judgment seems to have been rash.
+
+@31.39.10
+{055b}, from now on think carefully before you propose.
+
+@31.39.11
+{055b}, I hope you will learn from this failure.
+
+@31.40.0
+Transport {01d7:00000000} from {011f:"N"} to {0120:"N"}.
+

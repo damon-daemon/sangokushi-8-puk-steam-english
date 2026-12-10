@@ -1,0 +1,204 @@
+@166.0.0
+I hear you have a new proposal today. Speak freely.
+
+@166.0.1
+Yes. {00d0:"N"} of {0090:"N"} is extending his power over our neighbors.
+
+@166.0.2
+We are on friendly terms, but there is a way to bind that tie more firmly.
+
+@166.0.3
+Oh? What way is that?
+
+@166.0.4
+My lord's sister Sun Shangxiang is in the bloom of youth, and often says she will wed none but a hero of the realm.
+
+@166.0.5
+So why not give your sister in marriage to {00d0:"N"}?
+
+@166.0.6
+If the match is made, {00d0:"N"} will become an ally we can rely on.
+
+@166.0.7
+{00ce:"N"},{R}marry Sun Shangxiang to {00d0:"N"}?{R}Marry her{R}Do not
+
+@166.0.8
+No, that will not do. Who knows how long our friendship with {00d0:"N"} will last?
+
+@166.0.9
+If war came with {00d0:"N"}, brother would be fighting sister. I will not do so foolish a thing.
+
+@166.0.10
+Ah, forgive me. It was a shallow thought.
+
+@166.0.11
+So the talk of a marriage between Sun Shangxiang and {00d0:"N"} came to an end.
+
+@166.0.12
+Hm, an excellent plan! I will speak with Mother at once.
+
+@166.0.13
+I am most fortunate that my lord accepts it!
+
+@166.0.14
+{00ce:"N"}, what is the matter?
+
+@166.0.15
+I was just about to go hunting! Please be brief!
+
+@166.0.16
+Do not be so willful. Listen well: I have come today to speak of your marriage.
+
+@166.0.17
+What!? All of a sudden...
+
+@166.0.18
+Is this not rather sudden? Who is the man?
+
+@166.0.19
+Lord {00d1:"N"} of {0091:"N"}.
+
+@166.0.20
+What? You would use your own sister as a tool of politics?
+
+@166.0.21
+Do you not always say, Shangxiang, that you will wed none but a hero?
+
+@166.0.22
+As for Lord {00d1:"N"}, his power and his fame speak for themselves.
+
+@166.0.23
+Then let me meet this Lord {00d1:"N"}!
+
+@166.0.24
+I want to see for myself whether Lord {00d1:"N"} is worthy to be my husband.
+
+@166.0.25
+I too wish to see my son-in-law. {00ce:"N"}, bring Lord {00d1:"N"} to Ganlu Temple!
+
+@166.0.26
+As you wish. I will make ready at once.
+
+@166.0.27
+{00ce:"N"} at once sent an envoy to {00d1:"N"} and awaited the answer.
+
+@166.0.28
+{00d0:"N"}, an envoy from {00ce:"N"} has come.
+
+@166.0.29
+Oh, an envoy from {00ce:"N"}? What brings you here today?
+
+@166.0.30
+I have come about a marriage between our house of Sun and {00d0:"N"}.
+
+@166.0.31
+What? A marriage with me?
+
+@166.0.32
+Yes. My lord {00ce:"N"} has a sister in the bloom of youth, named Sun Shangxiang.
+
+@166.0.33
+She is as gifted as she is fair, and has always dreamed of wedding a hero of the realm.
+
+@166.0.34
+And none but {00d0:"N"} is a match for her. That is why I have come.
+
+@166.0.35
+If this match is made, the tie between our houses will be all the stronger. What do you say?
+
+@166.0.36
+{00d0:"N"},{R}take Sun Shangxiang as your wife?{R}Marry her{R}Refuse
+
+@166.0.37
+I gladly accept this marriage.
+
+@166.0.38
+Thank you! I can already see both our houses prosper.
+
+@166.0.39
+Then will you come with me to the house of Sun?
+
+@166.0.40
+Sun Shangxiang's mother, Lady Wu, is waiting for {00d0:"N"} at Ganlu Temple.
+
+@166.0.41
+Hm, I see. Then let us go at once!
+
+@166.0.42
+So {00d0:"N"} agreed to the match with Sun Shangxiang and set out for Ganlu Temple.
+
+@166.0.43
+{00ce:"N"} at once sent an envoy to {00d1:"N"} and awaited the answer.
+
+@166.0.44
+Before long word came that {00d1:"N"} agreed to the match. {00ce:"N"}, with mother and sister, awaited {00d1:"N"} at Ganlu Temple.
+
+@166.0.45
+No sooner had {00d1:"N"} reached Ganlu Temple than Sun Shangxiang demanded an archery match. Only then came the meeting with Lady Wu.
+
+@166.0.46
+Lady Wu, I am honored to meet you. I am {00d1:"N"}.
+
+@166.0.47
+My son-in-law, how good of you to come. I am sorry to have troubled you.
+
+@166.0.48
+My dear daughter is to be wed. As her mother I had to see my son-in-law, so I came.
+
+@166.0.49
+That is only natural. Then do you consent to my marriage with Sun Shangxiang?
+
+@166.0.50
+Yes. Now that I have seen you, my mind is at ease. My daughter will be happy!
+
+@166.0.51
+I am most grateful. I lost the archery match to Sun Shangxiang, so I was worried!
+
+@166.0.52
+Hee hee. {00d1:"N"}, you let me win just now, did you not? You missed the target on purpose.
+
+@166.0.53
+No, that is not so...
+
+@166.0.54
+Enough. I know the arts of war myself, and I can see through your tricks, {00d1:"N"}.
+
+@166.0.55
+So, from now on, will you protect me well with those hands?
+
+@166.0.56
+Of course! I will protect you with my life.
+
+@166.0.57
+Then I too swear it: from this day I will follow {00d1:"N"} all my life.
+
+@166.0.58
+Lord {00d1:"N"}, from this day our two houses are kin. May we be of one heart forever!
+
+@166.0.59
+Yes, I could ask for nothing better! Let us advance and retreat hand in hand!
+
+@166.0.60
+{00d1:"N"} took Sun Shangxiang as his wife.
+
+@166.0.61
+The Friendship between {00d1:"N"} and {00ce:"N"} rose by 20.
+
+@166.0.62
+The Fame of {00d1:"N"} and {00ce:"N"} rose by 500.
+
+@166.0.63
+It is a kind offer, but I have no mind to take a wife yet. Forgive me, I must decline.
+
+@166.0.64
+Please convey this to {00ce:"N"}.
+
+@166.0.65
+...Is that so? I had thought the tie between our houses would grow deeper. A great pity!
+
+@166.0.66
+So the match between {00d0:"N"} and Sun Shangxiang came to nothing, and a faint shadow fell over the two states...
+
+@166.0.67
+The Friendship between {00d0:"N"} and {00ce:"N"} fell by 5.
+

@@ -1,0 +1,132 @@
+@244.0.0
+The wandering army of {00ce:"N"}, afterwards
+
+@244.0.1
+The fate of the realm was settled. For {00ce:"N"} and his men, the days of fighting were over.
+
+@244.0.2
+{00cf:"N"} has united the whole land...
+
+@244.0.3
+I meant to wait for an opening... but it is too late now.
+
+@244.0.4
+Our army too can only disband.
+
+@244.0.5
+It is a pity, but it cannot be helped.
+
+@244.0.6
+It is a pity, but there is no other way.
+
+@244.0.7
+Take the path of retirement and live in peace.
+
+@244.0.8
+What will you do?
+
+@244.0.9
+I will go on serving you as I always have, {055b}.
+
+@244.0.10
+Even if I am the only one left, I will follow you to the end.
+
+@244.0.11
+Is that so? It may be harder than it is now. Do you not mind?
+
+@244.0.12
+What hardship is that...
+
+@244.0.13
+Even if I die, I will have no regrets.
+
+@244.0.14
+Even if I die, I will have no regrets.
+
+@244.0.15
+All the men under {00ce:"N"} showed their loyalty, and not one of them left {00ce:"N"}.
+
+@244.0.16
+Some days later, {00cf:"N"} suddenly appeared before {00ce:"N"}.
+
+@244.0.17
+{055b}, it has been a long time. Are you well?
+
+@244.0.18
+I had business nearby and thought I would look in on you.
+
+@244.0.19
+The unification of China is truly a cause for congratulation.
+
+@244.0.20
+And yet I have grown lonely. Those I can speak with heart to heart are fewer and fewer.
+
+@244.0.21
+These days my ministers do nothing but flatter me.
+
+@244.0.22
+I cannot bear it.
+
+@244.0.23
+It is very tiresome.
+
+@244.0.24
+Is that so? That must be lonely indeed.
+
+@244.0.25
+That they scheme against each other to keep their own places is understandable.
+
+@244.0.26
+No, I have no liking for such men.
+
+@244.0.27
+How I wish I had retainers at my side who dared to speak their minds, as in the old days...
+
+@244.0.28
+Well then, what do you mean to do from now on?
+
+@244.0.29
+I have not decided yet. Perhaps I will leave this place before long.
+
+@244.0.30
+Is that so... If it is possible, would you care to serve me?
+
+@244.0.31
+What do you say?
+
+@244.0.32
+I will not treat you poorly.
+
+@244.0.33
+I will not treat you poorly.
+
+@244.0.34
+... This is so sudden. Let me think it over.
+
+@244.0.35
+Let me think it over.
+
+@244.0.36
+Of course. It would be well to talk it over with your friends.
+
+@244.0.37
+At any time,
+
+@244.0.38
+you are welcome to visit.
+
+@244.0.39
+you are welcome to visit.
+
+@244.0.40
+I look forward to good news from you.
+
+@244.0.41
+{00ce:"N"} turned the words of {00cf:"N"} over and over, unsure whether to serve the state.
+
+@244.0.42
+That {00cf:"N"}, an Emperor, should come in person to persuade him -- what an effort that must have taken!
+
+@244.0.43
+{00ce:"N"} made up his mind. He at once called his men together and began to persuade them...
+

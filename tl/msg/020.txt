@@ -1,0 +1,252 @@
+@20.0.0
+Proposed by: {00de:"N"}{R}Move to: {0120:"N"}{R}Agent: {00df:"N"}{R}City: {011f:"N"}{R}Status: {00df:"MIBUN"}
+
+@20.1.0
+The move will relieve {0100:"N"} of the post of corps commander. Is that all right?
+
+@20.2.0
+The move will relieve {00f0:"N"} of the post of Prefect. Is that all right?
+
+@20.3.0
+The move will relieve {00df:"N"} of the post of {00df:"MIBUN"}. Is that all right?
+
+@20.4.0
+{055b}, will you allow me to take up a post in {0120:"N"}?
+
+@20.4.1
+{055b}, please let me take up a post in {0120:"N"}!
+
+@20.4.2
+{055b}, why not leave {011e:"N"} to someone else and move to {0120:"N"}?
+
+@20.4.3
+{055b}, how about moving to {0120:"N"}?
+
+@20.4.4
+{055b}, governing {0120:"N"} needs your help. How about moving there?
+
+@20.4.5
+{055b}, how about ordering {0561} to take up a post in {0120:"N"}?
+
+@20.4.6
+{055b}, {0561} is sure to do well in {0120:"N"}.
+
+@20.4.7
+{055b}, {0561} is needed to govern {0120:"N"}. How about ordering the transfer?
+
+@20.4.8
+{055b}, please allow me to take up a post in {0120:"N"}.
+
+@20.4.9
+{055b}, please order me to take up a post in {0120:"N"}.
+
+@20.4.10
+{055b}, why not leave {011e:"N"} to us and move to {0120:"N"}?
+
+@20.4.11
+{055b}, how about moving to {0120:"N"}?
+
+@20.4.12
+{055b}, governing {0120:"N"} needs your help. How about moving there?
+
+@20.4.13
+{055b}, how about ordering {0561} to take up a post in {0120:"N"}?
+
+@20.4.14
+{055b}, {0561} is sure to do well in {0120:"N"}.
+
+@20.4.15
+{055b}, {0561} is needed to govern {0120:"N"}. How about ordering the move?
+
+@20.5.0
+Very well. I will take your advice.
+
+@20.5.1
+A fine idea. I will move to {0120:"N"} at once.
+
+@20.5.2
+A fine idea. I will move to {0120:"N"} at once.
+
+@20.5.3
+Very well. I approve the move.
+
+@20.5.4
+You have my leave. I expect good work from you in {0120:"N"}.
+
+@20.5.5
+Yes. Take up the post at once.
+
+@20.5.6
+Understood. I will take your advice.
+
+@20.5.7
+Understood. I will order the transfer to {0120:"N"} at once.
+
+@20.5.8
+A fine idea. I will move to {0120:"N"} right away.
+
+@20.6.0
+That does not interest me much. Another time, perhaps!
+
+@20.6.1
+There is no need for that at present.
+
+@20.6.2
+I have other plans. I cannot agree to that proposal.
+
+@20.7.0
+{055b}, please reconsider.
+
+@20.7.1
+Set aside my past record and allow me to take up a post in {0120:"N"}.
+
+@20.7.2
+{055b}, I have a request.
+
+@20.7.3
+Will you allow me to take up a post in {0120:"N"}?
+
+@20.8.0
+Since you put it that way, I will allow it.
+
+@20.8.1
+Since you wish it so strongly, I can hardly refuse. I will allow it.
+
+@20.8.2
+Since you put it like that, I will allow it.
+
+@20.8.3
+Since you wish it so strongly, I can hardly refuse. I will allow it.
+
+@20.9.0
+Lord {010e:"N"}, will you take up a post in {0120:"N"}?
+
+@20.9.1
+Lord {010e:"N"}, will you allow {00df:"N"} to take up a post in {0120:"N"}?
+
+@20.9.2
+Lord {010e:"N"}, will you order {00df:"N"} to take up a post in {0120:"N"}?
+
+@20.10.0
+{055b}, {0120:"N"} needs your {01d8:e8030000}. Will you take up a post there?
+
+@20.10.1
+{055b}, could you take up a post in {0120:"N"}?
+
+@20.10.2
+{055b}, could you go to {0120:"N"}?
+
+@20.11.0
+{055b}, {0120:"N"} needs your {01d8:e8030000}. Will you take up a post there?
+
+@20.11.1
+{055b}, could you take up a post in {0120:"N"}?
+
+@20.11.2
+{055b}, could you go to {0120:"N"}?
+
+@20.12.0
+Lord {00df:"N"}, if you go to {0120:"N"}, you will be relieved of the post of {00df:"MIBUN"}. Do you understand?
+
+@20.13.0
+Lord {00df:"N"}, you are to take up a post in {0120:"N"}. Do you understand?
+
+@20.14.0
+Understood. I will gladly take up the post.
+
+@20.14.1
+I understand perfectly. I will set out at once.
+
+@20.14.2
+I understand perfectly. I will leave for {0120:"N"} at once.
+
+@20.15.0
+I understand perfectly. I will gladly take up the post.
+
+@20.15.1
+As you command! I will set out at once.
+
+@20.15.2
+I understand perfectly. I will leave for {0120:"N"} at once.
+
+@20.16.0
+I still have unfinished business in {011f:"N"}. Forgive me, I cannot obey.
+
+@20.16.1
+There are others better suited than I. Please appoint someone else!
+
+@20.16.2
+I can do more good in {011f:"N"}. Forgive me, I cannot obey.
+
+@20.16.3
+Even in {0120:"N"} there would be no work for me. Please appoint someone else!
+
+@20.16.4
+I still have unfinished business in {011f:"N"}. Forgive me, I cannot obey.
+
+@20.16.5
+There are others better suited than I. Please appoint someone else!
+
+@20.16.6
+I can do more good in {011f:"N"}, so forgive me, I cannot obey.
+
+@20.16.7
+Even in {0120:"N"} there would be no work for me. Forgive me, I must decline.
+
+@20.17.0
+I still have unfinished business in {011f:"N"}. Forgive me, I cannot obey.
+
+@20.17.1
+There are others better suited than I. Appoint someone else!
+
+@20.17.2
+I can do more good in {011f:"N"}, so forgive me, I cannot obey.
+
+@20.17.3
+Even in {0120:"N"} there would be no work for me. Please appoint someone else!
+
+@20.17.4
+I still have unfinished business in {011f:"N"}. Forgive me, I cannot obey.
+
+@20.17.5
+There are others better suited than I. Please appoint someone else!
+
+@20.17.6
+I can do more good in {011f:"N"}, so forgive me, I cannot obey.
+
+@20.17.7
+Even in {0120:"N"} there would be no work for me, so I decline.
+
+@20.18.0
+That is a great pity.
+
+@20.18.1
+It cannot be helped. I will have to think of something else.
+
+@20.18.2
+If that is so, it cannot be helped.
+
+@20.19.0
+That is a great pity.
+
+@20.19.1
+It cannot be helped. Let us find another way!
+
+@20.19.2
+If that is so, it cannot be helped.
+
+@20.20.0
+The following officers moved to {0120:"N"}.{R}{01d7:00000000}
+
+@20.21.0
+{00f0:"N"}'s Status became Officer.
+
+@20.22.0
+{00df:"N"} was appointed the new Prefect of {0120:"N"}.
+
+@20.23.0
+{00df:"N"} was appointed the new Tactician of {0120:"N"}.
+
+@20.24.0
+{00df:"N"}'s Status became {00df:"MIBUN"}.
+

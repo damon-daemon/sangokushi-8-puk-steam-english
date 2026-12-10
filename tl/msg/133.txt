@@ -1,0 +1,72 @@
+@133.0.0
+{055b}, today I have something to put to you on behalf of the other ministers.
+
+@133.0.1
+{055b}, today I have something to put to you on behalf of the other ministers.
+
+@133.0.2
+{00ce:"N"}, today I have something to report on behalf of the other ministers.
+
+@133.0.3
+Lord {055b}, today I have something to report on behalf of the other ministers.
+
+@133.0.4
+So solemn! What is the matter?
+
+@133.0.5
+The might and virtue of {00ce:"N"} resound through all the land, and the wars of the state are nearing their end.
+
+@133.0.6
+Of all subjects past and present, none has achieved such great deeds as Lord {00ce:"N"}.
+
+@133.0.7
+As the land stands today, it is time for {00ce:"N"} to take the imperial throne and show the land the just cause.
+
+@133.0.8
+Your might and virtue, {055b}, resound through all the land, and the wars of the state are nearing their end.
+
+@133.0.9
+Of all subjects past and present, none has achieved such great deeds as you, {055b}.
+
+@133.0.10
+As the land stands today, {055b}, it is time for you to take the imperial throne and show the land the just cause.
+
+@133.0.11
+What? I am to become Emperor?
+
+@133.0.12
+I am sure His Majesty will approve as well.
+
+@133.0.13
+Please found a new imperial line, my lord, restore order to the state and set the people's hearts at ease!
+
+@133.0.14
+I am sure His Majesty will consent as well.
+
+@133.0.15
+Please found a new imperial line, my lord, restore order to the state and set the people's hearts at ease!
+
+@133.0.16
+I am sure His Majesty will consent as well.
+
+@133.0.17
+Please found a new imperial line, my lord, restore order to the state and set the people's hearts at ease!
+
+@133.0.18
+...Good. For the great work of uniting the land, I accept!
+
+@133.0.19
+Once we have His Majesty's consent, let the enthronement be held at once!
+
+@133.0.20
+In Month {01dd} of {01dc}, {01d7:01000000} {00ce:"N"} took the throne and became Emperor.
+
+@133.0.21
+{00ce:"N"} named the dynasty "{01d7:02000000}".
+
+@133.0.22
+{00ce:"N"} obtained the Imperial Seal.
+
+@133.0.23
+{00ce:"N"}'s Fame rose by 2000.
+

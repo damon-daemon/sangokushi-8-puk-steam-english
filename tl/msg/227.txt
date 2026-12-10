@@ -1,0 +1,93 @@
+@227.0.1
+Now that the land is unified, I have weighed your merits and will grant you a fitting post.
+
+@227.0.2
+{055b}, I appoint you master of arms. Train the soldiers.
+
+@227.0.3
+Yes! As you command.
+
+@227.0.4
+Our state is unified, but it does not yet stand firm.
+
+@227.0.5
+Invasion from outside or revolt within may come at any time.
+
+@227.0.6
+Do not forget how important your task is.
+
+@227.0.7
+Yes! I will train the strongest corps there is.
+
+@227.0.8
+Good, that sets my mind at ease. I await good news from you.
+
+@227.0.9
+That is the end of today's drill.
+
+@227.0.10
+Does anyone have a question?
+
+@227.0.11
+May I say a word?
+
+@227.0.12
+You may. Let us hear it.
+
+@227.0.13
+No one is foolish enough to make an enemy of our state any more.
+
+@227.0.14
+Why must we still drill?
+
+@227.0.15
+There is sense in what you say.
+
+@227.0.16
+But think: when people live in plenty and grow easy in peace, they give no thought to fighting.
+
+@227.0.17
+When that day comes, this land will be the best of targets for enemies abroad.
+
+@227.0.18
+No country can invade our mighty China!
+
+@227.0.19
+Then let us recall the states that ours once destroyed.
+
+@227.0.20
+However strong a state may be, it cannot survive on wealth alone.
+
+@227.0.22
+A strong army is a threat to the countries around us and to rebels alike.
+
+@227.0.23
+If we drill in time of peace, we give the enemy no opening.
+
+@227.0.24
+I am ashamed. From now on I will strive hard for the state.
+
+@227.0.25
+Mm. That is all for today. Dismissed.
+
+@227.0.26
+Go back to your quarters and await orders.
+
+@227.0.28
+{00ce:"N"}, I did not expect the chance to march to come so soon.
+
+@227.0.29
+This is when our daily drill proves its worth.
+
+@227.0.30
+Do as you do in drill, and there is nothing to fear.
+
+@227.0.31
+Put down the rebels in the city at once!
+
+@227.0.33
+The soldiers trained by {00ce:"N"} put down revolts everywhere, and the name of {00ce:"N"} spread through the land.
+
+@227.0.34
+{00ce:"N"} taught not only arms and the art of war but a way of thinking, and is remembered as a great master of arms.
+

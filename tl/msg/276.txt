@@ -1,0 +1,1242 @@
+@276.0.0
+Found by {00df:"N"} in {0120:"N"}; entered {010f:"N"}'s service.
+
+@276.1.0
+Persuaded by {00df:"N"}, left {0110:"N"} and entered {010f:"N"}'s service.
+
+@276.2.0
+Hired {00e0:"N"} of {0120:"N"}.
+
+@276.3.0
+Lured {00e0:"N"} away from {0110:"N"}; hire succeeded.
+
+@276.4.0
+Found {00e0:"N"} in {0120:"N"}; hire succeeded.
+
+@276.5.0
+Recommended by {00df:"N"}; entered {010f:"N"}'s service.
+
+@276.6.0
+Recommended {00e0:"N"} to {010f:"N"}; hire succeeded.
+
+@276.7.0
+Persuaded by {00e0:"N"}, left {010f:"N"} to serve {0110:"N"}.
+
+@276.8.0
+Persuaded by {00e0:"N"}, entered {0110:"N"}'s service.
+
+@276.9.0
+Asked to serve {0110:"N"} in {011f:"N"}, but was refused.
+
+@276.10.0
+Entered {0110:"N"}'s service in {011f:"N"}.
+
+@276.11.0
+Relieved as Prefect because of the move.
+
+@276.12.0
+Moved from {011f:"N"} to {0120:"N"}.
+
+@276.14.0
+On {00e0:"N"}'s proposal, {00e1:"N"} agreed to rebel as a turncoat.
+
+@276.15.0
+{00e0:"N"}, serving {0110:"N"}, agreed to rebel as a turncoat.
+
+@276.16.0
+Agreed to act as turncoat for {00e0:"N"}, who serves {0110:"N"}.
+
+@276.17.0
+Searched {011f:"N"} and found {00e0:"N"}.
+
+@276.18.0
+Raised the flag of revolt against {0110:"N"} and went over to {010f:"N"}. {0121:"N"} came under {010f:"N"}'s rule.
+
+@276.19.0
+Fled from {0120:"N"} to {0121:"N"}.
+
+@276.20.0
+Joined {00e0:"N"}'s revolt and stayed in {0121:"N"}.
+
+@276.21.0
+{00e1:"N"}, Prefect of {0121:"N"}, went over to {010f:"N"}.
+
+@276.22.0
+{00df:"N"} raised an army in {0120:"N"}.
+
+@276.23.0
+Raised an army in {0120:"N"}.
+
+@276.24.0
+{00df:"N"}, Prefect of {011f:"N"}, rebelled and founded a new force.
+
+@276.25.0
+Rebelled against {010f:"N"} in {011f:"N"} and founded a new force.
+
+@276.26.0
+{00df:"N"}, Prefect of {011f:"N"}, rebelled against {010f:"N"} and founded a new force.
+
+@276.27.0
+Fled from {011f:"N"} to {0120:"N"}.
+
+@276.28.0
+Followed {00df:"N"} into independence and stayed in {0120:"N"}.
+
+@276.29.0
+Invited by the newly independent {00df:"N"}, but refused.
+
+@276.30.0
+Accepted the invitation of the newly independent {00df:"N"} and became a retainer.
+
+@276.31.0
+{00df:"N"} rebelled in {011f:"N"}, but was put down and sentenced to death.
+
+@276.32.0
+{00df:"N"} rebelled in {011f:"N"}, but was put down and fled.
+
+@276.33.0
+{00df:"N"} rebelled. {00e0:"N"} failed to put it down and was executed at the age of {01d7:00000000}.
+
+@276.34.0
+{00df:"N"} rebelled. {00e0:"N"} was executed.
+
+@276.35.0
+{00df:"N"} rebelled in {011f:"N"} and founded a new force.
+
+@276.36.0
+Rebelled in {011f:"N"}, executed {00e0:"N"} and founded a new force.
+
+@276.37.0
+Rebelled in {011f:"N"} and founded a new force.
+
+@276.38.0
+Rebelled in {011f:"N"}, but failed and was sentenced to death at the age of {01d7:00000000}.
+
+@276.39.0
+Rebelled in {011f:"N"}, but failed and fled.
+
+@276.41.0
+{00df:"N"} rebelled in {011f:"N"}, overthrew {00e0:"N"} and founded a new force.
+
+@276.42.0
+Joined the suppression force in {011f:"N"} and put down {00df:"N"}'s rebellion.
+
+@276.43.0
+Joined the suppression force, but failed to put down {00df:"N"}'s rebellion; abandoned {011f:"N"} and fled to {0121:"N"}.
+
+@276.44.0
+Joined the suppression force, but failed to put down {00df:"N"}'s rebellion.
+
+@276.45.0
+Joined the suppression force, but failed to put down {00df:"N"}'s rebellion and resigned.
+
+@276.46.0
+Joined {00df:"N"}'s rebellion in {011f:"N"}, but it failed.
+
+@276.47.0
+Joined {00df:"N"}'s rebellion in {011f:"N"} and contributed greatly to its success.
+
+@276.48.0
+Appointed Tactician by {00df:"N"}.
+
+@276.49.0
+Relieved as Tactician by {00df:"N"}.
+
+@276.50.0
+Relieved as corps commander by {00df:"N"}.
+
+@276.51.0
+Appointed Prefect of {0120:"N"} by {00df:"N"}.
+
+@276.52.0
+Relieved as Prefect of {0120:"N"} by {00df:"N"}.
+
+@276.53.0
+Failed to assassinate {00e0:"N"} and fled.
+
+@276.54.0
+Failed to assassinate {00e0:"N"}.
+
+@276.55.0
+Assassinated {00e0:"N"}.
+
+@276.56.0
+Resigned.
+
+@276.57.0
+Dismissed by {00df:"N"}; became a Ronin.
+
+@276.58.0
+Went to {00e0:"N"} as a goodwill envoy.
+
+@276.59.0
+{010f:"N"} allied with {00e0:"N"}.
+
+@276.60.0
+The alliance between {010f:"N"} and {00e0:"N"} expired.
+
+@276.61.0
+{00e0:"N"} agreed to {010f:"N"}'s proposal of a Coalition against {014e:"N"}.
+
+@276.62.0
+{00e0:"N"} refused {010f:"N"}'s proposal of a Coalition against {014e:"N"}.
+
+@276.63.0
+{010f:"N"} proposed a Coalition against {014e:"N"} to {00e0:"N"}, who agreed.
+
+@276.64.0
+{010f:"N"} proposed a Coalition against {014e:"N"} to {00e0:"N"}, but was refused.
+
+@276.65.0
+{00e0:"N"} refused the request of {010e:"N"}'s army for coalition troops and left the coalition.
+
+@276.66.0
+{01d7:00000000} answered {00e0:"N"}'s request for coalition troops and won.
+
+@276.67.0
+{01d7:00000000} answered {00e0:"N"}'s request for coalition troops, but fought poorly and lost.
+
+@276.68.0
+{0110:"N"} defeated {00e1:"N"}'s army with the coalition army's help.
+
+@276.69.0
+{0110:"N"} fought alongside the coalition army, but lost to {00e1:"N"}'s army.
+
+@276.70.0
+{010f:"N"} unilaterally broke the alliance with {00e0:"N"}.
+
+@276.71.0
+{00e0:"N"}'s alliance was unilaterally broken by {010f:"N"}.
+
+@276.72.0
+{010f:"N"} subdued {00e0:"N"}.
+
+@276.73.0
+{00e0:"N"} surrendered to {010f:"N"}.
+
+@276.74.0
+{00e0:"N"} accepted {010f:"N"}'s demand to surrender.
+
+@276.75.0
+Went as envoy to demand surrender and won {00e0:"N"}'s consent.
+
+@276.76.0
+Became {010f:"N"}'s turncoat and turned on {0110:"N"} on the battlefield.
+
+@276.77.0
+Fought in the Battle of {01d7:00000000}, {00e0:"N"}'s army against {00e1:"N"}'s army.
+
+@276.78.0
+Fought in the siege of {011f:"N"}, held by {00e1:"N"}'s army.
+
+@276.79.0
+Fought in the Battle of {01d7:00000000}, {00e1:"N"}'s army against {00e0:"N"}'s army.
+
+@276.80.0
+Fought in the defense of {011f:"N"} against {00e0:"N"}'s army.
+
+@276.81.0
+Served as Adviser in the Battle of {01d7:00000000}, {00e0:"N"}'s army against {00e1:"N"}'s army.
+
+@276.82.0
+Served as Adviser in the siege of {011f:"N"}, held by {00e1:"N"}'s army.
+
+@276.83.0
+Served as Adviser in the Battle of {01d7:00000000}, {00e1:"N"}'s army against {00e0:"N"}'s army.
+
+@276.84.0
+Served as Adviser in the defense of {011f:"N"} against {00e0:"N"}'s army.
+
+@276.85.0
+Led {00e0:"N"}'s army as Commander in the Battle of {01d7:00000000} against {00e1:"N"}'s army.
+
+@276.86.0
+Led as Commander the siege of {011f:"N"}, held by {00e1:"N"}'s army.
+
+@276.87.0
+Led as Commander in the Battle of {01d7:00000000}, {00e1:"N"}'s army against {00e0:"N"}'s army.
+
+@276.88.0
+Led as Commander the defense of {011f:"N"} against {00e0:"N"}'s army.
+
+@276.89.0
+As reinforcements for {00e0:"N"}'s army, fought in the Battle of {01d7:00000000} against {00e1:"N"}'s army.
+
+@276.90.0
+As reinforcements for {00e0:"N"}'s army, fought in the siege of {011f:"N"}, held by {00e1:"N"}'s army.
+
+@276.91.0
+As reinforcements for {00e0:"N"}'s army, fought in the Battle of {01d7:00000000} against {00e0:"N"}'s army.
+
+@276.92.0
+As reinforcements for {00e0:"N"}'s army, fought in the defense of {011f:"N"} against {00e0:"N"}'s army.
+
+@276.93.0
+Defeated {01d7:01000000}'s unit.
+
+@276.94.0
+Defeated the unit of the enemy Adviser {01d7:01000000}.
+
+@276.95.0
+Defeated the unit of the enemy Commander {01d7:01000000}.
+
+@276.96.0
+Won a duel against {01d7:01000000}.
+
+@276.97.0
+Lost a duel against {01d7:00000000}.
+
+@276.98.0
+{00e0:"N"}'s army beat {00e1:"N"}'s army in battle and occupied {011f:"N"}.
+
+@276.99.0
+{00e0:"N"}'s army lost its battle against {00e1:"N"}'s army.
+
+@276.100.0
+{00e1:"N"}'s army won its battle against {00e0:"N"}'s army.
+
+@276.101.0
+{00e1:"N"} lost the battle against {00e0:"N"}'s army, and {011f:"N"} fell.
+
+@276.102.0
+Commended for the foremost merit in battle.
+
+@276.103.0
+Captured by {00e0:"N"}'s army, later released.
+
+@276.104.0
+Captured by {00e0:"N"}'s army and executed at the age of {01d7:00000000}.
+
+@276.105.0
+Captured by {00e0:"N"}'s army, but taken in as a retainer.
+
+@276.106.0
+{011f:"N"} was attacked by {00e1:"N"}'s army and abandoned.
+
+@276.107.0
+Marched on {011f:"N"}; {00e1:"N"} abandoned it and it fell without a fight.
+
+@276.108.0
+{00e0:"N"}'s army occupied {011f:"N"}.
+
+@276.109.0
+{00e0:"N"}'s {011f:"N"} was occupied by {00e1:"N"}'s army.
+
+@276.110.0
+{0118:"N"} refused {0112:"N"}'s request for reinforcements.
+
+@276.111.0
+{0119:"N"} refused {0113:"N"}'s request for reinforcements.
+
+@276.112.0
+{00e1:"N"}'s army was attacked by {00e0:"N"}'s army and lost {011f:"N"}.
+
+@276.113.0
+{00e1:"N"}'s army repelled the attack of {00e0:"N"}'s army on {011f:"N"}.
+
+@276.114.0
+{01d7:00000000}'s force vanished from the land.
+
+@276.115.0
+{00df:"N"} (styled {00df:"AZANA"}) was born.
+
+@276.116.0
+{00df:"N"} was born.
+
+@276.117.0
+{01d7:01000000}'s {01d7:00000000}, based in {011f:"N"}.
+
+@276.118.0
+{01d7:00000000}, based in {011f:"N"}.
+
+@276.119.0
+A Ruler appointed by {01d7:00000000}, based in {011f:"N"}.
+
+@276.120.0
+A Ruler based in {011f:"N"}.
+
+@276.121.0
+Tactician under {010f:"N"} in {011f:"N"}.
+
+@276.122.0
+Prefect of {011f:"N"} under {010f:"N"}.
+
+@276.123.0
+Corps commander under {010f:"N"} in {011f:"N"}.
+
+@276.124.0
+Officer under {010f:"N"} in {011f:"N"}.
+
+@276.125.0
+Ronin in {011f:"N"}.
+
+@276.126.0
+Went from retainer of {01d7:01000000} to retainer of {01d7:00000000}.
+
+@276.127.0
+Became a retainer of {01d7:00000000}.
+
+@276.128.0
+The land of {01d7:00000000} was struck by swarms of locusts.
+
+@276.130.0
+The land of {01d7:00000000} was ravaged by plague.
+
+@276.132.0
+The land of {01d7:00000000} was hit by a blizzard.
+
+@276.133.0
+The land of {01d7:00000000} was hit by a flood.
+
+@276.134.0
+The people of {01d7:00000000} revolted.
+
+@276.135.0
+{01d7:00000000} was hit by a typhoon.
+
+@276.136.0
+{01d7:00000000} had a bountiful harvest.
+
+@276.137.0
+Deeds recognized; appointed {01d7:00000000}.
+
+@276.138.0
+{00df:"N"}, son of {00e0:"N"}, came of age.
+
+@276.139.0
+{00df:"N"} died of illness in {011f:"N"}.
+
+@276.140.0
+{00e1:"N"} was executed by {00e0:"N"}.
+
+@276.141.0
+Obtained the Nine Bestowments.
+
+@276.142.0
+Lost the Nine Bestowments.
+
+@276.143.0
+Obtained the Imperial Seal.
+
+@276.144.0
+Lost the Imperial Seal.
+
+@276.145.0
+Obtained the Bronze Sparrow.
+
+@276.146.0
+Lost the Bronze Sparrow.
+
+@276.148.0
+{00e1:"N"}, based in {0121:"N"}, was executed by {00e0:"N"}.
+
+@276.149.0
+{00e0:"N"} succeeded {00e1:"N"}.
+
+@276.151.0
+{00df:"N"} named the state {01d7:04000000}.
+
+@276.152.0
+Unified the land.
+
+@276.153.0
+{00e0:"N"} unified the land.
+
+@276.154.0
+Died of illness in {011f:"N"} at the age of {01d7:00000000}.
+
+@276.155.0
+Executed by {00e0:"N"} at the age of {01d7:00000000}.
+
+@276.156.0
+Arranged to marry Diao Chan, Wang Yun's adopted daughter.
+
+@276.157.0
+Invited Dong Zhuo and gave him Diao Chan as a concubine.
+
+@276.158.0
+First saw Diao Chan at Wang Yun's banquet and took her as a concubine.
+
+@276.159.0
+Lured Dong Zhuo to the palace with a false abdication and slew him together with Lu Bu.
+
+@276.160.0
+Lured Dong Zhuo to the palace with a false abdication. Dong Zhuo was slain by Wang Yun and Lu Bu.
+
+@276.161.0
+Liu Bei visited Zhuge Liang's cottage with Guan Yu and Zhang Fei.
+
+@276.162.0
+Liu Bei visited the cottage of Zhuge Liang, the Sleeping Dragon, with Guan Yu and Zhang Fei.
+
+@276.163.0
+Liu Bei visited Zhuge Liang's cottage again, but he was away. Liu Bei left a letter with his brother Zhuge Jun.
+
+@276.164.0
+Liu Bei visited Zhuge Liang's cottage again, but he was away.
+
+@276.165.0
+Accepted the courtesy of three visits and left the cottage.
+
+@276.166.0
+On his third visit to Zhuge Liang's cottage, Liu Bei won the Sleeping Dragon at last.
+
+@276.167.0
+Learned from {00df:"N"} that Dilu is an ill-omened horse that harms its master.
+
+@276.168.0
+Told {00e0:"N"} that Dilu is an ill-omened horse that harms its master.
+
+@276.169.0
+{00df:"N"} taught {00e0:"N"} the importance of learning.
+
+@276.170.0
+{01d7:00000000}'s force was destroyed.
+
+@276.171.0
+{00e0:"N"} was assassinated by {00df:"N"}.
+
+@276.172.0
+Set the goal of becoming Prefect.
+
+@276.173.0
+Achieved the goal of becoming Prefect.
+
+@276.174.0
+Set the goal of becoming Tactician.
+
+@276.175.0
+Achieved the goal of becoming Tactician.
+
+@276.176.0
+Set the goal of becoming corps commander.
+
+@276.177.0
+Achieved the goal of becoming corps commander.
+
+@276.178.0
+Went to {0110:"N"} as envoy to ask for an alliance and won consent.
+
+@276.179.0
+{01d7:00000000} answered {00e0:"N"}'s request for reinforcements and won.
+
+@276.180.0
+{01d7:00000000} answered {00e0:"N"}'s request for reinforcements, but fought poorly and lost.
+
+@276.181.0
+{00e0:"N"} defeated {00e1:"N"}'s army with the reinforcements' help.
+
+@276.182.0
+{00e0:"N"} fought alongside the reinforcements, but lost to {00e1:"N"}'s army.
+
+@276.183.0
+As coalition troops of {00e0:"N"}'s army, fought in the Battle of {01d7:00000000} against {00e1:"N"}'s army.
+
+@276.184.0
+As coalition troops of {00e0:"N"}'s army, fought in the siege of {011f:"N"}, held by {00e1:"N"}'s army.
+
+@276.185.0
+Answered {00df:"N"}'s call in {011f:"N"} and joined the new force.
+
+@276.186.0
+Assassinated by {00df:"N"} at the age of {01d7:00000000}.
+
+@276.187.0
+Leader of a wandering army in {011f:"N"}.
+
+@276.188.0
+Comrade of {010f:"N"} in {011f:"N"}.
+
+@276.189.0
+{00df:"N"} took the title {01d7:04000000}.
+
+@276.190.0
+{00df:"N"} took the title Emperor of {01d7:04000000}.
+
+@276.191.0
+{00e0:"N"}'s army won its battle against {00e1:"N"}'s army.
+
+@276.192.0
+{01d7:00000000}, {01d7:01000000} and {01d7:02000000} became sworn brothers.
+
+@276.193.0
+{01d7:00000000}, {01d7:01000000}, {01d7:02000000} and {01d7:03000000} became sworn brothers.
+
+@276.194.0
+Corps {01d7:00000000} was disbanded.
+
+@276.195.0
+Appointed {00e1:"N"} commander of Corps {01d7:00000000}.
+
+@276.196.0
+Set the goal of hiring {00e0:"N"}.
+
+@276.197.0
+Achieved the goal of hiring {00e0:"N"}.
+
+@276.198.0
+Set the goal of founding a force.
+
+@276.199.0
+Achieved the goal of founding a force.
+
+@276.200.0
+Reconciled with sworn foe {00e0:"N"}.
+
+@276.201.0
+Found {00e0:"N"} in {011f:"N"}.
+
+@276.202.0
+Relieved as Tactician because of the move.
+
+@276.203.0
+Relieved as corps commander because of the move.
+
+@276.204.0
+A Coalition against {014e:"N"} was formed with {010e:"N"} as leader.
+
+@276.205.0
+Followed {00e0:"N"} and went over to {010f:"N"}.
+
+@276.206.0
+Failed to hire {00e0:"N"} within the time limit.
+
+@276.207.0
+Set the city policy of {0120:"N"} to War.
+
+@276.208.0
+The city policy of {0120:"N"} became War.
+
+@276.209.0
+Achieved the War goal.
+
+@276.210.0
+The target city came under our own force, so the city policy of {0120:"N"} became Delegate.
+
+@276.211.0
+The target city came under an allied force, so the city policy of {0120:"N"} became Delegate.
+
+@276.212.0
+The target city came under a coalition member, so the city policy of {0120:"N"} became Delegate.
+
+@276.213.0
+Set the city policy of {0120:"N"} to Domestic.
+
+@276.214.0
+The city policy of {0120:"N"} became Domestic.
+
+@276.215.0
+Achieved the Domestic goal of {0120:"N"}.
+
+@276.216.0
+Set the city policy of {0120:"N"} to Transport.
+
+@276.217.0
+The city policy of {0120:"N"} became Transport.
+
+@276.218.0
+Achieved the Transport goal of {0120:"N"}.
+
+@276.219.0
+Transport to the target city became impossible, so the city policy of {0120:"N"} became Delegate.
+
+@276.220.0
+Set the city policy of {0120:"N"} to Delegate.
+
+@276.221.0
+The city policy of {0120:"N"} became Delegate.
+
+@276.222.0
+Set the policy of Corps {01d7:00000000} to Conquer {015e:"N"}.
+
+@276.223.0
+The policy of Corps {01d7:00000000} became Conquer {015e:"N"}.
+
+@276.224.0
+Corps {01d7:00000000} achieved the goal Conquer {015e:"N"}.
+
+@276.225.0
+The target province was conquered, so the policy of Corps {01d7:00000000} became Delegate.
+
+@276.226.0
+The target province has a city that cannot be taken, so the policy of Corps {01d7:00000000} became Delegate.
+
+@276.227.0
+Set the policy of Corps {01d7:00000000} to Defeat {0110:"N"}.
+
+@276.228.0
+The policy of Corps {01d7:00000000} became Defeat {0110:"N"}.
+
+@276.229.0
+Corps {01d7:00000000} achieved the goal Defeat Force.
+
+@276.230.0
+The target force was destroyed, so the policy of Corps {01d7:00000000} became Delegate.
+
+@276.231.0
+Emperor Ling died; Emperor Shao took the throne.
+
+@276.232.0
+Dong Zhuo deposed Emperor Shao and enthroned Emperor Xian.
+
+@276.233.0
+Emperor Shao died; {01d7:00000000} enthroned Emperor Xian.
+
+@276.233.1
+Emperor Shao died; Emperor Xian took the throne.
+
+@276.234.0
+Cao Pi deposed Emperor Xian and made himself Emperor.
+
+@276.235.0
+The coalition led by {01d7:00000000} defeated {01d7:01000000}, celebrated its victory and disbanded.
+
+@276.236.0
+Joined the coalition army led by {0110:"N"}.
+
+@276.237.0
+Left the coalition army led by {0110:"N"}.
+
+@276.238.0
+Appointed Governor; became Governor of {01d7:01000000}.
+
+@276.239.0
+Accepted the rank of Duke and became {01d7:01000000}.
+
+@276.240.0
+{00df:"N"} accepted the Emperor's request for suppression.
+
+@276.240.1
+{00df:"N"} refused the Emperor's request for suppression.
+
+@276.241.0
+{00df:"N"} succeeded in having {00e0:"N"} elevated.
+
+@276.241.1
+{00df:"N"} succeeded in having {00e0:"N"} elevated; the Nine Bestowments were granted.
+
+@276.242.0
+{00df:"N"} vowed to restore the Han.
+
+@276.243.0
+{00df:"N"} claimed the title of Emperor on the grounds of holding the Imperial Seal.
+
+@276.244.0
+Accepted the rank of King and became {01d7:02000000}.
+
+@276.245.0
+{00df:"N"} became Emperor of the Han.
+
+@276.246.0
+{00df:"N"} received the abdication of the Han and became Emperor.
+
+@276.248.0
+{00df:"N"} took the title Governor of {01d7:01000000}.
+
+@276.249.0
+Took the title {01d7:01000000}.
+
+@276.250.0
+{00df:"N"} found the former Emperor in {011f:"N"} and took him into protection.
+
+@276.250.1
+Found the former Emperor in {011f:"N"} and killed him.
+
+@276.251.0
+Took the title {01d7:02000000}.
+
+@276.253.0
+{00df:"N"} became the new Han Emperor and restored the Han.
+
+@276.254.0
+{00df:"N"} became Emperor of {01d7:02000000}.
+
+@276.255.0
+{00df:"N"} took the title of Emperor.
+
+@276.256.0
+Presented 2000 gold to the Han Emperor.
+
+@276.257.0
+Heard the people's plea and granted 1000 gold.
+
+@276.258.0
+{00df:"N"} accepted the rank of Duke and became {01d7:04000000}.
+
+@276.259.0
+{00df:"N"} accepted the rank of King and became {01d7:04000000}.
+
+@276.260.0
+{00df:"N"} became Emperor of {01d7:04000000}.
+
+@276.261.0
+{00df:"N"} declared victory in the Battle of Guandu.
+
+@276.262.0
+{00df:"N"} declared victory in the Battle of Chibi.
+
+@276.263.0
+Liu Bei accepted the title King of Hanzhong.
+
+@276.264.0
+{00df:"N"}'s southern campaign succeeded.
+
+@276.265.0
+{00df:"N"} declared the intent to advance on the Central Plains.
+
+@276.266.0
+{00df:"N"}'s Northern Campaign succeeded.
+
+@276.267.0
+{00df:"N"} declared the intent to conquer Shu.
+
+@276.268.0
+{00df:"N"} found the Imperial Seal in Luoyang.
+
+@276.269.0
+Plotted with Wang Yun to slay Dong Zhuo and married Diao Chan.
+
+@276.270.0
+{00df:"N"} moved the capital to Xuchang.
+
+@276.271.0
+Cao Cao executed Dong Cheng.
+
+@276.272.0
+{00df:"N"} married Sun Shangxiang.
+
+@276.273.0
+Renamed Moling to Jianye.
+
+@276.274.0
+Gave {01d7:00000000}, {01d7:01000000}, {01d7:02000000}, {01d7:03000000} and {01d7:04000000} the title of Five Tiger Generals.
+
+@276.275.0
+{01d7:00000000}, {01d7:01000000}, {01d7:02000000}, {01d7:03000000} and {01d7:04000000} received the title of Five Tiger Generals from {00df:"N"}.
+
+@276.276.0
+An envoy from Wa in the east came to visit.
+
+@276.277.0
+The people of the north submitted to {00df:"N"} and presented mountain cavalry.
+
+@276.278.0
+The people of the south submitted to {00df:"N"} and presented Elephants.
+
+@276.279.0
+The people of the west submitted to {00df:"N"} and presented Tower Ships.
+
+@276.280.0
+Nanman merchants submitted to {00df:"N"} and presented Nanman troops.
+
+@276.281.0
+Lu Bu first saw Diao Chan at Wang Yun's house and married her.
+
+@276.282.0
+Dong Zhuo first saw Diao Chan at Wang Yun's banquet and took her as a concubine.
+
+@276.283.0
+Dong Zhuo and Lu Bu fell out over Diao Chan.
+
+@276.284.0
+Lu Bu married Diao Chan through Dong Zhuo's introduction.
+
+@276.285.0
+Da Qiao became the wife of {010f:"N"}, Xiao Qiao the wife of {00e0:"N"}.
+
+@276.286.0
+Guan Yu adopted Guan Ping as his son.
+
+@276.287.0
+Liu Bei adopted Liu Feng as his son.
+
+@276.288.0
+Cured of illness by Hua Tuo's treatment.
+
+@276.289.0
+Gained long life through the power of the Northern and Southern Dippers.
+
+@276.290.0
+Met Xu Shu, but failed to see his talent and parted.
+
+@276.291.0
+Met Xu Shu, saw his talent and hired him.
+
+@276.292.0
+Met Pang Tong, saw his talent and hired him.
+
+@276.293.0
+Recommended Zhuge Liang to Liu Bei.
+
+@276.294.0
+Recommended Zhuge Liang to Liu Bei, but Liu Bei refused.
+
+@276.295.0
+Refused Liu Bei's invitation.
+
+@276.296.0
+Despite three visits to the cottage, Liu Bei could not win the Sleeping Dragon.
+
+@276.297.0
+Betrayed and killed Ding Yuan; became a retainer of {010f:"N"}.
+
+@276.298.0
+Had an audience with the Emperor and received 2000 gold as a reward.
+
+@276.299.0
+Summoned Yu Ji and had him executed.
+
+@276.300.0
+Invited Yu Ji and was taught the skill "Astronomy".
+
+@276.301.0
+Studied together with {00e0:"N"} and gained knowledge.
+
+@276.302.0
+Praised by {010f:"N"} for feats of arms.
+
+@276.303.0
+Took the civil officials' advice and plundered; gained 5000 gold.
+
+@276.304.0
+Medicine sent by {00e0:"N"} healed the wound.
+
+@276.305.0
+On Sima Hui's advice, married {01d7:00000000}.
+
+@276.306.0
+Married {01d7:00000000}, daughter of a wealthy man.
+
+@276.307.0
+Married {01d7:00000000}, daughter of a noted scholar.
+
+@276.308.0
+Took {01d7:00000000} of the imperial family as spouse.
+
+@276.309.0
+With the help of wife {01d7:00000000}, learned the {01d7:02000000} "{01d7:01000000}".
+
+@276.310.0
+WAR rose thanks to the wife's encouragement.
+
+@276.311.0
+Learned the skill "{01d7:01000000}" from Zuo Ci.
+
+@276.312.0
+Zuo Ci visited {010f:"N"}.
+
+@276.313.0
+Zuo Ci visited {00df:"N"}.
+
+@276.315.0
+Accepted a merchant's bribe.
+
+@276.316.0
+Took {01d7:00000000} as spouse.
+
+@276.317.0
+On Guan Lu's advice, took {01d7:00000000} as spouse.
+
+@276.318.0
+Took as spouse {01d7:00000000}, met while driving off bandits.
+
+@276.319.0
+Became sworn brothers with {01d7:00000000}.
+
+@276.320.0
+Rose up in {011f:"N"} and founded a new force.
+
+@276.321.0
+{00df:"N"} rose up in {011f:"N"} and founded a new force.
+
+@276.322.0
+Formed Corps {01d7:00000000} and appointed {00e1:"N"} its commander.
+
+@276.323.0
+Appointed commander of the newly formed Corps {01d7:00000000}.
+
+@276.324.0
+{010f:"N"} formed Corps {01d7:00000000} and appointed {00e1:"N"} its commander.
+
+@276.325.0
+{010f:"N"} appointed {00e0:"N"} commander of Corps {01d7:00000000}.
+
+@276.326.0
+Appointed commander of Corps {01d7:00000000}.
+
+@276.327.0
+Disbanded Corps {01d7:00000000}.
+
+@276.328.0
+The target force became an ally, so the policy of Corps {01d7:00000000} became Delegate.
+
+@276.329.0
+The target force became a coalition member, so the policy of Corps {01d7:00000000} became Delegate.
+
+@276.330.0
+Set the policy of Corps {01d7:00000000} to Delegate.
+
+@276.331.0
+The policy of Corps {01d7:00000000} became Delegate.
+
+@276.332.0
+Left Cao Cao and went to Liu Bei.
+
+@276.333.0
+Bandits appeared in {01d7:00000000}.
+
+@276.334.0
+Abandoned the city and became a wandering army.
+
+@276.335.0
+Followed {00df:"N"} into the wandering army.
+
+@276.336.0
+{00df:"N"} abandoned the city and became a wandering army.
+
+@276.337.0
+Drove off bandits in {01d7:00000000}.
+
+@276.338.0
+{00e0:"N"}, Prefect of {0120:"N"}, surrendered to {010f:"N"}.
+
+@276.339.0
+Followed {00e0:"N"} and surrendered to {010f:"N"}.
+
+@276.340.0
+Followed {00e0:"N"} in surrender and stayed in {0121:"N"}.
+
+@276.341.0
+Accepted {010f:"N"}'s demand to surrender.
+
+@276.342.0
+Followed {00df:"N"} into independence and joined the new force.
+
+@276.343.0
+On {00e0:"N"}'s advice, married {01d7:00000000}.
+
+@276.344.0
+On {00e0:"N"}'s advice, took {01d7:00000000} as spouse.
+
+@276.345.0
+Son {01d7:00000000} was born in {011f:"N"}.
+
+@276.346.0
+Daughter {01d7:00000000} was born in {011f:"N"}.
+
+@276.347.0
+First saw Diao Chan at Wang Yun's house and married her.
+
+@276.348.0
+Refused the marriage with Diao Chan at Wang Yun's house.
+
+@276.349.0
+Lu Bu refused the marriage with Diao Chan at Wang Yun's house.
+
+@276.350.0
+Lu Bu and Diao Chan were betrothed.
+
+@276.351.0
+Married Diao Chan through Dong Zhuo's mediation.
+
+@276.352.0
+Arranged the marriage of Lu Bu and Diao Chan.
+
+@276.353.0
+Met Diao Chan at Dong Zhuo's residence.
+
+@276.354.0
+Fell out with Lu Bu over Diao Chan.
+
+@276.355.0
+Dong Zhuo was killed by Lu Bu and Wang Yun.
+
+@276.356.0
+Xu Shu recommended Zhuge Liang.
+
+@276.357.0
+Xu Shu recommended Zhuge Liang, but the offer was refused.
+
+@276.358.0
+Sima Hui recommended Zhuge Liang.
+
+@276.359.0
+Sima Hui recommended Zhuge Liang, but the offer was refused.
+
+@276.360.0
+Gave Red Hare and won Lu Bu as a retainer. Ding Yuan was killed by Lu Bu.
+
+@276.361.0
+Ding Yuan was betrayed and killed by Lu Bu.
+
+@276.362.0
+Learned the skill "{01d7:00000000}" during drill.
+
+@276.363.0
+Learned the skill "{01d7:00000000}" through training.
+
+@276.364.0
+After seeing {01d7:01000000}, learned the skill "{01d7:00000000}".
+
+@276.365.0
+Taught by {00e0:"N"}, learned the skill "{01d7:00000000}".
+
+@276.366.0
+Taught {00e0:"N"} the skill "{01d7:00000000}".
+
+@276.367.0
+Learned the Tactic "{01d7:00000000}" in battle.
+
+@276.368.0
+Taught by {00e0:"N"}, learned the Tactic "{01d7:00000000}".
+
+@276.369.0
+Taught {00e0:"N"} the Tactic "{01d7:00000000}".
+
+@276.370.0
+{00e0:"N"} attacked {011f:"N"}, but lost to {00e1:"N"}'s army.
+
+@276.371.0
+{011f:"N"} was attacked by {00e1:"N"}'s army, but drove it off.
+
+@276.372.0
+{00e0:"N"} attacked {011f:"N"} and won.
+
+@276.373.0
+{00e0:"N"} attacked {011f:"N"}, but failed.
+
+@276.374.0
+Gave half the troops to {00e1:"N"} and moved from {011f:"N"} to {0120:"N"}.
+
+@276.375.0
+Went home, thinking of two-month-old {01d7:00000000}.
+
+@276.376.0
+Spent time with 2-year-old {01d7:00000000}.
+
+@276.377.0
+Spent a happy family day in town with {01d7:03000000} {01d7:02000000} and {01d7:01000000} {01d7:00000000}.
+
+@276.378.0
+Kept {01d7:01000000} {01d7:00000000}, aged 4, company at play outside.
+
+@276.379.0
+Spent a happy time with {01d7:01000000} {01d7:00000000}, aged 5, who was playing with birds.
+
+@276.380.0
+Talked about horses with {01d7:00000000}, now 6.
+
+@276.381.0
+Taught {01d7:00000000}, now 7, about tea.
+
+@276.382.0
+{01d7:01000000} {01d7:00000000}, now 8, has reached the age of a faint first love for {01d7:02000000} next door.
+
+@276.383.0
+Taught {01d7:00000000} not to be so naughty; the family grew closer.
+
+@276.384.0
+With a shady merchant as the example, showed {01d7:01000000} {01d7:00000000} the right path in life.
+
+@276.385.0
+Talked with {01d7:01000000} {01d7:00000000} in front of a pine tree.
+
+@276.386.0
+Gazed at the night sky with {01d7:01000000} {01d7:00000000} and shared many thoughts.
+
+@276.387.0
+Spent time with {01d7:01000000} {01d7:00000000} in the study.
+
+@276.388.0
+Imagined the future of {01d7:03000000} {01d7:02000000} and {01d7:01000000} {01d7:00000000}.
+
+@276.389.0
+Sternly scolded {01d7:00000000} for mischief and set it right.
+
+@276.390.0
+{01d7:01000000} {01d7:00000000} vowed to pursue a great ambition.
+
+@276.391.0
+{01d7:01000000} {01d7:00000000} learned the {01d7:02000000} "{01d7:03000000}".
+
+@276.392.0
+Occupied a fort.
+
+@276.393.0
+Commended for results in {01d7:01000000}.
+
+@276.394.0
+Commended for results under the city policy.
+
+@276.395.0
+{01d7:00000000} succeeded; commended.
+
+@276.396.0
+Left the battlefield midway.
+
+@276.397.0
+Own unit was wiped out; withdrew from the battlefield.
+
+@276.398.0
+Executed sworn foe {00e1:"N"}.
+
+@276.399.0
+Nursed back to health by {01d7:00000000}.
+
+@276.400.0
+Gave {01d7:01000000} to {01d7:00000000}.
+
+@276.401.0
+Received the Seven Star Sword from {01d7:00000000}.
+
+@276.402.0
+Demoted by {01d7:00000000}.
+
+@276.403.0
+Fled from a duel with {00e0:"N"}.
+
+@276.404.0
+Dueled {00e0:"N"}, but {00e0:"N"} fled.
+
+@276.405.0
+Dueled {00e0:"N"}; no winner.
+
+@276.406.0
+Crossed blades with {01d7:01000000} {01d7:00000000} and won.
+
+@276.407.0
+Crossed blades with {01d7:01000000} {01d7:00000000} and lost.
+
+@276.408.0
+Crossed blades with {01d7:01000000} {01d7:00000000}; no winner.
+
+@276.409.0
+Appointed {00e1:"N"} Prefect of {0120:"N"}.
+
+@276.410.0
+Appointed {00e0:"N"} Tactician.
+
+@276.411.0
+{01d7:00000000}, ruled by {00df:"N"}, was struck by swarms of locusts.
+
+@276.412.0
+{01d7:00000000}, ruled by {00df:"N"}, was ravaged by plague.
+
+@276.413.0
+{01d7:00000000}, ruled by {00df:"N"}, was hit by a blizzard.
+
+@276.414.0
+{01d7:00000000}, ruled by {00df:"N"}, was hit by a flood.
+
+@276.415.0
+The people of {01d7:00000000}, ruled by {00df:"N"}, revolted.
+
+@276.416.0
+{01d7:00000000}, ruled by {00df:"N"}, was hit by a typhoon.
+
+@276.417.0
+{01d7:00000000}, ruled by {00df:"N"}, had a bountiful harvest.
+
+@276.418.0
+Bandits appeared in {01d7:00000000}, ruled by {00df:"N"}.
+

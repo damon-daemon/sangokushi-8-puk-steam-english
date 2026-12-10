@@ -1,0 +1,12 @@
+@143.0.0
+In Month {01dd} of {01dc}, {01d7:03000000} ceded the throne to {01d7:02000000}.
+
+@143.0.1
+{01d7:02000000} changed the name of the state to "{01d7:00000000}", and so the Han dynasty came to its end.
+
+@143.0.2
+In Month {01dd} of {01dc}, {01d7:02000000} took the throne as Emperor.
+
+@143.0.3
+{01d7:02000000} changed the name of the state to "{01d7:00000000}" and proclaimed a new dynasty.
+

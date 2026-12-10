@@ -1,0 +1,60 @@
+@170.0.0
+Cao Cao, this is grave!
+
+@170.0.1
+What is it?
+
+@170.0.2
+First look at this decree written in blood.
+
+@170.0.3
+Th-this is!? That Dong Cheng... A hateful deed!
+
+@170.0.4
+Cao Cao, to enter the palace without His Majesty's leave is an outrage!
+
+@170.0.5
+Silence, Dong Cheng. You call me a traitor? What raving nonsense!
+
+@170.0.6
+...What! There is no such thing!
+
+@170.0.7
+Have you not made a secret pact with Liu Bei and Ma Teng and plotted to strike me down?
+
+@170.0.8
+The blood decree with all your names has been found. Do not try to talk your way out!
+
+@170.0.9
+Oh no, how could this...?
+
+@170.0.10
+Your Majesty, surely the plot of Dong Cheng and the others was not ordered by you or by the Empress?
+
+@170.0.11
+I...
+
+@170.0.12
+Wait! All of it was my idea alone.
+
+@170.0.13
+His Majesty and the Empress had no part in it.
+
+@170.0.14
+Lord Dong Cheng...
+
+@170.0.15
+Very well. Since you say so, you shall bear the blame!
+
+@170.0.16
+Hear me, Dong Cheng: I will send men to hunt down Liu Bei and Ma Teng as well. Prepare yourself!
+
+@170.0.17
+Lord Liu Bei, Lord Ma Teng... Ah, forgive me...
+
+@170.0.18
+In Month {01dd} of {01dc}, the plot to overthrow Cao Cao, led by Dong Cheng, was exposed, and Cao Cao put Dong Cheng to death.
+
+@170.0.19
+The Friendship between Cao Cao and Liu Bei and between Cao Cao and Ma Teng fell by 30.
+

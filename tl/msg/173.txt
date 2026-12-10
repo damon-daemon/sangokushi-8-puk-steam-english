@@ -1,0 +1,72 @@
+@173.0.0
+Gentlemen, the Central Plains are now wholly in our hands.
+
+@173.0.1
+When we faced Yuan Shao's great host I was ready to stake everything, but all that is now past.
+
+@173.0.2
+The tide now runs our way. We have no reason to waste it.
+
+@173.0.3
+We must not ease the attack. We must press on in one stroke.
+
+@173.0.4
+The tide now runs our way. We have no reason to waste it.
+
+@173.0.5
+Ride this momentum: we must not ease the attack. We must press on in one stroke.
+
+@173.0.6
+Yes, I know. Put the army in order at once. The realm is within our grasp!
+
+@173.0.7
+In Month {01dd} of {01dc}, {00ce:"N"}, master of Jizhou, affirmed anew the will to unify the realm.
+
+@173.0.8
+The Fame of {00ce:"N"} and retainers rose.
+
+@173.0.9
+The Loyalty of {00ce:"N"}'s retainers rose.
+
+@173.0.10
+The Fame of {00ce:"N"} and retainers rose.
+
+@173.0.11
+Gentlemen, Cao Cao is beaten. Now is the perfect chance to take the Central Plains!
+
+@173.0.12
+To hold the Central Plains is to hold the realm. Our realm is close at hand!
+
+@173.0.13
+Gentlemen, the capital is ours. Now is the perfect chance to take the Central Plains!
+
+@173.0.14
+To hold the Central Plains is to hold the realm. Our realm is now close at hand!
+
+@173.0.15
+The tide now runs our way. We have no cause to waste it.
+
+@173.0.16
+We must not ease the attack. We must press on in one stroke.
+
+@173.0.17
+The tide now runs our way. We have no cause to waste it.
+
+@173.0.18
+We must not ease the attack. We must press on in one stroke.
+
+@173.0.19
+Yes, I understand. Put the army in order at once. The realm is within our grasp!
+
+@173.0.20
+In Month {01dd} of {01dc}, {00ce:"N"} marched into the Central Plains and affirmed anew the will to unify the realm.
+
+@173.0.21
+The Fame of {00ce:"N"} and retainers rose.
+
+@173.0.22
+The Loyalty of {00ce:"N"}'s retainers rose.
+
+@173.0.23
+The Fame of {00ce:"N"} and retainers rose.
+

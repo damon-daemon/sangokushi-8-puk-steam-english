@@ -1,0 +1,177 @@
+@109.0.0
+View the situation in 220?
+
+@109.0.1
+Emperor Xian, fourteenth of the Eastern Han, sat on the throne.{R}The dynasty that had ruled the land for two centuries was declining day by day amid endless revolts and rising warlords.{R}The Court kept its name but had lost all authority, and the strong struck at their rivals again and again for the Central Plains and supremacy.
+
+@109.0.2
+In the 24th year of Jian'an (219), Guan Yu, Liu Bei's sworn brother, marched north to win Jingzhou.
+
+@109.0.3
+Xiangyang was held for Cao Cao by Cao Ren. Hearing of Guan Yu's advance, Cao Cao ordered Yu Jin and Pang De to reinforce Cao Ren.
+
+@109.0.4
+But Yu Jin and Pang De could not stop Guan Yu's advance. Yu Jin was captured and Pang De beheaded.
+
+@109.0.5
+Guan Yu went on to besiege Fancheng, and Jingzhou seemed about to fall into Liu Bei's hands.
+
+@109.0.6
+But then something unforeseen happened in Guan Yu's rear.
+
+@109.0.7
+His base at Jiangling was attacked by Lu Meng of Sun Quan's army, and with the surrender of Mi Fang, Fu Shiren and others it fell with ease.
+
+@109.0.8
+Cao Cao, too, came from the north with an army to relieve the city, and Guan Yu was surrounded on all sides.
+
+@109.0.9
+With nowhere to go, Guan Yu tried to cut his way out, but fell into an ambush of Sun Quan's army and was captured with his son Guan Ping.
+
+@109.0.10
+Sun Quan urged him to surrender, but Guan Yu chose death over submission, and father and son were executed.
+
+@109.0.11
+The Peach Garden Oath of Liu Bei, Guan Yu and Zhang Fei, to live and die together, could never be fulfilled.
+
+@109.0.12
+With Guan Yu's death Liu Bei lost Jingzhou. But afterwards misfortune struck the camps of Cao Cao and Sun Quan in turn.
+
+@109.0.13
+In Wu, Lu Meng, who had done great deeds in the taking of Jingzhou, fell suddenly ill and died.
+
+@109.0.14
+And in Month 1 of the 25th year of Jian'an (220), Cao Cao, the greatest hero of the Three Kingdoms, also died of illness, ending a life of boundless ambition.
+
+@109.0.15
+The people were stunned, and it was said everywhere that the deaths of Cao Cao and Lu Meng were the revenge of Guan Yu's spirit.
+
+@109.0.16
+Hua Xin, does the Emperor consent to my succeeding as king?
+
+@109.0.17
+Have no fear. I come bearing the imperial edict.
+
+@109.0.18
+Splendid. So the Emperor of Han also accepts me as my late father's heir.
+
+@109.0.19
+My lords, from this day Cao Pi succeeds his father as King of Wei.
+
+@109.0.20
+Support me as you did while my father lived!
+
+@109.0.21
+Yes.
+
+@109.0.22
+Now, as to our course from here: Jia Xu, what is your view?
+
+@109.0.23
+The one to guard against now is Liu Bei of Shu, who lost his sworn brother Guan Yu in Jingzhou.
+
+@109.0.24
+All know of the Peach Garden Oath to live and die together. I think he is sure to act.
+
+@109.0.25
+Then how should we deal with him?
+
+@109.0.26
+My lord, it was Sun Quan of Wu who killed Guan Yu. Liu Bei is sure to march east.
+
+@109.0.27
+If Liu Bei and Sun Quan fight, both are bound to lose officers and men.
+
+@109.0.28
+Why not prepare for war before then and reap the gain once both are worn out?
+
+@109.0.29
+Indeed, well said. My father has only just passed away, and things are not yet settled.
+
+@109.0.30
+So we will keep our guard up, give Liu Bei and Sun Quan no chance to attack, and devote ourselves to governing.
+
+@109.0.31
+Hmph, that bandit chief Sun Quan dared to kill Yunchang. I will never forgive him! Curse him!
+
+@109.0.32
+Eldest Brother, give me some troops. Let me avenge Second Brother!
+
+@109.0.33
+That will not do. Jiangling is now fully garrisoned by Sun Quan's army.
+
+@109.0.34
+Lu Meng is dead, but Sun Quan's army is waiting for us to lose our heads and attack.
+
+@109.0.35
+I do not say we would surely lose, but know this: even a victory would cost us dearly!
+
+@109.0.36
+My lord, if our army fights Sun Quan's, the only one to rejoice is Cao Pi.
+
+@109.0.37
+If we take losses out of rashness and Cao Pi seizes Shu, we will have failed the late General Guan Yu.
+
+@109.0.38
+Ugh...
+
+@109.0.39
+Then all we can do is build up troops and strength quickly, give Cao Pi no chance to attack, and then punish Sun Quan.
+
+@109.0.40
+But we cannot wait forever.
+
+@109.0.41
+For even now those who betrayed Second Brother and went over to Sun Quan are alive and well!
+
+@109.0.42
+Eldest Brother, please make ready for battle soon. I want to march at any moment!
+
+@109.0.43
+...Understood. When the time comes I too will take the field, and I swear to kill that hateful bandit chief Sun Quan!
+
+@109.0.44
+But mind you, act with the greatest care.
+
+@109.0.45
+My lord, why did you kill Guan Yu?
+
+@109.0.46
+Liu Bei's army, in its fury, is sure to come and attack us.
+
+@109.0.47
+Ah... I too regret acting so rashly.
+
+@109.0.48
+But what is done is done, and regret is no use. First let us consider what to do!
+
+@109.0.49
+Lu Meng is dead, and we have not yet found a man to take his place.
+
+@109.0.50
+For now we can only work together as one and guard against an enemy attack on Jingzhou.
+
+@109.0.51
+My lord, our talents may not match those of our elders Zhou Yu and Lu Meng,
+
+@109.0.52
+but our wish to aid you and defend our homeland of Wu is the same.
+
+@109.0.53
+General Zhou Tai is quite right. Liu Bei's army has many fine generals, but the enemy are men like us.
+
+@109.0.54
+There will surely be an opening.
+
+@109.0.55
+There is no need to meet Liu Bei's army head-on.
+
+@109.0.56
+Cao Cao's army is in Jingzhou too, and Liu Bei's army may not be able to hold out.
+
+@109.0.57
+Hm, well said. Hearing your views, my doubts have vanished in an instant.
+
+@109.0.58
+This is the critical hour. My lords, I ask you to lend me your strength!
+

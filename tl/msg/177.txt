@@ -1,0 +1,54 @@
+@177.0.0
+One night, a strange merchant came to {00ce:"N"}'s house.
+
+@177.0.1
+What business brings you in the dead of night?
+
+@177.0.2
+Lately the official who oversees the market has been very strict. The market is orderly and trade is thriving.
+
+@177.0.3
+{00ce:"N"}, could you use your power to have that official removed?
+
+@177.0.4
+That official has done no wrong. I can do nothing.
+
+@177.0.5
+If you want to charge a man, a pretext is never hard to find.
+
+@177.0.6
+If it can be done, I will give you 1000 gold in thanks.
+
+@177.0.7
+{00ce:"N"},{R}accept the bribe?{R}Accept the bribe{R}Arrest the merchant
+
+@177.0.8
+Hm, very well. Leave this matter to me.
+
+@177.0.9
+Tomorrow I will charge that official and dismiss him.
+
+@177.0.10
+As expected of {00ce:"N"}: a hint is enough.
+
+@177.0.11
+Please accept this small token.
+
+@177.0.12
+{00ce:"N"} took 1000 gold and dismissed the market overseer.
+
+@177.0.13
+What foolery! Did you think I would do such a stupid thing?
+
+@177.0.14
+A rat like you cannot be left at large. Seize him!
+
+@177.0.15
+Aah! Spare my life!
+
+@177.0.16
+{00ce:"N"} arrested the merchant.
+
+@177.0.17
+{00ce:"N"}'s Fame rose by 50.
+

@@ -1,0 +1,72 @@
+@171.0.0
+Gentlemen, now is the perfect chance to destroy Shu.
+
+@171.0.1
+If Shu falls, our Wei as good as rules the realm.
+
+@171.0.2
+Wei and Shu cannot both stand. We must not let this chance slip!
+
+@171.0.3
+We cannot give the Shu army time to rebuild. It must be destroyed quickly.
+
+@171.0.4
+Wei and Shu cannot both stand, after all. There is no reason to let this chance slip.
+
+@171.0.5
+Give the Shu army no time to rebuild. It must be destroyed quickly.
+
+@171.0.6
+Wei and Shu cannot both stand. We must not let this chance go.
+
+@171.0.7
+Give the Shu army no time to rebuild. We must destroy it quickly.
+
+@171.0.8
+Yes. Pursue the routed Shu army at once.
+
+@171.0.9
+The conquest of Shu is a great task that even the late King Wu could not finish. Do not be careless!
+
+@171.0.10
+In Month {01dd} of {01dc}, {00ce:"N"} marched into Hanzhong and affirmed anew the will to conquer Shu.
+
+@171.0.11
+The Fame of {00ce:"N"} and retainers rose.
+
+@171.0.12
+The Loyalty of {00ce:"N"}'s retainers rose.
+
+@171.0.13
+The Fame of {00ce:"N"} and retainers rose.
+
+@171.0.14
+Gentlemen, at last we have marched into the Central Plains.
+
+@171.0.15
+If the late Emperor could see this, how glad he would be!
+
+@171.0.16
+{055b}, entering the Central Plains is no more than a stepping stone.
+
+@171.0.17
+Only when Cao's Wei, the traitors to the Han, are destroyed can we say the late Emperor's wish is fulfilled.
+
+@171.0.18
+That being so, let us form our armies quickly, strike at Wei and sweep away the traitors!
+
+@171.0.19
+Yes. I will be counting on you all from here on too.
+
+@171.0.20
+In Month {01dd} of {01dc}, {00ce:"N"} of Shu marched into the Central Plains.
+
+@171.0.21
+The Fame of {00ce:"N"} and retainers rose.
+
+@171.0.22
+The Loyalty of {00ce:"N"}'s retainers rose.
+
+@171.0.23
+The Fame of {00ce:"N"} and retainers rose.
+
