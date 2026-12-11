@@ -27,6 +27,14 @@ import s8img                    # noqa: E402
 from PIL import Image, ImageDraw, ImageFilter, ImageFont   # noqa: E402
 TL = os.path.join(paths.TL, 'gfx.txt')
 
+# Sessions 4-8 read the archives 4 bytes early (s8img base H+8 instead of the game's H+0xC): every image was
+# seen rolled right by 4 px (wrapping into the row above). Their boxes were mostly set from the image size, so
+# in game the text sat 4 px left of centre; session 9 switched to the real view with the same coordinates.
+# A key in LEGACY still runs in the old view (load rolls, store unrolls) where a spec was made to the old
+# picture's features. tl/gfx_paste.tsv positions are in the real frame.
+LEGACY_ROLL = 4
+LEGACY = {'MAIN.65', 'MAIN.66', 'MAIN.321', 'MAINDY.2118', 'MAINDY.2281'} | {'STRCMD.%d' % i for i in range(7)}
+
 OPAQUE = 0x80
 NOTO = '/usr/share/fonts/noto/'
 FONTS = {
@@ -127,12 +135,18 @@ def load(key, files=None):
         files[fname] = s8img.Archive(open(paths.orig(fname), 'rb').read())
     arch = files[fname]
     w, h, p, _ = s8img.info(fname, entry)
-    raw = arch.images[entry]
-    tex = Tex(w, h, raw[:w * h], rgba(s8img.palettes()[p]))
+    raw = arch.images[entry][:w * h]
+    r = LEGACY_ROLL if key in LEGACY else 0
+    if r:                           # legacy view: the image as sessions 4-8 saw it (rolled by 4 bytes)
+        raw = raw[-r:] + raw[:-r]
+    tex = Tex(w, h, raw, rgba(s8img.palettes()[p]))
     tex.solid = False
     def store(t, fs):
         a = fs[fname]
-        a.images[entry] = bytes(t.pix) + bytes(a.images[entry][w * h:])
+        pix = bytes(t.pix)
+        if r:
+            pix = pix[r:] + pix[:r]
+        a.images[entry] = pix + bytes(a.images[entry][w * h:])
     return tex, store
 
 
@@ -318,6 +332,58 @@ def banner(cv, text, plaques, frame=4, bevel=7, shadow=4, cap=12, fill=(248, 248
     im, ibox = render(text, w, h, cap, 'serif', wrap=False, min_px=7)
     box = (x0 + bevel, y0 + frame, x1 - bevel, y1 - frame)
     stamp(cv, box, im, ibox, box[0] + box[2] + 1, box[1] + box[3] + 1, fill, shadow=rim, sdx=1, sdy=1)
+
+
+def seal(cv, text, cap=20, family='serif', tilt=-12, margin=2, **_):
+    """Round / octagonal stamp on transparency (G_PSCMD 496 / 497): the lettering touches the ring, so
+    everything inside the inner ring is cleared and the English drawn there, tilted by `tilt` degrees,
+    in the stamp's own dark red with its lighter edge colour as a 1 px ring. The ring = the opaque
+    pixels whose octagon distance from the centre (any rotation; the one with the sharpest inner
+    edge is taken) is past the inner ring's inner edge."""
+    import math
+    pts = [(x, y) for y in range(cv.h) for x in range(cv.w) if cv.get(x, y)[3]]
+    cx = (min(x for x, _ in pts) + max(x for x, _ in pts)) / 2
+    cy = (min(y for _, y in pts) + max(y for _, y in pts)) / 2
+    best = None
+    for a10 in range(0, 450, 15):            # rotation of the octagon (0 .. 45 degrees)
+        a = math.radians(a10 / 10)
+        ns = [(math.cos(a + k * math.pi / 4), math.sin(a + k * math.pi / 4)) for k in range(8)]
+        d = sorted(max((x - cx) * u + (y - cy) * v for u, v in ns) for x, y in pts)
+        # the rings = the two highest peaks of the radius histogram (outer 40 %); the sharpest rotation wins
+        hist = collections.Counter(int(v) for v in d)
+        rmax = int(d[-1])
+        peaks = sorted(((hist.get(r, 0) + hist.get(r + 1, 0), r) for r in range(int(rmax * 0.6), rmax + 1)), reverse=True)
+        top = peaks[0]
+        second = next((p for p in peaks[1:] if abs(p[1] - top[1]) >= 5), top)
+        score = -(top[0] + second[0])
+        if best is None or score < best[0]:
+            best = (score, a, ns, min(top[1], second[1]) - 3)
+    _, a, ns, rin = best
+    norm = lambda x, y: max((x - cx) * u + (y - cy) * v for u, v in ns)
+    inside = [(x, y) for x, y in pts if norm(x, y) < rin + 0.5]
+    cols = sorted((cv.get(x, y) for x, y in inside), key=G.luma)
+    fill = cols[len(cols) // 3][:3]
+    edge = cols[len(cols) * 9 // 10][:3]
+    for x, y in inside:
+        cv.put(x, y, 0)
+    w = int(2 * (rin - margin) * 0.92)
+    im, ibox = render(text, w, w, cap, family, wrap=' ' in text or '|' in text, min_px=8)
+    big = Image.new('L', (im.width + 40, im.height + 40), 0)
+    big.paste(im, (20, 20))
+    big = big.rotate(-tilt, resample=Image.BICUBIC, expand=False)
+    bb = big.getbbox() or (0, 0, 1, 1)
+    ox, oy = round(cx - (bb[0] + bb[2]) / 2), round(cy - (bb[1] + bb[3]) / 2)
+    ring = big.filter(ImageFilter.MaxFilter(3))
+    for y in range(big.height):
+        for x in range(big.width):
+            tx, ty = ox + x, oy + y
+            if not (0 <= tx < cv.w and 0 <= ty < cv.h) or norm(tx, ty) >= rin - 1:
+                continue
+            c, e = big.getpixel((x, y)) / 255, ring.getpixel((x, y)) / 255
+            if c >= 0.5:
+                cv.put(tx, ty, cv.index(fill))
+            elif e >= 0.5:
+                cv.put(tx, ty, cv.index(edge))
 
 
 def inner(pts, box):
@@ -629,7 +695,7 @@ def rowfill(cv, box, rect, mask=(), seed=0, clean=False):
 def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, cap=None, capr=0.62, family='serif',
            under='shadow', sdx=1, sdy=1, colour=None, rim=None, wrap=None, min_px=8, center='glyph',
            erase='rows', pad=(4, 2), area='glyph', text_shrink=None, rowclean=False, tbox=None, glow=None,
-           tile=None, rotate=False, bg=None, rimw=2, grect=None):
+           tile=None, rotate=False, bg=None, rimw=2, grect=None, halo=3):
     """One button in its states (boxes = the same lettering area in each state image): erase the old
     lettering and draw text in each state's own colours. The erase rectangle = the union of the
     glyph boxes found in all states (+pad), so a state where the detection misses strokes is still
@@ -753,6 +819,22 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
                     cv.put(x, y, cv.index(bg))
         elif erase == 'disc':
             discfill(cv, box)
+        elif erase == 'halo':       # white glyphs on a black glow: the glyphs + halo px filled with the glow
+            k = boxes.index(box)    # colour; every state uses the normal state's mask (same pose)
+            if k == 0 or smask is None:
+                m = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)
+                     if cv.get(x, y)[3] and min(cv.get(x, y)[:3]) >= 150 and
+                     max(cv.get(x, y)[:3]) - min(cv.get(x, y)[:3]) < 48}
+                smask = {(x + dx - x0, y + dy - y0) for x, y in m for dx in range(-halo, halo + 1)
+                         for dy in range(-halo, halo + 1) if dx * dx + dy * dy <= halo * halo}
+            pts = [(x0 + x, y0 + y) for x, y in smask if x0 <= x0 + x <= x1 and y0 <= y0 + y <= y1
+                   and cv.get(x0 + x, y0 + y)[3]]
+            lit = sorted((cv.get(*q) for q in pts), key=G.luma)[-max(1, len(pts) // 12):]
+            hfill = tuple(sorted(d[ch] for d in lit)[len(lit) // 2] for ch in range(3))
+            dark = sorted((cv.get(*q) for q in pts), key=G.luma)[:max(1, len(pts) // 6)]
+            c = [sorted(d[ch] for d in dark)[len(dark) // 2] for ch in range(3)]
+            for q in pts:
+                cv.put(q[0], q[1], cv.index(c))
         elif erase == 'rect':       # inpaint the glyph rectangle from its surroundings
             r = (max(x0, rect[0]), max(y0, rect[1]), min(x1, rect[2]), min(y1, rect[3]))
             G.erase(cv, (x0 - 3, y0 - 3, x1 + 3, y1 + 3), {(x, y) for y in range(r[1], r[3] + 1)
@@ -764,6 +846,8 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
         box = tbox
         x0, y0, x1, y1 = box
         fill, rimc = (f[2], f[3]) if f else (ok[0][2], ok[0][3])
+        if erase == 'halo':
+            fill = hfill
         fill, rimc = colour or fill, rim or rimc
         cx2, cy2 = x0 + x1 + 1, y0 + y1 + 1
         if center == 'old':         # on the old glyph's centre (then kept inside tbox below)
@@ -977,6 +1061,80 @@ ITEMS['MAINDY.1701'] = [[dict(_GOV, box=(56, 9, 107, 26))]]
 # states from G_MAINDY over them)
 _ENVL = dict(mode='light', cap=11, min_px=7, center='left', family='serif', wrap=False, rowclean=True, pad=(3, 2))
 _ENVB = dict(_TAB, cap=9)
+
+
+# G_INIT 17-28: start menu / PK sub menu round plaques, 4 slots [normal | pressed | (empty) | dim]; the
+# white glyphs (dark glow round them, lattice behind) filled with the glow colour, English in two lines
+_INITW = {17: 512, 18: 416, 19: 352, 20: 368, 21: 496, 22: 480, 23: 480, 24: 464, 25: 432, 26: 480, 27: 512,
+          28: 384}
+_INITH = {17: 132, 18: 100, 19: 96, 20: 92, 21: 124, 22: 122, 23: 116, 24: 112, 25: 110, 26: 118, 27: 124,
+          28: 94}
+_PLAQ = dict(mode='light', min_px=7, center='box', wrap=True, family='serif', erase='halo', under='ring',
+             glow=0.8, pad=(3, 3), sens=30, halo=3)
+for _i, _w in _INITW.items():
+    _cw, _h = _w // 4, _INITH[_i]
+    _mx, _my = round(_cw * {28: 0.03, 18: 0.1}.get(_i, 0.15)), round(_h * {28: 0.15, 18: 0.17}.get(_i, 0.2))
+    ITEMS['INIT.%d' % _i] = [[dict(_PLAQ, cap=min(15, round(_h * 0.12)),
+                                   box=(k * _cw + _mx, _my, (k + 1) * _cw - 1 - _mx, _h - 1 - _my)) for k in range(4)]]
+# G_INIT 2: 請按一下滑鼠左鍵 (title screen prompt, cyan lettering on transparency)
+ITEMS['INIT.2'] = [[dict(mode='light', cap=13, min_px=8, center='box', wrap=False, family='sans', erase='clear',
+                         under='ring', box=(0, 0, 319, 31), tbox=(2, 3, 317, 28))]]
+
+
+# G_STRCMD 447 / 448: save slot panels (2 states of 180 px): [year] 年 [month] 月 / [year] 年開始 / [n] 人玩家
+_SLOT = dict(mode='light', cap=10, min_px=7, center='left', family='sans', wrap=False, rowclean=True, pad=(2, 2),
+             under='shadow')
+for _i in (447, 448):
+    ITEMS['STRCMD.%d' % _i] = [strip(x0, 180, 4, x1 - x0 + 1, y0, y1, **_SLOT) for x0, y0, x1, y1 in
+                               ((50, 33, 64, 52), (87, 33, 101, 52), (50, 55, 112, 75), (128, 55, 176, 75))]
+
+
+# G_STRCMD 462-465: load / save screens (title between the two lions, prompt line) + their title strips
+_LSTIT = dict(mode='light', cap=14, min_px=8, center='box', wrap=False, family='serif', rowclean=True, pad=(3, 2),
+              sens=16, box=(272, 14, 348, 46))
+for _i in (462, 463):
+    ITEMS['STRCMD.%d' % _i] = [[dict(_LSTIT)], [dict(mode='light', cap=12, min_px=8, center='left', wrap=False,
+                                                     family='serif', rowclean=True, pad=(3, 2), box=(28, 58, 300, 84))]]
+for _i in (464, 465):
+    ITEMS['STRCMD.%d' % _i] = [[dict(_LSTIT)]]
+
+
+# G_STRCMD 427-441: city pictures (5 kinds x 大 / 中 / 小, black glyph with a white halo top left), 442-444
+# the same as 24 px tiles: one letter L / M / S
+_SIZE = dict(mode='dark', cap=14, min_px=8, center='box', wrap=False, family='serif', erase='inpaint', under='ring',
+             rim=(248, 248, 240), colour=(16, 16, 16), pad=(3, 3), grow=3)
+for _i in range(427, 442):
+    ITEMS['STRCMD.%d' % _i] = [[dict(_SIZE, box=(3, 0, 28, 23))]]
+for _i in range(442, 445):
+    ITEMS['STRCMD.%d' % _i] = [[dict(_SIZE, cap=12, box=(2, 2, 21, 21))]]
+
+
+# G_PSCMD 484 / 485: 上頁 / 下頁 arrow buttons, 486 / 487: 返回 / 關閉 ovals (4 slots [normal | pressed | - | dim]),
+# 500: 毀謗 window banner (title between the cloud ornaments)
+for _i, _ins in ((484, (22, 8, 6, 8)), (485, (6, 8, 13, 8)), (486, (10, 5, 10, 5)), (487, (10, 5, 10, 5))):
+    COLS['PSCMD.%d' % _i] = 4
+    INSET['PSCMD.%d' % _i] = _ins
+    OPTS['PSCMD.%d' % _i] = dict(_OVAL, cap=11, min_px=7, family='serif', center='box', pad=(6, 2))
+    if _i < 486:
+        OPTS['PSCMD.%d' % _i].update(pad=(6, 4))
+    if _i >= 486:
+        OPTS['PSCMD.%d' % _i].update(erase='rect', grect=(24, 5, 86, 34))
+ITEMS['PSCMD.500'] = [[dict(_WTITLE, box=(118, 8, 170, 38))]]
+
+
+# G_PSCMD 496 / 497: 失敗 / 成功 stamps (red, octagonal double ring on transparency)
+for _i in (496, 497):
+    ITEMS['PSCMD.%d' % _i] = [[dict(box=(0, 0, 131, 131), seal=dict(cap=26, tilt=-12, margin=0))]]
+
+
+# G_PSCMD 488-494: tactic mastery marks of the officer editor (24 px owner-drawn buttons, ids 0x9FC-0xA0A, paint
+# 0x45bf50; image = global id 0x18CA + level, 0x549d10): 未 初 貳 參 四 五 極; white glyph with a dark outline on a
+# bevelled field (3..20) inside a coloured double frame. Palette 338 (s8img.PAL_FIX, matched to a live shot).
+_MARK = dict(mode='light', cap=9, min_px=6, center='box', wrap=False, family='sans', erase='common', under='ring',
+             rim=(16, 16, 16), colour=(248, 248, 248), tbox=(3, 4, 20, 19), pad=(0, 0))
+for _i in range(488, 495):
+    ITEMS['PSCMD.%d' % _i] = [[dict(_MARK, box=(4, 4, 19, 19))]]
+ITEMS['PSCMD.494'][0][0].update(erase='solid', bg=(152, 144, 184))    # 極: the outline is the commonest colour
 
 
 def _env(dx, dy, odx, ody):
@@ -1346,7 +1504,9 @@ def pastes():
             if line.startswith('#') or not line.strip():
                 continue
             k, x, y, src, slot = line.split()
-            _paste[k].append((int(x), int(y), src, int(slot)))
+            # a LEGACY tile / archive screen is seen shifted right by LEGACY_ROLL
+            dx = (LEGACY_ROLL if k in LEGACY else 0) - (LEGACY_ROLL if src in LEGACY else 0)
+            _paste[k].append((int(x) + dx, int(y), src, int(slot)))
     return _paste
 
 
@@ -1420,6 +1580,9 @@ def redraw(key, spots, files=None):
             continue
         if 'banner' in o:
             banner(cv, text, **o['banner'])
+            continue
+        if 'seal' in o:
+            seal(cv, text, **o['seal'])
             continue
         shrink = o.pop('shrink', None)
         if shrink:                  # box = the cell's opaque area shrunk by these fractions

@@ -3,7 +3,9 @@
 
 Archive = KOEI container (as M_MSG.S8, tools/s8msg.py): u32 table from 0x10 up to H, entry 0 = H-0x18,
 entries 1 and 2 both 0 (the first image), so image n (local id) = table entry n + 2; offsets relative to
-H+8. Image data = raw 8 bpp, rows top-down, **no size stored**: width / height come from the EXE
+**H+0xC** (the game's loader 0x425a20: -1 marker at H, data at H+0xC; the last entry = end of data -> an empty
+last image). Sessions 3-8 used H+8 by mistake: every image came out rolled by 4 px (s8gfx keeps those specs
+working in its LEGACY view). Image data = raw 8 bpp, rows top-down, **no size stored**: width / height come from the EXE
 (global id -> width 0x425ea0, height 0x427f40; palette pointer 0x446280 -> P_MAIN palette
 (ptr - 0xb6da90) / 0x40c). Global ids: file k covers ids u16 table 0x74157e[k-1] .. [k]
 (names 0x741548; G_MAIN appears twice). These EXE functions are pure if-chains: emulated with Unicorn
@@ -11,9 +13,8 @@ on dump/SAN8WPK.dec.exe once -> build/imgtab.tsv (cache). A few sizes depend on 
 mismatch -> width guessed from the data) and some palettes are chosen at run time (marked dyn: G_STRCMD,
 G_PSCMD, G_SENPOU, G_W01MAP, G_W02UNI; no UI lettering there so far) -> auto-picked by smoothness.
 
-P_MAIN.S8: same container, 397 palettes of 256 x (r, g, b, 0), file entry 1 = (0, 255, 0) = transparent key.
-The game shows pixel value v as file entry v + 1 (checked against screenshots: status panel, seals, date
-tiles, command plaques all 100 %), so palettes() returns them shifted: value 0 = transparent.
+P_MAIN.S8: same container, 397 palettes of 256 x (r, g, b, 0); pixel value v = entry v, entry 0 = (0, 255, 0)
+= transparent key (the "v + 1" rule of sessions 4-8 was the same 4-byte base error).
 The standalone pictures (*BACKB.S8 1024x768, *BACKS.S8 800x600, SELGAME, OG_HAIKE ...) are plain 8-bpp BMPs.
 
   s8img.py table                      (re)build build/imgtab.tsv from the decrypted EXE
@@ -41,7 +42,7 @@ class Archive:
         if data[:4] != b'KOEI':
             raise ValueError('not a KOEI container')
         self.H = H = struct.unpack_from('<I', data, 8)[0]
-        base = H + 8
+        base = H + 0xc
         tab = list(struct.unpack_from('<%dI' % ((H - 0x10) // 4), data, 0x10))
         assert struct.unpack_from('<I', data, H)[0] == 0xffffffff
         self.pre, self.gap, self.e0 = data[:0x10], data[H:base], tab[0]
@@ -70,10 +71,10 @@ def archive(name):
 
 
 def palettes():
-    """-> list of 256 x (r, g, b) lists from P_MAIN.S8, as displayed: pixel value v = file entry v + 1."""
+    """-> list of 256 x (r, g, b) lists from P_MAIN.S8: pixel value v = entry v (0 = (0, 255, 0) = transparent)."""
     if 'P' not in _arch:
         a = archive('P_MAIN.S8')
-        _arch['P'] = [[tuple(p[4 * i:4 * i + 3]) for i in range(1, 256)] + [(0, 0, 0)]
+        _arch['P'] = [[tuple(p[4 * i:4 * i + 3]) for i in range(256)]
                       for p in a.images if len(p) >= 1024]
     return _arch['P']
 
@@ -167,7 +168,7 @@ def pick_palette(pix, w, h):
 
 
 # run-time palettes the smoothness pick gets wrong (banner strips: the palette of their window)
-PAL_FIX = {('G_PSCMD.S8', 577): 347, ('G_PSCMD.S8', 581): 333, **{('G_PSCMD.S8', i): 292 for i in range(452, 471)}}
+PAL_FIX = {**{('G_PSCMD.S8', i): 338 for i in range(488, 496)}, ('G_PSCMD.S8', 577): 347, ('G_PSCMD.S8', 581): 333, **{('G_PSCMD.S8', i): 292 for i in range(452, 471)}}
 
 
 def info(name, n):

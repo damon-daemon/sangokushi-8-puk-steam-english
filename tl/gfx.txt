@@ -922,7 +922,7 @@ STRCMD.181.11	INT
 STRCMD.181.12	POL
 STRCMD.181.13	CHA
 STRCMD.181.14	Prop.
-STRCMD.181.15	Orders
+STRCMD.181.15	Order
 STRCMD.181.16	Zeal
 STRCMD.181.17	Goal
 STRCMD.181.18	-
@@ -1472,3 +1472,69 @@ PKEDNEWB.0.33	yrs
 PKEDNEWB.0.34	yrs
 PKEDNEWB.0.35	Biography
 PKEDNEWB.0.36	Edit
+# G_INIT 2: title prompt; 17-28: start menu / PK menu plaques
+INIT.2.0	Click the left mouse button
+INIT.17.0	New|Game
+INIT.18.0	Recommended|Scenarios
+INIT.19.0	Game|Guide
+INIT.20.0	New|Officers
+INIT.21.0	Load|Game
+INIT.22.0	Quit|Game
+INIT.23.0	Edit|Officers
+INIT.24.0	Main|Menu
+INIT.25.0	New|Scenarios
+INIT.26.0	Power Up|Kit
+INIT.27.0	Tactical|Campaign
+INIT.28.0	Tactics|Builder
+# G_STRCMD 447/448: save slot panels ([y] 年 [m] 月 / [y] 年開始 / [n] 人玩家)
+STRCMD.447.0	/
+STRCMD.447.1	_
+STRCMD.447.2	start
+STRCMD.447.3	players
+STRCMD.448.0	/
+STRCMD.448.1	_
+STRCMD.448.2	start
+STRCMD.448.3	players
+# G_STRCMD 462-465: load / save screens + title strips
+STRCMD.462.0	Load
+STRCMD.462.1	Choose the game to load
+STRCMD.463.0	Save
+STRCMD.463.1	Choose where to save
+STRCMD.464.0	Load
+STRCMD.465.0	Save
+# G_STRCMD 427-444: city size marks 大 中 小
+STRCMD.427.0	L
+STRCMD.428.0	M
+STRCMD.429.0	S
+STRCMD.430.0	L
+STRCMD.431.0	M
+STRCMD.432.0	S
+STRCMD.433.0	L
+STRCMD.434.0	M
+STRCMD.435.0	S
+STRCMD.436.0	L
+STRCMD.437.0	M
+STRCMD.438.0	S
+STRCMD.439.0	L
+STRCMD.440.0	M
+STRCMD.441.0	S
+STRCMD.442.0	L
+STRCMD.443.0	M
+STRCMD.444.0	S
+# G_PSCMD 484-487: page arrows, Back / Close ovals; 500: banner 毀謗
+PSCMD.484.0	Prev
+PSCMD.485.0	Next
+PSCMD.486.0	Back
+PSCMD.487.0	Close
+PSCMD.500.0	Slander
+# G_PSCMD 496 / 497: result stamps
+PSCMD.496.0	FAILED
+PSCMD.497.0	SUCCESS
+# G_PSCMD 488-494: tactic mastery marks (officer editor): 未 初 貳 參 四 五 極
+PSCMD.488.0	–
+PSCMD.489.0	I
+PSCMD.490.0	II
+PSCMD.491.0	III
+PSCMD.492.0	IV
+PSCMD.493.0	V
+PSCMD.494.0	Max

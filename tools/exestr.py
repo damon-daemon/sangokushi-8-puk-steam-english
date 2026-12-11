@@ -13,7 +13,8 @@ compiler puts literals in .rdata; the CD build had them in .data), starting afte
 4-byte boundary, with a reference: an imm32 of push / mov r32 / mov r/m32 / lea in .text, or an
 aligned pointer word in .rdata/.data. (A 2-character string of one ASCII byte + one CJK character is table noise.) A
 reference into the middle of a string is flagged MID: that string can only change in place.
-slot = the string's bytes up to the next one (NUL and padding to 4 bytes included).
+slot = the string's bytes up to the next one (NUL and padding to 4 bytes included, cut at the next
+referenced address).
 
 English: empty line or missing = keep the Chinese unless another string with the same Chinese has
 English (translation memory); "-" = keep the Chinese on purpose (names the hook translates at draw
@@ -124,6 +125,7 @@ def survey(path=DUMP):
     tb = exe.raw[toff:toff + tlen]
     lo, hi = (dva >> 16) & 0xff, ((dva + dlen - 1) >> 16) & 0xff
     cand = []                                   # (word va, target, kind)
+    text = set()                                # .rdata/.data words that look like ASCII text
     for m in re.finditer(rb'[%s-%s]\x00' % (re.escape(bytes([lo])), re.escape(bytes([hi]))), tb):
         i = m.start() - 2
         if i < 1:
@@ -141,6 +143,12 @@ def survey(path=DUMP):
             w = struct.unpack_from('<I', b, i)[0]
             if dva <= w < dva + dlen:
                 cand.append((v + i, w, 'ptr'))
+                # ASCII text that happens to read as an address ("Run\0" = 0x006e7552), with no
+                # pointer next to it: not used to cut slots or mark MID strings
+                near = [struct.unpack_from('<I', b, k)[0] for k in (i - 4, i + 4) if 0 <= k <= ln - 4]
+                if all(0x20 <= c < 0x7f for c in b[i:i + 3]) and \
+                        not any(dva <= x < dva + dlen for x in near):
+                    text.add(v + i)
     strs, refs = {}, collections.defaultdict(list)
     for at, w, k in cand:
         if w not in strs:
@@ -151,9 +159,18 @@ def survey(path=DUMP):
         refs[w].append((at, k))
     starts = sorted(strs)
     slot = {va: slot_len(dva, data, va, len(strs[va].encode('big5'))) for va in starts}
+    # a slot ends at the next referenced address: the zero padding of one string can be another
+    # (empty) string, e.g. the game's shared "" at 0x6d0c71 inside the 0x6d0c6c slot
+    targets = sorted(set(w for at, w, _ in cand if at not in text))
+    for va in starts:
+        j = bisect.bisect_right(targets, va)
+        if j < len(targets) and targets[j] < va + slot[va]:
+            slot[va] = max(len(strs[va].encode('big5')) + 1, targets[j] - va)
     ends = [va + len(strs[va].encode('big5')) for va in starts]
     mid = set()
     for at, w, k in cand:
+        if at in text:
+            continue
         j = bisect.bisect_right(starts, w) - 1
         if j >= 0 and starts[j] < w < ends[j]:
             mid.add(starts[j])
