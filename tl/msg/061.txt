@@ -29,7 +29,7 @@ Any good items for sale?{R}If you don't buy now,{R}they may be gone next month.
 　　　　　　　◆Buying items{R}　　　　　　　◆What items do{R}　　{R}　　　　　　　■Details
 
 @61.10.0
-ａ◆Buying items{R}　You cannot buy unless a merchant comes to the city.{R}　Big cities often have merchants.{R}　Each merchant sells different items: in another city the wares may be quite different.{R}　To go to another city, use "Travel" at the "Gate".{R}{R}ａ◆What items do{R}　Weapons, horses, books and the like have special effects.{R}　ｃAnyone given an item as a gift will surely be pleasedｄ.
+ａ◆Buying items{R}　You cannot buy unless a merchant comes to the city.{R}　Big cities often have merchants.{R}　Each merchant sells different items: in another city the wares may be quite different.{R}　To go to another city, use "Visit" at the "Gate".{R}{R}ａ◆What items do{R}　Weapons, horses, books and the like have special effects.{R}　ｃAnyone given an item as a gift will surely be pleasedｄ.
 
 @61.11.0
 ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's "Trade" skill{R}{R}ｂ[Effects]{R}　↑Item bought by the agent{R}　↓Agent's Money{R}{R}ｂ[Cost]{R}　↓Agent's AP: 20
@@ -59,7 +59,7 @@ A place where people can live in peace is best!{R}Step up the patrols!
 　　　　　　　◆What Safety affects{R}　　　　　　　◆Suppressing bandits{R}　　　　　　　◆High Safety{R}　　{R}　　　　　　　■Details
 
 @61.20.0
-ａ◆What Safety affects{R}　Strengthen the guard and improve the city's Safety.{R}　Low Safety cuts the income of gold and food and makes enemy plots succeed more easily: the results can be dire.{R}　When Safety slips, fix it first, at once.{R}　With the "Guard" skill you get better results.{R}{R}ａ◆Suppressing bandits{R}　When Safety falls, bandits appear in the city.{R}　Then Safety drops sharply: wipe them out quickly.{R}　To fight bandits, use "Suppress" at the "Guard Post".
+ａ◆What Safety affects{R}　Strengthen the guard and improve the city's Safety.{R}　Low Safety cuts the income of gold and food and makes enemy plots succeed more easily: the results can be dire.{R}　When Safety slips, fix it first, at once.{R}　With the "Guard" skill you get better results.{R}{R}ａ◆Suppressing bandits{R}　When Safety falls, bandits appear in the city.{R}　Then Safety drops sharply: wipe them out quickly.{R}　To fight bandits, use "Subjugate" at the "Guard Post".
 
 @61.21.0
 ａ◆High Safety{R}　Keep Safety good and the city's ｃPopulation will growｄ, and taxes and other income with it.{R}　Once the Population reaches a certain size, ｃthe city grows to a larger classｄ.{R}　Its domestic maximums rise, and the city will truly prosper.{R}　So Safety is the most important task of domestic affairs.

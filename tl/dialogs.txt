@@ -1,0 +1,108 @@
+# English for the texts in San8WPK.exe's resources (tools/dlg.py: keys, options).
+# Most buttons are picture buttons (their text never shows); the plain ones are D420 (map window),
+# D418 / D419 / D458 (tools) and the static labels.
+
+# officer relations window
+D138.0	Close
+D138.14	Show revered officers
+D138.15	Show trusted officers
+D138.16	Show friends
+D138.17	Show liked officers
+D138.18	Show ignored officers
+D139.0	Close
+D141.0	Close
+D143.0	Close
+D149.0	Items
+D149.1	Bio
+D149.2	Tactics
+D149.3	Help
+D149.4	Exit
+D151.0	Close
+D151.10	Show officer list
+D155.0	Accept
+D155.1	Refuse
+
+# scenario start (year / officer choice)
+D401.T	From start year to officer selection
+D401.0	S\ne\nl\ne\nc\nt
+D401.1	E\nx\ni\nt
+D401.6	Y
+D401.7	M
+D401.8	Scenario
+
+# event simulator (developer tool)
+D418.T	Event Simulation
+D418.0	Close
+D418.2	Choose File
+D418.4	Run from Start
+D418.5	Step
+D418.6	Run from Here
+D418.7	Choose branches myself
+D418.8	End Stepping
+D418.9	Stepping
+D418.10	Show ROOT.MSG
+D419.T	Choose Value
+D419.3	Choose a value
+
+# map window
+D420.0	Close
+D420.1	City
+D420.2	Corps
+D420.3	Force
+D420.4	Wanderers
+D420.5	Emperor
+D420.6	Merchant
+D420.7	Bounty
+D420.8	Bandits
+D420.9	Locusts
+D420.10	Typhoon
+D420.11	Flood
+D420.12	Plague
+D420.13	Blizzard
+D420.14	Force
+D420.15	Corps
+D420.16	Province
+D420.17	Terrain
+D420.18	Roads
+D420.19	Cities
+
+# start dialog
+D447.0	Start in full screen
+D447.1	Start in a window
+D447.2	Exit
+
+D454.0	Close
+D454.1	Show biography
+D454.2	Show items held
+D454.3	Show relations
+D454.4	Show goal
+D454.5	Show tactics
+D455.0	Close
+D455.1	Show city officers
+D455.39	Show wanderers in the city
+D456.0	Close
+D456.1	Show city list
+D456.2	Show officer list
+D456.3	Show corps list
+D456.16	Show unit type list
+D456.40	Show siege weapon list
+
+# number input
+D458.T	Enter Value
+D458.0	OK
+D458.2	Set the value with the scroll bar, then press OK.
+D458.3	Cancel
+
+D474.6	Clear
+D478.8	Clear
+D494.6	Clear
+
+# menu: only Help (the rest is the developers' debug menu, not shown in the game)
+M200.304	Help(&H)
+M200.305	Topics(&H)
+M200.307	About(&A)
+
+S200	Romance of the Three Kingdoms VIII with Power Up Kit\n\nSan8\n\n\n\n
+S57344	Romance of the Three Kingdoms VIII with Power Up Kit
+S57664	About
+S57667	Topics

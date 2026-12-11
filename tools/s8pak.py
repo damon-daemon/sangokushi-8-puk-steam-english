@@ -4,6 +4,8 @@ The release can't contain Koei's files, so each changed file is stored as a diff
 Steam file: COPY ranges of the original + ADD our bytes. Our koeicda.dll (hook/datafiles.c) reads the
 pack at start-up, checks each original (size + CRC-32), writes the patched copy to <game>\\english\\
 and redirects the game's opens of that file there. The Steam files are never changed.
+The entry "@LAUNCHER" is the launcher's English resource DLL (tools/launcher.py), a diff against
+San8WPK_Launcher.exe that the DLL writes to <game>\\San8WPK_LauncherLOC.dll.
 
 Format (little-endian):
   header  "S8EN" u32 version (1) u32 count
@@ -123,12 +125,22 @@ def steam_name(name):
     return name
 
 
+LAUNCHER = '@LAUNCHER'                   # entry made from Steam's launcher EXE; the DLL writes it to OUT_NAME
+SRC_NAME = {LAUNCHER: 'San8WPK_Launcher.exe'}
+OUT_NAME = {LAUNCHER: 'San8WPK_LauncherLOC.dll'}
+
+
+def source(name):
+    """The file an entry is a diff against."""
+    return SRC_NAME.get(name, name)
+
+
 def make(out, files):
     """files: [(name, new bytes)] -> pack at out."""
     ents, blobs = [], []
     off = 12 + ENTRY.size * len(files)
     for name, new in files:
-        old = open(paths.orig(name), 'rb').read()
+        old = open(paths.orig(source(name)), 'rb').read()
         ops = diff(old, new)
         assert apply(old, ops) == new
         nm = steam_name(name).encode()
@@ -164,11 +176,11 @@ def main(argv):
         os.makedirs(argv[3], exist_ok=True)
         have = {f.lower(): f for f in os.listdir(argv[2])}
         for nm, osz, ocrc, nsz, ncrc, ops in read(argv[1]):
-            old = open(os.path.join(argv[2], have[nm.lower()]), 'rb').read()
+            old = open(os.path.join(argv[2], have[source(nm).lower()]), 'rb').read()
             assert len(old) == osz and crc(old) == ocrc, nm + ': not the expected original'
             new = apply(old, ops)
             assert len(new) == nsz and crc(new) == ncrc
-            open(os.path.join(argv[3], nm), 'wb').write(new)
+            open(os.path.join(argv[3], OUT_NAME.get(nm, nm)), 'wb').write(new)
             print('ok', nm)
     else:
         sys.exit(__doc__)

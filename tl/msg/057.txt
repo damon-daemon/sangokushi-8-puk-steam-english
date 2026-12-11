@@ -8,13 +8,13 @@ This is a matter for the ruler. Set the goal of every corps. If you have no clea
 　　　　　　　◆Force goals{R}　　　　　　　◆Controls{R}{R}　　　　　　　◇Forming corps{R}{R}　　　　　　　■Details
 
 @57.3.0
-ａ◆What are force goals?{R}　Each corps is given a goal such as "Conquer Province" or "Defeat Force", and everyone works toward it.{R}　You command the 1st Corps yourself. ｃOnce a goal is setｃ, the corps ｃmoves toward itｄ even without detailed orders from you.{R}{R}{R}ａ◆Controls{R}　Press "Target Corps" to show the corps you want to direct, then press "Conquer Province" or "Defeat Force" and choose the target on the map.{R}　Without special orders, just press "Delegate".
+ａ◆What are force goals?{R}　Each corps is given a goal such as "Take Province" or "Defeat Force", and everyone works toward it.{R}　You command the 1st Corps yourself. ｃOnce a goal is setｃ, the corps ｃmoves toward itｄ even without detailed orders from you.{R}{R}{R}ａ◆Controls{R}　Press "Target Corps" to show the corps you want to direct, then press "Take Province" or "Defeat Force" and choose the target on the map.{R}　Without special orders, just press "Delegate".
 
 @57.4.0
 ｂ◇Forming corps{R}　Corps are formed and reorganized with "Organize" under "Policy".
 
 @57.5.0
-ａ■Details{R}{R}ｂ[Effects]{R}　‧Corps policy changes (Conquer Province, Defeat Force, Delegate){R}{R}ｂ[Cost]{R}　↓Issuer's strategy points
+ａ■Details{R}{R}ｂ[Effects]{R}　‧Corps policy changes (Take Province, Defeat Force, Delegate){R}{R}ｂ[Cost]{R}　↓Issuer's strategy points
 
 @57.6.0
 City (Policy)
@@ -53,7 +53,7 @@ Forming and changing corps is the ruler's most important task. Make use of citie
 ａ◆Reorganizing a corps{R}　First choose the corps to reorganize.{R}　To change its cities, click the cities you want to add to it.{R}{R}　To remove a city, add it to another corps: choose that corps, then click the city.{R}{R}　To change the commander, choose the corps and press "Corps Commander". The commander is chosen from the corps' Prefects.
 
 @57.18.0
-ｂ◇Changing Prefects{R}　Corps commanders are chosen from the Prefects of the corps, so an officer must be a Prefect first.{R}　Prefects are changed with "Appoint" under "Personnel".{R}{R}ｂ◇Setting corps policy{R}　With "Corps" under "Policy" you can set a corps' policy, such as Conquer Province or Defeat Force.{R}　Without any order it is "Delegate".
+ｂ◇Changing Prefects{R}　Corps commanders are chosen from the Prefects of the corps, so an officer must be a Prefect first.{R}　Prefects are changed with "Appoint" under "Personnel".{R}{R}ｂ◇Setting corps policy{R}　With "Corps" under "Policy" you can set a corps' policy, such as Take Province or Defeat Force.{R}　Without any order it is "Delegate".
 
 @57.19.0
 ａ■Details{R}{R}ｂ[Effects]{R}　‧Corps organization changes{R}{R}ｂ[Cost]{R}　↓Issuer's strategy points
@@ -179,7 +179,7 @@ Sends supplies and soldiers to other cities. As your cities grow in number, the 
 　　　　　　　◆What can be sent{R}　　　　　　　◆Who can send where{R}　　　　　　　　●Ruler, ruler's Tactician{R}　　　　　　　　●Corps commander, commander's Tactician{R}　　　　　　　　●Prefect, Prefect's Tactician, officer{R}{R}　　　　　　　★Note{R}{R}　　　　　　　■Details
 
 @57.60.0
-ａ◆What can be sent{R}　Gold, Food and Troops can be sent.{R}　To move officers, yourself included, use "Transfer" under "Personnel".{R}{R}ａ◆Who can send where{R}　It depends on your Status.{R}　ｂ●Ruler, ruler's Tactician{R}　　The ruler can send goods to any city in the territory.{R}　　Choose source, destination, contents, amount and escort.{R}　　The same for the Tactician, but the ruler must agree.
+ａ◆What can be sent{R}　Gold, Food and Troops can be sent.{R}　To move officers, yourself included, use "Reassign" under "Personnel".{R}{R}ａ◆Who can send where{R}　It depends on your Status.{R}　ｂ●Ruler, ruler's Tactician{R}　　The ruler can send goods to any city in the territory.{R}　　Choose source, destination, contents, amount and escort.{R}　　The same for the Tactician, but the ruler must agree.
 
 @57.61.0
 　ｂ●Corps commander, commander's Tactician{R}　　Goods can only be sent from cities inside the corps, though they may go to cities outside it.{R}　　Choose source, destination, contents, amount and escort.{R}　　The same for the Tactician, but the commander must agree.{R}{R}　ｂ●Prefect, Prefect's Tactician, officer{R}　　Goods can go from your own city to other cities of the corps.{R}　　Tacticians and officers need the Prefect's consent.{R}　　An officer can carry out the transport in person.

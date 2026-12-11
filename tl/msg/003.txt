@@ -494,7 +494,7 @@ Lord {00de:"N"}, please decide the strategy.
 Lord {00de:"N"}, please decide the strategy to propose.
 
 @3.146.0
-End the strategy?
+End the strategy phase?
 
 @3.147.0
 End the strategy proposals?
@@ -515,7 +515,7 @@ Dismissed.
 Lord {00de:"N"}, please decide this month's actions.
 
 @3.153.0
-End this month's actions.{R}Rest?
+End this month's actions{R}and rest?
 
 @3.154.0
 End this month's actions.{R}Serve at the palace next month{R}Do not serve at the palace next month{R}Cancel

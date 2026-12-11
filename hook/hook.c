@@ -14,6 +14,7 @@
    user32 itself: SetWindowTextA, WM_SETTEXT, CreateWindowExA) and every font creation is appended
    to it, one line each:
      <fn> c=<caller> s=<first game-code return addresses on the stack> f=<font> x y ... "<text>"
+   TEXTLST.TXT then holds the hook entered last (for a freeze or crash inside a hook).
    Text bytes >= 0x20 are written raw (Big5), others as {xx}. Distinct = hash of function,
    caller, position and text; the game redraws the same strings every frame. */
 typedef unsigned char u8;
@@ -167,6 +168,22 @@ static void flush(void)
 
 #define ON (logf != (HANDLE)-1)
 
+/* TEXTLST.TXT (written while the log is on): the hook entered last, for a freeze or crash inside one */
+__declspec(dllimport) u32 WINAPI SetFilePointer(HANDLE, long, long *, u32);
+static HANDLE lastf = (HANDLE)-1;
+static void tr(const char *fn, void *caller)
+{
+    if (lastf == (HANDLE)-1) return;
+    char b[48]; int n = 0; u32 w, v = (u32)caller;
+    while (*fn && n < 24) b[n++] = *fn++;
+    b[n++] = ' ';
+    for (int i = 7; i >= 0; i--) b[n++] = "0123456789abcdef"[(v >> (4 * i)) & 15];
+    while (n < 40) b[n++] = ' ';
+    SetFilePointer(lastf, 0, 0, 0);
+    WriteFile(lastf, b, n, &w, 0);
+}
+#define TR(fn) tr(fn, __builtin_return_address(0))
+
 #define CAP 4096
 #define WRAP_PX 384     /* DT_CALCRECT without a rect: the scenario description box (24 chars of 16 px) */
 #define WRAP_MIN 80
@@ -283,6 +300,7 @@ static char *wrap(HDC dc, const char *s, char *out, int px)
 /* English multi-line text -> wrapped copy (or 0: draw as is); tr = s is our translation */
 /* help / info popups and the officer-selection bio panel are measured from 0x43164a; the panel shows
    only about 5 lines of a 340 px box, so long English text there is wrapped wider (up to POPUP_MAX) */
+#define FIT_MIN 55
 #define POPUP_LINES 5
 #define POPUP_MAX 328
 static int lines(const char *s)
@@ -305,8 +323,42 @@ static char *wrap_draw(HDC dc, const char *s, int n, const int *r, u32 f, int tr
     for (int j = 0; j < m; j++) wsrc[j] = s[j];
     wsrc[m] = 0;
     int px = f & 0x400 ? WRAP_PX : r[2] - r[0];                      /* DT_CALCRECT */
-    if (px < WRAP_MIN) return 0;
+    /* text the game split every L bytes (Drill window: tactic description, a break after each 24 bytes,
+       in the middle of English words): every line but the last is L bytes long -> joined again and
+       wrapped at the width of L half-width cells; the box is sized from the measured text */
+    int joined = 0;
+    if (!zh) {
+        int L = 0, brk = 0, ok = 1, mid = 0, st = 0;
+        for (int j = 0; j < m && ok; j++)
+            if (wsrc[j] == '\n') {
+                if (!L) L = j - st;
+                if (j - st != L || L < 16) ok = 0;
+                if (j && j + 1 < m && wsrc[j - 1] > ' ' && wsrc[j + 1] > ' ') mid = 1;
+                st = j + 1; brk++;
+            }
+        if (ok && brk && m - st <= L && (brk >= 2 || mid)) {
+            int o = 0;
+            for (int j = 0; j < m; j++) if (wsrc[j] != '\n') wsrc[o++] = wsrc[j];
+            wsrc[m = o] = 0;
+            joined = 1;
+            if (f & 0x400) px = L * 8;
+        }
+    }
+    if (px < WRAP_MIN) return joined ? wsrc : 0;
+    if (f & 0x400) {               /* "184, Month  1  <scenario title>" (settings screen bar): one line */
+        int j = 0;
+        while (wsrc[j] >= '0' && wsrc[j] <= '9') j++;
+        if (j && wsrc[j] == ',' && wsrc[j + 1] == ' ' && wsrc[j + 2] == 'M' && wsrc[j + 3] == 'o'
+            && wsrc[j + 4] == 'n' && wsrc[j + 5] == 't' && wsrc[j + 6] == 'h' && wsrc[j + 7] == ' ') return 0;
+    }
+    if (!(f & 0x400)) {            /* a box one line high (settings screen: scenario line): condense, no wrap */
+        int sz[2], nl = 0;
+        for (int j = 0; j < m; j++) nl |= wsrc[j] == '\n';
+        if (!nl && o_GetTextExtentPointA(dc, wsrc, m, sz) && sz[0] > px && r[3] - r[1] < 2 * sz[1]
+            && sz[0] * FIT_MIN <= px * 100) return 0;
+    }
     char *w = wrap(dc, wsrc, wbuf, px);
+    if (!w && joined) return wsrc;
     if (popup && f & 0x400)        /* popup measured: widen until it needs <= POPUP_LINES lines */
         while (w && lines(w) > POPUP_LINES && px < POPUP_MAX) {
             px += 16;
@@ -316,7 +368,6 @@ static char *wrap_draw(HDC dc, const char *s, int n, const int *r, u32 f, int tr
 }
 
 /* condensed fonts: (font, rect width needed) -> font with a smaller lfWidth */
-#define FIT_MIN 55
 #define FIT_SMALL 80    /* text needs < 80 % of its width: try a smaller font first */
 #define FIT_H 70
 #define NFIT 64
@@ -375,6 +426,7 @@ done:
 
 static BOOL WINAPI h_TextOutA(HDC dc, int x, int y, const char *s, int n)
 {
+    TR("TextOutA");
     u32 sp;
     if (ON && fresh(mix(mix(1, (char *)&x, 4) ^ y * 31, s, n) ^ (u32)__builtin_return_address(0))) {
         head("TextOut", __builtin_return_address(0), &sp, dc);
@@ -386,6 +438,7 @@ static BOOL WINAPI h_TextOutA(HDC dc, int x, int y, const char *s, int n)
 
 static BOOL WINAPI h_ExtTextOutA(HDC dc, int x, int y, u32 f, const int *r, const char *s, u32 n, const int *dx)
 {
+    TR("ExtTextOutA");
     u32 sp;
     if (ON && s && !(f & 0x10) && fresh(mix(mix(2, (char *)&x, 4) ^ y * 31, s, n) ^ (u32)__builtin_return_address(0))) {
         head("ExtTextOut", __builtin_return_address(0), &sp, dc);
@@ -463,15 +516,27 @@ static int calc_logged(HDC dc, const char *s, int n, int *r, u32 f)
 
 static int WINAPI h_DrawTextA(HDC dc, const char *s, int n, int *r, u32 f)
 {
+    TR("DrawTextA");
     u32 sp;
-    int m = n < 0 ? slen(s) : n;
-    if (ON && fresh(mix(mix(3, (char *)r, 16), s, m) ^ (u32)__builtin_return_address(0))) {
+    int m = !s ? 0 : n < 0 ? slen(s) : n;
+    if (ON && s && r && fresh(mix(mix(3, (char *)r, 16), s, m) ^ (u32)__builtin_return_address(0))) {
         head("DrawText", __builtin_return_address(0), &sp, dc);
         put(" r="); dec(r[0]); put(","); dec(r[1]); put(","); dec(r[2]); put(","); dec(r[3]);
         put(" fl="); hex(f); put(" "); text(s, m); flush();
     }
     char *e = xlat(s, n, buf1);
     if (e) { s = e; n = -1; }
+    /* Work Orders panel (council, after Assign Work; 0x44a634): each cell is drawn in a rect of its own
+       text width at the column start (shadow at +2): the rect is cut to the column, fit_font condenses */
+    int cell[4];
+    if (r && !(f & 0x400) && game_caller((u32 *)__builtin_frame_address(0), 2) == 0x44a634) {
+        static const int col[][2] = {{36, 78}, {116, 46}, {164, 46}, {252, 62}};
+        for (unsigned i = 0; i < 4; i++)
+            if ((r[0] == col[i][0] || r[0] == col[i][0] + 2) && r[2] - r[0] > col[i][1]) {
+                cell[0] = r[0]; cell[1] = r[1]; cell[2] = r[0] + col[i][1]; cell[3] = r[3];
+                r = cell;
+            }
+    }
     char *w = wrap_draw(dc, s, n, r, f, e != 0,
                         (f & 0x400) && POPUP_CALC_CALLER && game_caller((u32 *)__builtin_frame_address(0), 1) == POPUP_CALC_CALLER);
     if (r && !(f & 0x400) && r[2] > r[0]
@@ -513,6 +578,7 @@ static int WINAPI h_DrawTextA(HDC dc, const char *s, int n, int *r, u32 f)
 
 static long WINAPI h_TabbedTextOutA(HDC dc, int x, int y, const char *s, int n, int nt, const int *t, int o)
 {
+    TR("TabbedTextOutA");
     u32 sp;
     if (ON && fresh(mix(mix(4, (char *)&x, 4) ^ y * 31, s, n) ^ (u32)__builtin_return_address(0))) {
         head("TabbedTextOut", __builtin_return_address(0), &sp, dc);
@@ -532,6 +598,7 @@ int hook_text_width(void *dc, const char *s, int n)
 
 static BOOL WINAPI h_GetTextExtentPointA(HDC dc, const char *s, int n, int *sz)
 {
+    TR("GetTextExtentPointA");
     u32 sp;
     const char *e = xlat(s, n, buf2);
     BOOL ok = e ? o_GetTextExtentPointA(dc, e, slen(e), sz) : o_GetTextExtentPointA(dc, s, n, sz);
@@ -565,6 +632,7 @@ static int is_mingliu(const char *face)
 
 static void *WINAPI h_CreateFontIndirectA(const void *lf)
 {
+    TR("CreateFontIndirectA");
     u32 sp;
     void *f;
     if (is_mingliu((const char *)lf + 28)) {
@@ -598,9 +666,10 @@ static void *WINAPI h_CreateFontIndirectA(const void *lf)
    logged; the font gets the same face swap. Translation for DrawTextExA: when its callers are known. */
 static int WINAPI h_DrawTextExA(HDC dc, char *s, int n, int *r, u32 f, void *dp)
 {
+    TR("DrawTextExA");
     u32 sp;
-    int m = n < 0 ? slen(s) : n;
-    if (ON && fresh(mix(mix(7, (char *)r, 16), s, m) ^ (u32)__builtin_return_address(0))) {
+    int m = !s ? 0 : n < 0 ? slen(s) : n;
+    if (ON && s && r && fresh(mix(mix(7, (char *)r, 16), s, m) ^ (u32)__builtin_return_address(0))) {
         head("DrawTextEx", __builtin_return_address(0), &sp, dc);
         put(" r="); dec(r[0]); put(","); dec(r[1]); put(","); dec(r[2]); put(","); dec(r[3]);
         put(" fl="); hex(f); put(" "); text(s, m); flush();
@@ -611,10 +680,11 @@ static int WINAPI h_DrawTextExA(HDC dc, char *s, int n, int *r, u32 f, void *dp)
 static void *WINAPI h_CreateFontA(int h, int w, int esc, int ori, int wt, u32 it, u32 ul, u32 so, u32 cs,
                                   u32 op, u32 cp, u32 q, u32 pf, const char *face)
 {
+    TR("CreateFontA");
     u32 sp;
     void *f = o_CreateFontA(h, w, esc, ori, wt, it, ul, so, face && is_mingliu(face) ? 1 : cs, op, cp, q, pf,
                             face && is_mingliu(face) ? EN_FACE : face);
-    if (ON && fresh(mix(8, (char *)&h, 8) ^ (u32)__builtin_return_address(0))) {
+    if (ON && fresh(mix(mix(8, (char *)&h, 4), (char *)&w, 4) ^ (u32)__builtin_return_address(0))) {
         head("FontA", __builtin_return_address(0), &sp, 0);
         put(" -> "); hex((u32)f); put(" h="); dec(h); put(" w="); dec(w); put(" wt="); dec(wt);
         put(" cs="); dec(cs); put(" "); if (face) text(face, slen(face)); flush();
@@ -704,6 +774,7 @@ static void fit_static(HWND w, const char *s)
 
 static BOOL WINAPI h_SetWindowTextA(HWND w, const char *s)
 {
+    TR("SetWindowTextA");
     u32 sp;
     if (ON && s && fresh(mix(7, s, slen(s)) ^ (u32)w ^ (u32)__builtin_return_address(0))) {
         head("SetWindowText", __builtin_return_address(0), &sp, 0);
@@ -716,6 +787,7 @@ static BOOL WINAPI h_SetWindowTextA(HWND w, const char *s)
 
 static BOOL WINAPI h_SetDlgItemTextA(HWND w, int id, const char *s)
 {
+    TR("SetDlgItemTextA");
     u32 sp;
     if (ON && s && fresh(mix(8, s, slen(s)) ^ (u32)w ^ id ^ (u32)__builtin_return_address(0))) {
         head("SetDlgItemText", __builtin_return_address(0), &sp, 0);
@@ -743,6 +815,7 @@ static void lv_fit(HWND w, int *c)
 
 static long WINAPI h_SendMessageA(HWND w, u32 m, u32 wp, long lp)
 {
+    TR("SendMessageA");
     u32 sp;
     if (ON && m == 0x0c && lp && fresh(mix(9, (char *)lp, slen((char *)lp)) ^ (u32)w ^ (u32)__builtin_return_address(0))) {
         head("WM_SETTEXT", __builtin_return_address(0), &sp, 0);
@@ -776,6 +849,7 @@ static long WINAPI h_SendMessageA(HWND w, u32 m, u32 wp, long lp)
 static HWND WINAPI h_CreateWindowExA(u32 ex, const char *cls, const char *name, u32 st, int x, int y, int cx, int cy,
                                     HWND parent, void *menu, void *inst, void *param)
 {
+    TR("CreateWindowExA");
     u32 sp;
     const char *e = name && (u32)name >= 0x10000 ? xlat(name, -1, buf1) : 0;
     HWND w = o_CreateWindowExA(ex, cls, e ? e : name, st, x, y, cx, cy, parent, menu, inst, param);
@@ -787,7 +861,7 @@ static HWND WINAPI h_CreateWindowExA(u32 ex, const char *cls, const char *name, 
         put(" st="); hex(st); put(" ex="); hex(ex); put(" ");
         dec(x); put(","); dec(y); put(" "); dec(cx); put("x"); dec(cy);
         put(" id="); hex((u32)menu); put(" parent="); hex((u32)parent); put(" ");
-        if (name) text(name, slen(name));
+        if (name && (u32)name >= 0x10000) text(name, slen(name));
         flush();
     }
     return w;
@@ -805,17 +879,19 @@ static void logpos(const char *fn, void *caller, HWND w, int x, int y, int cx, i
 }
 
 /* text statics made taller for English (down to just above the window's Close button):
-   control id, x, y, width, old height -> new height. 4891 = officer biography (武將列傳, 5 lines at
+   control id, x, y, width, old height -> new height, new y. 4891 = officer biography (武將列傳, 5 lines at
    the shrunk font), 4920 = item description (寶物情報). tools/tl.py BOXES measures with these. */
-static const int GROW[][6] = {{4891, 16, 72, 290, 64, 78}, {4920, 160, 144, 161, 64, 76}};
+static const int GROW[][7] = {{4891, 16, 72, 290, 64, 78, 72}, {4920, 160, 144, 161, 64, 76, 144},
+                              {2056, 240, 208, 160, 64, 76, 204}};     /* Gift / Sell windows: item description, 4 px up */
 
 static BOOL WINAPI h_MoveWindow(HWND w, int x, int y, int cx, int cy, BOOL rp)
 {
+    TR("MoveWindow");
     if (o_GetDlgCtrlID) {
         int id = o_GetDlgCtrlID(w);
         for (unsigned i = 0; i < sizeof GROW / sizeof GROW[0]; i++)
             if (id == GROW[i][0] && x == GROW[i][1] && y == GROW[i][2] && cx == GROW[i][3] && cy == GROW[i][4])
-                cy = GROW[i][5];
+                cy = GROW[i][5], y = GROW[i][6];
     }
     logpos("MoveWindow", __builtin_return_address(0), w, x, y, cx, cy, rp);
     return o_MoveWindow(w, x, y, cx, cy, rp);
@@ -823,6 +899,7 @@ static BOOL WINAPI h_MoveWindow(HWND w, int x, int y, int cx, int cy, BOOL rp)
 
 static BOOL WINAPI h_SetWindowPos(HWND w, HWND after, int x, int y, int cx, int cy, u32 fl)
 {
+    TR("SetWindowPos");
     if ((fl & 3) != 3) logpos("SetWindowPos", __builtin_return_address(0), w, x, y, cx, cy, fl);
     return o_SetWindowPos(w, after, x, y, cx, cy, fl);
 }
@@ -842,11 +919,75 @@ u32 WINAPI h_mciSendCommandA(u32, u32, u32, u32);
 extern long (WINAPI *o_DispatchMessageA)(const void *);
 long WINAPI h_DispatchMessageA(const void *);
 
+/* dialogs.c: English copies of dialog / menu / string resources */
+const void *res_swap(const void *p, u32 *size);
+static void *(WINAPI *o_LoadResource)(void *, void *);
+static u32 (WINAPI *o_SizeofResource)(void *, void *);
+
+static void *WINAPI h_LoadResource(void *mod, void *rsrc)
+{
+    TR("LoadResource");
+    return (void *)res_swap(o_LoadResource(mod, rsrc), 0);
+}
+
+static u32 WINAPI h_SizeofResource(void *mod, void *rsrc)
+{
+    TR("SizeofResource");
+    u32 n = o_SizeofResource(mod, rsrc);
+    if (rsrc) res_swap(o_LoadResource(mod, rsrc), &n);
+    return n;
+}
+
+/* Test driving (dump/xsend.py): when TESTCUR.TXT (game folder) exists at start-up, GetCursorPos answers
+   with the position of the last mouse message (seen by PeekMessageA / GetMessageA / DispatchMessageA) instead of the real pointer, so that synthetic X events
+   also reach the screens that poll the cursor (war council octagons, battle map). Off in normal play. */
+static int testcur, tc_have;
+static long tc_pt[2];
+static BOOL (WINAPI *o_GetCursorPos)(long *);
+
+void test_mouse(const void *msg)
+{
+    const u32 *m = msg;
+    if (testcur && m[1] >= 0x200 && m[1] <= 0x20d) { tc_pt[0] = (long)m[5]; tc_pt[1] = (long)m[6]; tc_have = 1; }
+}
+
+static BOOL WINAPI h_GetCursorPos(long *pt)
+{
+    TR("GetCursorPos");
+    if (!tc_have) return o_GetCursorPos(pt);
+    pt[0] = tc_pt[0]; pt[1] = tc_pt[1];
+    return 1;
+}
+
+static BOOL (WINAPI *o_PeekMessageA)(void *, void *, u32, u32, u32);
+static BOOL (WINAPI *o_GetMessageA)(void *, void *, u32, u32);
+
+static BOOL WINAPI h_PeekMessageA(void *m, void *w, u32 lo, u32 hi, u32 rm)
+{
+    TR("PeekMessageA");
+    BOOL r = o_PeekMessageA(m, w, lo, hi, rm);
+    if (r) test_mouse(m);
+    return r;
+}
+
+static BOOL WINAPI h_GetMessageA(void *m, void *w, u32 lo, u32 hi)
+{
+    TR("GetMessageA");
+    BOOL r = o_GetMessageA(m, w, lo, hi);
+    if (r > 0) test_mouse(m);
+    return r;
+}
+
 static void patch(u8 *base)
 {
     struct imp imps[] = {
+        {"USER32.dll", "GetCursorPos", (void **)&o_GetCursorPos, testcur ? (void *)h_GetCursorPos : 0},
+        {"USER32.dll", "PeekMessageA", (void **)&o_PeekMessageA, testcur ? (void *)h_PeekMessageA : 0},
+        {"USER32.dll", "GetMessageA", (void **)&o_GetMessageA, testcur ? (void *)h_GetMessageA : 0},
         {"WINMM.dll", "mciSendCommandA", (void **)&o_mciSendCommandA, (void *)h_mciSendCommandA},   /* movie.c */
         {"USER32.dll", "DispatchMessageA", (void **)&o_DispatchMessageA, (void *)h_DispatchMessageA},
+        {"KERNEL32.dll", "LoadResource", (void **)&o_LoadResource, (void *)h_LoadResource},
+        {"KERNEL32.dll", "SizeofResource", (void **)&o_SizeofResource, (void *)h_SizeofResource},
         {"GDI32.dll", "TextOutA", (void **)&o_TextOutA, (void *)h_TextOutA},
         {"GDI32.dll", "ExtTextOutA", (void **)&o_ExtTextOutA, (void *)h_ExtTextOutA},
         {"GDI32.dll", "GetTextExtentPoint32A", (void **)&o_GetTextExtentPointA, (void *)h_GetTextExtentPointA},
@@ -900,8 +1041,13 @@ void hook_init(HANDLE self)
     for (p = path; *p; p++) if (*p == '\\' || *p == '/') slash = p;
     p = slash ? slash + 1 : path;
     for (const char *q = "TEXTLOG.TXT"; (*p++ = *q++); ) ;
-    if (GetFileAttributesA(path) != 0xffffffff)                  /* logging on */
+    if (GetFileAttributesA(path) != 0xffffffff) {                /* logging on */
         logf = CreateFileA(path, 4 /* FILE_APPEND_DATA */, 3, 0, 3 /* OPEN_EXISTING */, 0x80, 0);
+        if (ON) { p[-7] = 'S'; p[-6] = 'T'; lastf = CreateFileA(path, 0x40000000, 3, 0, 2 /* CREATE_ALWAYS */, 0x80, 0); }
+    }
+    p = slash ? slash + 1 : path;
+    for (const char *q = "TESTCUR.TXT"; (*p++ = *q++); ) ;
+    testcur = GetFileAttributesA(path) != 0xffffffff;
     __asm__("movl %%fs:0x30, %0" : "=r"(peb));
     patch(*(u8 **)(peb + 8));
 }

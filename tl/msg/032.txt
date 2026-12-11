@@ -149,7 +149,7 @@ I have other plans. I cannot agree to this proposal.
 {055b}, I wish to deepen our friendship with {0568}.
 
 @32.19.1
-Will you go as envoy and deliver {01da}?
+Will you go as envoy? The gift is: {01da}.
 
 @32.21.0
 Lord {00df:"N"},{R}go as envoy with a gift for {0110:"N"}?

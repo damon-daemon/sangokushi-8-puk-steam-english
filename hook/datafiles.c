@@ -7,7 +7,11 @@
    against), the diff applied and the result written to english\<name>. Files that don't check out
    are skipped (logged), the game then reads the Chinese original.
    h_CreateFileA (EXE import, all of MFC's CFile::Open) opens english\<name> instead of <name>
-   (any folder, any case) when it is opened without write access and the entry is ready. */
+   (any folder, any case) when it is opened without write access and the entry is ready.
+
+   The entry "@LAUNCHER" is not a data file: it is a diff against San8WPK_Launcher.exe (Steam's launcher
+   window, a separate MFC program) that gives San8WPK_LauncherLOC.dll in the game folder, the language
+   resource DLL MFC loads by itself at the launcher's next start (tools/launcher.py). */
 typedef unsigned char u8;
 typedef unsigned int u32;
 typedef int BOOL;
@@ -145,16 +149,21 @@ static int prepare(const u8 *e, const u8 *pak, u32 paksz)
     u32 off = rd32(e + 32), len = rd32(e + 36), sz;
     u8 *old, *cur, *out;
     int ok = 0;
+    const char *src = name;
     for (int i = 0; i < 15; i++) name[i] = (char)e[i];
     name[15] = 0;
     path(cp, DIRNAME, name, "");
+    if (name[0] == '@') {                                /* "@LAUNCHER": see the top of the file */
+        src = "San8WPK_Launcher.exe";
+        path(cp, "", "San8WPK_LauncherLOC.dll", "");
+    }
     if ((cur = load(cp, &sz))) {                         /* already built */
         ok = sz == nsz && crc32(cur, sz) == ncrc;
         VirtualFree(cur, 0, 0x8000);
         if (ok) return 1;
     }
     if (off > paksz || len > paksz - off) { hook_note("data: bad pack entry", off, len); return 0; }
-    if (!(old = load(path(op, "", name, ""), &sz))) { hook_note("data: original missing", 0, 0); return 0; }
+    if (!(old = load(path(op, "", src, ""), &sz))) { hook_note("data: original missing", 0, 0); return 0; }
     if (sz != osz || crc32(old, sz) != ocrc) {
         hook_note("data: original differs (size, crc)", sz, crc32(old, sz));
         VirtualFree(old, 0, 0x8000);

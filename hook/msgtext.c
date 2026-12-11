@@ -54,6 +54,7 @@ void hook_note(const char *s, u32 a, u32 b);
 #define SCREEN  (*(u8 **)(*(u8 **)0xb2fb88 + 0xd4))
 #define NARR_OFF   80       /* how far off centre the 480 px column may be (OFF_X 280, 300 seen at 1024) */
 #define NARR_SHIFT 88       /* widen the column by this much on both sides ... */
+#define NAME_RESV  20       /* px kept free after a name at the line end (width of 's) */
 #define NARR_LEFT  100      /* ... but keep this left margin */
 
 typedef void (__thiscall *setup_t)(void *, int);
@@ -115,18 +116,100 @@ static void limits(int *lim, int *shift)
     }
 }
 
+/* Page breaks at sentence ends: prevc = the last character printed (kept over calls; a quote or bracket
+   after a full stop keeps the stop). sent_y() lays out the sentence that starts at p (to its stop, or as
+   far as this string goes) from x, y and returns the y of its last line. */
+static u8 prevc;
+static int stop_ch(u8 c) { return c == '.' || c == '!' || c == '?'; }
+
+static int sent_y(const u8 *p, int x, int y, int indent, int lw, int lh, int cell)
+{
+    for (;;) {
+        const u8 *q = p;
+        int w = 0;
+        while (ascii(*q) && *q != ' ') w += cw(*q++, cell);
+        if (x > indent && x + w > lw) { x = indent; y += lh; }
+        x += w;
+        while (q > p && (q[-1] == '"' || q[-1] == '\'' || q[-1] == ')')) q--;
+        if (q > p && stop_ch(q[-1])) break;
+        while (ascii(*q) && *q != ' ') q++;
+        if (*q != ' ') break;
+        while (*q == ' ') { x += cw(' ', cell); q++; }
+        p = q;
+    }
+    return y;
+}
+
+/* Look-ahead past the end of the string: the script loop 0x421700 keeps its script pointer in EBP, so at
+   its three print calls (print_stub notes EBP and the return address) the tokens that follow are known.
+   sent_over() = sent_y() of the rest of this string + the string still waiting (more) + the script's next
+   text runs, with a stand-in for every name / number code, up to a line break or any other code (inside
+   a called entry: on to the caller, return pointers 0x79bc2c[depth 0x79e744]). */
+u8 *vm_ip;
+u32 vm_ra;
+static const u8 *script;            /* valid during one msg_print call, else 0 */
+
+static int sent_over(const u8 *p, const u8 *more, int x, int y, int indent, int lw, int lh, int cell)
+{
+    static u8 la[420];
+    int n = 0, i;
+    const u8 *q = script, *lo = *(const u8 **)0x79e6e0, *hi = *(const u8 **)0x79e6e4;
+    int depth = *(int *)0x79e744;       /* name forms (block 1 entries) run as calls: return pointers */
+    if (depth < 0 || depth > 4) depth = 0;
+    for (; ascii(*p) && n < 400; p++) la[n++] = *p;
+    if (!*p && more) {
+        for (p = more; ascii(*p) && n < 400; p++) la[n++] = *p;
+    }
+    if (*p) q = 0;
+    while (q && q >= lo && q + 4 < hi && n < 400) {
+        if (*q == '$') {
+            u32 op = q[1] | q[2] << 8;
+            int k;
+            q += 3;
+            if (op >= 0x3e && op <= 0x190) { while (q < hi && *q) q++; q++; k = 9; }
+            else if (op == 0x1d7 || op == 0x1d8) { q += 4; k = 4; }
+            else if ((op >= 0x191 && op <= 0x19e) || (op >= 0x1d9 && op <= 0x1dd) || (op >= 0x554 && op <= 0x5f4)) k = 9;
+            else if (depth > 0) { q = *(const u8 **)(0x79bc2c + 4 * --depth); continue; }
+            else break;
+            for (i = 0; i < k; i++) la[n++] = 'n';
+        } else if (q[0] == '@' && q[1] == 'R') {          /* line break; inside a called entry: its end */
+            if (depth <= 0) break;
+            q = *(const u8 **)(0x79bc2c + 4 * --depth);
+        }
+        else {
+            while (q < hi && ascii(*q) && n < 400) la[n++] = *q++;
+            if (*q) break;
+            q++;
+        }
+    }
+    la[n] = 0;
+    return sent_y(la, x, y, indent, lw, lh, cell);
+}
+
 static char nbuf[4096];             /* the string with its names in English (officer, place, item ...) */
 
 u32 __cdecl msg_print(const char *s)
 {
+    int resv = 0;       /* a name leaves room for the 's or the comma that the next string brings */
+    script = vm_ra == 0x421df0 || vm_ra == 0x421e24 || vm_ra == 0x421eb4 ? vm_ip : 0;
+    vm_ra = 0;
     if (s && *s) {
         char *t = hook_xlat(s, nbuf);
-        if (t) s = t;
+        if (t) { s = t; resv = NAME_RESV; }
+        /* a signed number: the game's full-width minus / plus before ASCII digits ("32 (-1)") */
+        if ((u8)s[0] == 0xa1 && ((u8)s[1] == 0xd0 || (u8)s[1] == 0xcf) && s[2] >= '0' && s[2] <= '9') {
+            static char sbuf[32];
+            int i = 0;
+            sbuf[0] = (u8)s[1] == 0xd0 ? '-' : '+';
+            while (i < 28 && s[2 + i]) { sbuf[1 + i] = s[2 + i]; i++; }
+            sbuf[1 + i] = 0;
+            s = sbuf;
+        }
     }
     u16 cx = W(CUR_X);
     u8 fl = B(FLAGS);
     char ch[3] = {0, 0, 0};
-    const char *saved = 0, *start;
+    const char *saved = 0, *start, *glue;
     u32 ret = 0, pend = 0;
     int cell, lh, dirty, wrapped = 0;
 
@@ -189,6 +272,10 @@ again:
         s = (const char *)PARKED;
     }
     start = s;
+    /* a string that starts with closing punctuation ('s , . after a name code) stays on the line of the
+       word before it, up to its first space */
+    glue = s;
+    if (closing((u8)*s)) while (ascii((u8)*glue) && *glue != ' ') glue++;
     al = *s;
     count = 0;
     while (al) {
@@ -205,6 +292,30 @@ again:
         if (ascii(c)) {
             int indent = W(INDENT), lw = lim;
             prop = 1;
+            /* a sentence that would run over the page end starts on the next page, if it fits there */
+            if (c == ' ' && stop_ch(prevc) && ascii((u8)s[1]) && s[1] != ' ' && ((int)x > indent || y > 0)) {
+                int ph = W(PAGE_H), sp = cw(' ', cell);
+                const u8 *more = pend & 1 ? (const u8 *)saved : 0;
+                if (sent_over((const u8 *)s + 1, more, (int)x + sp, (int)y, indent, lw, lh, cell) >= ph
+                    && sent_over((const u8 *)s + 1, more, indent, 0, indent, lw, lh, cell) < ph) {
+                    s++;
+                    prevc = 0;
+                    ret |= 1;
+                    goto stop;
+                }
+            }
+            /* the same for a sentence that starts a string (a name code) or a line (after {R}) */
+            if (c != ' ' && !wrapped && stop_ch(prevc) && !closing(c) && ((int)x > indent || y > 0)
+                && (s == start || s[-1] == '\n')) {
+                int ph = W(PAGE_H);
+                const u8 *more = pend & 1 ? (const u8 *)saved : 0;
+                if (sent_over((const u8 *)s, more, (int)x, (int)y, indent, lw, lh, cell) >= ph
+                    && sent_over((const u8 *)s, more, indent, 0, indent, lw, lh, cell) < ph) {
+                    prevc = 0;
+                    ret |= 1;
+                    goto stop;
+                }
+            }
             if (wrapped && c == ' ' && (int)x == indent) {      /* no space at the start of a broken line */
                 s++; count++; al = *s;
                 continue;
@@ -214,9 +325,9 @@ again:
             if (c != ' ' && (s == start || s[-1] == ' ' || s[-1] == '\n') && !(s == start && closing(c))) {
                 int w = 0;
                 for (const u8 *p = (const u8 *)s; ascii(*p) && *p != ' '; p++) w += cw(*p, cell);
-                if ((int)x > indent && (int)x + w > lw && w <= lw - indent) goto wrap;
+                if ((int)x > indent && (int)x + w > lw - resv && w <= lw - indent) goto wrap;
             }
-            if (c != ' ' && (int)x > indent && (int)x + cw(c, cell) > lw && !(s == start && closing(c))) goto wrap;
+            if (c != ' ' && (int)x > indent && (int)x + cw(c, cell) > lw && s >= glue) goto wrap;
             ch[0] = (char)c; ch[1] = 0;
         } else {
             if (!is_lead((signed char)s[0]) || !is_trail((signed char)s[1])) {
@@ -234,6 +345,8 @@ again:
             y -= (u16)y % lh;
         }
         if (prop) dirty = 1;
+        if (!prop) prevc = 0;
+        else if (c != ' ' && !(stop_ch(prevc) && (c == '"' || c == '\'' || c == ')'))) prevc = c;
         adv = cell;
         if (prop && c == ' ') adv = cw(c, cell);                /* nothing to draw */
         else {
@@ -296,7 +409,10 @@ done:
 /* the game passes the string in EAX */
 __attribute__((naked)) static void print_stub(void)
 {
-    __asm__("pushl %eax\n"
+    __asm__("movl %ebp, _vm_ip\n"
+            "movl (%esp), %ecx\n"
+            "movl %ecx, _vm_ra\n"
+            "pushl %eax\n"
             "calll _msg_print\n"
             "addl $4, %esp\n"
             "retl\n");

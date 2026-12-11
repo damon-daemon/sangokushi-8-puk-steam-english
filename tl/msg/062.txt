@@ -38,7 +38,7 @@ Hmm...{R}It does bring in supplies,{R}but must we do something so cruel...?
 ｂ[On success]{R}　↑Gold of the agent's city{R}　↑Food of the agent's city{R}{R}ｂ[On failure]{R}　↓Friendship of agent's force and target force{R}{R}ｂ[Cost]{R}　↓Agent's AP: 60
 
 @62.13.0
-Travel
+Visit
 
 @62.14.0
 Go to another city.{R}Meet all sorts of people,{R}bring back rare treasures...{R}Sounds like fun.
@@ -113,7 +113,7 @@ Slander
 　　　　　　　◆Framing a colleague{R}　　　　　　　◆Framing another force's officer{R}　　{R}　　　　　　　★Note{R}　　{R}　　　　　　　■Details
 
 @62.38.0
-ａ◆Framing a colleague{R}　If it works, that person's Fame falls.{R}　...So this is the fierce rivalry of officialdom?{R}{R}ａ◆Framing another force's officer{R}　Go to that officer's city and spread rumors to sow suspicion.{R}　If it works, the officer loses Loyalty.{R}　It is simpler than the "Sow discord" plot, but...{R}{R}ａ★Note{R}　If it fails, you are the one spoken ill of.{R}　If the target's INT beats yours, you will likely be the villain.
+ａ◆Framing a colleague{R}　If it works, that person's Fame falls.{R}　...So this is the fierce rivalry of officialdom?{R}{R}ａ◆Framing another force's officer{R}　Go to that officer's city and spread rumors to sow suspicion.{R}　If it works, the officer loses Loyalty.{R}　It is simpler than the "Discord" plot, but...{R}{R}ａ★Note{R}　If it fails, you are the one spoken ill of.{R}　If the target's INT beats yours, you will likely be the villain.
 
 @62.39.0
 ａ■Details{R}{R}ｂ[Factors]{R}　‧Agent's INT{R}　‧Target officer's INT{R}{R}ｂ[On success]{R}　↓Target officer's Loyalty
@@ -134,7 +134,7 @@ Whoa...{R}You mean to give up everything...?{R}What resolve...{R}but I don't und
 ａ◆Becoming a Ronin{R}　From next month no one binds you, but nothing guarantees your living.{R}　You are free to go anywhere and meet anyone.{R}　But with no income and no position, people of high status will not see you.{R}{R}ａ◆What a Ronin does{R}　Gather news, keep up friendships, train yourself.{R}{R}　To take office somewhere, gather allies, train single-mindedly, tour every city...
 
 @62.45.0
-ａ◆What you keep{R}　Becoming a Ronin does not truly mean losing everything.{R}　Your Fame from past deeds remains, and so do your friendships.{R}{R}ｂ◇The road to a wandering army{R}　If you were a Ruler, sworn brothers who vowed to share your fate may follow you.{R}　Then you go on as a wandering army.{R}{R}　If no one follows... after resigning, use "Raise Army" at "Home".{R}　But if no one joins you, that is the end.
+ａ◆What you keep{R}　Becoming a Ronin does not truly mean losing everything.{R}　Your Fame from past deeds remains, and so do your friendships.{R}{R}ｂ◇The road to a wandering army{R}　If you were a Ruler, sworn brothers who vowed to share your fate may follow you.{R}　Then you go on as a wandering army.{R}{R}　If no one follows... after resigning, use "Rise Up" at "Home".{R}　But if no one joins you, that is the end.
 
 @62.46.0
 ａ■Details{R}{R}ｂ[Effects]{R}　↓Agent's Status: Ronin{R}{R}ｂ[Cost]{R}　↓Agent's AP: 10

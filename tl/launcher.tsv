@@ -1,0 +1,30 @@
+# English for Steam's launcher window (tools/launcher.py). BTN.<bitmap stem>: button lettering ("-" = keep);
+# STR.<string id>; MENU.<menu id>.<item number>.
+BTN.GAME	Start Game
+BTN.README	Read Me
+BTN.MANUAL	Manual
+BTN.QUERY	Support
+BTN.EXIT	Quit
+STR.128	Romance of the Three Kingdoms VIII with Power Up Kit
+STR.57344	Romance of the Three Kingdoms VIII with Power Up Kit
+STR.57345	Ready
+STR.4000	Launch Settings
+STR.4001	Romance of the Three Kingdoms VIII with Power Up Kit: Launch Settings
+STR.4002	Basic
+STR.4003	Advanced
+STR.4004	OK
+STR.4005	Cancel
+STR.4006	Reset
+STR.4016	* See the manual for details.
+STR.5001	Cancel
+STR.5002	&Yes
+STR.5003	&No
+STR.5004	&Retry
+STR.5005	&Abort
+STR.5006	&Ignore
+STR.10000	A fatal error occurred and the game could not start.\nRestart Windows and start the game again.
+STR.10002	Romance of the Three Kingdoms VIII with Power Up Kit cannot be started.\nClose other applications or restart Windows, then start the game again.
+STR.10003	Romance of the Three Kingdoms VIII with Power Up Kit is not installed correctly and cannot be started.\nUninstall it and install it again.
+STR.10004	The update could not be started. Close other applications or\nrestart Windows, then update again.
+STR.10005	Not enough memory to continue. Close other applications or\nrestart Windows, then try again.
+MENU.129.1	Copy URL

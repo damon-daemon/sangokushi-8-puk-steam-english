@@ -533,7 +533,7 @@ But I grant you a reward of 500 Gold and 1 strategy privilege.
 {012e:"N"}'s corps policy "Defeat Force" was called off.
 
 @5.105.0
-{012e:"N"}'s corps policy "Conquer Province" was called off.
+{012e:"N"}'s corps policy "Take Province" was called off.
 
 @5.106.0
 {011e:"N"}'s city policy "War" was called off.

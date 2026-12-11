@@ -1,4 +1,4 @@
-# San8WPK.exe strings: VA<TAB>English (tools/exestr.py; "-" = keep the original)
+# San8WPK.exe strings: VA<TAB>English (tools/exestr.py; "-" = keep the original); "VA@REF<TAB>English" = own string for one reference
 6d0c58	-
 6d0c6c	Courage
 6d0cd0	Charge
@@ -83,11 +83,11 @@
 6d22ec	Found State
 6d22f4	Transfer
 6d22fc	Rest
-6d2304	Travel
+6d2304	Listen
 6d230c	Recommend
 6d2314	Gift
 6d231c	Talk
-6d2324	Rise
+6d2324	Rise Up
 6d232c	Resign
 6d2334	Slander
 6d233c	Banquet
@@ -104,7 +104,7 @@
 6d2394	Buy
 6d239c	Take
 6d23a4	Store
-6d23ac	Service
+6d23ac	Serve
 6d23b4	Safety
 6d23bc	Fortify
 6d23c4	Tech
@@ -601,14 +601,14 @@
 6e7598	Boat
 6e759c	Siege weapon
 6e75cc	%d, Month %d
-6e75f0	Ornament
-6e75f8	Imperial Seal
-6e7600	Treatise
+6e75f0	Trinket
+6e75f8	Seal
+6e7600	Essay
 6e7608	History
 6e7610	Classic
-6e7618	War Manual
-6e7620	Mystic Book
-6e7628	Medical Book
+6e7618	Manual
+6e7620	Occult
+6e7628	Medical
 6e7630	Map
 6e7638	Arms
 6e7640	Steed
@@ -649,7 +649,7 @@
 6e7b58	Inn
 6e7b60	Tavern
 6e7b68	Palace
-6e7b70	House
+6e7b70	Home
 6e7b78	Random
 6e7b80	Low on loyalty
 6e7b90	Fame-minded
@@ -1065,3 +1065,7 @@
 75ba1c	%s (born %d)
 76285c	Attack
 762864	Defend
+# VA@REF: this one reference gets its own string (corps info panel rows)
+6d24cc@7525f4	Policy
+6d1c9c@752608	Cities
+6da360@75260c	Officers

@@ -158,7 +158,7 @@ Win over an officer under {01d7:00000000} in {011f:"N"}.
 Expand farmland to raise Land.
 
 @265.53.0
-Expand trade land to raise Commerce.
+Develop trade to raise Commerce.
 
 @265.54.0
 Buy items.
@@ -290,10 +290,10 @@ Give no corps policy; leave all to the corps commander.
 Select the corps to set a policy for.
 
 @265.97.0
-Choose Conquer Province as the corps policy.
+Choose Take Province as the corps policy.
 
 @265.98.0
-Select a province on the map as the Conquer Province target.
+Select a province on the map as the Take Province target.
 
 @265.99.0
 There is no force to target.
@@ -311,7 +311,7 @@ Choose Delegate as the corps policy.
 Select the target corps and set its policy.
 
 @265.104.0
-Select the target province for Conquer Province.
+Select the target province for Take Province.
 
 @265.105.0
 Select the target force for Defeat Force.

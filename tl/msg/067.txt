@@ -17,7 +17,7 @@ A skill. Raises the cap of INT.
 An officer's devotion to their Ruler or leader. A loyal officer will not betray them.
 
 @67.6.0
-1) Skill: the plot "Stir up" succeeds easily, and "Provoke" can be used in battle.{R}2) Battle plot: a provoked unit can no longer be commanded and moves toward the enemy.
+1) Skill: the plot "Riot" succeeds easily, and "Provoke" can be used in battle.{R}2) Battle plot: a provoked unit can no longer be commanded and moves toward the enemy.
 
 @67.7.0
 A command that gathers information on a city. Plots against a city without spy reports rarely succeed. An officer with the "Scout" skill also gathers information on the nearby cities.

@@ -43,6 +43,15 @@ def strings(read):
     zh, refs, tl = exestr.chinese(), exestr.load_refs(), exestr.load_tl()
     want = exestr.resolve(zh, tl)
     out, blob, bad = [], bytearray(), []
+    own = {}        # reference address -> BLOB offset of its own string (VA@REF lines)
+    for (va, at), en in sorted(exestr.load_ref_tl().items()):
+        if va not in refs or at not in [r for r, _ in refs[va][2]] or refs[va][1]:
+            bad.append('%x@%x: no such reference' % (va, at))
+            continue
+        b = en.encode('big5') + b'\0'
+        own[at] = len(blob)
+        blob += b + b'\0' * (-len(b) % 4)
+        out.append((at, 4, 'R', va, struct.pack('<I', own[at])))
     for va, en in sorted(want.items()):
         slot, mid, rs = refs[va]
         if not exestr.check_fmt(zh[va], en):
@@ -61,7 +70,8 @@ def strings(read):
             off = len(blob)
             blob += b + b'\0' * (-len(b) % 4)
             for at, _ in rs:
-                out.append((at, 4, 'R', va, struct.pack('<I', off)))
+                if at not in own:
+                    out.append((at, 4, 'R', va, struct.pack('<I', off)))
     return out, blob, bad
 
 

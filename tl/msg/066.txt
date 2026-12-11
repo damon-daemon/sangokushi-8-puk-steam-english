@@ -56,7 +56,7 @@ The size of a city. It grows with the population, and the caps on its domestic v
 A hated enemy. When a relative or sworn brother is killed by an officer of another force, that officer becomes a sworn foe to be avenged.
 
 @66.18.0
-A skill. The council plot "Sow discord" succeeds more easily.
+A skill. The council plot "Discord" succeeds more easily.
 
 @66.19.0
 Used to buy and sell Food and items and to pay officers' Wages. A Prefect or leader receives income from the people in months 1, 4, 7 and 10. The higher a city's Population, Commerce and Safety, the more income.
@@ -179,5 +179,5 @@ The number of commands an officer can carry out or propose at council. How many 
 The officer who leads the whole army in battle. Carrying out stratagems is also the commander's right.
 
 @66.59.0
-Bandits who appear in a city. Left alone, they lower its Safety. Wipe them out with "Suppress" at the "Guard Post". Sometimes an officer turns bandit; then it comes to a duel.
+Bandits who appear in a city. Left alone, they lower its Safety. Wipe them out with "Subjugate" at the "Guard Post". Sometimes an officer turns bandit; then it comes to a duel.
 

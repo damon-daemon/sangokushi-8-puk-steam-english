@@ -11,7 +11,7 @@ Asking someone of another force to change sides during battle. If it goes well, 
 ａ◆What is Turncoat?{R}　Persuading an officer of another force to come over to your side in battle with the "Defect" command.{R}　But the promise holds only one year; after that it lapses.{R}{R}　Anyone can do this. Officers must do it themselves.{R}{R}ａ◆How to succeed{R}　The envoy should be cunning and close to the officer, the officer not very loyal, and the city already spied on.
 
 @60.4.0
-ａ◆Preparing a turncoat{R}　This plot rarely succeeds, but its effect is absolute.{R}{R}　To prepare, first Spy: once you know your target's city, why not drop in and meet the officer? Then meet several more times.{R}{R}　Next, "Stir Up": ruin the city's Safety as far as you can, to prepare for Sow Discord.{R}　Last, "Sow Discord" to make the officer disloyal.{R}{R}{R}　Once you get this far, success is finally in reach.
+ａ◆Preparing a turncoat{R}　This plot rarely succeeds, but its effect is absolute.{R}{R}　To prepare, first Spy: once you know your target's city, why not drop in and meet the officer? Then meet several more times.{R}{R}　Next, "Riot": ruin the city's Safety as far as you can, to prepare for Discord.{R}　Last, "Discord" to make the officer disloyal.{R}{R}{R}　Once you get this far, success is finally in reach.
 
 @60.5.0
 ｂ◇"Defect" in battle{R}　After the promise, you must attack or be attacked within a year.{R}{R}　Then, when the officer's unit comes into sight on the battlefield, use "Defect" under "Plot": the officer comes over to you with the whole unit.{R}{R}　Of course, if the officer is not able enough to go to the battlefield, it is all for nothing.

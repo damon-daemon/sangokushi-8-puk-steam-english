@@ -29,7 +29,7 @@ With nothing to eat, the soldiers lose heart. We must deal with it...
 With Morale so low, it seems some soldiers have begun to desert.
 
 @45.8.0
-{01d7:01000000}'s {01d7:00000000} unit could not be placed. Wait for the next turn!
+{01d7:01000000}: {01d7:00000000} unit(s) could not be placed. Wait for the next turn!
 
 @45.9.0
 Reinforcements for {013f:"N"} arrived.

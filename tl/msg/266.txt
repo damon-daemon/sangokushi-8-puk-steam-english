@@ -143,7 +143,7 @@ Select the corps for the corps policy.
 Select the target force for Defeat Force.
 
 @266.60.0
-Select the target for Conquer Province.
+Select the target for Take Province.
 
 @266.61.0
 Select the city for the city policy.

@@ -272,7 +272,7 @@ At last we can catch our breath. Let the soldiers eat now!
 Select the units to delegate.
 
 @38.36.0
-End delegating?
+Finish choosing units to delegate?
 
 @38.37.0
 The commander who held the right to delegate has left the battlefield. The delegation will change.

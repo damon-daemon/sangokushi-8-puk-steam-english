@@ -35,7 +35,7 @@ An edge in negotiations.
 Counters the enemy with certain plots.
 
 @267.12.0
-Can use the "Provoke" plot. Can select "Stir Up".
+Can use the "Provoke" plot. Can select "Riot".
 
 @267.13.0
 Can use the "Confusion" plot.

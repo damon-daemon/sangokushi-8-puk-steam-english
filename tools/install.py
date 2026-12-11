@@ -5,14 +5,18 @@
                                        build/SAN8EN.PAK (diffs of the changed data files: the DLL
                                        writes the patched copies to english/ at game start)
   install.py --restore [STEAM_FOLDER]  put the clean files from orig/ back, remove koeicda_orig.dll,
-                                       SAN8EN.PAK and english/
+                                       SAN8EN.PAK, english/ and San8WPK_LauncherLOC.dll (the launcher's
+                                       English resources, written by the DLL at game start)
   install.py --log on|off [FOLDER]     create/remove TEXTLOG.TXT (the hook's text log)
+  install.py --testcur on|off [FOLDER] create/remove TESTCUR.TXT (test driving: the cursor position the
+                                       game polls follows the mouse messages, see hook.c; --restore
+                                       removes it)
 
 Never run while the game is running. Steam's "Verify integrity of game files" also restores."""
 import hashlib, os, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import paths  # noqa: E402
+import launcher, paths  # noqa: E402
 
 ORIG_DLL_SHA1 = '2166b81b279eac5d9e99f960a9850a6cf8f75e94'
 
@@ -37,6 +41,10 @@ def install(steam):
     print('installed koeicda.dll (original kept as koeicda_orig.dll)')
     shutil.copyfile(os.path.join(paths.BUILD, 'SAN8EN.PAK'), os.path.join(steam, 'SAN8EN.PAK'))
     shutil.rmtree(os.path.join(steam, 'english'), ignore_errors=True)
+    exe = open(paths.orig('San8WPK_Launcher.exe'), 'rb').read()      # the launcher's English resource DLL: the same
+    with open(os.path.join(steam, 'San8WPK_LauncherLOC.dll'), 'wb') as f:   # bytes our DLL writes at game start
+        f.write(launcher.build(exe, launcher.load_tl(os.path.join(paths.TL, 'launcher.tsv'))))
+    print('installed San8WPK_LauncherLOC.dll')
     print('installed SAN8EN.PAK')
 
 
@@ -48,7 +56,9 @@ def restore(steam):
             shutil.copyfile(os.path.join(paths.ORIG, f), p)
             print('restored', os.path.basename(p))
     kept = os.path.join(steam, 'koeicda_orig.dll')
-    for f in (kept, os.path.join(steam, 'SAN8EN.PAK')):
+    for f in (kept, os.path.join(steam, 'SAN8EN.PAK'), os.path.join(steam, 'TESTCUR.TXT'),
+              os.path.join(steam, 'San8WPK_LauncherLOC.dll'),
+              os.path.join(steam, 'TEXTLST.TXT')):
         if os.path.exists(f):
             os.remove(f)
     shutil.rmtree(os.path.join(steam, 'english'), ignore_errors=True)
@@ -57,8 +67,9 @@ def restore(steam):
 def main(argv):
     if argv[:1] == ['--restore']:
         return restore(argv[1] if len(argv) > 1 else paths.STEAM_DEFAULT)
-    if argv[:1] == ['--log']:
-        p = os.path.join(argv[2] if len(argv) > 2 else paths.STEAM_DEFAULT, 'TEXTLOG.TXT')
+    if argv[:1] in (['--log'], ['--testcur']):
+        p = os.path.join(argv[2] if len(argv) > 2 else paths.STEAM_DEFAULT,
+                         'TEXTLOG.TXT' if argv[0] == '--log' else 'TESTCUR.TXT')
         if argv[1] == 'on':
             open(p, 'ab').close()
         elif os.path.exists(p):

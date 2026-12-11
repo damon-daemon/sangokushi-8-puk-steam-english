@@ -3,7 +3,8 @@
 Reads Romance of the Three Kingdoms VIII with Power Up Kit as installed by Steam (folder San8WPK),
 checks every file listed in tools/steam_files.tsv (size + SHA-1), and copies them to orig/ with
 upper-case names (m_msg.s8 -> orig/M_MSG.S8, San8WPK.exe -> orig/SAN8WPK.EXE): the *.s8 data, DLLs, the gaiji font
-and the EXE. Music/sound/movies, saves, help files and the launcher are not needed. Run once after cloning.
+the EXE and Steam's launcher
+(tools/launcher.py reads its resources). Music/sound/movies, saves and help files are not needed. Run once after cloning.
 
 usage: python3 tools/setup.py [STEAM_FOLDER]
        (default ~/.local/share/Steam/steamapps/common/San8WPK)
@@ -27,7 +28,7 @@ def sha1(path):
 def wanted(name):
     n = name.lower()
     return ((n.endswith('.s8') and not n.startswith('d_save')) or n.endswith('.dll') or n.endswith('.tte')
-            or n == 'san8wpk.exe')
+            or n in ('san8wpk.exe', 'san8wpk_launcher.exe'))
 
 
 def write_manifest(steam):

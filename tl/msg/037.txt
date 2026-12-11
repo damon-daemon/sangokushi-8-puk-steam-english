@@ -47,7 +47,7 @@ Note that a tactic affects only the Main army.
 That is all about the war council.
 
 @37.5.0
-This time you march as {01d7:00000000}.
+Your role this time: {01d7:00000000}.
 
 @37.5.1
 How a battle proceeds can be looked up in the guide.

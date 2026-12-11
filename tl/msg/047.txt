@@ -140,7 +140,7 @@ Leave it to me!
 Now then, let us hold a war council on how to attack {0120:"N"}.
 
 @47.8.1
-Before we attack {0120:"N"}, let us begin a war council to set our plan of attack.
+Before we attack {0120:"N"}, let us hold a war council.
 
 @47.8.2
 Let us hold a war council to decide the whole army's course in this operation.
@@ -149,7 +149,7 @@ Let us hold a war council to decide the whole army's course in this operation.
 Now then, let us hold a war council on how to attack {0120:"N"}.
 
 @47.8.4
-Before we attack {0120:"N"}, let us begin a war council to decide our plan of attack.
+Before we attack {0120:"N"}, let us hold a council of war.
 
 @47.8.5
 First, let us hold a war council to decide the whole army's course in this operation.
@@ -158,10 +158,10 @@ First, let us hold a war council to decide the whole army's course in this opera
 Now then, let us hold a war council on how to defend {0120:"N"}.
 
 @47.9.1
-Before we defend {0120:"N"}, let us begin a war council to decide our plan of defense.
+Before we defend {0120:"N"}, let us hold a war council.
 
 @47.9.4
-Before we defend {0120:"N"}, let us begin a war council to decide our plan of defense.
+Before we defend {0120:"N"}, let us hold a war council.
 
 @47.10.0
 The {01d7:01000000} tactic would serve us best in this operation.{05d9}

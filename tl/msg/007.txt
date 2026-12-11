@@ -953,64 +953,64 @@ This season's work is assigned as follows.
 I announce this season's division of work.
 
 @7.121.0
-{055b}, take charge of {01d7:00000000}.
+{055b}, take charge of "{01d7:00000000}".
 
 @7.121.1
-{055b}, this season take charge of {01d7:00000000}.
+{055b}, this season take charge of "{01d7:00000000}".
 
 @7.121.2
-{00e0:"N"}, you take charge of {01d7:00000000}.
+{00e0:"N"}, you take charge of "{01d7:00000000}".
 
 @7.121.3
-{00e0:"N"}, this season you will do {01d7:00000000}.
+{00e0:"N"}, this season you will do "{01d7:00000000}".
 
 @7.121.4
-{00e0:"N"}, you are in charge of {01d7:00000000}.
+{00e0:"N"}, you are in charge of "{01d7:00000000}".
 
 @7.122.0
-{055b} and {01d7:01000000} others, take charge of {01d7:00000000}.
+{055b} and {01d7:01000000} more, take charge of "{01d7:00000000}".
 
 @7.122.1
-{055b} and {01d7:01000000} others, see to {01d7:00000000}.
+{055b} and {01d7:01000000} more, see to "{01d7:00000000}".
 
 @7.122.2
-{00e0:"N"} and {01d7:01000000} others, take charge of {01d7:00000000}.
+{00e0:"N"} and {01d7:01000000} more, take charge of "{01d7:00000000}".
 
 @7.122.3
-{00e0:"N"} and {01d7:01000000} others, this season take charge of {01d7:00000000}.
+{00e0:"N"} and {01d7:01000000} more, this season take charge of "{01d7:00000000}".
 
 @7.122.4
-{00e0:"N"} and {01d7:01000000} others, see that {01d7:00000000} is done well.
+{00e0:"N"} and {01d7:01000000} more, see that "{01d7:00000000}" is done well.
 
 @7.123.0
-Mm, the {01d7:00000000} I proposed just now. Leave it to me!
+Mm, "{01d7:00000000}", as I proposed just now. Leave it to me!
 
 @7.123.1
 Yes. I will be sure to achieve the best results.
 
 @7.123.2
-Oh, the {01d7:00000000} I proposed. Leave it to me!
+Oh, "{01d7:00000000}", as I proposed. Leave it to me!
 
 @7.123.4
-{01d7:00000000}, is it? I accept the order.
+"{01d7:00000000}", is it? I accept the order.
 
 @7.124.0
-{01d7:00000000} for me? Watch what I can do!
+"{01d7:00000000}" for me? Watch what I can do!
 
 @7.124.1
-{01d7:00000000}, is it? With pleasure.
+"{01d7:00000000}", is it? With pleasure.
 
 @7.124.2
-{01d7:00000000} for me? Await my good news!
+"{01d7:00000000}" for me? Await my good news!
 
 @7.124.3
-{01d7:00000000}, is it? Wait and see.
+"{01d7:00000000}", is it? Wait and see.
 
 @7.124.4
 Yes, as you command.
 
 @7.125.0
-{01d7:00000000}... If it is your order, {055b}, there is no help for it.
+"{01d7:00000000}"... If it is your order, {055b}, there is no help for it.
 
 @7.125.1
 ...Understood.

@@ -109,6 +109,20 @@ def bmp_read(data):
     return w, h, b''.join(rows), pal, off, stride, down
 
 
+def bmp_starts(data):
+    """Offsets of the BMPs in a BMP file: SELGAME.S8 = the start dialog picture + its 3 button strips
+    (each a whole BMP with its own palette, at 0x800-aligned offsets)."""
+    out, i = [], 0
+    while 0 <= i < len(data) - 54:
+        if data[i:i + 2] == b'BM' and struct.unpack_from('<I', data, i + 14)[0] == 40:
+            out.append(i)
+            i += struct.unpack_from('<I', data, i + 2)[0]
+            i = data.find(b'BM', i)
+        else:
+            i = data.find(b'BM', i + 2)
+    return out
+
+
 def is_bmp(name):
     return not name.startswith('G_')
 
@@ -122,7 +136,9 @@ def load(key, files=None):
         fname = name + '.S8'
         if fname not in files:
             files[fname] = bytearray(open(paths.orig(fname), 'rb').read())
-        w, h, pix, pal, off, stride, down = bmp_read(bytes(files[fname]))
+        base = bmp_starts(bytes(files[fname]))[entry]     # entry n > 0: the n-th further BMP in the file
+        w, h, pix, pal, off, stride, down = bmp_read(bytes(files[fname][base:]))
+        off += base
         tex = Tex(w, h, pix, pal)
         tex.solid = True
         def store(t, fs):
@@ -949,6 +965,13 @@ _LEG = dict(mode='light', cap=7, min_px=5, center='box', wrap=False, family='san
             area='box', colour=(248, 248, 248), rim=(0, 0, 0))
 ITEMS['MAIN.66'] = [[dict(_LEG, box=(34, 2, 92, 16))], [dict(_LEG, box=(63, 19, 92, 31))],
                     [dict(_LEG, box=(63, 32, 92, 43))], [dict(_LEG, box=(63, 44, 92, 57))]]
+# G_MAIN 63: map hover tag 州域 (orange pixel glyphs on a dark box, left of the province name)
+ITEMS['MAIN.63'] = [[dict(_LEG, erase='common', colour=(248, 160, 16), cap=8, box=(1, 2, 38, 21))]]
+# SELGAME 1-3: start dialog buttons 全螢幕表示 / 視窗表示 / 啟動中止 (BMPs after the picture in SELGAME.S8,
+# 768x32 = 4 states of 192 px, third empty; cream serif lettering on a textured plate)
+_SELB = dict(mode='each', cap=12, min_px=8, center='glyph', wrap=False, family='serif', erase='speckle', pad=(4, 2))
+ITEMS.update({'SELGAME.%d' % i: [[dict(_SELB, box=(x + 8, 4, x + 183, 27)) for x in (0, 192, 576)]]
+              for i in (1, 2, 3)})
 # G_MAIN 321: status panel labels (white lettering left of the fields)
 _STAT = dict(mode='light', cap=9, min_px=6, center='box', wrap=False, family='sans', rowclean=True, pad=(2, 1),
              under='ring')
@@ -1104,6 +1127,16 @@ LABELS['PSCMD.533'] = dict(lit=_wgrey, minw=0, widen=(40, 120), asym=True, cap=9
 # one-glyph icon tiles: PSCMD 451 行 (action points, red square in the command windows), 
 # STRCMD 446 商 (merchant in the city, status panel)
 ITEMS['PSCMD.451'] = [[dict(box=(3, 3, 20, 20), bgpt='common', cap=8, min_px=5)]]
+# STRCMD 368 參 / 369 總: Adviser / Commander marks (March Setup "Battles" column)
+ITEMS['STRCMD.368'] = [[dict(box=(3, 3, 20, 20), bgpt='common', cap=10, min_px=6)]]
+ITEMS['STRCMD.369'] = [[dict(box=(3, 3, 20, 20), bgpt='common', cap=10, min_px=6)]]
+# STRCMD 449-452: 16 px marks on the save slot panels 447 / 448 (0x63cc8f: 初 / 上 = Beginner / Advanced,
+# 假 / 史 = Fictional / Historical); 370-373: round marks beside the portrait (0x520ad6): 行 AP, then 戰 strategy
+# points (default) / 金 gold / 特 privilege
+for _i in range(449, 453):
+    ITEMS['STRCMD.%d' % _i] = [[dict(box=(1, 1, 14, 14), bgpt=(14, 8), cap=10, min_px=6)]]
+for _i in range(370, 374):
+    ITEMS['STRCMD.%d' % _i] = [[dict(box=(3, 4, 15, 14), bgpt=(9, 15), cap=8, min_px=5)]]
 ITEMS['STRCMD.446'] = [[dict(box=(4, 9, 19, 20), bgpt=(5, 10), cap=8, min_px=5)]]
 # G_MAINDY 1889: date strip 年 月 (gold glyphs with a dark rim on transparency)
 ITEMS['MAINDY.1889'] = [[dict(box=b, mode='light', erase='clear', under='logo', rimw=1, family='serif', cap=12,
@@ -1448,6 +1481,23 @@ ITEMS['W00TMP.166'] = [[dict(_BT, box=(14, 22, 166, 47))]]
 ITEMS['W00TMP.0'] = [[dict(mode='dark', cap=7, min_px=5, center='box', family='sans', wrap=False, area='box',
                            erase='disc', under=None, text_shrink=(0.12, 0.3), box=(x, 0, x + 31, 31))
                       for x in (0, 32, 96)]]
+# small battle-map markers: 235 挑撥 (provoked), 244 委中 (delegated), 256 指中 (under orders) = 40x20
+# plaques; 257 毀 (Breach) / 258 堅 (Firm) round castle marks; 259-266 參 總 援 正 unit marks (blue = ours,
+# red = enemy): Adviser / Commander / Reinforcements / Main army -> one letter
+_BMK = dict(mode='light', erase='common', area='box', center='box', family='sans', cap=7, min_px=5, wrap=False,
+            under='ring', rim=(0, 0, 0), colour=(248, 248, 248))
+for _i in (235, 244, 256):
+    ITEMS['W00TMP.%d' % _i] = [[dict(_BMK, cap=8, box=(3, 3, 36, 16))]]
+for _i in (257, 258):
+    ITEMS['W00TMP.%d' % _i] = [[dict(_BMK, cap=9, erase='disc', under=None, text_shrink=(0.1, 0.1),
+                                     box=(0, 0, 19, 19))]]
+# 242 指 = the order target cell (32x16 diamond overlay, glyph on a light diamond)
+# 240 移 (move, blue) and 241 強 (edge of the forced-march range, red) are the same kind of tile
+for _i, _c in ((240, (40, 40, 168)), (241, (200, 64, 16)), (242, (56, 104, 40))):
+    ITEMS['W00TMP.%d' % _i] = [[dict(_BMK, cap=7, min_px=5, erase='clear', under='ring', rim=_c,
+                                     box=(7, 0, 24, 15))]]
+for _i in range(259, 267):
+    ITEMS['W00TMP.%d' % _i] = [[dict(box=(3, 3, 16, 17), bgpt=(4, 4), cap=9, min_px=6)]]
 # G_GUNGI: war council. 0-5 octagon buttons (as the city view's, 4 slots of 40), 6 army info panel,
 # 8 date panel (as W00TMP.176), 9/10 攻 / 守 tiles
 for _i in range(6):

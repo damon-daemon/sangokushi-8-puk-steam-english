@@ -229,7 +229,20 @@ def load_tl(path=TL):
             ln = ln.rstrip('\n')
             if ln and not ln.startswith('#'):
                 f = ln.split('\t')
-                out[int(f[0], 16)] = unesc(f[1]) if len(f) > 1 else ''
+                if '@' not in f[0]:
+                    out[int(f[0], 16)] = unesc(f[1]) if len(f) > 1 else ''
+    return out
+
+
+def load_ref_tl(path=TL):
+    """-> {(va, ref address): English}: lines 'VA@REF<TAB>English' give one reference its own string"""
+    out = {}
+    if os.path.exists(path):
+        for ln in open(path, encoding='utf-8'):
+            f = ln.rstrip('\n').split('\t')
+            if len(f) > 1 and '@' in f[0] and not ln.startswith('#'):
+                va, at = f[0].split('@')
+                out[int(va, 16), int(at, 16)] = unesc(f[1])
     return out
 
 

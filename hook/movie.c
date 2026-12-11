@@ -106,8 +106,11 @@ static u32 WINAPI watch(void *arg)
    thread's DispatchMessageA (EXE import, hooked in hook.c) */
 long (WINAPI *o_DispatchMessageA)(const void *);
 
+void test_mouse(const void *msg);     /* hook.c: test driving */
+
 long WINAPI h_DispatchMessageA(const void *m)
 {
+    test_mouse(m);
     u32 dev = skip_dev;
     if (dev) {
         u32 none[3] = {0, 0, 0}, play[3] = {callback, 0, 0};

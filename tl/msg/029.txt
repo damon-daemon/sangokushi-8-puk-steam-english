@@ -128,10 +128,10 @@ It is bound to fail. Better to think of another plan.
 We lack the information to judge what {0563} will do.
 
 @29.7.0
-{055b}, I wish to invite {0563} to our army at Wages of {01d7:00000000}.
+{055b}, I wish to invite {0563} to our army at {01d7:00000000} wages.
 
 @29.7.1
-{055b}, I wish to hire {0563} at Wages of {01d7:00000000}.
+{055b}, I wish to hire {0563} at {01d7:00000000} wages.
 
 @29.7.2
 I will do the persuading. It needs {01d7:01000000} gold for expenses.
@@ -170,10 +170,10 @@ Will {0563} really agree?
 Tell me frankly whether {0563} will agree.
 
 @29.8.0
-{055b}, I wish to invite {0563} over to our army at Wages of {01d7:00000000}.
+{055b}, I wish to invite {0563} over to our army at {01d7:00000000} wages.
 
 @29.8.1
-{055b}, I wish to hire {0563} at Wages of {01d7:00000000}.
+{055b}, I wish to hire {0563} at {01d7:00000000} wages.
 
 @29.8.2
 I will set aside {01d7:01000000} gold for expenses, and {01da} as a gift.
@@ -296,7 +296,7 @@ If {0561} does the persuading, the answer will surely be yes.
 If {0561} does the persuading, that heart can surely be swayed.
 
 @29.18.14
-{055b}, what if we hired {0563} at Wages of {01d7:00000000}?
+{055b}, what if we hired {0563} at {01d7:00000000} wages?
 
 @29.18.15
 With {01d7:01000000} gold for expenses, I will surely manage the persuasion.
@@ -332,7 +332,7 @@ If we present my own {01da}...
 ...the persuasion of {0561} will be accepted.
 
 @29.19.5
-{055b}, what if we hired {0563} at Wages of {01d7:00000000}?
+{055b}, what if we hired {0563} at {01d7:00000000} wages?
 
 @29.19.6
 If we present {01d7:01000000} gold and my own {01da}...
@@ -404,7 +404,7 @@ If you insist on doing it, I cannot be unkind. Let it be agreed!
 {055b}, {0561} says we should hire {0563}.
 
 @29.24.1
-The plan is to offer Wages of {01d7:00000000} and {01d7:01000000} gold for expenses.
+The plan is to offer {01d7:00000000} wages and {01d7:01000000} gold for expenses.
 
 @29.24.2
 Will {0563} really agree to be hired?
@@ -416,7 +416,7 @@ Please tell me frankly whether {0563} will agree.
 {055b}, {0561} says we should hire {0563}.
 
 @29.25.1
-Wages of {01d7:00000000}, {01d7:01000000} gold for expenses and {01da} are to be prepared.
+{01d7:00000000} wages, {01d7:01000000} gold for expenses and {01da} are to be prepared.
 
 @29.25.2
 Will {0563} really agree to be hired?
@@ -476,10 +476,10 @@ May I borrow your strength, {055b}, to persuade {0561}?
 I wish to leave the persuading to you, {055b}. Will you accept?
 
 @29.31.4
-{055b}, I wish to invite {0561} to our army at Wages of {01d7:00000000}.
+{055b}, I wish to invite {0561} to our army at {01d7:00000000} wages.
 
 @29.31.5
-{055b}, I wish to hire {0561} at Wages of {01d7:00000000}.
+{055b}, I wish to hire {0561} at {01d7:00000000} wages.
 
 @29.31.6
 I will set aside {01d7:01000000} gold for expenses and leave the persuading to you.
@@ -506,7 +506,7 @@ To win {0561}, we could even give {01da} as a gift.
 I wish to leave the persuading to you, {055b}. Will you accept?
 
 @29.32.4
-{055b}, I wish to invite {0561} to our army at Wages of {01d7:00000000}.
+{055b}, I wish to invite {0561} to our army at {01d7:00000000} wages.
 
 @29.32.6
 I will set aside {01d7:01000000} gold for expenses, and {01da} as a gift.
@@ -626,16 +626,16 @@ Would you not put your {01d8:e8030000} to full use under my lord {010e:"N"}?
 Well? Are you willing to serve my lord {010e:"N"}?
 
 @29.39.8
-If you agree, I promise you {01d7:01000000} gold and Wages of {01d7:00000000}.
+If you agree, I promise you {01d7:01000000} gold and {01d7:00000000} wages.
 
 @29.39.9
-If you agree, I promise you {01d7:01000000} gold and Wages of {01d7:00000000}.
+If you agree, I promise you {01d7:01000000} gold and {01d7:00000000} wages.
 
 @29.39.10
-If you agree, I promise you {01d7:01000000} gold and Wages of {01d7:00000000}.
+If you agree, I promise you {01d7:01000000} gold and {01d7:00000000} wages.
 
 @29.39.11
-If you agree, I promise you {01d7:01000000} gold and Wages of {01d7:00000000}.
+If you agree, I promise you {01d7:01000000} gold and {01d7:00000000} wages.
 
 @29.39.12
 Hatred gains you nothing. Think it over well!
@@ -713,25 +713,25 @@ If you agree, I am ready to give you {01da}.
 If you agree, I am ready to hand {01da} over to you.
 
 @29.40.13
-If you agree, I am ready to offer you Wages of {01d7:00000000}.
+If you agree, I am ready to offer you {01d7:00000000} wages.
 
 @29.40.14
 I am also ready to give you {01d7:01000000} gold and {01da}.
 
 @29.40.15
-If you agree, I am ready to offer you Wages of {01d7:00000000}.
+If you agree, I am ready to offer you {01d7:00000000} wages.
 
 @29.40.16
 I am also ready to give you {01d7:01000000} gold and {01da}.
 
 @29.40.17
-If you agree, I am ready to offer you Wages of {01d7:00000000}.
+If you agree, I am ready to offer you {01d7:00000000} wages.
 
 @29.40.18
 I am also ready to give you {01d7:01000000} gold and {01da}.
 
 @29.40.19
-If you agree, I am ready to offer you Wages of {01d7:00000000}.
+If you agree, I am ready to offer you {01d7:00000000} wages.
 
 @29.40.20
 I am also ready to give you {01d7:01000000} gold and {01da}.
@@ -1208,7 +1208,7 @@ It cannot be helped. Let us leave it for now!
 Understood. If you are willing, {055b}, I will welcome you with {01d7:00000000}.
 
 @29.56.1
-If you come, {055b}, I am willing to offer Wages of {01d7:00000000}.
+If you come, {055b}, I am willing to offer {01d7:00000000} wages.
 
 @29.56.2
 When you are ready, come to me.
@@ -1217,7 +1217,7 @@ When you are ready, come to me.
 Understood. If you are willing, {055b}, I will welcome you with {01d7:00000000}.
 
 @29.56.4
-If you come, {055b}, I am willing to offer Wages of {01d7:00000000}.
+If you come, {055b}, I am willing to offer {01d7:00000000} wages.
 
 @29.56.5
 When you are ready, come to me.
@@ -1226,16 +1226,16 @@ When you are ready, come to me.
 That is easily granted. I invite you with {01d7:00000000}, {055b}.
 
 @29.56.7
-For you, {055b}, I am willing to offer Wages of {01d7:00000000}.
+For you, {055b}, I am willing to offer {01d7:00000000} wages.
 
 @29.56.8
 When you are ready, come to me.
 
 @29.56.9
-For you, {055b}, {0561} too will gladly grant Wages of {01d7:00000000}.
+For you, {055b}, {0561} too will gladly grant {01d7:00000000} wages.
 
 @29.56.10
-If you come, {055b}, {0561} will surely offer Wages of {01d7:00000000}.
+If you come, {055b}, {0561} will surely offer {01d7:00000000} wages.
 
 @29.56.11
 {055b}, let us go to {0561} together at once.

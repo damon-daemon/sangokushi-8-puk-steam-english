@@ -32,7 +32,7 @@ Yes, yes, let us be friends! If we stand together, we need fear no force, howeve
 ａ◆What is an alliance?{R}　A pact between two forces to help each other.{R}{R}　Allies cannot attack each other and can send reinforcements in war.{R}　To ally, send an envoy with gold, Food and so on, and propose a term for the alliance.{R}{R}　This is the Ruler's matter. A Tactician serving the Ruler can also propose it.
 
 @59.11.0
-ａ◆How to succeed{R}　The two forces must be on very friendly terms.{R}　Win them over with "Gift" under "Diplomacy" many times... it takes steady effort.{R}{R}　When at last you can send an envoy, choose someone with a political mind.{R}　The "Eloquence" skill makes it easier.
+ａ◆How to succeed{R}　The two forces must be on very friendly terms.{R}　Win them over with "Present" under "Diplomacy" many times... it takes steady effort.{R}{R}　When at last you can send an envoy, choose someone with a political mind.{R}　The "Eloquence" skill makes it easier.
 
 @59.12.0
 ｂ◇About coalitions{R}　The larger diplomatic operation is the "Coalition".{R}　Three or more forces join hands against one particular force.{R}　It is the "Vertical Alliance" of the late Warring States.{R}　A coalition is formed with "Coalition" under "Diplomacy"; to join an existing one, use "Join" under "Diplomacy".
@@ -158,7 +158,7 @@ Breaking the bond between an officer of another force and the Ruler. It may seem
 　　　　　　　◆What is Sow Discord?{R}　　　　　　　◆How to succeed{R}{R}　　　　　　　◇Officers with low Loyalty{R}{R}　　　　　　　■Details
 
 @59.53.0
-ａ◆What is Sow Discord?{R}　Spreading rumors about an officer of another force to make him disloyal.{R}　Choose the "Target city", then an officer in that city.{R}　Anyone can do this. Officers must do it themselves.{R}{R}ａ◆How to succeed{R}　Have spied on the city; send a cunning officer;{R}　have the "Rumor" skill; the city's Safety is poor;{R}　the city's Prefect and Tactician are dull.{R}　The more of these apply, the easier it is.{R}　Lowering Safety first with "Stir Up" under "Plot" may help.
+ａ◆What is Discord?{R}　Spreading rumors about an officer of another force to make him disloyal.{R}　Choose the "Target city", then an officer in that city.{R}　Anyone can do this. Officers must do it themselves.{R}{R}ａ◆How to succeed{R}　Have spied on the city; send a cunning officer;{R}　have the "Rumor" skill; the city's Safety is poor;{R}　the city's Prefect and Tactician are dull.{R}　The more of these apply, the easier it is.{R}　Lowering Safety first with "Riot" under "Plot" may help.
 
 @59.54.0
 ｂ◇Officers with low Loyalty{R}　Once Loyalty has fallen, act on it at once!{R}　You might consider the following:{R}　‧"Hire" under "Personnel" at a council{R}　‧"Turncoat" under "Plot" at a council{R}{R}　Either way, you must be very close to the officer.{R}　At councils, repeat Stir Up and Sow Discord; after the council, visit the officer to build a good relationship.{R}　Very earnest people are hard to meet.

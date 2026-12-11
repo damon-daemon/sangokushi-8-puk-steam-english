@@ -1885,6 +1885,16 @@ MAINDY.1889.1	_
 # one-glyph icons: PSCMD 451 行 (action points), STRCMD 446 商 (merchant)
 PSCMD.451.0	AP
 STRCMD.446.0	$
+STRCMD.368.0	A
+STRCMD.369.0	C
+STRCMD.370.0	AP
+STRCMD.371.0	G
+STRCMD.372.0	SP
+STRCMD.373.0	P
+STRCMD.449.0	B
+STRCMD.450.0	A
+STRCMD.451.0	F
+STRCMD.452.0	H
 # G_PSCMD 533: item slots over the Buy window (買價 x3)
 PSCMD.533.0	Price
 PSCMD.533.1	Price
@@ -2075,14 +2085,14 @@ GUNGI.4.0	Fight
 GUNGI.5.0	Traps
 GUNGI.6.0	Our army
 GUNGI.6.1	Main army
-GUNGI.6.2	army
+GUNGI.6.2	_
 GUNGI.6.3	Commander
 GUNGI.6.4	@6d9fb0
 GUNGI.6.5	Adviser
 GUNGI.6.6	Food
 GUNGI.6.7	Units
 GUNGI.6.8	Enemy army
-GUNGI.6.9	army
+GUNGI.6.9	_
 GUNGI.6.10	@6d9fb0
 GUNGI.6.11	Food
 GUNGI.6.12	Units
@@ -2121,3 +2131,26 @@ IKUNIT.59.0	Choose the overall plan
 # OG_HAIKE: war council screen labels
 OG_HAIKE.0.0	Tactic
 OG_HAIKE.0.1	Council points
+# G_W00TMP battle-map markers (provoked / delegated / under orders, Breach / Firm, unit marks)
+W00TMP.235.0	Provoked
+W00TMP.244.0	Delegated
+W00TMP.256.0	Orders
+W00TMP.257.0	B
+W00TMP.258.0	F
+W00TMP.259.0	A
+W00TMP.260.0	A
+W00TMP.261.0	C
+W00TMP.262.0	C
+W00TMP.263.0	R
+W00TMP.264.0	R
+W00TMP.265.0	M
+W00TMP.266.0	M
+W00TMP.240.0	Move
+W00TMP.241.0	Rush
+W00TMP.242.0	Goal
+# G_MAIN 63: map hover tag
+MAIN.63.0	Prov.
+# SELGAME 1-3: start dialog buttons
+SELGAME.1.0	Full Screen
+SELGAME.2.0	Window
+SELGAME.3.0	Quit
