@@ -2019,7 +2019,7 @@ W00TMP.152.7	Enemy terr.
 W00TMP.152.8	Suits
 W00TMP.152.9	Tactic points
 W00TMP.152.10	@6d9d00
-W00TMP.152.11	Use Tactic
+W00TMP.152.11	_
 W00TMP.152.12	Min.
 W00TMP.153.0	Success
 W00TMP.153.1	@6d9d10
@@ -2032,7 +2032,7 @@ W00TMP.153.7	Enemy terr.
 W00TMP.153.8	Suits
 W00TMP.153.9	Tactic points
 W00TMP.153.10	@6d9d00
-W00TMP.153.11	Use Tactic
+W00TMP.153.11	_
 W00TMP.153.12	Min.
 W00TMP.162.0	@6da324
 W00TMP.162.1	@6e70bc
@@ -2104,6 +2104,12 @@ GUNGI.8.4	turns
 GUNGI.9.0	Atk
 GUNGI.10.0	Def
 # G_IKUNIT: duel policy plaques (38-49), oval buttons (50-52), prompts (55-59)
+IKUNIT.5.0	WAR
+IKUNIT.5.1	Turns
+IKUNIT.5.2	WAR
+IKUNIT.5.3	Spirit
+IKUNIT.5.4	Vigor
+IKUNIT.5.5	Spirit
 IKUNIT.38.0	Safety First
 IKUNIT.39.0	One-Hit Kill
 IKUNIT.40.0	Hold Back

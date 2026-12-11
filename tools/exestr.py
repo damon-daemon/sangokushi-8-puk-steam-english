@@ -37,7 +37,8 @@ REFS = os.path.join(paths.TL, 'exestr_refs.tsv')
 TL = os.path.join(paths.TL, 'exestr.txt')
 WORK = os.path.join(paths.SCRIPT, 'exestr.txt')
 BASE = 0x400000
-GOOD = re.compile(rb'^(?:[\xa1-\xa3\xa4-\xc6\xc9-\xf9][\x40-\x7e\xa1-\xfe]|[\x09\x0a\x0d\x20-\x7e])+$')
+GOOD = re.compile(rb'^(?:[\xa1-\xa3\xa4-\xc6\xc9-\xf9][\x40-\x7e\xa1-\xfe]|\x81\x40|[\x09\x0a\x0d\x20-\x7e])+$')
+# (81 40 = a Shift-JIS full-width space left in a format string (0x6fae40, duel prompt), shown as boxes)
 FMT = re.compile(r'%[-+ #0]*\d*(?:\.\d+)?[hl]?[diouxXcsfeEgGp%]')
 
 
@@ -78,7 +79,7 @@ def cstr(dva, data, va):
     if not GOOD.match(s) or not re.search(rb'[\xa4-\xf9]', s):
         return None
     try:
-        t = s.decode('big5')
+        t = s.replace(b'\x81\x40', b'\xa1\x40').decode('big5')
     except UnicodeDecodeError:
         return None
     if len(t) == 2 and re.search(r'[\x20-\x7e]', t):

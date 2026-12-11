@@ -449,7 +449,7 @@ We meet here today, and your end has come. {00e0:"N"}, come on!
 Lord {00e0:"N"}, {00de:"N"} has come to challenge you and demands a duel.
 
 @38.72.1
-Accept the duel?{R}{01d7:00000000}{R}{01d7:01000000}
+Accept duel? (WAR / Vigor){R}{01d7:00000000}{R}{01d7:01000000}
 
 @38.73.0
 You are a worthy opponent, {055b}. This is just what I hoped for.

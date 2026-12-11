@@ -1018,6 +1018,7 @@
 6fa020	Choose a unit
 6fac60	-
 6fac64	-
+6fae40	%s %3d / %3d
 6fb510	1st merit %s%s Merit %*s\n2nd merit %s%s Merit %*s\n3rd merit %s%s Merit %*s
 6fb55c	Items held
 6fc960	%s army

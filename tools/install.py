@@ -11,6 +11,8 @@
   install.py --testcur on|off [FOLDER] create/remove TESTCUR.TXT (test driving: the cursor position the
                                        game polls follows the mouse messages, see hook.c; --restore
                                        removes it)
+  install.py --testduel on|off [FOLDER] create/remove TESTDUEL.TXT (test only: Duel always offered and
+                                       accepted in battle, see hook.c test_patch; --restore removes it)
 
 Never run while the game is running. Steam's "Verify integrity of game files" also restores."""
 import hashlib, os, shutil, sys
@@ -56,7 +58,7 @@ def restore(steam):
             shutil.copyfile(os.path.join(paths.ORIG, f), p)
             print('restored', os.path.basename(p))
     kept = os.path.join(steam, 'koeicda_orig.dll')
-    for f in (kept, os.path.join(steam, 'SAN8EN.PAK'), os.path.join(steam, 'TESTCUR.TXT'),
+    for f in (kept, os.path.join(steam, 'SAN8EN.PAK'), os.path.join(steam, 'TESTCUR.TXT'), os.path.join(steam, 'TESTDUEL.TXT'),
               os.path.join(steam, 'San8WPK_LauncherLOC.dll'),
               os.path.join(steam, 'TEXTLST.TXT')):
         if os.path.exists(f):
@@ -67,9 +69,9 @@ def restore(steam):
 def main(argv):
     if argv[:1] == ['--restore']:
         return restore(argv[1] if len(argv) > 1 else paths.STEAM_DEFAULT)
-    if argv[:1] in (['--log'], ['--testcur']):
+    if argv[:1] in (['--log'], ['--testcur'], ['--testduel']):
         p = os.path.join(argv[2] if len(argv) > 2 else paths.STEAM_DEFAULT,
-                         'TEXTLOG.TXT' if argv[0] == '--log' else 'TESTCUR.TXT')
+                         {'--log': 'TEXTLOG.TXT', '--testcur': 'TESTCUR.TXT', '--testduel': 'TESTDUEL.TXT'}[argv[0]])
         if argv[1] == 'on':
             open(p, 'ab').close()
         elif os.path.exists(p):

@@ -153,7 +153,8 @@ python -m venv .venv
   C / A / M / R = commander / adviser / regular unit / reinforcements in battle lists; AP = action
   points, SP = strategy points, G = gold, P = privilege beside the portrait; B / A and H / F =
   Beginner / Advanced and Historical / Fictional on the save slots.
-- The duel screen has not been seen in game yet.
+- In the Power Up Kit's stage battles (Tactical Campaign) the battlefield name at the top left is
+  cut short ("Batt"), and the header of the enemy unit panel is broken ("Defend r main").
 - Tested under Proton on Linux; Windows has not been tested yet.
 
 Bug reports with a screenshot and where it happened are welcome.

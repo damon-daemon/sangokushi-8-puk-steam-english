@@ -1033,6 +1033,25 @@ static void patch(u8 *base)
     }
 }
 
+/* Test only (TESTDUEL.TXT in the game folder; install.py --testduel on): the battle's Choose Attack popup
+   always offers Duel (0x60b8c0 "duel possible" -> 1) and the acceptance chance 0x60bba0 is fixed at 100
+   (TESTDU0L.TXT: 0), so that the duel screen can be reached in a test run. Called after decryption. */
+static int testduel;
+void test_patch(void)
+{
+    static const u8 yes[] = {0xb8, 1, 0, 0, 0, 0xc3};            /* mov eax, 1; ret */
+    u8 pct[] = {0xb8, 100, 0, 0, 0, 0xc3};
+    u32 old;
+    if (!testduel) return;
+    if (testduel == 2) pct[1] = 0;
+    VirtualProtect((void *)0x60b8c0, 6, 0x40, &old);
+    for (int i = 0; i < 6; i++) ((u8 *)0x60b8c0)[i] = yes[i];
+    VirtualProtect((void *)0x60b8c0, 6, old, &old);
+    VirtualProtect((void *)0x60bba0, 6, 0x40, &old);
+    for (int i = 0; i < 6; i++) ((u8 *)0x60bba0)[i] = pct[i];
+    VirtualProtect((void *)0x60bba0, 6, old, &old);
+}
+
 void hook_init(HANDLE self)
 {
     char path[300], *p, *slash = 0;
@@ -1048,6 +1067,11 @@ void hook_init(HANDLE self)
     p = slash ? slash + 1 : path;
     for (const char *q = "TESTCUR.TXT"; (*p++ = *q++); ) ;
     testcur = GetFileAttributesA(path) != 0xffffffff;
+    p = slash ? slash + 1 : path;
+    for (const char *q = "TESTDUEL.TXT"; (*p++ = *q++); ) ;
+    if (GetFileAttributesA(path) != 0xffffffff) testduel = 1;
+    p[-6] = '0';                                                 /* TESTDU0L.TXT: challenges always refused */
+    if (GetFileAttributesA(path) != 0xffffffff) testduel = 2;
     __asm__("movl %%fs:0x30, %0" : "=r"(peb));
     patch(*(u8 **)(peb + 8));
 }

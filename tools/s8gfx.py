@@ -1533,6 +1533,11 @@ for _i in (55, 56):
 ITEMS['IKUNIT.57'] = [[dict(_PROMPT, box=(0, 0, 143, 27))]]
 ITEMS['IKUNIT.58'] = [[dict(_PROMPT, box=(0, 0, 251, 27))]]
 ITEMS['IKUNIT.59'] = [[dict(_PROMPT, box=(0, 0, 251, 27))]]
+# 5 = the bar over the duel screen: six gold plaques 武力 / 剩餘回合 / 武力, 氣力 / 體力 / 氣力 (dark lettering)
+ITEMS['IKUNIT.5'] = [[dict(mode='dark', cap=7, min_px=5, center='box', family='sans', wrap=False, area='box',
+                           erase='flat', under=None, pad=(0, 0), box=b)]
+                     for b in ((212, 24, 238, 36), (321, 24, 366, 36), (449, 24, 475, 36),
+                               (123, 70, 149, 83), (330, 70, 356, 83), (537, 70, 563, 83))]
 
 # OG_HAIKE: war council screen (1024 only): labels 戰術 / 軍議點數 left of the fields
 ITEMS['OG_HAIKE.0'] = [[dict(_SL, cap=10, box=(262, 557, 305, 581), tbox=(264, 559, 305, 580))],
