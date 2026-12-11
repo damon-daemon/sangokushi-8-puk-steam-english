@@ -168,7 +168,10 @@ def pick_palette(pix, w, h):
 
 
 # run-time palettes the smoothness pick gets wrong (banner strips: the palette of their window)
-PAL_FIX = {**{('G_PSCMD.S8', i): 338 for i in range(488, 496)}, ('G_PSCMD.S8', 577): 347, ('G_PSCMD.S8', 581): 333, **{('G_PSCMD.S8', i): 292 for i in range(452, 471)}}
+# G_PSCMD 404-451, 499-582: the EXE's default run-time palette (image id -> palette emulated, dump/imgpal.py)
+_PS = {**{i: 302 for i in range(404, 408)}, **{i: 293 for i in range(408, 446)}, **{i: 338 for i in range(446, 452)},
+       **{i: 294 for i in range(499, 583)}, 534: 338, 574: 314, 575: 314, 576: 347, 577: 347, 580: 333, 581: 333, 582: 314}
+PAL_FIX = {**{('G_PSCMD.S8', i): p for i, p in _PS.items()}, **{('G_PSCMD.S8', i): 338 for i in range(488, 496)}, ('G_PSCMD.S8', 577): 347, ('G_PSCMD.S8', 581): 333, **{('G_PSCMD.S8', i): 292 for i in range(452, 471)}}
 
 
 def info(name, n):
@@ -177,7 +180,10 @@ def info(name, n):
     b = archive(name).images[n]
     g, w, h, pal = table().get((name, n), (None, 0, 0, None))
     if w * h != len(b):
-        w = guess_width(b); h = len(b) // w
+        if w >= 16 and len(b) % w == 0:     # height off in the EXE table (G_PSCMD 482/483: 580x480)
+            h = len(b) // w
+        else:
+            w = guess_width(b); h = len(b) // w
     exact = pal is not None
     if pal is None:
         pal = PAL_FIX.get((name, n)) or pick_palette(b, w, h)

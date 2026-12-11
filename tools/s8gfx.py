@@ -17,7 +17,7 @@ columns x as many rows as the entry has lines, INSET, OPTS).
   s8gfx.py preview OUT.png [KEY prefixes] [--scale N]   before/after sheet (keep outside the game dirs)
   s8gfx.py apply OUTDIR                                  redrawn files -> OUTDIR (build.py: build/data)
 """
-import collections, os, struct, sys
+import collections, os, random, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -281,9 +281,10 @@ def icon(cv, text, box, bgpt, cap=8, min_px=5, family='sans', **_):
     stamp(cv, box, im, ibox, x0 + x1 + 1, y0 + y1 + 1, fg, ring=ring)
 
 
-def logo(cv, box, im, ibox, cx2, cy2, fill, rim, glow, width=2):
+def logo(cv, box, im, ibox, cx2, cy2, fill, rim, glow, width=2, ocol=None, ow=1):
     """Text on transparency (title logos): fill, a rim width px wide, and a soft halo of the rim
-    colour (strength glow), composited over whatever is in box (transparent: index 0)."""
+    colour (strength glow), composited over whatever is in box (transparent: index 0). ocol: a
+    solid outer edge ow px wide in that colour round the rim instead of the soft halo."""
     ox = round(cx2 / 2 - (ibox[0] + ibox[2]) / 2)
     oy = round(cy2 / 2 - (ibox[1] + ibox[3]) / 2)
     W, H = box[2] - box[0] + 1, box[3] - box[1] + 1
@@ -291,6 +292,7 @@ def logo(cv, box, im, ibox, cx2, cy2, fill, rim, glow, width=2):
     m.paste(im, (ox - box[0], oy - box[1]))
     r = m.filter(ImageFilter.MaxFilter(2 * width + 1))
     h = r.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(2))
+    o = r.filter(ImageFilter.MaxFilter(2 * ow + 1)) if ocol else None
     for y in range(H):
         for x in range(W):
             a, b, c = m.getpixel((x, y)) / 255, r.getpixel((x, y)) / 255, h.getpixel((x, y)) / 255 * glow
@@ -298,6 +300,10 @@ def logo(cv, box, im, ibox, cx2, cy2, fill, rim, glow, width=2):
                 rgb = tuple(f * a + q * (1 - a) for f, q in zip(fill[:3], rim[:3]))
             elif b >= 0.5:
                 rgb = rim
+            elif ocol:
+                if o.getpixel((x, y)) < 128:
+                    continue
+                rgb = ocol
             elif c >= 0.35:
                 rgb = rim
             else:
@@ -617,6 +623,8 @@ def find_glyph(cv, box, mode='light', sens=24, grow=1, hue=None, hue_min=48, wit
     px = [(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if cv.get(x, y)[3]]
     L = {p: G.luma(cv.get(*p)) for p in px}
     vals = sorted(L.values())
+    if not vals:
+        raise ValueError('empty box %r' % (box,))
     med = vals[len(vals) // 2]
     light = mode == 'light'
     ext = vals[int(len(vals) * 0.97)] if light else vals[int(len(vals) * 0.03)]
@@ -695,7 +703,7 @@ def rowfill(cv, box, rect, mask=(), seed=0, clean=False):
 def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, cap=None, capr=0.62, family='serif',
            under='shadow', sdx=1, sdy=1, colour=None, rim=None, wrap=None, min_px=8, center='glyph',
            erase='rows', pad=(4, 2), area='glyph', text_shrink=None, rowclean=False, tbox=None, glow=None,
-           tile=None, rotate=False, bg=None, rimw=2, grect=None, halo=3):
+           tile=None, rotate=False, bg=None, rimw=2, grect=None, halo=3, ocol=None, ow=1):
     """One button in its states (boxes = the same lettering area in each state image): erase the old
     lettering and draw text in each state's own colours. The erase rectangle = the union of the
     glyph boxes found in all states (+pad), so a state where the detection misses strokes is still
@@ -705,7 +713,9 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
     height). wrap: allow two lines (default: when the box is at least 30 px high). area 'box': erase
     the whole box instead of the old glyph's columns. text_shrink = (fx, fy): the text goes into the
     box's opaque area shrunk by these fractions (round buttons). rotate: the text turned 90 degrees
-    clockwise (reads top to bottom: narrow vertical tabs)."""
+    clockwise (reads top to bottom: narrow vertical tabs). colour / rim / ocol may be lists: one per
+    state (box)."""
+    per = lambda v, k: v[k] if isinstance(v, list) else v
     tboxes = [opaque_box(cv, b, text_shrink) for b in boxes] if text_shrink else \
         (list(tbox) if isinstance(tbox, list) else [tbox] * len(boxes)) if tbox else boxes
     # mode 'each': light or dark lettering decided per state (dim states with inverted colours)
@@ -752,7 +762,7 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
             pass
     ok = [f for f in found if f]
     smask = None
-    for box, f, tbox in zip(boxes, found, tboxes):
+    for si, (box, f, tbox) in enumerate(zip(boxes, found, tboxes)):
         x0, y0, x1, y1 = box
         gx2 = 2 * x0 + u[0] + u[2] + 1          # old glyph's centre x (doubled)
         rect = (x0 + u[0] - pad[0], y0 + u[1] - pad[1], x0 + u[2] + pad[0], y0 + u[3] + pad[1])
@@ -808,6 +818,20 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
                         if 0 <= sx < cv.w and not r0 <= sx <= r1 and cv.get(sx, y)[3] and dist(cv.get(sx, y)) <= dth:
                             cv.put(x, y, cv.idx(sx, y))
                             break
+        elif erase == 'speckle':    # mottled plates: rect filled with random plate pixels of this box
+            r = (max(x0, rect[0]), max(y0, rect[1]), min(x1, rect[2]), min(y1, rect[3]))
+            plate = [cv.idx(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)
+                     if cv.get(x, y)[3] and not (r[0] <= x <= r[2] and r[1] <= y <= r[3])]
+            cols = [cv.get(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)
+                    if cv.get(x, y)[3] and not (r[0] <= x <= r[2] and r[1] <= y <= r[3])]
+            medc = [sorted(c[q] for c in cols)[len(cols) // 2] for q in range(3)]
+            dist = [sum((c[q] - medc[q]) ** 2 for q in range(3)) ** 0.5 for c in cols]
+            dth = sorted(dist)[len(dist) * 3 // 4]
+            pool = [i for i, d in zip(plate, dist) if d <= dth]
+            rnd = random.Random(x0 * 7919 + y0)
+            for y in range(r[1], r[3] + 1):
+                for x in range(r[0], r[2] + 1):
+                    cv.put(x, y, rnd.choice(pool))
         elif erase == 'common':     # the box filled with its most frequent colour (flat marker tiles)
             c = collections.Counter(cv.idx(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)).most_common(1)[0][0]
             for y in range(y0, y1 + 1):
@@ -848,7 +872,8 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
         fill, rimc = (f[2], f[3]) if f else (ok[0][2], ok[0][3])
         if erase == 'halo':
             fill = hfill
-        fill, rimc = colour or fill, rim or rimc
+        k = si
+        fill, rimc = per(colour, k) or fill, per(rim, k) or rimc
         cx2, cy2 = x0 + x1 + 1, y0 + y1 + 1
         if center == 'old':         # on the old glyph's centre (then kept inside tbox below)
             cx2 = gx2
@@ -863,7 +888,7 @@ def retext(cv, text, boxes, mode='auto', sens=24, grow=2, hue=None, hue_min=48, 
         elif left + bb[2] - bb[0] - 1 + sw > x1:
             cx2 -= 2 * (left + bb[2] - bb[0] - 1 + sw - x1)
         if under == 'logo':
-            logo(cv, box, im, ibox, cx2, cy2, fill, rimc, glow or 0, rimw)
+            logo(cv, box, im, ibox, cx2, cy2, fill, rimc, glow or 0, rimw, per(ocol, k), ow)
             continue
         stamp(cv, box, im, ibox, cx2, cy2, fill, shadow=rimc if under == 'shadow' else None, sdx=sdx, sdy=sdy,
               ring=rimc if under == 'ring' else None, glow=(rimc, glow) if glow and rimc else None)
@@ -1034,6 +1059,59 @@ for _i in range(452, 471):
     COLS['PSCMD.%d' % _i] = 4
     INSET['PSCMD.%d' % _i] = (24, 3, 1, 3) if _i >= 462 else (3, 3, 1, 3)
     OPTS['PSCMD.%d' % _i] = _TAB
+# G_PSCMD 408-418: city view building seals (2 glyphs stacked on transparency), 4 states side by side
+# [gold | grey | lit (blue glow) | dark]: cleared, the English turned 90 degrees in each state's colours
+_SEALW = {408: 32, 409: 28, 410: 36, 411: 32, 412: 32, 413: 32, 414: 32, 415: 32, 416: 28, 417: 36, 418: 36}
+_SEALC = dict(mode='each', erase='clear', rotate=True, under='logo', rimw=1, ow=1, family='sans', wrap=None,
+              center='box', min_px=7, sens=40,
+              colour=[(248, 248, 208), (128, 152, 168), (248, 248, 248), (48, 48, 48)],
+              rim=[(104, 24, 0), (16, 16, 16), (0, 0, 32), (168, 160, 168)],
+              ocol=[(128, 128, 128), (152, 152, 152), (152, 232, 248), (128, 128, 128)])
+for _i, _w in _SEALW.items():
+    _h = {409: 52, 410: 60, 411: 56, 416: 48, 417: 64, 418: 60}.get(_i, 52)
+    ITEMS['PSCMD.%d' % _i] = [[dict(_SEALC, box=(k * _w, 0, k * _w + _w - 1, _h - 1), cap=min(12, _w // 3),
+                                    tbox=(k * _w + 3, 2, k * _w + _w - 4, _h - 3)) for k in range(4)]]
+# 419-445: city command octagons (2 glyphs stacked on a purple plate), 4 slots of 40
+# [normal | pressed | (empty) | dim]: English turned 90 degrees
+for _i in range(419, 446):
+    COLS['PSCMD.%d' % _i] = 4
+    INSET['PSCMD.%d' % _i] = (5, 4, 6, 5)
+    OPTS['PSCMD.%d' % _i] = dict(mode='dark', cap=10, min_px=6, center='box', family='sans', rotate=True,
+                                 wrap=False, under='ring', area='box', erase='speckle', grect=(2, 0, 27, 42),
+                                 colour=[(248, 240, 248), (232, 224, 232), (184, 176, 184)],
+                                 rim=[(40, 8, 48), (40, 8, 48), (24, 24, 24)])
+# G_PSCMD 499-581: city command windows (wooden panel + 40 px banner strip; 535-540 share banner 541):
+# labels light grey as in the info windows; the title on the dark band between the two blue clouds
+# (_PS_BAND: band of the banner) -> the panel's last row, row 0 of the banner
+_PS_BAND = {500: (104, 186), 502: (68, 150), 504: (104, 186), 506: (108, 190), 508: (192, 274), 510: (104, 186),
+            512: (104, 186), 514: (108, 190), 516: (104, 186), 518: (296, 378), 520: (192, 274), 522: (104, 186),
+            524: (108, 190), 526: (104, 186), 528: (108, 190), 530: (88, 170), 532: (180, 262), 541: (72, 154),
+            543: (176, 258), 545: (252, 334), 547: (104, 186), 549: (104, 186), 551: (256, 338), 553: (104, 186),
+            555: (104, 186), 557: (108, 190), 559: (169, 296), 561: (84, 166), 563: (227, 357), 565: (100, 182),
+            567: (256, 338), 569: (122, 204), 571: (72, 154), 573: (168, 250), 579: (101, 253), 581: (176, 288)}
+_PS_PAIR = {**{a: a + 1 for a in range(499, 533, 2)}, **{a: 541 for a in range(535, 541)},
+            **{a: a + 1 for a in range(542, 573, 2)}, 578: 579, 580: 581}
+for _p, _b in _PS_PAIR.items():
+    _j = _PS_BAND[_b]
+    _t = dict(_WTITLE, box=(_j[0] + 3, 12, _j[1] - 3, 38), sens=12)
+    LABELS['PSCMD.%d' % _p] = dict(region=(12, 42, -14, -30), lit=_wgrey, minw=0, widen=(40, 120), asym=True, cap=9,
+                                   family='sans', fields=True, center='old', colour=(232, 232, 224), extra=[_t])
+    ITEMS['PSCMD.%d' % _b] = [[_t]]
+SPLIT[('PSCMD.568', 1)] = 2
+# 533: item slots laid over the Buy window (3 x 買價)
+LABELS['PSCMD.533'] = dict(lit=_wgrey, minw=0, widen=(40, 120), asym=True, cap=9, family='sans', fields=True,
+                           center='old', colour=(232, 232, 224))
+# one-glyph icon tiles: PSCMD 451 行 (action points, red square in the command windows), 
+# STRCMD 446 商 (merchant in the city, status panel)
+ITEMS['PSCMD.451'] = [[dict(box=(3, 3, 20, 20), bgpt='common', cap=8, min_px=5)]]
+ITEMS['STRCMD.446'] = [[dict(box=(4, 9, 19, 20), bgpt=(5, 10), cap=8, min_px=5)]]
+# G_MAINDY 1889: date strip 年 月 (gold glyphs with a dark rim on transparency)
+ITEMS['MAINDY.1889'] = [[dict(box=b, mode='light', erase='clear', under='logo', rimw=1, family='serif', cap=12,
+                              min_px=7, center='box', wrap=False, sens=40)] for b in ((42, 1, 74, 30), (95, 1, 120, 30))]
+# G_PSCMD 446-450: small city-view labels 開墾 商業 技術 修補 治安 (white on a black 28x16 tile)
+for _i in range(446, 451):
+    ITEMS['PSCMD.%d' % _i] = [[dict(_LEG, box=(0, 0, 27, 15), tbox=(1, 2, 26, 13), min_px=5, cap=7)]]
+LABEL_ROW.update({('PSCMD.578', 2): dict(box=(91, 79, 122, 96)), ('PSCMD.578', 3): dict(box=(157, 79, 188, 97))})
 SPLIT.update({('MAINDY.2156', 12): 2, ('MAINDY.2156', 32): 4, ('MAINDY.2154', 22): 4})
 
 # G_MAIN 50 / 51: message box 否 / 可 ovals, 4 slots of 120 (2 used: normal, pressed)
@@ -1086,7 +1164,7 @@ _SLOT = dict(mode='light', cap=10, min_px=7, center='left', family='sans', wrap=
              under='shadow')
 for _i in (447, 448):
     ITEMS['STRCMD.%d' % _i] = [strip(x0, 180, 4, x1 - x0 + 1, y0, y1, **_SLOT) for x0, y0, x1, y1 in
-                               ((50, 33, 64, 52), (87, 33, 101, 52), (50, 55, 112, 75), (128, 55, 176, 75))]
+                               ((45, 33, 64, 52), (84, 33, 101, 52), (45, 55, 112, 75), (123, 55, 176, 75))]
 
 
 # G_STRCMD 462-465: load / save screens (title between the two lions, prompt line) + their title strips
@@ -1315,6 +1393,102 @@ _screens('PKEDNEW', [('T', (172, 54, 289, 73))] + _NAME + [('L', (134, 150, 177,
          (-111, -46))
 
 
+# G_W00TMP: tactical battle UI. 2-77, 86: command buttons, 4 slots [normal | pressed | (empty) | dim]
+# of 72 px (8 14 17 22: 48 px, 16: 144 px, 86: 32 px; 51 / 66: 4 states); 0: round 切換 buttons (dark
+# glyphs, 3 slots of 32 + a gap). 87-101: title strips (lettering with a dark halo on transparency,
+# 2 states [lit | dim] of 80 px; 91 one 146 px strip): cleared and redrawn.
+_BTN = dict(mode='light', cap=9, min_px=6, center='glyph', family='sans', rowclean=True, wrap=True, pad=(3, 2))
+for _i in tuple(range(2, 78)) + (86,):
+    COLS['W00TMP.%d' % _i] = 4
+    INSET['W00TMP.%d' % _i] = (4, 4, 4, 4) if _i not in (8, 14, 17, 22, 16) else (3, 3, 3, 3)
+    OPTS['W00TMP.%d' % _i] = dict(_BTN, wrap=False) if _i in (8, 14, 17, 22, 16, 86) else _BTN
+_STRIP = dict(mode='light', erase='clear', under='logo', rimw=1, ow=1, glow=0.8, family='sans', wrap=False,
+              center='box', min_px=7, cap=11, sens=40, rim=(32, 8, 32))
+for _i in range(87, 102):
+    ITEMS['W00TMP.%d' % _i] = [[dict(_STRIP, box=(0, 0, 145, 23))]] if _i == 91 else \
+        [[dict(_STRIP, box=(k * 80, 0, k * 80 + 79, 23)) for k in range(1 if _i in (92, 100) else 2)]]
+# 147-166: battle windows (purple plate, gold frame, warm white labels; the title grey-green in the top
+# cartouche, last row)
+def _wwarm(r, g, b):
+    return min(r, g, b) >= 180 and b >= r - 40 and r + g + b >= 600
+
+
+_BW = dict(lit=_wwarm, minw=0, widen=(40, 120), asym=True, cap=9, family='sans', fields=True, center='old',
+           colour=(240, 236, 220))
+_BT = dict(_WTITLE, cap=12, colour=(120, 160, 140), rim=(32, 16, 32))
+for _i, _reg, _t in ((147, (12, 42, -30, -30), (150, 19, 242, 46)), (148, (24, 42, -28, -30), (46, 19, 130, 46)),
+                     (150, (12, 36, -24, -12), None), (152, (12, 42, -28, -30), (186, 17, 282, 45)),
+                     (153, (12, 42, -28, -30), (186, 17, 282, 45)), (162, (12, 42, -28, -30), (208, 17, 306, 45))):
+    LABELS['W00TMP.%d' % _i] = dict(_BW, region=_reg, extra=[dict(_BT, box=_t)] if _t else [])
+for _i, _dy in ((152, 0), (153, -64)):     # framed labels on black: interior filled black, text redrawn
+    _o = dict(erase='solid', bg=(0, 0, 0), area='box', mode='light', sens=40)
+    LABEL_ROW[('W00TMP.%d' % _i, 5)] = dict(_o, ebox=(227, 290 + _dy, 314, 305 + _dy), box=(227, 290 + _dy, 314, 305 + _dy))
+    LABEL_ROW[('W00TMP.%d' % _i, 6)] = dict(_o, ebox=(350, 290 + _dy, 388, 305 + _dy), box=(350, 290 + _dy, 388, 305 + _dy))
+    LABELS['W00TMP.%d' % _i]['extra'].append(dict(_o, cap=9, min_px=6, family='sans', center='box', wrap=False,
+                                                  colour=(240, 236, 220), box=(400, 290 + _dy, 431, 305 + _dy)))
+LABEL_ROW[('W00TMP.162', 17)] = dict(ebox=(198, 369, 250, 399), box=(198, 372, 300, 394))
+# small battle panels: explicit label boxes
+_BL = dict(mode='light', cap=9, min_px=6, center='left', wrap=False, family='sans', rowclean=True, pad=(2, 1),
+           colour=(240, 236, 220))
+_BC = dict(_BL, center='box')
+ITEMS['W00TMP.149'] = [[dict(_BL, box=(17, 19, 58, 39))], [dict(_BL, box=(17, 42, 58, 62))]]
+ITEMS['W00TMP.151'] = [[dict(_BL, box=(17, 19, 58, 39))]]
+ITEMS['W00TMP.161'] = [[dict(_BL, box=(5, 7, 70, 30))]]
+ITEMS['W00TMP.164'] = [[dict(_BL, box=(5, 7, 70, 30))]]
+ITEMS['W00TMP.175'] = [[dict(_BC, box=(171, 28, 229, 48))], [dict(_BC, box=(171, 52, 229, 72))],
+                       [dict(_BC, box=(171, 76, 229, 96))], [dict(_BC, box=(171, 99, 229, 119))],
+                       [dict(mode='light', erase='common', area='box', center='box', family='sans', cap=7, min_px=5,
+                             wrap=False, under='ring', rim=(0, 0, 0), colour=(248, 248, 248), box=(77, 9, 93, 25))],
+                       [dict(mode='light', erase='common', area='box', center='box', family='sans', cap=7, min_px=5,
+                             wrap=False, under='ring', rim=(0, 0, 0), colour=(248, 248, 248), box=(307, 9, 323, 25))]]
+ITEMS['W00TMP.176'] = [[dict(_BC, box=(49, 15, 65, 33))], [dict(_BC, box=(87, 15, 101, 33))],
+                       [dict(_BC, box=(64, 38, 101, 58))], [dict(_BC, box=(21, 70, 42, 88))],
+                       [dict(_BC, box=(63, 70, 101, 88))]]
+ITEMS['W00TMP.166'] = [[dict(_BT, box=(14, 22, 166, 47))]]
+ITEMS['W00TMP.0'] = [[dict(mode='dark', cap=7, min_px=5, center='box', family='sans', wrap=False, area='box',
+                           erase='disc', under=None, text_shrink=(0.12, 0.3), box=(x, 0, x + 31, 31))
+                      for x in (0, 32, 96)]]
+# G_GUNGI: war council. 0-5 octagon buttons (as the city view's, 4 slots of 40), 6 army info panel,
+# 8 date panel (as W00TMP.176), 9/10 攻 / 守 tiles
+for _i in range(6):
+    COLS['GUNGI.%d' % _i] = 4
+    INSET['GUNGI.%d' % _i] = (5, 3, 5, 3)
+    OPTS['GUNGI.%d' % _i] = dict(OPTS['PSCMD.419'], grect=(4, 1, 25, 31))
+ITEMS['GUNGI.6'] = [[dict(_BC, colour=None, box=b)] for b in (
+    (56, 5, 122, 23), (126, 5, 182, 23), (254, 5, 312, 23), (58, 29, 117, 47), (192, 29, 254, 47), (66, 53, 112, 71),
+    (192, 53, 254, 71), (192, 77, 254, 95), (348, 5, 412, 23), (488, 5, 516, 23), (356, 29, 414, 47),
+    (356, 53, 414, 71), (356, 77, 414, 95))]
+ITEMS['GUNGI.8'] = [[dict(_BC, box=b, erase='speckle')] for b in ((51, 14, 68, 34), (90, 14, 104, 34), (67, 39, 104, 59),
+                                                  (25, 70, 46, 90), (66, 70, 104, 90))]
+ITEMS['GUNGI.9'] = [[dict(ITEMS['W00TMP.175'][4][0], box=(5, 5, 18, 18))]]
+ITEMS['GUNGI.10'] = [[dict(ITEMS['W00TMP.175'][4][0], box=(5, 5, 18, 18))]]
+
+# G_IKUNIT: duel UI. 38-49 policy plaques, 4 slots of 104 [normal | lit | (empty) | dim]; 50-52 oval
+# buttons, 4 slots of 72; 55-59 prompts (lettering with a dark halo on transparency: cleared, redrawn)
+for _i in range(38, 50):
+    COLS['IKUNIT.%d' % _i] = 4
+    INSET['IKUNIT.%d' % _i] = (5, 4, 5, 4)
+    OPTS['IKUNIT.%d' % _i] = dict(mode='light', cap=10, min_px=6, center='glyph', family='sans', rowclean=True,
+                                  wrap=False, pad=(3, 2))
+for _i in range(50, 53):
+    COLS['IKUNIT.%d' % _i] = 4
+    INSET['IKUNIT.%d' % _i] = (9, 12, 9, 12)
+    OPTS['IKUNIT.%d' % _i] = dict(OPTS['STRCMD.467'], cap=9)
+_PROMPT = dict(mode='light', erase='clear', under='logo', rimw=1, ow=1, glow=0.8, family='sans', wrap=False,
+               center='box', min_px=7, cap=11, sens=40, colour=(208, 248, 0), rim=(16, 16, 32))
+for _i in (55, 56):
+    ITEMS['IKUNIT.%d' % _i] = [[dict(_PROMPT, box=(0, 0, 251, 28))],
+                               [dict(_PROMPT, cap=9, colour=(248, 248, 224), rim=(88, 8, 24), box=(30, 31, 110, 59))],
+                               [dict(_PROMPT, cap=9, colour=(248, 248, 224), rim=(32, 48, 88), box=(140, 31, 230, 59))]]
+ITEMS['IKUNIT.57'] = [[dict(_PROMPT, box=(0, 0, 143, 27))]]
+ITEMS['IKUNIT.58'] = [[dict(_PROMPT, box=(0, 0, 251, 27))]]
+ITEMS['IKUNIT.59'] = [[dict(_PROMPT, box=(0, 0, 251, 27))]]
+
+# OG_HAIKE: war council screen (1024 only): labels 戰術 / 軍議點數 left of the fields
+ITEMS['OG_HAIKE.0'] = [[dict(_SL, cap=10, box=(262, 557, 305, 581), tbox=(264, 559, 305, 580))],
+                       [dict(_SL, cap=10, box=(262, 580, 346, 604), tbox=(264, 582, 362, 603))]]
+
+
 def _white(r, g, b):
     return min(r, g, b) >= 190 and r + g + b >= 645 and max(r, g, b) - min(r, g, b) < 40
 
@@ -1438,7 +1612,8 @@ def labels(key, tex):
         tbox = o.pop('box', None) or (max(0, x0), y0, min(tex.w - 1, x1), y1)
         y0, y1 = max(0, b[1] - vt), min(tex.h - 1, b[3] + vb)    # the old lettering's blurred shadow
         # erase box: the glyph + up to 10 px of plate (rowfill takes the plate pixels around the glyph)
-        rows.append([dict(o, box=(max(0, min(b[0] - 6, el)), y0, min(tex.w - 1, max(b[2] + 5, er)), y1), tbox=tbox)])
+        ebox = o.pop('ebox', None) or (max(0, min(b[0] - 6, el)), y0, min(tex.w - 1, max(b[2] + 5, er)), y1)
+        rows.append([dict(o, box=ebox, tbox=tbox)])
     return rows + [[dict(e)] for e in LABELS[key].get('extra', [])]
 
 

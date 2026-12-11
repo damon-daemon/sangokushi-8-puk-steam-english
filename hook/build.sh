@@ -20,12 +20,13 @@ $CC -c exepatch.c -o $B/exepatch.o
 $CC -c datafiles.c -o $B/datafiles.o
 $CC -c movie.c -o $B/movie.o
 $CC -c msgtext.c -o $B/msgtext.o
+$CC -c sprite.c -o $B/sprite.o
 # the CDAudio* exports forward to Koei's original DLL, renamed koeicda_orig.dll by the installer
 EXPORTS=""
 for f in Close EjectMedia GetDriveLetter GetNumDrives GetNumTracks GetPlayingPos GetStartPos GetTrackLength \
          Initialize IsInserted IsPlaying NextPlay NextPlayTrack Open Pause Play PlayTrack Resume Stop Terminate; do
     EXPORTS="$EXPORTS /export:CDAudio$f=koeicda_orig.CDAudio$f"
 done
-lld-link /dll /nodefaultlib /entry:DllMain /machine:x86 /out:$B/KOEICDA.DLL $B/koeicda.o $B/hook.o $B/exepatch.o $B/datafiles.o $B/movie.o $B/msgtext.o \
+lld-link /dll /nodefaultlib /entry:DllMain /machine:x86 /out:$B/KOEICDA.DLL $B/koeicda.o $B/hook.o $B/exepatch.o $B/datafiles.o $B/movie.o $B/msgtext.o $B/sprite.o \
     $B/kernel32.lib $B/gdi32.lib $B/user32.lib $EXPORTS
 echo built $B/KOEICDA.DLL

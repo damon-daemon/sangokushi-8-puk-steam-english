@@ -1004,7 +1004,7 @@
 6f90c0	Attacker main
 6f9124	Commander %s has left the field; the army is wavering.
 6f94c0	Choose a unit.
-6f94d0	Undecided
+6f94d0	None
 6f9a88	Enter the castle?
 6f9a94	Leave the castle?
 6f9aa8	Who surrenders?

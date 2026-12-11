@@ -26,6 +26,7 @@ void hook_init(HANDLE self);   /* hook.c: import-table hooks (text) */
 void exe_patches(u8 *base);    /* exepatch.c: code/data patches, run once .text is decrypted */
 void hook_note(const char *s, u32 a, u32 b);   /* hook.c: log line (TEXTLOG.TXT) */
 void msg_init(void);           /* msgtext.c: replaces the message print function */
+void sprite_init(void);        /* sprite.c: English names in text sprites, wider bitmaps */
 extern int patch_ok, patch_bad;
 void data_init(HANDLE self, void *real_CreateFileA);   /* datafiles.c: english\ copies of changed files */
 void *__stdcall h_CreateFileA(const char *, u32, u32, void *, u32, u32, HANDLE);
@@ -53,6 +54,7 @@ static void WINAPI h_GetSystemTimeAsFileTime(void *ft)
         patched = 1;
         exe_patches((u8 *)0x400000);
         msg_init();                                       /* msgtext.c: message print function */
+        sprite_init();                                    /* sprite.c: text sprite names */
         hook_note("exe decrypted, patches ok/bad", patch_ok, patch_bad);
         if (cfa_slot) {                                   /* data files, before the game opens any */
             data_init(self, *cfa_slot);
