@@ -197,6 +197,15 @@ typedef unsigned long long u64;
 struct ent { u64 h; const char *e; u8 klen; u8 name; };
 #include "dict.h"
 
+/* namein.c: pinyin names */
+int namein_run(const u8 *s, int n, char *out, int cap, int *olen);
+int namein_is_hz(const u8 *s, int n);
+u32 namein_limit(HWND w, int ctrl_id);
+int namein_tracked(HWND w);
+void namein_settext(HWND w, const char *s, const char *e, int edit);
+static int is_edit(HWND w);
+int namein_convert(HWND w, const char *s, char *out, int cap);
+
 static u64 fnv64(const char *s, int n)
 {
     u64 h = 0xcbf29ce484222325ull;
@@ -236,9 +245,9 @@ static char *xlat(const char *s, int n, char *out)
         out[j] = 0;
         return out;
     }
-    int o = 0, hit = 0, prev_dbcs = 0;
+    int o = 0, hit = 0, prev_dbcs = 0, prev_hz = 0;
     for (int i = 0; i < n && o < CAP - 1;) {
-        if (!lead((u8)s[i]) || i + 1 >= n) { out[o++] = s[i++]; prev_dbcs = 0; continue; }
+        if (!lead((u8)s[i]) || i + 1 >= n) { out[o++] = s[i++]; prev_dbcs = prev_hz = 0; continue; }
         const struct ent *m = 0;
         for (int L = 0; L < NLENS && !m; L++) {
             int k = LENS[L];
@@ -251,12 +260,21 @@ static char *xlat(const char *s, int n, char *out)
             while (p < i + k) p += lead((u8)s[p]) ? 2 : 1;
             if (p == i + k) m = c;
         }
+        int rl, ol;
         if (m) {
             for (int j = 0; m->e[j] && o < CAP - 1; j++) out[o++] = m->e[j];
             i += m->klen;
             hit = 1;
             prev_dbcs = 0;
+            prev_hz = 1;
+        } else if (!prev_hz && (rl = namein_run((const u8 *)s + i, n - i, out + o, CAP - o, &ol))) {
+            o += ol;                                    /* a name no dictionary entry has: pinyin */
+            i += rl;
+            hit = 1;
+            prev_dbcs = 0;
+            prev_hz = 1;
         } else {
+            prev_hz = namein_is_hz((const u8 *)s + i, n - i) != 0;
             out[o++] = s[i];
             if (o < CAP - 1) out[o++] = s[i + 1];
             i += 2;
@@ -781,6 +799,7 @@ static BOOL WINAPI h_SetWindowTextA(HWND w, const char *s)
         put(" w="); hex((u32)w); put(" "); text(s, slen(s)); flush();
     }
     const char *e = xlat(s, -1, buf1);
+    namein_settext(w, s, e, is_edit(w));
     fit_static(w, e ? e : s);
     return o_SetWindowTextA(w, e ? e : s);
 }
@@ -842,8 +861,49 @@ static long WINAPI h_SendMessageA(HWND w, u32 m, u32 wp, long lp)
     }
     if ((m == 0x101b || m == 0x101a) && lp && (((int *)lp)[0] & 6) == 6 && ((int *)lp)[3])
         lv_fit(w, (int *)lp);
+    if (m == 0xc5 && wp == 4 && o_GetClassNameA) {                     /* EM_LIMITTEXT: a name box? */
+        char cls[16];
+        if (o_GetClassNameA(w, cls, sizeof cls) && streqi(cls, "Edit"))
+            wp = namein_limit(w, o_GetDlgCtrlID ? o_GetDlgCtrlID(w) : 0);
+    }
     const char *e = m == 0x0c && lp ? xlat((const char *)lp, -1, buf1) : 0;      /* WM_SETTEXT */
+    if (m == 0x0c && lp) namein_settext(w, (const char *)lp, e, is_edit(w));
     return o_SendMessageA(w, m, wp, e ? (long)e : lp);
+}
+
+static int is_edit(HWND w)
+{
+    char cls[16];
+    return o_GetClassNameA && o_GetClassNameA(w, cls, sizeof cls) && streqi(cls, "Edit");
+}
+
+/* name boxes (namein.c): the game reads typed pinyin as Big5 */
+typedef int (WINAPI *GetWindowTextLengthA_t)(HWND);
+static GetWindowTextLengthA_t o_GetWindowTextLengthA;
+static char nbuf[4096], nbuf2[2048];
+
+static int WINAPI h_GetWindowTextLengthA(HWND w)
+{
+    TR("GetWindowTextLengthA");
+    int r = o_GetWindowTextLengthA(w);
+    if (r > 0 && r < (int)sizeof nbuf && namein_tracked(w) && o_GetWindowTextA(w, nbuf, sizeof nbuf) > 0) {
+        int c = namein_convert(w, nbuf, nbuf2, sizeof nbuf2);
+        if (c > 0) return c;
+    }
+    return r;
+}
+
+static int WINAPI h_GetWindowTextA(HWND w, char *out, int max)
+{
+    TR("GetWindowTextA");
+    if (out && max > 0 && namein_tracked(w) && o_GetWindowTextA(w, nbuf, sizeof nbuf) > 0) {
+        int c = namein_convert(w, nbuf, nbuf2, sizeof nbuf2);
+        if (c > 0 && c < max) {
+            for (int i = 0; i <= c; i++) out[i] = nbuf2[i];
+            return c;
+        }
+    }
+    return o_GetWindowTextA(w, out, max);
 }
 
 static HWND WINAPI h_CreateWindowExA(u32 ex, const char *cls, const char *name, u32 st, int x, int y, int cx, int cy,
@@ -1009,7 +1069,8 @@ static void patch(u8 *base)
         {"USER32.dll", "ReleaseDC", (void **)&o_ReleaseDC, 0},
         {"USER32.dll", "GetClassNameA", (void **)&o_GetClassNameA, 0},
         {"USER32.dll", "GetWindowLongA", (void **)&o_GetWindowLongA, 0},
-        {"USER32.dll", "GetWindowTextA", (void **)&o_GetWindowTextA, 0},
+        {"USER32.dll", "GetWindowTextA", (void **)&o_GetWindowTextA, (void *)h_GetWindowTextA},
+        {"USER32.dll", "GetWindowTextLengthA", (void **)&o_GetWindowTextLengthA, (void *)h_GetWindowTextLengthA},
     };
     u32 pe = *(u32 *)(base + 0x3c);
     u32 irva = *(u32 *)(base + pe + 0x80);

@@ -887,7 +887,7 @@
 6f55c4	Bear
 6f55c8	Tiger
 6f55cc	Wolf
-6f6664	Robbers
+6f6664	Bandits
 6f666c	Bandits
 6f6674	Bandit chief
 6f7ecc	Move

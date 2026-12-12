@@ -30,3 +30,28 @@ DATA += [
     (0x41a119, u32(0x25000), u32(CUR_SIZE + FIRST_SIZE)),                # current slot -> end of the buffer
 ] + [(va, u32(0x30000), u32(0x10000 + CUR_SIZE))                         # address of the 0x5000 slot
      for va in (0x41900c, 0x41901c, 0x419027, 0x419fd7, 0x42a946)]
+
+# --- name boxes: no auto-advance -------------------------------------------------------------
+# The name dialogs move the focus to the next box once a box holds its limit (EN_CHANGE: 4 bytes = 2
+# hanzi; 10 for the reading). Names are typed in pinyin now (hook/namein.c), so "Kongm..." would jump
+# away mid-word: the jump is switched off (click or Tab to the next box).
+#   0x54d8d0 = the shared "length >= n -> focus next" helper of dialogs 162 / 167 -> ret 0xc;
+#   dialog 407 (0x579b00 / 0x579bc0 / 0x579c80 / 0x579d40): jb -> jmp.
+DATA += [
+    (0x54d8d0, bytes.fromhex('8b4c2404'), bytes.fromhex('c20c0090')),
+    (0x579b6e, bytes.fromhex('720b'), bytes.fromhex('eb0b')),
+    (0x579c2e, bytes.fromhex('720b'), bytes.fromhex('eb0b')),
+    (0x579cee, bytes.fromhex('720b'), bytes.fromhex('eb0b')),
+    (0x579dae, bytes.fromhex('720b'), bytes.fromhex('eb0b')),
+]
+
+# --- multibyte code page: always Big5 ---------------------------------------------------------
+# The static CRT takes its multibyte code page (_setmbcp(_MB_CP_ANSI) at start-up; _ismbblead, _mbbtype)
+# from GetACP. On Windows with a Western system locale (ACP 1252) 0xA1.. are no lead bytes; the Game
+# Guide's link-line painter (0x4aaa60, tokens from 0x4aa8b0) then gets an empty token for a line that
+# starts with a full-width space and loops forever (user report: guide window "Not Responding").
+# Proton's prefix runs zh-TW (950), so it never showed there. getSystemCP 0x688041: call [GetACP] ->
+# mov eax, 950 (the code page the game was made for).
+DATA += [
+    (0x68808b, bytes.fromhex('ff15ac016d00'), bytes.fromhex('b8b603000090')),
+]

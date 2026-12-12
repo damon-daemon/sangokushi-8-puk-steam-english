@@ -46,6 +46,10 @@ contain the game or any of its data — you need the game on Steam.
   (building signs, command buttons and windows), war council, battle and duel screens, save and
   load screens — redrawn at build time with an English font
 - Steam's launcher window (buttons, title, messages)
+- Names you give (a newborn child, new officers in the Power Up Kit editors) are typed in
+  **pinyin**, e.g. family name `Zhuge`, given name `Kongming`, style `Zilong` (at most 2 syllables
+  per box, the game's own limit). The game stores them as Chinese characters, so saves stay normal;
+  they are shown in English everywhere. Click (or Tab) from one name box to the next.
 - English text drawn in Arial with proportional spacing and word wrap; long names are condensed
   to fit their boxes
 - **The opening movie is turned off**; the ending movie can be skipped with a left click, Esc,
@@ -107,6 +111,20 @@ gamescope -w 1024 -h 768 -W 5120 -H 2160 -f -S integer -- %command%
 
 On a Steam Deck in Game Mode, gamescope already runs: no launch option is needed.
 
+**Turn on Wine's virtual desktop (needed with gamescope, and for Full Screen).** VIII opens its
+command windows (Talk, Gift, the officer picker, ...) as separate windows. Gamescope shows only the
+focused window, so each one fills the whole screen with the main game hidden. In Proton's
+stretched Full Screen mode, the buttons in those windows (e.g. **Target** in Talk / Gift) don't
+react to clicks. A 1024x768 virtual desktop keeps all windows in one picture and fixes both. With
+[protontricks](https://github.com/Matoking/protontricks):
+
+```
+protontricks 628040 vd=1024x768
+```
+
+(or `protontricks 628040 winecfg` > Graphics > *Emulate a virtual desktop*, 1024 x 768). Undo with
+`protontricks 628040 vd=off`. Without gamescope, Window mode works without this setting.
+
 ## Building from source
 
 Requirements: Python 3.10+, clang, lld-link and llvm-dlltool (LLVM, for the DLL), the Noto Serif
@@ -155,7 +173,8 @@ python -m venv .venv
   Beginner / Advanced and Historical / Fictional on the save slots.
 - In the Power Up Kit's stage battles (Tactical Campaign) the battlefield name at the top left is
   cut short ("Batt"), and the header of the enemy unit panel is broken ("Defend r main").
-- Tested under Proton on Linux; Windows has not been tested yet.
+- Tested under Proton on Linux. On Windows only player reports so far (v0.9.2 fixes the Game Guide
+  hanging on Windows with a non-Chinese system locale).
 
 Bug reports with a screenshot and where it happened are welcome.
 

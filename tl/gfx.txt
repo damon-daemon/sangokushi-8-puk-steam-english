@@ -126,7 +126,7 @@ MAIN.321.3	Safety
 MAIN.321.4	Corps
 MAIN.321.5	Comm.
 MAIN.321.6	Def.
-MAIN.321.7	Robbers
+MAIN.321.7	Bandits
 MAIN.321.8	City
 MAIN.321.9	Troops
 MAIN.321.10	Gold
@@ -280,7 +280,7 @@ MAINDY.2156.13	Gold
 MAINDY.2156.14	Food
 MAINDY.2156.15	Size
 MAINDY.2156.16	Food
-MAINDY.2156.17	Robbers
+MAINDY.2156.17	Bandits
 MAINDY.2156.18	Income
 MAINDY.2156.19	Pop.
 MAINDY.2156.20	Troops
@@ -705,7 +705,7 @@ PSCMD.466.0	Locusts
 PSCMD.467.0	Typhoon
 PSCMD.468.0	Flood
 PSCMD.469.0	Snow
-PSCMD.470.0	Robbers
+PSCMD.470.0	Bandits
 MAIN.66.0	Roads
 MAIN.66.1	Road
 MAIN.66.2	River
@@ -1368,7 +1368,7 @@ NEWBACKB.0.1	Name
 NEWBACKB.0.2	Family
 NEWBACKB.0.3	Given
 NEWBACKB.0.4	Style
-NEWBACKB.0.5	Max. 2 characters each
+NEWBACKB.0.5	Pinyin, 2 syllables max.
 NEWBACKB.0.6	Face
 NEWBACKB.0.7	Birth Year
 NEWBACKB.0.8	Affinity Match
@@ -1415,7 +1415,7 @@ PKEDHSTB.0.1	Name
 PKEDHSTB.0.2	Family
 PKEDHSTB.0.3	Given
 PKEDHSTB.0.4	Style
-PKEDHSTB.0.5	Max. 2 characters each
+PKEDHSTB.0.5	Pinyin, 2 syllables max.
 PKEDHSTB.0.6	Face
 PKEDHSTB.0.7	Stats & Traits
 PKEDHSTB.0.8	WAR
@@ -1440,7 +1440,7 @@ PKEDNEWB.0.1	Name
 PKEDNEWB.0.2	Family
 PKEDNEWB.0.3	Given
 PKEDNEWB.0.4	Style
-PKEDNEWB.0.5	Max. 2 characters each
+PKEDNEWB.0.5	Pinyin, 2 syllables max.
 PKEDNEWB.0.6	Face
 PKEDNEWB.0.7	Stats & Traits
 PKEDNEWB.0.8	WAR
@@ -1851,7 +1851,7 @@ PSCMD.578.0	Name
 PSCMD.578.1	Fam.
 PSCMD.578.2	Given
 PSCMD.578.3	@6da35c
-PSCMD.578.4	Max. 2 characters each
+PSCMD.578.4	Pinyin, 2 syllables max.
 PSCMD.578.5	Biography
 PSCMD.578.6	Name & Biography
 PSCMD.579.0	Name & Biography

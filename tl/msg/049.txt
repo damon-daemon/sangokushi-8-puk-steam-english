@@ -143,13 +143,13 @@ Your changes to the new officer data{R}will be lost.{R}Continue?
 {01d7:01000000} has children.{R}This will cut the blood ties.{R}Continue?
 
 @49.41.0
-Enter the family name,{R}at most 2 full-width characters.
+Family name in pinyin, at most 2 syllables, e.g. Zhuge.
 
 @49.42.0
-Enter the given name,{R}at most 2 full-width characters.
+Given name in pinyin, at most 2 syllables, e.g. Kongming.
 
 @49.43.0
-Enter the style name,{R}at most 2 full-width characters.
+Style name in pinyin, at most 2 syllables, e.g. Xuande.
 
 @49.44.0
 Enter the reading,{R}at most 10 characters.
@@ -161,11 +161,11 @@ A parent must be at least 15{R}and older than the child.
 That name is already registered.{R}Please choose another.
 
 @49.47.0
-Enter the family name,{R}at most 2 full-width characters.
+Family name in pinyin, at most 2 syllables, e.g. Zhuge.
 
 @49.48.0
-Enter the given name,{R}at most 2 full-width characters.
+Given name in pinyin, at most 2 syllables, e.g. Kongming.
 
 @49.49.0
-Biographies may use full-width Chinese characters only.
+The biography takes Chinese characters only.{R}Please leave it empty.
 
