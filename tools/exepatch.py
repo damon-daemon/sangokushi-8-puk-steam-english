@@ -55,3 +55,78 @@ DATA += [
 DATA += [
     (0x68808b, bytes.fromhex('ff15ac016d00'), bytes.fromhex('b8b603000090')),
 ]
+
+# --- inlined string copies ---------------------------------------------------------------------
+# The compiler inlined strcpy / strcat of short literals as fixed loads (mov eax, [str]; mov cl,
+# [str+4]; mov [buf], eax; mov [buf+4], cl): exactly the Chinese length + NUL is copied, so longer
+# English in the same slot arrives cut and WITHOUT its NUL (player report: crash). Four routines:
+h = bytes.fromhex
+NOP = b'\x90'
+# 1. 0x40cec0 (officer's strong point for the script: 勇猛 / 智謀 / 才能 into the 5-byte global
+#    0x79bb00, returned by 0x40cf30): returns the string's address in eax instead.
+DATA += [
+    (0x40ced4, h('8b0d6c0c6d008a15700c6d00890d00bb7900881504bb7900c3'), h('b86c0c6d00c3') + NOP * 19),
+    (0x40cef5, h('a1640c6d008a0d680c6d00a300bb7900880d04bb7900c3'), h('b8640c6d00c3') + NOP * 17),
+    (0x40cf0c, h('8b155c0c6d00a0600c6d00891500bb7900a204bb7900c3'), h('b85c0c6d00c3') + NOP * 17),
+    (0x40cf8c, h('b800bb7900'), NOP * 5),                               # keep eax from 0x40cec0
+]
+# 2. 0x4eed40 (appointment message, post name 軍師 / 太守 / 軍團長 into a stack buffer handed to
+#    0x422bd0): the buffer's first dword holds the string's address; lea edx -> mov edx.
+DATA += [
+    (0x4eedbc, h('8b0d98a06d008a159ca06d00894c24088854240ceb4a'), h('c744240898a06d00eb56') + NOP * 12),
+    (0x4eeddc, h('8b0da0a06d008a15a4a06d00894c24088854240ceb2a'), h('c7442408a0a06d00eb36') + NOP * 12),
+    (0x4eedfc, h('8b0da8a06d00668b15aca06d00894c24088a0daea06d00668954240c884c240e'),
+     h('c7442408a8a06d00eb16') + NOP * 22),
+    (0x4eee2c, h('8d542408'), h('8b542408')),
+]
+# 3. 0x5005c0 (demand refused because of 大雪 / 颱風 / 洪水; 12-byte stack buffer handed to
+#    0x422bd0 at 0x5009e2): same, the address instead of 5 copied bytes.
+DATA += [
+    (0x5005f3, h('8b0d6ca06d00'), h('b96ca06d0090')),
+    (0x5005fb, h('8a1570a06d00'), NOP * 6),
+    (0x500612, h('88542434'), NOP * 4),
+    (0x500618, h('a17ca06d008a0d80a06d0089442430884c2434'), h('b87ca06d00') + NOP * 6 + h('89442430') + NOP * 4),
+    (0x500631, h('8b1584a06d00a088a06d008954243088442434'), h('ba84a06d0090') + NOP * 5 + h('89542430') + NOP * 4),
+    (0x50064e, h('88542434'), NOP * 4),
+    (0x5009e2, h('8d4c2444'), h('8b4c2444')),
+]
+# 4. 0x502920 (demand: the list 資金‧軍糧‧士兵 built by strcpy + 2 strcat in a 20-byte stack buffer
+#    right under the stack cookie). The heads copy their whole 8-byte slot now (byte load / store ->
+#    dword), the two tails (16 bytes at 0x6e81f4, used by nothing else) are laid out again as
+#    ", Troops" (9 bytes copied) + ", Food" (7): "Funds, Food, Troops" + NUL = 20 bytes.
+DEMAND_TAILS = b', Troops\0, Food\0'
+DATA += [
+    (0x502e2c, h('8a0de09f6d00'), h('8b0de09f6d00')),
+    (0x502e39, h('888c24e40c0000'), h('898c24e40c0000')),
+    (0x502e50, h('a0d89f6d00'), h('a1d89f6d00')),
+    (0x502e5c, h('888424e40c0000'), h('898424e40c0000')),
+    (0x502eab, h('a0b49f6d00'), h('a1b49f6d00')),
+    (0x502eb7, h('888424e40c0000'), h('898424e40c0000')),
+    (0x502e7b, h('8b0dfc816e00668b1500826e0089088a0d02826e00'), h('8b0dfd816e00668b1501826e0089088a0d03826e00')),
+    (0x502eda, h('8b0df4816e00668b15f8816e0089088a0dfa816e0066895004884806'),
+     h('8b0df4816e0089088b0df8816e008948048a0dfc816e008848089090')),
+    (0x6e81f4, h('a145a468a74c0000a145ad78c2b30000'), DEMAND_TAILS),
+]
+assert len(DEMAND_TAILS) == 16
+# For tools/exestr.py (survey of the original EXE):
+#   LOAD_DROP  code ranges whose loads are no inlined string copies any more (or never were:
+#              0x4c3384.. is a 13-byte struct copy that starts at 魏)
+#   REF_ADD    {address of a new imm32 / of a head that copies its whole slot: (string VA, kind)};
+#              kind 'load' = in place only, the whole slot is copied
+#   STR_SKIP   data ranges this file writes itself
+LOAD_DROP = [(0x40ced4, 0x40cf23), (0x4eedbc, 0x4eee1c), (0x5005f3, 0x500652), (0x502e27, 0x502ef6),
+             (0x4c3384, 0x4c33a8)]
+REF_ADD = {0x40ced5: (0x6d0c6c, 'mov'), 0x40cef6: (0x6d0c64, 'mov'), 0x40cf0d: (0x6d0c5c, 'mov'),
+           0x4eedc0: (0x6da098, 'movm'), 0x4eede0: (0x6da0a0, 'movm'), 0x4eee00: (0x6da0a8, 'movm'),
+           0x5005f4: (0x6da06c, 'mov'), 0x500619: (0x6da07c, 'mov'), 0x500632: (0x6da084, 'mov'),
+           0x502e28: (0x6d9fdc, 'load'), 0x502e4c: (0x6d9fd4, 'load'), 0x502ea7: (0x6d9fb0, 'load')}
+LOAD_WIDE = {at for at, (va, k) in REF_ADD.items() if k == 'load'}
+STR_SKIP = [(0x6e81f4, 0x6e8204)]
+
+# --- list separators ----------------------------------------------------------------------------
+# 、 (0x6e8130) and ‧ (0x6e6fd0) between the items of lists the EXE builds ("Forces taking part: A、B",
+# also as inlined 3-byte strcat): punctuation only, so not in the string survey -> ", " in place.
+DATA += [
+    (0x6e8130, h('a14200'), b', \0'),
+    (0x6e6fd0, h('a14500'), b', \0'),
+]

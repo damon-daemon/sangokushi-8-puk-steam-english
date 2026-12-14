@@ -175,6 +175,8 @@ python -m venv .venv
   cut short ("Batt"), and the header of the enemy unit panel is broken ("Defend r main").
 - Tested under Proton on Linux. On Windows only player reports so far (v0.9.2 fixes the Game Guide
   hanging on Windows with a non-Chinese system locale).
+- v0.9.3 fixes two crashes (an officer popup caption with long ruler names, and the demand list in
+  diplomacy). If the game still closes by itself, please report what was on screen.
 
 Bug reports with a screenshot and where it happened are welcome.
 

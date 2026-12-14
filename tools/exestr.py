@@ -30,7 +30,7 @@ import bisect, collections, os, re, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import paths  # noqa: E402
+import paths, exepatch  # noqa: E402
 ROOT = paths.ROOT
 DUMP = os.path.join(ROOT, 'dump', 'SAN8WPK.dec.exe')
 REFS = os.path.join(paths.TL, 'exestr_refs.tsv')
@@ -114,6 +114,10 @@ def imm_kind(tb, i):
         a = i - back - 1
         if a >= 0 and tb[a] == 0xc7 and ok(tb[a + 1]) and tb[a + 1] & 0x38 == 0:
             return 'movm'
+    # loads from an absolute address (inlined strcpy / strcat of a short literal: mov eax, [str];
+    # mov cl, [str+4]; mov [buf], eax ...): exactly the string + NUL is copied, whatever the slot holds
+    if p in (0xa0, 0xa1) or (i >= 2 and tb[i - 2] in (0x8b, 0x8a) and (p & 0xc7) == 5):
+        return 'load'
     return None
 
 
@@ -150,6 +154,10 @@ def survey(path=DUMP):
                 if all(0x20 <= c < 0x7f for c in b[i:i + 3]) and \
                         not any(dva <= x < dva + dlen for x in near):
                     text.add(v + i)
+    # inlined copies that tools/exepatch.py rewrites
+    cand = [c for c in cand if not (c[2] == 'load' and any(a <= c[0] < b for a, b in exepatch.LOAD_DROP))
+            and not any(a <= c[1] < b for a, b in exepatch.STR_SKIP)]
+    cand += [(at, w, k) for at, (w, k) in exepatch.REF_ADD.items()]
     strs, refs = {}, collections.defaultdict(list)
     for at, w, k in cand:
         if w not in strs:
@@ -168,13 +176,26 @@ def survey(path=DUMP):
         if j < len(targets) and targets[j] < va + slot[va]:
             slot[va] = max(len(strs[va].encode('big5')) + 1, targets[j] - va)
     ends = [va + len(strs[va].encode('big5')) for va in starts]
+    # an inlined copy moves exactly the string + NUL (kind 'load'; its later loads point into the
+    # string and are no MID references): English in place must fit the Chinese length there
+    loaded = set(va for va in starts if any(k == 'load' for _, k in refs[va]))
+    for va in loaded:
+        if not all(at in exepatch.LOAD_WIDE for at, k in refs[va] if k == 'load'):
+            slot[va] = len(strs[va].encode('big5')) + 1
     mid = set()
     for at, w, k in cand:
         if at in text:
             continue
         j = bisect.bisect_right(starts, w) - 1
+        if j >= 0 and starts[j] < w <= ends[j] and w != starts[j] and k == 'load' and starts[j] in loaded:
+            continue
         if j >= 0 and starts[j] < w < ends[j]:
             mid.add(starts[j])
+    # the tail of an inlined copy is no string of its own
+    for j, va in enumerate(starts):
+        k = j - 1
+        if k >= 0 and starts[k] in loaded and va <= ends[k] and all(kd == 'load' for _, kd in refs[va]):
+            del strs[va], refs[va]
     return strs, dict(refs), slot, mid
 
 

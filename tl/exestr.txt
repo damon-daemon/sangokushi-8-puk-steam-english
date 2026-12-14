@@ -1,5 +1,7 @@
 # San8WPK.exe strings: VA<TAB>English (tools/exestr.py; "-" = keep the original); "VA@REF<TAB>English" = own string for one reference
 6d0c58	-
+6d0c5c	Talent
+6d0c64	Wisdom
 6d0c6c	Courage
 6d0cd0	Charge
 6d0cd8	Flurry
@@ -593,8 +595,8 @@
 6e7508	Choose the officer to continue the game with
 6e7520	Keep watching what happens next?
 6e7534	%s: 
-6e7540	%s: %s's wanderers
-6e7554	%s: retainer of the %s army
+6e7540	%s: wanderers, %s
+6e7554	%s: %s army retainer
 6e7568	%s: %s army, %s
 6e757c	%s: %s
 6e7590	Defend

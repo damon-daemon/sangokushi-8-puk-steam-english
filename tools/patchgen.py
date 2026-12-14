@@ -10,7 +10,7 @@ original address (P_BLOB), so no Koei bytes end up in the DLL, and a different E
 alone (counted as "bad" in the log).
 
 usage: patchgen.py        (orig/ from tools/setup.py)"""
-import os, struct, sys
+import os, re, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -19,6 +19,19 @@ import pefile  # noqa: E402
 
 OUT = os.path.join(paths.BUILD, 'patches.h')
 TEXT_END = 0x6d0000      # end of the encrypted .text (imports start at 0x6d0000)
+
+
+# sprintf formats whose stack buffer is small: the most bytes the English may have besides its
+# conversions (buffer - 1 - the longest Chinese arguments: city 6, force / officer name 8, post 9)
+FIXED_MAX = {
+    0x6e7554: 17,   # 0x4deac0, 32 bytes: city, force
+    0x6e7568: 10,   #                     city (4: every city has 2 hanzi), force, post (Tactician)
+    0x6e7540: 16,   #                     city, post
+    0x6e757c: 16,   #                     city, post
+    0x6e7534: 25,   #                     city
+    0x6e8f68: 13,   # 0x53ff60, 16 bytes: %d (2 digits)
+    0x6e8254: 9,    # 0x51aa40, 12 bytes: %d (2 digits)
+}
 
 
 def fnv(b):
@@ -54,6 +67,9 @@ def strings(read):
         out.append((at, 4, 'R', va, struct.pack('<I', own[at])))
     for va, en in sorted(want.items()):
         slot, mid, rs = refs[va]
+        if va in FIXED_MAX and len(re.sub(r'%[-0-9*]*[sd]', '', en)) > FIXED_MAX[va]:
+            bad.append('%x: at most %d bytes besides the conversions (stack buffer): %r' % (va, FIXED_MAX[va], en))
+            continue
         if not exestr.check_fmt(zh[va], en):
             bad.append('%x: printf conversions differ: %r -> %r' % (va, zh[va], en))
             continue
@@ -66,6 +82,8 @@ def strings(read):
             out.append((va, slot, 'B', fnv(read(va, slot)), b + b'\0' * (slot - len(b))))
         elif mid:
             bad.append('%x: referenced mid-string, English must fit %d bytes: %r' % (va, slot - 1, en))
+        elif any(k == 'load' for _, k in rs):
+            bad.append('%x: copied inline (fixed length), English must fit %d bytes: %r' % (va, slot - 1, en))
         else:
             off = len(blob)
             blob += b + b'\0' * (-len(b) % 4)
