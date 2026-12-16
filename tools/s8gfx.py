@@ -1032,6 +1032,10 @@ COLS.update({'STRCMD.%d' % i: 4 for i in range(467, 482)})
 INSET.update({'STRCMD.%d' % i: (9, 6, 9, 6) for i in range(467, 482)})
 OPTS.update({'STRCMD.%d' % i: dict(mode='light', cap=9, min_px=6, center='glyph', family='sans', rowclean=True,
                                     wrap=False, under='ring', pad=(3, 2)) for i in range(467, 482)})
+# G_STRCMD 232 / 233: the proposal scroll's 拒絕 / 同意 ovals (red, 4 states of 84 x 42)
+COLS.update({'STRCMD.232': 4, 'STRCMD.233': 4})
+INSET.update({'STRCMD.232': (11, 8, 11, 8), 'STRCMD.233': (11, 8, 11, 8)})
+OPTS.update({'STRCMD.%d' % i: dict(OPTS['STRCMD.467'], cap=11) for i in (232, 233)})
 # G_STRCMD 234-367: tab / label buttons, 4 states [normal | pressed | (empty) | dim]; 256-261 with a
 # check box at the left; 360-367 only 2 states. 374-419: skill / tactic tiles, 2 states [lit | dim].
 _TAB = dict(mode='light', cap=8, min_px=6, center='glyph', family='sans', wrap=False, pad=(2, 1), area='box',

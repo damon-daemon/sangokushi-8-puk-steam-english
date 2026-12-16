@@ -29,6 +29,7 @@ void msg_init(void);           /* msgtext.c: replaces the message print function
 void test_patch(void);         /* hook.c: test switches (TESTDUEL.TXT) */
 void crash_init(void);         /* crash.c: S8CRASH.TXT record when the game dies */
 void sprite_init(void);        /* sprite.c: English names in text sprites, wider bitmaps */
+void battle_init(void);        /* battle.c: stage place name, unit kind split (Chinese byte counts) */
 extern int patch_ok, patch_bad;
 void data_init(HANDLE self, void *real_CreateFileA);   /* datafiles.c: english\ copies of changed files */
 void *__stdcall h_CreateFileA(const char *, u32, u32, void *, u32, u32, HANDLE);
@@ -57,6 +58,7 @@ static void WINAPI h_GetSystemTimeAsFileTime(void *ft)
         exe_patches((u8 *)0x400000);
         msg_init();                                       /* msgtext.c: message print function */
         sprite_init();
+        battle_init();
         crash_init();
         test_patch();                                    /* sprite.c: text sprite names */
         hook_note("exe decrypted, patches ok/bad", patch_ok, patch_bad);

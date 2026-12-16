@@ -442,6 +442,8 @@ MAINDY.2161.0	Class
 MAINDY.2162.0	Bond
 MAINDY.2163.0	Rank
 # G_STRCMD 467-481: oval buttons
+STRCMD.232.0	Refuse
+STRCMD.233.0	Agree
 STRCMD.467.0	Cancel
 STRCMD.468.0	Organize
 STRCMD.469.0	Abandon
@@ -1489,12 +1491,12 @@ INIT.28.0	Tactics|Builder
 # G_STRCMD 447/448: save slot panels ([y] 年 [m] 月 / [y] 年開始 / [n] 人玩家)
 STRCMD.447.0	/
 STRCMD.447.1	_
-STRCMD.447.2	start
-STRCMD.447.3	players
+STRCMD.447.2	 start
+STRCMD.447.3	 players
 STRCMD.448.0	/
 STRCMD.448.1	_
-STRCMD.448.2	start
-STRCMD.448.3	players
+STRCMD.448.2	 start
+STRCMD.448.3	 players
 # G_STRCMD 462-465: load / save screens + title strips
 STRCMD.462.0	Load
 STRCMD.462.1	Choose the game to load

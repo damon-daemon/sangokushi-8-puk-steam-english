@@ -171,13 +171,13 @@ python -m venv .venv
   C / A / M / R = commander / adviser / regular unit / reinforcements in battle lists; AP = action
   points, SP = strategy points, G = gold, P = privilege beside the portrait; B / A and H / F =
   Beginner / Advanced and Historical / Fictional on the save slots.
-- In the Power Up Kit's stage battles (Tactical Campaign) the battlefield name at the top left is
-  cut short ("Batt"), and the header of the enemy unit panel is broken ("Defend r main").
 - Tested under Proton on Linux. On Windows only player reports so far (v0.9.2 fixes the Game Guide
   hanging on Windows with a non-Chinese system locale).
-- v0.9.4 fixes a crash on Windows after some turns of a battle (the patch leaked fonts until Windows
-  refused to make more). v0.9.3 fixed two other crashes (an officer popup caption with long ruler
-  names, and the demand list in diplomacy).
+- v0.9.5 fixes a crash right after a failed tactic (Surprise, Spear Wall, Fire Arrow, Arrow Storm,
+  Rockfall, Witchcraft) against a confused unit: the English name overran a small buffer when the enemy
+  commented on the failure. v0.9.4 fixed a crash on Windows after some turns of a battle (the patch
+  leaked fonts until Windows refused to make more). v0.9.3 fixed two other crashes (an officer popup
+  caption with long ruler names, and the demand list in diplomacy).
 - If the game still closes by itself, please send the file **S8CRASH.TXT** from the game folder
   (written only when the game crashes) together with what was on screen.
 
