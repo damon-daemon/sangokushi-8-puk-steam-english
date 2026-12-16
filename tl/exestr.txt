@@ -409,7 +409,7 @@
 6e0be0	Main army
 6e2330	Attacker troops
 6e2340	Defender troops
-6e5fb0	%s's proposal
+6e5fb0	Proposal: %s
 6e5fbc	Agent: %s
 6e61f8	Done
 6e6204	Merchant present\nMerchant
@@ -747,7 +747,7 @@
 6e819c	2nd reinforcements: %s
 6e81ac	1st reinforcements: %s army, %s
 6e81c0	1st reinforcements: %s
-6e81d0	Coalition battle
+6e81d0	 (coalition battle)
 6e81dc	Troops %d
 6e81e4	Food %d
 6e81ec	Gold %d

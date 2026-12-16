@@ -27,6 +27,7 @@ void exe_patches(u8 *base);    /* exepatch.c: code/data patches, run once .text 
 void hook_note(const char *s, u32 a, u32 b);   /* hook.c: log line (TEXTLOG.TXT) */
 void msg_init(void);           /* msgtext.c: replaces the message print function */
 void test_patch(void);         /* hook.c: test switches (TESTDUEL.TXT) */
+void crash_init(void);         /* crash.c: S8CRASH.TXT record when the game dies */
 void sprite_init(void);        /* sprite.c: English names in text sprites, wider bitmaps */
 extern int patch_ok, patch_bad;
 void data_init(HANDLE self, void *real_CreateFileA);   /* datafiles.c: english\ copies of changed files */
@@ -56,6 +57,7 @@ static void WINAPI h_GetSystemTimeAsFileTime(void *ft)
         exe_patches((u8 *)0x400000);
         msg_init();                                       /* msgtext.c: message print function */
         sprite_init();
+        crash_init();
         test_patch();                                    /* sprite.c: text sprite names */
         hook_note("exe decrypted, patches ok/bad", patch_ok, patch_bad);
         if (cfa_slot) {                                   /* data files, before the game opens any */

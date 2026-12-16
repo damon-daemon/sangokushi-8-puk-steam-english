@@ -385,20 +385,54 @@ static char *wrap_draw(HDC dc, const char *s, int n, const int *r, u32 f, int tr
     return w;
 }
 
+/* Cache of the fonts made here (condensed / smaller copies of a game font). Keyed by the base font's
+   LOGFONT, not its handle: the game makes and deletes its fonts again and again, and a key by handle
+   filled the old fixed tables, after which every fitted text made a new font that was never freed
+   (GDI handle leak: Windows stops a process at 10,000 GDI objects; Wine let it run). Now the cache is
+   a ring: when it is full the oldest font is deleted, unless a STATIC control still uses it. */
+#define NFC 256
+static struct { u32 lfh; int kind, a, b; void *font; } fc[NFC];
+static int fc_n, fc_next;
+static int font_held(void *f);
+
+static u32 font_key(void *base)
+{
+    int lf[15];
+    return GetObjectA(base, sizeof lf, lf) ? mix(0x811c9dc5u, (const char *)lf, sizeof lf) | 1 : 0;
+}
+
+static void *fc_find(u32 lfh, int kind, int a, int b)
+{
+    for (int i = 0; i < fc_n; i++)
+        if (fc[i].lfh == lfh && fc[i].kind == kind && fc[i].a == a && fc[i].b == b) return fc[i].font;
+    return 0;
+}
+
+static void fc_add(u32 lfh, int kind, int a, int b, void *f)
+{
+    int k;
+    if (fc_n < NFC) k = fc_n++;
+    else {
+        k = fc_next;
+        fc_next = (fc_next + 1) % NFC;
+        if (!font_held(fc[k].font)) DeleteObject(fc[k].font);
+    }
+    fc[k].lfh = lfh; fc[k].kind = kind; fc[k].a = a; fc[k].b = b; fc[k].font = f;
+}
+
 /* condensed fonts: (font, rect width needed) -> font with a smaller lfWidth */
 #define FIT_SMALL 80    /* text needs < 80 % of its width: try a smaller font first */
 #define FIT_H 70
-#define NFIT 64
-static struct { void *base, *font; int w, px; } fits[NFIT];
-static int nfit;
 
 static void *fit_font(HDC dc, const char *s, int px)
 {
     void *base = GetCurrentObject(dc, 6 /* OBJ_FONT */);
     int sz[2], tm[14];
     if (!o_GetTextExtentPointA(dc, s, slen(s), sz) || sz[0] <= px) return 0;
-    for (int i = 0; i < nfit; i++)
-        if (fits[i].base == base && fits[i].px == px && fits[i].w == sz[0]) return fits[i].font;
+    u32 lfh = font_key(base);
+    if (!lfh) return 0;
+    void *hit = fc_find(lfh, 1, px, sz[0]);
+    if (hit) return hit;
     int lf[15];                                                       /* LOGFONTA, 60 bytes */
     if (!GetObjectA(base, sizeof lf, lf) || !GetTextMetricsA(dc, tm)) return 0;
     int avg = tm[5];                                                  /* tmAveCharWidth */
@@ -436,9 +470,7 @@ static void *fit_font(HDC dc, const char *s, int px)
         if (s2[0] <= px) break;
     }
 done:
-    if (f && nfit < NFIT) {
-        fits[nfit].base = base; fits[nfit].font = f; fits[nfit].w = key_w; fits[nfit].px = key_px; nfit++;
-    }
+    if (f) fc_add(lfh, 1, key_px, key_w, f);
     return f;
 }
 
@@ -486,8 +518,6 @@ static u32 game_caller(u32 *fp, int n)
    doesn't show it, the text goes to a bigger bitmap): multi-line text is drawn with a font of
    smaller height so that it needs one line less, down to TALL_MIN %. */
 #define TALL_MIN 75
-static struct { void *base, *font; int need, avail; } talls[16];
-static int ntall;
 
 static void *tall_font(HDC dc, const char *s, const int *r, u32 f)
 {
@@ -496,8 +526,10 @@ static void *tall_font(HDC dc, const char *s, const int *r, u32 f)
     if (!GetTextMetricsA(dc, tm) || need < 2 * tm[0]) return 0;
     int avail = need - tm[0];                       /* the popup shows about one line less */
     void *base = GetCurrentObject(dc, 6 /* OBJ_FONT */);
-    for (int i = 0; i < ntall; i++)
-        if (talls[i].base == base && talls[i].need == need && talls[i].avail == avail) return talls[i].font;
+    u32 lfh = font_key(base);
+    if (!lfh) return 0;
+    void *hit = fc_find(lfh, 2, need, avail);
+    if (hit) return hit;
     int lf[15];                                                       /* LOGFONTA */
     if (!GetObjectA(base, sizeof lf, lf)) return 0;
     int h0 = lf[0], w0 = lf[1];
@@ -514,9 +546,7 @@ static void *tall_font(HDC dc, const char *s, const int *r, u32 f)
         best = nf;
         if (h <= avail) break;
     }
-    if (best && ntall < 16) {
-        talls[ntall].base = base; talls[ntall].font = best; talls[ntall].need = need; talls[ntall].avail = avail; ntall++;
-    }
+    if (best) fc_add(lfh, 2, need, avail, best);
     return best;
 }
 
@@ -719,20 +749,27 @@ static int streqi(const char *a, const char *b);
 #define NSTAT 64
 static struct { HWND w; void *font; } stat[NSTAT];
 static int nstat;
-#define NSHR 32
-static struct { void *base, *font; int h; } shr[NSHR];
-static int nshr;
-
 static void *shrunk(void *base, int h)
 {
-    for (int i = 0; i < nshr; i++) if (shr[i].base == base && shr[i].h == h) return shr[i].font;
+    u32 lfh = font_key(base);
+    if (!lfh) return 0;
+    void *hit = fc_find(lfh, 3, h, 0);
+    if (hit) return hit;
     int lf[15];
     if (!GetObjectA(base, sizeof lf, lf)) return 0;
     lf[0] = -h;
     lf[1] = 0;
     void *f = o_CreateFontIndirectA(lf);
-    if (f && nshr < NSHR) { shr[nshr].base = base; shr[nshr].font = f; shr[nshr].h = h; nshr++; }
+    if (f) fc_add(lfh, 3, h, 0, f);
     return f;
+}
+
+/* a font set on a STATIC control by fit_static (WM_SETFONT) must stay alive */
+static int font_held(void *f)
+{
+    for (int i = 0; i < nstat; i++)
+        if (stat[i].w && o_SendMessageA(stat[i].w, 0x31 /* WM_GETFONT */, 0, 0) == (long)f) return 1;
+    return 0;
 }
 
 /* the control's own font (remembered at the first fit, or set by the game: font != 0) */
