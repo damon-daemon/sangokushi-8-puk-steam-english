@@ -371,7 +371,7 @@ Thank you very much. Look forward to my next showing.
 Thank you very much. Please leave it to me next time too!
 
 @7.43.0
-Lord {00de:"N"}, {00e0:"N"} did excellent work under the assigned policy. Shall we grant a reward of {01d7:00000000} gold?
+Lord {00de:"N"}, {00e0:"N"} did excellent work on the set policy. Shall we grant a reward of {01d7:00000000} gold?
 
 @7.44.0
 {055b}, this season you did very well under the {01d7:01000000} policy.

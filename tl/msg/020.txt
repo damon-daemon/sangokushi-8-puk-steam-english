@@ -146,7 +146,7 @@ Lord {010e:"N"}, will you order {00df:"N"} to take up a post in {0120:"N"}?
 {055b}, could you go to {0120:"N"}?
 
 @20.12.0
-Lord {00df:"N"}, if you go to {0120:"N"}, you will be relieved of the post of {00df:"MIBUN"}. Do you understand?
+Lord {00df:"N"}, going to {0120:"N"} ends your post of {00df:"MIBUN"}. Understood?
 
 @20.13.0
 Lord {00df:"N"}, you are to take up a post in {0120:"N"}. Do you understand?

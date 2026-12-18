@@ -35,7 +35,7 @@ usage: tl.py show B [M [N]] [--todo]   segments of block B (messages M..N) with 
        tl.py check [B...]              check the tl/ files
        tl.py stats [B...]              translated / by memory / todo per block (segments, chars)
        tl.py build                     -> build/data/M_MSG.S8"""
-import collections, functools, os, re, shutil, sys
+import collections, functools, itertools, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import helpmap, paths, s8msg  # noqa: E402
@@ -83,6 +83,14 @@ HELP_SYMS = '　●◆◇■★‧↑↓→ａｂｃｄ'
 BULLETS = '●◆◇■★‧↑↓→'
 COLOURS = 'ａｂｃｄ'
 PARA = '{R}　　{R}'     # Chinese notation of an empty line between narration paragraphs
+# yes/no prompts: a message that starts with the window code {000e} / {000f} / {0010} shows the Yes / No
+# buttons once the script has passed 1 / 2 / 3 line breaks (the Chinese always has exactly that many;
+# with fewer the game never waits and counts the prompt as No in the council and city phases -- player
+# report, phase 5 session 7). The tool lays the English out with as many {R} (box 480 px, message font;
+# the game wraps a longer line itself, the page holds 3 lines).
+PROMPT_CODES = {0x0e: 1, 0x0f: 2, 0x10: 3}
+PROMPT_PX = 470
+PROMPT_SHOWN = 3                # the prompt's page holds 3 lines (102 px, lines of 34)
 KEY = re.compile(r'@(\d+)\.(pre|\d+)\.(\d+)')
 HINT = {0x35: 'else', 0x36: 'endif', 0x38: 'or', 0x39: 'end-random', 0x1f: 'wait', 0x21: 'page',
         0x22: 'end', 0x1e: 'return', 0x3b: 'return', 0x3c: 'end'}
@@ -354,12 +362,59 @@ def centre(text, px, font):
     return ' ' * max(pad, 0) + text
 
 
+@functools.lru_cache(None)
+def prompt_lines(key):
+    """lines (1-3) of the yes/no prompt that segment key is the text of, else None"""
+    b, m = key[0], key[1]
+    blk = msgfile().blocks[b]
+    for name, a, e in blk.ranges():
+        if name != m:
+            continue
+        toks = list(blk.items(a, e))
+        n = PROMPT_CODES.get(toks[0].kind) if toks else None
+        if n is None or [t.kind for t in toks].count('R') != n:
+            return None
+        texts = [k for k, sg in segments(b).items() if k[1] == m and sg.text]
+        return n if texts == [key] else None
+    return None
+
+
+def prompt_cuts(text, want):
+    """English body -> (lines on screen, notation with exactly want - 1 {R}): the English's own {R}
+    kept, the other breaks between words; fewest lines on screen (the game wraps a line wider than
+    the box), then breaks after punctuation, then even lines. Too few words: empty lines."""
+    font = _font()
+    words, forced = [], set()
+    for i, para in enumerate(text.split('{R}')):
+        if i:
+            forced.add(len(words))
+        words += para.split(' ')
+    slots = [i for i in range(1, len(words)) if i not in forced]
+    free = want - 1 - len(forced)
+    if free < 0:
+        return 99, text
+    best = None
+    for extra in itertools.combinations(slots, min(free, len(slots))):
+        cuts = sorted(forced | set(extra))
+        parts = [' '.join(words[x:y]) for x, y in zip([0] + cuts, cuts + [len(words)])]
+        parts += [''] * (want - len(parts))
+        shown = sum(len(wrap_line(x, PROMPT_PX, font)) for x in parts)
+        ws = [width(x, font) for x in parts]
+        score = (shown, sum(0 if words[c - 1][-1:] in ',.;:!?' else 120 for c in extra) + max(ws) - min(ws))
+        if best is None or score < best[0]:
+            best = (score, parts)
+    return best[0][0], '{R}'.join(best[1])
+
+
 def layout(seg, text):
     """record text (expanded notation) -> notation as built (line breaks of help pages and panels,
     centred titles)"""
     r = role(seg)
     if not text.strip(' '):
         return text
+    n = prompt_lines(seg.key)
+    if n is not None:
+        return prompt_cuts(text, seg.zh.count('{R}') + 1)[1]
     if r == 'page':
         return '{R}'.join(wrap_help(text))
     if r == 'list':
@@ -435,6 +490,11 @@ def problems(seg, text):
         n = lines(expand(text), px, _font(FONT_REG, size))
         if n > cap:
             errs.append('box: ~%d lines at %d px, max %d: shorten' % (n, px, cap))
+    if seg.text and prompt_lines(seg.key) is not None:
+        want = seg.zh.count('{R}') + 1
+        shown, _ = prompt_cuts(expand(text), want)
+        if shown > PROMPT_SHOWN:
+            errs.append('yes/no prompt: ~%d lines on screen in %d text lines, max %d: shorten' % (shown, want, PROMPT_SHOWN))
     if seg.text:
         errs += layout_problems(seg, expand(text))
     return errs, warn

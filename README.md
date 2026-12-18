@@ -173,6 +173,11 @@ python -m venv .venv
   Beginner / Advanced and Historical / Fictional on the save slots.
 - Tested under Proton on Linux. On Windows only player reports so far (v0.9.2 fixes the Game Guide
   hanging on Windows with a non-Chinese system locale).
+- v0.9.6 fixes Yes/No questions that answered "No" by themselves during the council and in the city
+  (work proposals, banquet invitations, recruiting offers, prefect requests): the English text had fewer
+  lines than the game waits for before it shows the buttons.
+- Disasters and bandit raids at the start of a season go straight on to the council without showing the
+  cities: the original game does the same.
 - v0.9.5 fixes a crash right after a failed tactic (Surprise, Spear Wall, Fire Arrow, Arrow Storm,
   Rockfall, Witchcraft) against a confused unit: the English name overran a small buffer when the enemy
   commented on the failure. v0.9.4 fixed a crash on Windows after some turns of a battle (the patch

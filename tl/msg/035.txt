@@ -302,7 +302,7 @@ To open a new era, I hereby declare independence!
 Let those who truly fear for the state come under my banner!
 
 @35.24.0
-Lord {00e1:"N"},{R}{00de:"N"} has declared independence in {011e:"N"}.{R}Will you join the new force?
+Lord {00e1:"N"}, {00de:"N"} has declared independence in {011e:"N"}. Join the new force?
 
 @35.25.0
 {00de:"N"}, a retainer of {010e:"N"}...

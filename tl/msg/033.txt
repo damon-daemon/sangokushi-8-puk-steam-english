@@ -1046,7 +1046,7 @@ Lord {0119:"N"},{R}send reinforcements from {0129:"N"} to {0123:"N"}?
 An ally is on the enemy side. Sending reinforcements will end the alliance. Is that all right?
 
 @33.97.0
-A coalition member is on the enemy side. Sending reinforcements will get you expelled from the coalition. Is that all right?
+A coalition member is on the enemy side. Sending help will get you expelled. Is that all right?
 
 @33.98.1
 Our army will defeat {0112:"N"}'s army. Tell your lord that everyone may rest easy.

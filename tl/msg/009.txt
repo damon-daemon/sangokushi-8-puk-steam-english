@@ -434,7 +434,7 @@ Thank you. If only I knew medicine too.
 {00e0:"N"} recovered.
 
 @9.75.0
-Lord {00e0:"N"}, you can now become sworn brothers with {00df:"N"}.{R}Will you propose the oath?
+Lord {00e0:"N"}, you may now swear brotherhood with {00df:"N"}. Propose the oath?
 
 @9.76.0
 {055b}, I have been thinking about this for a long time...

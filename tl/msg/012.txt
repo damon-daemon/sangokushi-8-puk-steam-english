@@ -236,7 +236,7 @@ Lord {00df:"N"}, rumor has it that officials are selling the army's grain on the
 If this goes on, nothing we bring in will ever be enough. Please do something!
 
 @12.43.0
-Lord {00df:"N"},{R}the officials are up to something crooked.{R}Investigate?
+Lord {00df:"N"}, the officials are up to something crooked. Investigate?
 
 @12.44.0
 A baseless rumor. You are to store up the set amount, and properly.
