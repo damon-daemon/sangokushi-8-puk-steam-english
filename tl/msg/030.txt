@@ -5,7 +5,7 @@ Proposer: {00de:"N"}{R}Target city: {0120:"N"}{R}Agent: {00df:"N"}{R}Demand: {01
 Lord {00ee:"N"},{R}press a demand on {0110:"N"}?
 
 @30.1.1
-Lord {00ee:"N"},{R}{00df:"N"} would press a demand on {0110:"N"}.{R}Allow it?
+Lord {00ee:"N"},{R}{00df:"N"} would make demands of{R}{0110:"N"}. Allow it?
 
 @30.1.2
 Lord {00ee:"N"},{R}order {00df:"N"} to press a demand on {0110:"N"}?

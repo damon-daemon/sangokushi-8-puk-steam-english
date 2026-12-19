@@ -90,6 +90,7 @@ PARA = '{R}　　{R}'     # Chinese notation of an empty line between narration 
 # the game wraps a longer line itself, the page holds 3 lines).
 PROMPT_CODES = {0x0e: 1, 0x0f: 2, 0x10: 3}
 PROMPT_PX = 470
+PROMPT_BRANCH = (0x34, 0x35)   # elif / else: the next branch's text is the same prompt
 PROMPT_SHOWN = 3                # the prompt's page holds 3 lines (102 px, lines of 34)
 KEY = re.compile(r'@(\d+)\.(pre|\d+)\.(\d+)')
 HINT = {0x35: 'else', 0x36: 'endif', 0x38: 'or', 0x39: 'end-random', 0x1f: 'wait', 0x21: 'page',
@@ -365,17 +366,32 @@ def centre(text, px, font):
 @functools.lru_cache(None)
 def prompt_lines(key):
     """lines (1-3) of the yes/no prompt that segment key is the text of, else None"""
-    b, m = key[0], key[1]
+    # The prompt code may also come after other codes, and one prompt may have several text
+    # branches ({0026} if / {0034} / {0035} else ... {0036}: visit 8.0, spy 14.1, call-up 13.12):
+    # the first text after a prompt code (or after an elif / else following one) whose Chinese has
+    # exactly that code's number of {R} is a prompt text (the game shows the Yes / No window only
+    # after that many line breaks). Help pages (one {000e} and a long text) don't match.
+    b, m, want = key
     blk = msgfile().blocks[b]
     for name, a, e in blk.ranges():
         if name != m:
             continue
-        toks = list(blk.items(a, e))
-        n = PROMPT_CODES.get(toks[0].kind) if toks else None
-        if n is None or [t.kind for t in toks].count('R') != n:
-            return None
-        texts = [k for k, sg in segments(b).items() if k[1] == m and sg.text]
-        return n if texts == [key] else None
+        last = armed = None             # last prompt code's lines; armed: the next text is its
+        k = 0                           # (again after an elif / else of the branch)
+        for kind, x in blk.parts(a, e):
+            if kind == 'code':
+                if x.kind in PROMPT_CODES:
+                    last = armed = PROMPT_CODES[x.kind]
+                elif x.kind in PROMPT_BRANCH:
+                    armed = last
+                continue
+            if k == want:
+                if armed is None:
+                    return None
+                return armed if [t.kind for t in x].count('R') == armed else None
+            if segments(b)[b, m, k].text:
+                armed = None
+            k += 1
     return None
 
 
