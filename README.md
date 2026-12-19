@@ -178,6 +178,9 @@ python -m venv .venv
   ruler's approval as in two-player games, marriage and a few event questions): the English text had
   fewer lines than the game waits for before it shows the buttons. v0.9.8 shortens about 140 questions
   whose last words could be cut off by long names (seen with the visit question in a two-player game).
+  v0.9.9 fixes ten choice menus whose options were shifted by one line (council votes asked of the
+  ruler's adviser: Approve / Oppose, Accept / Refuse / No advice; serving at the palace at the end of a
+  month; a city uproar).
 - Disasters and bandit raids at the start of a season go straight on to the council without showing the
   cities: the original game does the same.
 - v0.9.5 fixes a crash right after a failed tactic (Surprise, Spear Wall, Fire Arrow, Arrow Storm,

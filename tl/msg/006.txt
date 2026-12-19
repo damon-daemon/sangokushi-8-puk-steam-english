@@ -122,7 +122,7 @@ Lord {00e0:"N"}, the people of {01d7:00000000} are rioting.
 We lack the Food to win them over.
 
 @6.28.0
-Lord {00e0:"N"}, the people of {01d7:00000000} are in uproar. What shall we do?{R}Talk them round{R}Put them down by force
+Lord {00e0:"N"},{R}{01d7:00000000} is in uproar. Your orders?{R}Talk them round{R}Put them down by force
 
 @6.29.0
 Soldiers and people clashed in {01d7:00000000}; there seem to be casualties.

@@ -91,6 +91,8 @@ PARA = '{R}　　{R}'     # Chinese notation of an empty line between narration 
 PROMPT_CODES = {0x0e: 1, 0x0f: 2, 0x10: 3}
 PROMPT_PX = 316                 # council / city prompts: speech window layout (LINE_W 336) minus NAME_RESV 20 (msgtext.c keeps it free at a string end)
 PROMPT_BRANCH = (0x34, 0x35)   # elif / else: the next branch's text is the same prompt
+WINDOW_OPS = range(0x03, 0x11)  # line-collecting windows (see window_op)
+MENU_OPS = range(0x03, 0x0e)    # choice menus: question lines + options, {R} count must match
 # prompts with 4+ names (two on one line): measured with ~85th-percentile officer names (125 px) instead of
 # the prompt stand-in (PROMPT_NAME, 172 px): two names + 94 px per line; applies to every segment with the same Chinese
 PROMPT_LOOSE = {(7, 84, 0), (7, 104, 0), (23, 1, 4), (23, 1, 5)}
@@ -367,35 +369,52 @@ def centre(text, px, font):
 
 
 @functools.lru_cache(None)
-def prompt_lines(key):
-    """lines (1-3) of the yes/no prompt that segment key is the text of, else None"""
-    # The prompt code may also come after other codes, and one prompt may have several text
-    # branches ({0026} if / {0034} / {0035} else ... {0036}: visit 8.0, spy 14.1, call-up 13.12):
-    # the first text after a prompt code (or after an elif / else following one) whose Chinese has
-    # exactly that code's number of {R} is a prompt text (the game shows the Yes / No window only
-    # after that many line breaks). Help pages (one {000e} and a long text) don't match.
+def window_op(key):
+    """window code (0x03-0x10) whose text segment key is, else None.
+    The script ops 0x03-0x10 open a window whose text the game collects line by line ({R} = next field;
+    0x419d10): Yes / No prompts 0x0e / 0x0f / 0x10 (1 / 2 / 3 lines) and choice menus 0x03-0x0d (a fixed
+    number of question lines, then one option per line; 0x419750). The text is the first text segment
+    after the code, or after an elif / else of an if-chain that starts right after the code (one branch
+    per case: visit 8.0, spy 14.1, call-up 13.12). Later elif / else of the message don't count."""
     b, m, want = key
     blk = msgfile().blocks[b]
     for name, a, e in blk.ranges():
         if name != m:
             continue
-        last = armed = None             # last prompt code's lines; armed: the next text is its
-        k = 0                           # (again after an elif / else of the branch)
+        last = armed = None
+        chain = False
+        k = 0
         for kind, x in blk.parts(a, e):
             if kind == 'code':
-                if x.kind in PROMPT_CODES:
-                    last = armed = PROMPT_CODES[x.kind]
-                elif x.kind in PROMPT_BRANCH:
+                if x.kind in WINDOW_OPS:
+                    last = armed = x.kind
+                    chain = False
+                elif 0x26 <= x.kind <= 0x33 and armed is not None:
+                    chain = True
+                elif x.kind in PROMPT_BRANCH and chain:
                     armed = last
+                elif x.kind == 0x36:
+                    chain = False
                 continue
             if k == want:
-                if armed is None:
-                    return None
-                return armed if [t.kind for t in x].count('R') == armed else None
+                return armed
             if segments(b)[b, m, k].text:
                 armed = None
             k += 1
     return None
+
+
+@functools.lru_cache(None)
+def prompt_lines(key):
+    """lines (1-3) of the yes/no prompt that segment key is the text of, else None (help pages with one
+    {000e} and a long text don't match: the Chinese must have exactly the code's number of lines)"""
+    op = window_op(key)
+    if op not in PROMPT_CODES:
+        return None
+    b, m, k = key
+    blk = msgfile().blocks[b]
+    toks = blk.segments()[m, k]
+    return PROMPT_CODES[op] if [t.kind for t in toks].count('R') == PROMPT_CODES[op] else None
 
 
 PROMPT_NAME = 'ChengIYuanzhi'   # officer names (codes 00d0-00ff) in prompts: measured as Cheng Yuanzhi (172 px,
@@ -523,6 +542,9 @@ def problems(seg, text):
         n = lines(expand(text), px, _font(FONT_REG, size))
         if n > cap:
             errs.append('box: ~%d lines at %d px, max %d: shorten' % (n, px, cap))
+    if seg.text and window_op(seg.key) in MENU_OPS and expand(text).count('{R}') != seg.zh.count('{R}'):
+        errs.append('choice menu: %d {R} like the Chinese (question lines, then one option per line), not %d'
+                    % (seg.zh.count('{R}'), expand(text).count('{R}')))
     if seg.text and prompt_lines(seg.key) is not None:
         want = seg.zh.count('{R}') + 1
         shown, _ = prompt_cuts(expand(text), want, prompt_px(seg.key))

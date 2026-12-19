@@ -140,7 +140,7 @@ I would like to leave the preparations to you, {055b}. Can you manage it?
 (I do not think {0561} will accept this task.)
 
 @31.11.0
-Lord {0152:"N"},{R}what of the transport from {011f:"N"} to {0120:"N"}?{R}Approve{R}Oppose
+Lord {0152:"N"}, on the{R}transport from {011f:"N"}{R}to {0120:"N"}, what do you say?{R}Approve{R}Oppose
 
 @31.12.0
 Your approval puts my mind at ease, {055b}. I shall transport at once, as planned!

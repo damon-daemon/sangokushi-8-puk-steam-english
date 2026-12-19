@@ -524,7 +524,7 @@ End this month's actions.{R}Serve at the palace next month{R}Do not serve at the
 Return to {01d7:00000000} and end this month's actions.{R}Rest?
 
 @3.156.0
-Return to {01d7:00000000} and end this month's actions.{R}Serve at the palace next month{R}Do not serve at the palace next month{R}Cancel
+Return to {01d7:00000000} and{R}end this month's actions.{R}Serve at the palace next month{R}Do not serve at the palace next month{R}Cancel
 
 @3.157.0
 On success, deals heavy damage to the enemy.

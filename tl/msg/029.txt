@@ -224,10 +224,10 @@ I wish to leave the persuading to {0561}. Will it succeed?
 (...We lack the information to judge what {0563} will do.)
 
 @29.14.0
-Lord {0152:"N"},{R}what do you say to hiring {00e0:"N"}?{R}Approve{R}Oppose
+Lord {0152:"N"},{R}on hiring {00e0:"N"},{R}what do you say?{R}Approve{R}Oppose
 
 @29.14.1
-Lord {0152:"N"},{R}what do you say to {00df:"N"} hiring {00e0:"N"}?{R}Approve{R}Oppose
+Lord {0152:"N"},{R}on {00df:"N"} hiring {00e0:"N"},{R}what do you say?{R}Approve{R}Oppose
 
 @29.15.0
 I knew you would agree, {055b}. I will go and persuade {0563} at once.

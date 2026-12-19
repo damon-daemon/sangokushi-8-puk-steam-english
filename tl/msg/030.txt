@@ -83,7 +83,7 @@ I would like to appoint {0561} envoy. What do you say?
 I do not think {0561} will accept this task.
 
 @30.12.0
-Lord {0152:"N"},{R}what of the demand on {00f0:"N"}?{R}Approve{R}Oppose
+Lord {0152:"N"},{R}on the demand on {00f0:"N"},{R}what do you say?{R}Approve{R}Oppose
 
 @30.13.0
 With your approval, {055b}, my mind is at ease. Go to {0569} at once!
@@ -326,7 +326,7 @@ Our mighty host of picked troops stands ready to march.
 (...We are fully prepared to meet them.)
 
 @30.31.0
-Lord {0154:"N"},{R}advise on {00ee:"N"}'s demand?{R}Accept{R}Refuse{R}No advice
+Lord {0154:"N"},{R}on {00ee:"N"}'s demand,{R}will you advise?{R}Accept{R}Refuse{R}No advice
 
 @30.32.0
 For now we should grant the demand and buy time.

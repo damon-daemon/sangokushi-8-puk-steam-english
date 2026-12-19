@@ -89,7 +89,7 @@ I would entrust the plan to {0561}. Will it succeed?
 (...I do not think {0561} will accept this task.)
 
 @28.13.0
-Lord {0152:"N"},{R}what do you say to stirring up the people of {0120:"N"}?{R}Approve{R}Oppose
+Lord {0152:"N"},{R}on stirring up the people{R}of {0120:"N"}, what do you say?{R}Approve{R}Oppose
 
 @28.14.0
 I trusted you would agree, {055b}. Let us carry out the plot at once!
