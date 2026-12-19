@@ -8,7 +8,7 @@ Proposer: {00de:"N"}{R}Target city: {0120:"N"}{R}Agent: {00df:"N"}{R}Skill: {01d
 Lord {00ee:"N"}, will you spy on {0120:"N"}?
 
 @14.1.1
-Lord {00ee:"N"}, do you agree to send {00df:"N"} to spy on {0120:"N"}?
+Lord {00ee:"N"}, agree{R}to send {00df:"N"}{R}to spy on {0120:"N"}?
 
 @14.1.2
 Lord {00ee:"N"}, will you order {00df:"N"} to spy on {0120:"N"}?

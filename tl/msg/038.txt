@@ -125,7 +125,7 @@ We cannot let it serve the enemy as a forward base. Better to destroy this fort.
 This fort is the enemy's forward base. Better to destroy it.
 
 @38.15.0
-Going this far will be a forced move. Soldiers or Morale will be lost. Is that all right?
+A forced move this far{R}costs Soldiers or Morale.{R}Is that all right?
 
 @38.16.0
 Through the forced march, {01d7:00000000} of {00de:"N"}'s soldiers fell behind.{R}The unit's Morale fell by {01d7:01000000}.
@@ -299,22 +299,22 @@ End the operation?
 End {00de:"N"}'s turn?
 
 @38.44.0
-{00de:"N"} will fall back into {0120:"N"} and {00e0:"N"}'s Status will drop to Officer. Is that all right?
+{00de:"N"} retreats to{R}{0120:"N"}, demoting{R}{00e0:"N"} to Officer?
 
 @38.45.0
 Let {00de:"N"} fall back into {0120:"N"}?
 
 @38.46.0
-{00de:"N"} will withdraw to {0120:"N"} and {00f0:"N"}'s Status will drop to Officer. Is that all right?
+{00de:"N"} retreats to{R}{0120:"N"}, demoting{R}{00f0:"N"} to Officer?
 
 @38.47.0
-If you retreat, {00de:"N"}'s Status will drop from corps commander to Officer. Is that all right?
+Retreating demotes{R}{00de:"N"} from corps{R}commander to Officer?
 
 @38.48.0
-{00de:"N"} will flee to {0120:"N"} and {00f0:"N"}'s Status will drop to Officer. Is that all right?
+{00de:"N"} flees to{R}{0120:"N"}, demoting{R}{00f0:"N"} to Officer?
 
 @38.49.0
-{00de:"N"} will flee to {0120:"N"} and {00de:"N"}'s Status will drop to Officer. Is that all right?
+{00de:"N"} flees to{R}{0120:"N"}, demoting{R}{00de:"N"} to Officer?
 
 @38.50.0
 {00de:"N"} will flee to {0120:"N"}. Is that all right?

@@ -434,7 +434,7 @@ Thank you. If only I knew medicine too.
 {00e0:"N"} recovered.
 
 @9.75.0
-Lord {00e0:"N"}, you may now swear brotherhood with {00df:"N"}. Propose the oath?
+Lord {00e0:"N"},{R}swear brotherhood{R}with {00df:"N"} now?
 
 @9.76.0
 {055b}, I have been thinking about this for a long time...
@@ -446,7 +446,7 @@ I wish to swear brotherhood with you and raise our friendship to a new height. W
 I wish to swear brotherhood with you, so that we may fight side by side. What do you say?
 
 @9.77.0
-Lord {00df:"N"},{R}will you become sworn brothers with {00e0:"N"}?
+Lord {00df:"N"}, swear{R}brotherhood{R}with {00e0:"N"}?
 
 @9.78.0
 I have had the same thought. I could wish for nothing better.
@@ -794,10 +794,10 @@ There is something I have been thinking about for a long time...
 {055b}, would you lend your strength to our wandering army?
 
 @9.123.0
-Lord {00df:"N"},{R}will you leave {010f:"N"} and join the wandering army of {00e0:"N"}?
+Lord {00df:"N"}, leave{R}{010f:"N"} to wander{R}with {00e0:"N"}?
 
 @9.124.0
-Lord {00df:"N"},{R}will you leave {010f:"N"} and join the wandering army of {00e0:"N"}?
+Lord {00df:"N"}, leave{R}{010f:"N"} to wander{R}with {00e0:"N"}?
 
 @9.125.0
 Lord {00df:"N"},{R}will you join the wandering army of {00e0:"N"}?

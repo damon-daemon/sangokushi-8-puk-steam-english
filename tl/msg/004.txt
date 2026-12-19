@@ -11,7 +11,7 @@
 {00e0:"N"} became Prefect of {0120:"N"}.
 
 @4.5.0
-You can carry on {00e0:"N"}'s will and continue the game.{R}Carry on the will?
+Carry on the will{R}of {00e0:"N"} and{R}continue the game?
 
 @4.6.0
 Choose the officer who will carry on {00e0:"N"}'s will.
@@ -218,7 +218,7 @@ The Coalition against {014e:"N"} has made {0110:"N"} its new leader.
 Lord {00df:"N"}, please choose the new Prefect of {0120:"N"}.
 
 @4.29.0
-Lord {00df:"N"}, {00e0:"N"} is the Tactician. Change the post to Prefect?
+Lord {00df:"N"},{R}{00e0:"N"} is Tactician.{R}Change to Prefect?
 
 @4.30.0
 Make {00e0:"N"} corps commander of {0130:"N"}?

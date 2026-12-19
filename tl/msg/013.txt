@@ -128,7 +128,7 @@ Well? Will you lend your strength to my lord {010f:"N"}?
 Lord {00e0:"N"}, will you answer the call of {00df:"N"}?
 
 @13.12.1
-Lord {00e0:"N"}, will you accept the recommendation of {00df:"N"}, who serves {010f:"N"}?
+Lord {00e0:"N"},{R}serve {010f:"N"} on{R}{00df:"N"}'s word?
 
 @13.13.0
 Very well. I will follow where you lead, {055b}.
@@ -335,7 +335,7 @@ You must let me follow you.
 {00df:"N"} was hired by {0110:"N"}.
 
 @13.23.0
-Lord {01d7:00000000}, will you go over to {0110:"N"} together with {00df:"N"}?
+Lord {01d7:00000000}, defect{R}to {0110:"N"}{R}along with {00df:"N"}?
 
 @13.24.0
 {00df:"N"}, corps commander of {012f:"N"} under {010f:"N"}, went over to {0110:"N"}.
@@ -836,7 +836,7 @@ Hmm... Good, I will stand or fall with you, {055b}.
 {00df:"N"} and {01d7:00000000} formed a wandering army.
 
 @13.128.0
-Lord {01d7:00000000}, {00df:"N"} has formed a wandering army. Will you hurry to join it?
+Lord {01d7:00000000}, hurry{R}to join {00df:"N"}'s{R}wandering army?
 
 @13.129.0
 {00df:"N"} resigned and formed a wandering army.

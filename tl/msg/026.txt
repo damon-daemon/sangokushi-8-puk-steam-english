@@ -2,7 +2,7 @@
 Proposer: {00de:"N"}{R}Target force: {014e:"N"}{R}Forces to invite: {01d7:00000000}{R}Agent: {00df:"N"}{R}Duration: 24 months
 
 @26.1.0
-Lord {00ee:"N"}, call on the forces to form a Coalition against {014e:"N"}?
+Lord {00ee:"N"}, call{R}for a Coalition{R}against {014e:"N"}?
 
 @26.2.0
 I have nothing to say.

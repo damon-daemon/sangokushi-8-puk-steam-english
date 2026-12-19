@@ -5,10 +5,10 @@ Proposer: {00de:"N"}{R}Target: {00e0:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:00000
 Lord {00ee:"N"}, ask {00e0:"N"} to become our turncoat?
 
 @25.1.1
-Lord {00ee:"N"}, {00df:"N"} wants to ask {00e0:"N"} to become our turncoat. Agree?
+Lord {00ee:"N"},{R}{00df:"N"} would have{R}{00e0:"N"} turn coat?
 
 @25.1.2
-Lord {00ee:"N"}, order {00df:"N"} to make {00e0:"N"} our turncoat?
+Lord {00ee:"N"}, order{R}{00df:"N"} to make{R}{00e0:"N"} a turncoat?
 
 @25.3.0
 A fine idea. I will win {0563} over without fail.
@@ -272,7 +272,7 @@ We lack information. I think we should gather intelligence first...
 May I borrow your strength for the persuading?
 
 @25.29.0
-Lord {00df:"N"}, accept the task of asking {00e0:"N"} to turn coat?
+Lord {00df:"N"}, will{R}you ask {00e0:"N"}{R}to turn coat?
 
 @25.30.0
 I accept. The persuasion is sure to succeed.

@@ -2,13 +2,13 @@
 Proposed by: {00de:"N"}{R}Move to: {0120:"N"}{R}Agent: {00df:"N"}{R}City: {011f:"N"}{R}Status: {00df:"MIBUN"}
 
 @20.1.0
-The move will relieve {0100:"N"} of the post of corps commander. Is that all right?
+{0100:"N"} will lose{R}the post of corps{R}commander. All right?
 
 @20.2.0
 The move will relieve {00f0:"N"} of the post of Prefect. Is that all right?
 
 @20.3.0
-The move will relieve {00df:"N"} of the post of {00df:"MIBUN"}. Is that all right?
+{00df:"N"} will lose{R}the post of {00df:"MIBUN"}.{R}Is that all right?
 
 @20.4.0
 {055b}, will you allow me to take up a post in {0120:"N"}?
@@ -122,10 +122,10 @@ Since you wish it so strongly, I can hardly refuse. I will allow it.
 Lord {010e:"N"}, will you take up a post in {0120:"N"}?
 
 @20.9.1
-Lord {010e:"N"}, will you allow {00df:"N"} to take up a post in {0120:"N"}?
+Lord {010e:"N"}, allow{R}{00df:"N"} to take up{R}a post in {0120:"N"}?
 
 @20.9.2
-Lord {010e:"N"}, will you order {00df:"N"} to take up a post in {0120:"N"}?
+Lord {010e:"N"}, order{R}{00df:"N"} to take up{R}a post in {0120:"N"}?
 
 @20.10.0
 {055b}, {0120:"N"} needs your {01d8:e8030000}. Will you take up a post there?
@@ -146,10 +146,10 @@ Lord {010e:"N"}, will you order {00df:"N"} to take up a post in {0120:"N"}?
 {055b}, could you go to {0120:"N"}?
 
 @20.12.0
-Lord {00df:"N"}, going to {0120:"N"} ends your post of {00df:"MIBUN"}. Understood?
+Lord {00df:"N"}, going{R}to {0120:"N"} ends your{R}post as {00df:"MIBUN"}. OK?
 
 @20.13.0
-Lord {00df:"N"}, you are to take up a post in {0120:"N"}. Do you understand?
+Lord {00df:"N"},{R}you are posted to{R}{0120:"N"}. OK?
 
 @20.14.0
 Understood. I will gladly take up the post.

@@ -41,7 +41,7 @@ Lord {00df:"N"}, lately there has been unrest among the folk, we know not why, a
 Could you lend us a hand?
 
 @12.6.0
-Lord {00df:"N"},{R}will you help the people?{R}{01d7:00000000} cannot then be carried out.
+Lord {00df:"N"},{R}help the people?{R}(Cancels {01d7:00000000}.)
 
 @12.7.0
 Very well, leave it all to me!
@@ -236,7 +236,7 @@ Lord {00df:"N"}, rumor has it that officials are selling the army's grain on the
 If this goes on, nothing we bring in will ever be enough. Please do something!
 
 @12.43.0
-Lord {00df:"N"}, the officials are up to something crooked. Investigate?
+Lord {00df:"N"},{R}officials are up to{R}no good. Investigate?
 
 @12.44.0
 A baseless rumor. You are to store up the set amount, and properly.
@@ -734,7 +734,7 @@ It is. I have come from {011f:"N"} myself.
 Could you be Lord {00df:"N"}?
 
 @12.144.0
-Lord {00df:"N"},{R}who this is, we do not know.{R}Reveal who you are?
+Lord {00df:"N"},{R}nobody knows you.{R}Reveal who you are?
 
 @12.145.0
 That is right. I am indeed {00df:"N"}.

@@ -5,10 +5,10 @@ Proposer: {00de:"N"}{R}Target city: {0120:"N"}{R}Agent: {00df:"N"}{R}Demand: {01
 Lord {00ee:"N"},{R}press a demand on {0110:"N"}?
 
 @30.1.1
-Lord {00ee:"N"},{R}{00df:"N"} would make demands of{R}{0110:"N"}. Allow it?
+Lord {00ee:"N"},{R}{00df:"N"} would put{R}demands to {0110:"N"}?
 
 @30.1.2
-Lord {00ee:"N"},{R}order {00df:"N"} to press a demand on {0110:"N"}?
+Lord {00ee:"N"}, order{R}{00df:"N"} to make{R}demands of {0110:"N"}?
 
 @30.2.0
 I have nothing to say.

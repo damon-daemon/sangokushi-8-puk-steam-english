@@ -323,7 +323,7 @@ Those are this season's work results.
 Those are this season's work results.
 
 @7.38.0
-Lord {00de:"N"}, {00e0:"N"} achieved outstanding results. Shall we grant a reward of {01d7:00000000} gold?
+Lord {00de:"N"},{R}{00e0:"N"} did well.{R}Reward {01d7:00000000} gold?
 
 @7.39.0
 {055b}, your work on {01d7:01000000} was outstanding. You are awarded {01d7:02000000} gold.
@@ -371,7 +371,7 @@ Thank you very much. Look forward to my next showing.
 Thank you very much. Please leave it to me next time too!
 
 @7.43.0
-Lord {00de:"N"}, {00e0:"N"} did excellent work on the set policy. Shall we grant a reward of {01d7:00000000} gold?
+Lord {00de:"N"},{R}{00e0:"N"} served well.{R}Reward {01d7:00000000} gold?
 
 @7.44.0
 {055b}, this season you did very well under the {01d7:01000000} policy.
@@ -653,7 +653,7 @@ I leave it to you. Gather the target supplies in {01d7:00000000} as soon as poss
 {00e0:"N"}, Prefect of {0120:"N"}, captured {01d7:00000000} and met the goal of putting war first.
 
 @7.84.0
-Lord {00de:"N"}, shall we grant {00e0:"N"}, Prefect of {0120:"N"}, a reward of {01d7:00000000} gold?
+Lord {00de:"N"}, reward{R}{00e0:"N"} of {0120:"N"}{R}with {01d7:00000000} gold?
 
 @7.85.0
 {00e0:"N"}, Prefect of {0120:"N"}, met the goal of putting domestic affairs first.
@@ -821,7 +821,7 @@ They say {0120:"N"} has few troops. First build up its arms.
 I hear {0120:"N"} has few troops. Take care not to lose the city we have just won.
 
 @7.104.0
-Lord {00de:"N"}, shall we grant {00e0:"N"}, corps commander of {0130:"N"}, a reward of {01d7:01000000} gold?
+Lord {00de:"N"}, reward{R}{00e0:"N"} of {0130:"N"}{R}with {01d7:01000000} gold?
 
 @7.106.0
 {055b}, well done. You met the goal of defeating {01d7:00000000}.

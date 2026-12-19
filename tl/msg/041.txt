@@ -86,7 +86,7 @@ Now is the moment to pursue! All troops, after the reeling enemy!
 Do not let the enemy get away! After them!
 
 @41.14.0
-Lord {00de:"N"},{R}the order is to pursue.{R}Shall your unit join the pursuit as well?
+Lord {00de:"N"},{R}we are ordered to pursue.{R}Shall your unit join?
 
 @41.15.0
 The enemy's strength should be cut down whenever it can be. Our unit joins the pursuit too.
@@ -128,13 +128,13 @@ It is enough to send the other units after them. We will not pursue.
 Do not be greedy for merit. Let the other units pursue. Ours will save its strength!
 
 @41.17.0
-Lord {00de:"N"},{R}{0114:"N"} is going to pursue.{R}Shall we join the pursuit?
+Lord {00de:"N"},{R}{0114:"N"} will pursue.{R}Shall we join the pursuit?
 
 @41.18.0
 {0114:"N"}'s unit does not join the pursuit.
 
 @41.19.0
-Lord {00de:"N"},{R}some units have begun the pursuit.{R}Shall our unit join them?
+Lord {00de:"N"},{R}some units are pursuing.{R}Shall our unit join them?
 
 @41.20.0
 We came as reinforcements, so it is our duty to fight to the end. We will pursue too.
@@ -170,7 +170,7 @@ Do not be hasty for merit. We reinforcements should save our strength.
 {00ec:"N"}'s unit joins the pursuit.
 
 @41.24.0
-Lord {00de:"N"},{R}the enemy seems about to pursue us.{R}Volunteer as rear guard?
+Lord {00de:"N"},{R}the enemy may pursue us.{R}Volunteer as rear guard?
 
 @41.25.0
 {055b}, I am willing to take on the rear guard.
@@ -539,7 +539,7 @@ This place is ill-suited as a base. We will find another chance to rise again!
 {013f:"N"}'s army did not make the captured castle of {0120:"N"} its base.
 
 @41.54.0
-Lord {00df:"N"},{R}propose making {0120:"N"} the base of {013f:"N"}'s army?
+Lord {00df:"N"}, make{R}{0120:"N"} the base{R}of {013f:"N"}'s army?
 
 @41.55.0
 {055b}, what if we built our base in the castle of {0120:"N"}?
@@ -1568,7 +1568,7 @@ P-please, I beg you, spare my life.
 {0114:"N"} banished {01d7:00000000}, and with that the Han dynasty fell.
 
 @41.105.0
-{00de:"N"},{R}{01d7:00000000} {01d7:01000000} was killed.{R}Regard {00e0:"N"} as a sworn foe?
+{00de:"N"},{R}{01d7:00000000} {01d7:01000000} was killed.{R}Is {00e0:"N"} your foe?
 
 @41.106.0
 In battle, death cannot be avoided. Resentment serves no purpose.

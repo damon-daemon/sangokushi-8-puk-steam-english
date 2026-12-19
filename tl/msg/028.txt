@@ -5,10 +5,10 @@ Proposer: {00de:"N"}{R}Target city: {0120:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:
 Lord {00ee:"N"},{R}stir up the people of {0120:"N"}?
 
 @28.1.1
-Lord {00ee:"N"},{R}let {00df:"N"} stir up the people of {0120:"N"}?
+Lord {00ee:"N"}, let{R}{00df:"N"} stir up{R}{0120:"N"}'s people?
 
 @28.1.2
-Lord {00ee:"N"},{R}order {00df:"N"} to stir up the people of {0120:"N"}?
+Lord {00ee:"N"}, order{R}{00df:"N"} to stir up{R}{0120:"N"}'s people?
 
 @28.3.0
 A good idea. If we disturb the peace in {0120:"N"}, the enemy's fighting strength will be weakened.
@@ -218,7 +218,7 @@ We lack information. Should we not gather intelligence first...?
 May I borrow your strength to stir up the people of {0120:"N"}?
 
 @28.29.0
-Lord {00df:"N"},{R}accept the task of stirring up the people of {0120:"N"}?
+Lord {00df:"N"}, will{R}you stir up the{R}people of {0120:"N"}?
 
 @28.30.1
 It is time for me to show my skill. I will go at once.

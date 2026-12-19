@@ -2,13 +2,13 @@
 Proposer: {00de:"N"}{R}Agent: {00df:"N"}{R}Coalition leader: {0110:"N"}{R}Target force: {014e:"N"}{R}Coalition term: {01d7:00000000} months
 
 @15.1.0
-Lord {00ee:"N"}, will you announce that you leave the Coalition against {014e:"N"}?
+Lord {00ee:"N"},{R}leave the Coalition{R}vs {014e:"N"} openly?
 
 @15.1.1
-Lord {00ee:"N"}, will you send {00df:"N"} as envoy to leave the Coalition against {014e:"N"}?
+Lord {00ee:"N"}, shall{R}{00df:"N"} quit the{R}Coalition vs {014e:"N"}?
 
 @15.1.2
-Lord {00ee:"N"}, will you send {00df:"N"} to leave the Coalition against {014e:"N"}?
+Lord {00ee:"N"}, send{R}{00df:"N"} to quit the{R}Coalition vs {014e:"N"}?
 
 @15.2.0
 {055b}, there is nothing more to gain from staying in the Coalition against {014e:"N"}.
@@ -59,7 +59,7 @@ Will you be the envoy and tell {0561} that we mean to leave the coalition?
 So I would like you to go as envoy and convey that we mean to leave the coalition.
 
 @15.6.0
-Lord {00df:"N"}, are you willing to go as envoy and tell {0110:"N"} that we mean to leave the coalition?
+Lord {00df:"N"}, will{R}you tell {0110:"N"} we{R}leave the coalition?
 
 @15.7.0
 Understood. I will set out as envoy at once.

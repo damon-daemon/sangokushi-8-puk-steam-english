@@ -89,8 +89,11 @@ PARA = '{R}　　{R}'     # Chinese notation of an empty line between narration 
 # report, phase 5 session 7). The tool lays the English out with as many {R} (box 480 px, message font;
 # the game wraps a longer line itself, the page holds 3 lines).
 PROMPT_CODES = {0x0e: 1, 0x0f: 2, 0x10: 3}
-PROMPT_PX = 470
+PROMPT_PX = 316                 # council / city prompts: speech window layout (LINE_W 336) minus NAME_RESV 20 (msgtext.c keeps it free at a string end)
 PROMPT_BRANCH = (0x34, 0x35)   # elif / else: the next branch's text is the same prompt
+# prompts with 4+ names (two on one line): measured with ~85th-percentile officer names (125 px) instead of
+# the prompt stand-in (PROMPT_NAME, 172 px): two names + 94 px per line; applies to every segment with the same Chinese
+PROMPT_LOOSE = {(7, 84, 0), (7, 104, 0), (23, 1, 4), (23, 1, 5)}
 PROMPT_SHOWN = 3                # the prompt's page holds 3 lines (102 px, lines of 34)
 KEY = re.compile(r'@(\d+)\.(pre|\d+)\.(\d+)')
 HINT = {0x35: 'else', 0x36: 'endif', 0x38: 'or', 0x39: 'end-random', 0x1f: 'wait', 0x21: 'page',
@@ -395,7 +398,21 @@ def prompt_lines(key):
     return None
 
 
-def prompt_cuts(text, want):
+PROMPT_NAME = 'ChengIYuanzhi'   # officer names (codes 00d0-00ff) in prompts: measured as Cheng Yuanzhi (172 px,
+                                # ~99th percentile), no break inside; places / forces keep the stand-in of typical()
+
+
+def prompt_wide(s):
+    return re.sub(r'\{00[d-f][0-9a-f]:"N"\}', PROMPT_NAME, s)
+
+
+def prompt_px(key):
+    """line width the prompt check / layout uses (PROMPT_LOOSE: also its memory copies, same Chinese)"""
+    zh = {segments(k[0])[k].zh for k in PROMPT_LOOSE}
+    return PROMPT_PX + (94 if segments(key[0])[key].zh in zh else 0)
+
+
+def prompt_cuts(text, want, px=PROMPT_PX):
     """English body -> (lines on screen, notation with exactly want - 1 {R}): the English's own {R}
     kept, the other breaks between words; fewest lines on screen (the game wraps a line wider than
     the box), then breaks after punctuation, then even lines. Too few words: empty lines."""
@@ -414,8 +431,8 @@ def prompt_cuts(text, want):
         cuts = sorted(forced | set(extra))
         parts = [' '.join(words[x:y]) for x, y in zip([0] + cuts, cuts + [len(words)])]
         parts += [''] * (want - len(parts))
-        shown = sum(len(wrap_line(x, PROMPT_PX, font)) for x in parts)
-        ws = [width(x, font) for x in parts]
+        shown = sum(len(wrap_line(prompt_wide(x), px, font)) for x in parts)
+        ws = [width(prompt_wide(x), font) for x in parts]
         score = (shown, sum(0 if words[c - 1][-1:] in ',.;:!?' else 120 for c in extra) + max(ws) - min(ws))
         if best is None or score < best[0]:
             best = (score, parts)
@@ -430,7 +447,7 @@ def layout(seg, text):
         return text
     n = prompt_lines(seg.key)
     if n is not None:
-        return prompt_cuts(text, seg.zh.count('{R}') + 1)[1]
+        return prompt_cuts(text, seg.zh.count('{R}') + 1, prompt_px(seg.key))[1]
     if r == 'page':
         return '{R}'.join(wrap_help(text))
     if r == 'list':
@@ -508,7 +525,7 @@ def problems(seg, text):
             errs.append('box: ~%d lines at %d px, max %d: shorten' % (n, px, cap))
     if seg.text and prompt_lines(seg.key) is not None:
         want = seg.zh.count('{R}') + 1
-        shown, _ = prompt_cuts(expand(text), want)
+        shown, _ = prompt_cuts(expand(text), want, prompt_px(seg.key))
         if shown > PROMPT_SHOWN:
             errs.append('yes/no prompt: ~%d lines on screen in %d text lines, max %d: shorten' % (shown, want, PROMPT_SHOWN))
     if seg.text:

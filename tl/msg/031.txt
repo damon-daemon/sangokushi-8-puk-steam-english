@@ -5,10 +5,10 @@ Proposer: {00de:"N"}{R}From: {011f:"N"}{R}To: {0120:"N"}{R}Agent: {00df:"N"}{R}G
 Lord {00ee:"N"},{R}transport supplies to {0120:"N"}?
 
 @31.1.1
-Lord {00ee:"N"},{R}allow {00df:"N"} to transport supplies to {0120:"N"}?
+Lord {00ee:"N"}, allow{R}{00df:"N"} to transport{R}supplies to {0120:"N"}?
 
 @31.1.2
-Lord {00ee:"N"},{R}order {00df:"N"} to transport supplies to {0120:"N"}?
+Lord {00ee:"N"}, order{R}{00df:"N"} to transport{R}supplies to {0120:"N"}?
 
 @31.2.0
 I have nothing to say.

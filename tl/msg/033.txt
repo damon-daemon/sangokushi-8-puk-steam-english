@@ -152,7 +152,7 @@ March on {0123:"N"}?
 {055b}, the capture of {0123:"N"} depends on how you fight. Lead a unit into the battle!
 
 @33.14.0
-Lord {00e2:"N"},{R}join the expedition to {0123:"N"} as commander?
+Lord {00e2:"N"}, lead{R}the march to {0123:"N"}?
 
 @33.15.0
 Lord {00e2:"N"},{R}join the expedition to {0123:"N"} as Adviser?
@@ -482,13 +482,13 @@ With your help, {0118:"N"}, we cannot lose. Please march from {0128:"N"}.
 Lord {0118:"N"},{R}send reinforcements to {0123:"N"}?
 
 @33.39.1
-Lord {0118:"N"},{R}send reinforcements from {0128:"N"} to {0123:"N"}?
+Lord {0118:"N"}, aid{R}{0123:"N"} from {0128:"N"}?
 
 @33.40.0
-You are allied with {0113:"N"}'s army. Sending reinforcements will end the alliance. Is that all right?
+You are allied with{R}{0113:"N"}. Aid will end{R}the alliance. All right?
 
 @33.41.0
-{0113:"N"}'s army is in the same coalition. Sending reinforcements will get you expelled from it. Is that all right?
+{0113:"N"} is in your{R}coalition. Aid will get{R}you expelled. All right?
 
 @33.42.0
 Understood. I will send the army at once, and we will win a great victory.
@@ -707,7 +707,7 @@ I will fight with all my courage and bring no shame on you.
 Having accepted this duty, I, {00e0:"N"}, swear not to come home without deeds of arms.
 
 @33.60.0
-{0110:"N"}, refusing the joint battle will get you expelled from the coalition. Is that all right?
+{0110:"N"}, refusing will{R}get you expelled from{R}the coalition. All right?
 
 @33.61.0
 I am sorry. Please tell your lord that we truly cannot send troops.
@@ -770,7 +770,7 @@ Abandon this city and withdraw the whole army to {0120:"N"}?
 {055b}, I want you to lead a unit in guarding {0123:"N"}.
 
 @33.72.0
-Lord {00e3:"N"},{R}join the defense of {0123:"N"} as commander?
+Lord {00e3:"N"}, lead the{R}defense of {0123:"N"}?
 
 @33.73.0
 Lord {00e3:"N"},{R}join the defense of {0123:"N"} as Adviser?
@@ -1040,13 +1040,13 @@ With your help, {0119:"N"}, we cannot lose. Please march from {0129:"N"}!
 Lord {0119:"N"},{R}send reinforcements to {0123:"N"}?
 
 @33.95.1
-Lord {0119:"N"},{R}send reinforcements from {0129:"N"} to {0123:"N"}?
+Lord {0119:"N"}, aid{R}{0123:"N"} from {0129:"N"}?
 
 @33.96.0
-An ally is on the enemy side. Sending reinforcements will end the alliance. Is that all right?
+An ally is on the enemy{R}side. Aid will end the{R}alliance. All right?
 
 @33.97.0
-A coalition member is on the enemy side. Sending help will get you expelled. Is that all right?
+A coalition member is{R}on the enemy side. Aid{R}gets you expelled. OK?
 
 @33.98.1
 Our army will defeat {0112:"N"}'s army. Tell your lord that everyone may rest easy.

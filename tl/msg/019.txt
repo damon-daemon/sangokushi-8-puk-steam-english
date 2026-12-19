@@ -197,5 +197,5 @@ As you command. My leadership will not disappoint you.
 {0100:"N"} became corps commander of {0130:"N"}.
 
 @19.22.0
-The policy of {0130:"N"} cannot be carried out in person and will be delegated. Is that acceptable?
+The policy of{R}{0130:"N"} will be{R}delegated. All right?
 

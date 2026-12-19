@@ -5,10 +5,10 @@ Proposer: {00de:"N"}{R}Target: {00e0:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:00000
 Lord {00ee:"N"}, carry out a discord plot against {00e0:"N"}?
 
 @27.1.1
-Lord {00ee:"N"}, {00df:"N"} wants to carry out a discord plot against {00e0:"N"}. Agree?
+Lord {00ee:"N"},{R}{00df:"N"} would sow{R}discord at {00e0:"N"}?
 
 @27.1.2
-Lord {00ee:"N"}, order {00df:"N"} to carry out a discord plot against {00e0:"N"}?
+Lord {00ee:"N"}, order{R}{00df:"N"} to sow{R}discord at {00e0:"N"}?
 
 @27.2.0
 I have no opinion.

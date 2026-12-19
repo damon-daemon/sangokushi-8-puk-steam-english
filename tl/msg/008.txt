@@ -1,8 +1,8 @@
 @8.0.0
-Lord {00e0:"N"}, someone calling himself {00df:"N"} is here. Will you receive him?
+Lord {00e0:"N"}, a{R}man named {00df:"N"}{R}is here. Receive him?
 
 @8.0.1
-Lord {00e0:"N"}, {00df:"N"} has come to visit. Will you receive him?
+Lord {00e0:"N"},{R}{00df:"N"} has come{R}to visit. Receive him?
 
 @8.1.0
 {0560}, is it? I do not wish to see anyone this time. Please go.
@@ -1415,7 +1415,7 @@ I have been put in charge of {01d7:00000000}. Could you help me?
 I am in charge of {01d7:00000000} this time. Could you lend me a hand?
 
 @8.199.0
-Lord {00e0:"N"}, will you agree to help {00df:"N"} with the work of {01d7:00000000}?
+Lord {00e0:"N"},{R}help {00df:"N"} with{R}the work of {01d7:00000000}?
 
 @8.200.0
 Once in a while does no harm. I will help you this once.

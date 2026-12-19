@@ -467,7 +467,7 @@ Since you put it that way, I agree! I shall await good news.
 {055b}, I want you to conscript {01d7:00000000} men. Will you accept?
 
 @34.46.0
-Lord {00df:"N"},{R}accept the task of conscripting {01d7:00000000} men from the people?
+Lord {00df:"N"}, will{R}you conscript {01d7:00000000}{R}men from the people?
 
 @34.47.0
 Understood. I will conscript at once.

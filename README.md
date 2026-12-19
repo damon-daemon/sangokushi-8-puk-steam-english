@@ -176,7 +176,8 @@ python -m venv .venv
 - v0.9.6 and v0.9.7 fix Yes/No questions that answered "No" by themselves (work proposals, banquet
   invitations, recruiting offers, prefect requests; in v0.9.7 visitors, requests from officers for the
   ruler's approval as in two-player games, marriage and a few event questions): the English text had
-  fewer lines than the game waits for before it shows the buttons.
+  fewer lines than the game waits for before it shows the buttons. v0.9.8 shortens about 140 questions
+  whose last words could be cut off by long names (seen with the visit question in a two-player game).
 - Disasters and bandit raids at the start of a season go straight on to the council without showing the
   cities: the original game does the same.
 - v0.9.5 fixes a crash right after a failed tactic (Surprise, Spear Wall, Fire Arrow, Arrow Storm,

@@ -1,8 +1,8 @@
 @35.0.0
-If you wander, you will be removed from the Coalition against {014e:"N"}. Are you sure?
+Wandering removes you{R}from the Coalition{R}vs {014e:"N"}. Sure?
 
 @35.1.0
-If you wander, the {01d7:00000000}-month alliance with {0110:"N"} will be annulled. Are you sure?
+Wandering annuls the{R}{01d7:00000000}-month alliance{R}with {0110:"N"}. Sure?
 
 @35.2.0
 Given our situation, I have decided to wander for a time.
@@ -161,7 +161,7 @@ To open a new age, I am taking over {011e:"N"}.
 Let those who truly care for the state and its people gather under my banner!
 
 @35.11.0
-Lord {00e1:"N"},{R}{00de:"N"} has started a rebellion.{R}Will you join the rebels?
+Lord {00e1:"N"},{R}{00de:"N"} rebels.{R}Will you join the rebels?
 
 @35.12.0
 You and I are of one heart and mind, {055b}. Of course I will follow.
@@ -302,7 +302,7 @@ To open a new era, I hereby declare independence!
 Let those who truly fear for the state come under my banner!
 
 @35.24.0
-Lord {00e1:"N"}, {00de:"N"} has declared independence in {011e:"N"}. Join the new force?
+Lord {00e1:"N"},{R}{00de:"N"} has risen in{R}{011e:"N"}. Join him?
 
 @35.25.0
 {00de:"N"}, a retainer of {010e:"N"}...

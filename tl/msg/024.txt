@@ -2,13 +2,13 @@
 Proposer: {00de:"N"}{R}Target: {00e0:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:00000000}{R}Skill: {01d7:01000000}
 
 @24.1.0
-Lord {00ee:"N"}, carry out an Ambush plot against {00e0:"N"} of {0120:"N"}?
+Lord {00ee:"N"},{R}Ambush {00e0:"N"}{R}of {0120:"N"}?
 
 @24.1.1
-Lord {00ee:"N"}, allow {00df:"N"} to carry out an Ambush plot against {00e0:"N"}?
+Lord {00ee:"N"}, allow{R}{00df:"N"} to Ambush{R}{00e0:"N"}?
 
 @24.1.2
-Lord {00ee:"N"}, order {00df:"N"} to carry out an Ambush plot against {00e0:"N"}?
+Lord {00ee:"N"}, order{R}{00df:"N"} to Ambush{R}{00e0:"N"}?
 
 @24.2.0
 I have nothing to say.

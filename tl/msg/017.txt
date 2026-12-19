@@ -5,10 +5,10 @@ Proposer: {00de:"N"}{R}Target city: {0120:"N"}{R}Agent: {00df:"N"}{R}INT: {01d7:
 Lord {00ee:"N"}, will you carry out destruction at {0120:"N"}?
 
 @17.1.1
-Lord {00ee:"N"}, {00df:"N"} wishes to carry out destruction at {0120:"N"}. Do you agree?
+Lord {00ee:"N"},{R}{00df:"N"} would{R}Destroy at {0120:"N"}?
 
 @17.1.2
-Lord {00ee:"N"}, will you order {00df:"N"} to carry out destruction at {0120:"N"}?
+Lord {00ee:"N"}, order{R}{00df:"N"} to Destroy{R}at {0120:"N"}?
 
 @17.2.0
 I have nothing to say.
@@ -278,7 +278,7 @@ We lack information. First we must find out how things stand.
 Can you go and carry it out?
 
 @17.29.0
-Lord {00df:"N"}, will you accept the task of destruction at {0120:"N"}?
+Lord {00df:"N"}, will{R}you carry out{R}Destroy at {0120:"N"}?
 
 @17.30.0
 Understood. I will surely succeed.

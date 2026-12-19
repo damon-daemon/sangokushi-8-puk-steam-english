@@ -5,10 +5,10 @@ Proposer: {00de:"N"}{R}Target force: {0110:"N"}{R}Agent: {00df:"N"}{R}Alliance t
 Lord {00ee:"N"}, will you negotiate an alliance with {0110:"N"}?
 
 @16.1.1
-Lord {00ee:"N"}, do you agree to let {00df:"N"} negotiate an alliance with {0110:"N"}?
+Lord {00ee:"N"}, have{R}{00df:"N"} negotiate{R}to ally with {0110:"N"}?
 
 @16.1.2
-Lord {00ee:"N"}, shall {00df:"N"} go as envoy to negotiate an alliance with {0110:"N"}?
+Lord {00ee:"N"}, send{R}{00df:"N"} to seek{R}to ally with {0110:"N"}?
 
 @16.2.0
 It is hard for me to say.
@@ -281,7 +281,7 @@ As envoy, will you bring our talks to a conclusion?
 {055b}, in this situation it is wise not to go to war with {0569}.
 
 @16.23.0
-Lord {00df:"N"}, will you accept the task of negotiating an alliance with {0110:"N"}?
+Lord {00df:"N"}, will{R}you negotiate to{R}ally with {0110:"N"}?
 
 @16.24.0
 Leave it to me! I will go and negotiate at once.
@@ -581,7 +581,7 @@ I leave this to you.
 There is nothing I ought to say.
 
 @16.40.0
-Lord {0110:"N"}, will you conclude an alliance of {01d7:00000000} months with {010e:"N"}?
+Lord {0110:"N"}, accept{R}a {01d7:00000000}-month alliance{R}with {010e:"N"}?
 
 @16.41.0
 An alliance with you, {055b}, is just what we hoped for. Let us gladly be allies!

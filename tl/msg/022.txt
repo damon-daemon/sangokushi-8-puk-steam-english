@@ -5,10 +5,10 @@ Proposed by: {00de:"N"}{R}Coalition leader: {0110:"N"}{R}Against: {014e:"N"}{R}A
 Lord {00ee:"N"}, will you join the coalition led by {0110:"N"}?
 
 @22.1.1
-Lord {00ee:"N"}, will you let {00df:"N"} handle the talks with {0110:"N"} on joining the coalition?
+Lord {00ee:"N"}, let{R}{00df:"N"} seek to join{R}{0110:"N"}'s coalition?
 
 @22.1.2
-Lord {00ee:"N"}, will you appoint {00df:"N"} envoy and ask to join the coalition of {0110:"N"}?
+Lord {00ee:"N"}, send{R}{00df:"N"} to join the{R}coalition of {0110:"N"}?
 
 @22.2.0
 I have nothing to say.
@@ -155,7 +155,7 @@ I have ideas of my own. I do not approve of this proposal.
 Could you go as envoy to {0568}, the coalition leader?
 
 @22.19.0
-Lord {00df:"N"}, will you go as envoy to {0110:"N"} to ask to join the coalition?
+Lord {00df:"N"}, go to{R}{0110:"N"} and ask to{R}join the coalition?
 
 @22.20.0
 Leave it to me. I will set out as envoy at once.
@@ -380,7 +380,7 @@ I have nothing to add.
 I wish you good fortune.
 
 @22.34.0
-Lord {0110:"N"}, will you accept {010e:"N"}'s request to join the coalition?
+Lord {0110:"N"}, let{R}{010e:"N"} join{R}the coalition?
 
 @22.35.0
 With you among us, {055b}, victory is as good as mine. I am glad to accept.

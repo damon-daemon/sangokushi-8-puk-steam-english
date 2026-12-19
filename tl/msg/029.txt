@@ -5,7 +5,7 @@ Proposer: {00de:"N"}{R}Target: {00e0:"N"}{R}Wages: {01d7:00000000}{R}Expenses: {
 Lord {00ee:"N"},{R}persuade {00e0:"N"} to serve us?
 
 @29.1.1
-Lord {00ee:"N"},{R}{00df:"N"} wants to persuade {00e0:"N"}. Agree?
+Lord {00ee:"N"},{R}{00df:"N"} wishes to{R}persuade {00e0:"N"}?
 
 @29.1.2
 Lord {00ee:"N"},{R}order {00df:"N"} to persuade {00e0:"N"}?
@@ -1370,7 +1370,7 @@ Those who do not share my aim, leave {0120:"N"} at once!
 {00e0:"N"} of {0120:"N"} under {0110:"N"} went over to {010e:"N"}.
 
 @29.67.0
-Lord {0191},{R}go over to {010e:"N"} together with {00e0:"N"}?
+Lord {0191}, go{R}over to {010e:"N"}{R}along with {00e0:"N"}?
 
 @29.68.0
 {0191}, Prefect of {0192} under {0110:"N"}, went over to {010e:"N"}.
