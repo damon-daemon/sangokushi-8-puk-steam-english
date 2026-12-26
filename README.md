@@ -183,6 +183,8 @@ python -m venv .venv
   month; a city uproar).
 - Disasters and bandit raids at the start of a season go straight on to the council without showing the
   cities: the original game does the same.
+- v0.9.10 fixes a crash at the start of the work council when a city has all four works (Cultivate,
+  Commerce, Tech, Fortify) as its priorities: the English list overran a small buffer.
 - v0.9.5 fixes a crash right after a failed tactic (Surprise, Spear Wall, Fire Arrow, Arrow Storm,
   Rockfall, Witchcraft) against a confused unit: the English name overran a small buffer when the enemy
   commented on the failure. v0.9.4 fixed a crash on Windows after some turns of a battle (the patch

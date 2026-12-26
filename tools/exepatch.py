@@ -130,3 +130,19 @@ DATA += [
     (0x6e8130, h('a14200'), b', \0'),
     (0x6e6fd0, h('a14500'), b', \0'),
 ]
+
+# --- council: list of the city's priority works ---------------------------------------------------
+# 0x52fda0 (work council, message 7.114 "our priorities are ...") joins up to four work names (table
+# 0x742c20: Cultivate, Commerce, Tech, Fortify) in a 32-byte stack buffer right under the stack cookie:
+# all four = 23 bytes in Chinese, 35 in English -> the game died (player's S8CRASH.TXT, stack guard at
+# 0x530039). The frame grows by 0x20 (buffer 64 bytes; it stays at the bottom, so only the frame size,
+# the cookie's and the argument's offsets change).
+DATA += [
+    (0x52fda0, h('83ec24'), h('83ec44')),                               # sub esp, 0x24
+    (0x52fdaa, h('89442420'), h('89442440')),                           # store the cookie
+    (0x52fe32, h('8b442430'), h('8b442450')),                           # the argument
+    (0x53002e, h('8b4c2420'), h('8b4c2440')),                           # cookie, exit 1
+    (0x530039, h('83c424'), h('83c444')),
+    (0x530046, h('8b4c2430'), h('8b4c2450')),                           # cookie, exit 2
+    (0x530056, h('83c424'), h('83c444')),
+]
